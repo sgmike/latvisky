@@ -131,7 +131,7 @@ Te corregirá en cada turno, sin interrumpir.
 | 24 | **Comparativos y superlativos** + clima |
 | 25 | **Conectores y conjunciones** + argumentar |
 | 26 | **Imperativo + frases sociales** + restaurante/hotel |
-| 27 | **Escritura A2 — formularios** (anketa) |
+| 27 | **Escritura A2 — tareas 1 y 2** (describir a una persona, titulares) |
 | 28 | Quiz Semanal 4 |
 
 Después de esta semana ya tendrás **el 90% del A2** y empezamos los drills del examen real.
