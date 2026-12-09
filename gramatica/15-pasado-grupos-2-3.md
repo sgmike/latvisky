@@ -2,69 +2,90 @@
 
 ## Concepto
 
-El letón tiene **una sola forma de pasado** (pagātne), que cubre lo que en español sería:
-- pretérito (hablé)
+El letón tiene **un solo pasado simple** (*pagātne*), que cubre lo que en español sería:
+- pretérito indefinido (hablé)
 - imperfecto (hablaba)
-- pretérito perfecto (he hablado)
-- pretérito progresivo (estuve hablando)
+- muchas veces también el pretérito perfecto (he hablado)
+- y el progresivo (estuve hablando)
 
-El contexto (vakar, šorīt, pagājušajā gadā…) define el matiz exacto.
+El contexto (*vakar, šorīt, pagājušajā gadā…*) define el matiz exacto.
 
-## Patrón del grupo 2 (-āt, -ot)
+> 🔑 **Fórmula para los dos grupos**: pasado = **infinitivo sin -t** + **-j-** + terminación (**-u, -i, -a, -ām, -āt, -a**).
 
-### Modelo: *strādāt*
+## Patrón del grupo 2 (strādāt, runāt, dzīvot)
 
-| Pron. | Presente | **Pasado** |
-|---|---|---|
-| es | strādāju | strādāju |
-| tu | strādā | strādāji |
-| viņš | strādā | strādāja |
-| mēs | strādājam | strādājām |
-| jūs | strādājat | strādājāt |
-| viņi | strādā | strādāja |
+Son los verbos que conservan la vocal temática y llevan *-j-* también en presente.
 
-> ⚠️ **1ª singular y presente = idénticas** en grupo 2. El contexto distingue.
+```conjugacion
+verbo: strādāt
+significado: trabajar
+tiempos: presente | pasado
+es: strādā|ju ; strādā|ju
+tu: strādā| ; strādā|ji
+viņš/viņa: strādā| ; strādā|ja
+mēs: strādā|jam ; strādā|jām
+jūs: strādā|jat ; strādā|jāt
+viņi/viņas: strādā| ; strādā|ja
+nota: La 1.ª sg. es **idéntica** en presente y pasado. El contexto distingue.
+```
 
 ### Diferencias visibles
 
 - tu: presente *strādā* / pasado *strādāji*
 - viņš: presente *strādā* / pasado *strādāja*
-- nosotros: presente *strādājam* / pasado *strādāj**ām*** (vocal larga)
-- vosotros: presente *strādājat* / pasado *strādāj**āt***
+- mēs: presente *strādājam* / pasado *strādāj**ām*** (vocal larga)
+- jūs: presente *strādājat* / pasado *strādāj**āt*** (vocal larga)
 
-## Patrón del grupo 3 (-īt, -ēt)
+## Patrón del grupo 3 (lasīt, rakstīt, redzēt)
 
-### Modelo: *lasīt*
+Son los verbos que pierden la vocal temática en presente (*las-u*). En pasado la recuperan:
 
-| Pron. | Presente | **Pasado** |
-|---|---|---|
-| es | lasu | **lasīju** |
-| tu | lasi | lasīji |
-| viņš | lasa | lasīja |
-| mēs | lasām | lasījām |
-| jūs | lasāt | lasījāt |
-| viņi | lasa | lasīja |
+```conjugacion
+verbo: lasīt
+significado: leer
+tiempos: presente | pasado
+es: las|u ; las|īju
+tu: las|i ; las|īji
+viņš/viņa: las|a ; las|īja
+mēs: las|ām ; las|ījām
+jūs: las|āt ; las|ījāt
+viņi/viņas: las|a ; las|īja
+nota: *lasī(t)* → lasīj-u, -i, -a, -ām, -āt, -a. Aquí el pasado nunca se confunde con el presente.
+```
 
-> 🔑 **Fórmula clave**: pasado grupo 3 = stem del **infinitivo** (sin -t) + **-ja** + terminación. *lasī(t) → lasīj-u, -i, -a, -ām, -āt, -a*.
+## Verbos en -ēt
 
-## Verbos -ēt del grupo 3
+Mismo patrón: infinitivo sin *-t* + *-j-*.
 
-Mismo patrón:
+| Inf. | Presente 1sg | 1sg pasado | 3 pasado |
+|---|---|---|---|
+| redzēt | redzu | redzēju | redzēja |
+| gribēt | gribu | gribēju | gribēja |
+| varēt | varu | varēju | varēja |
+| meklēt | meklēju | meklēju | meklēja |
 
-| Inf. | 1sg pasado | 3 pasado |
-|---|---|---|
-| redzēt | redzēju | redzēja |
-| gribēt | gribēju | gribēja |
-| varēt | varēju | varēja |
-| meklēt | meklēju | meklēja |
+> ⚠️ *Meklēt* conserva la *-ē-* y lleva *-j-* ya en presente (*meklēju, meklē, meklē*): se comporta como el grupo 2, y por eso su 1.ª sg. es igual en presente y en pasado.
 
-> ⚠️ *Meklēt* en presente parece grupo 2 (*meklēju*) pero su pasado también es regular *meklēju* — bien.
+> ⚠️ La terminación del infinitivo no basta para saber el grupo: *dziedāt* (cantar) y *zināt* (saber) acaban en *-āt*, pero su presente es *dziedu, dziedi, dzied* y *zinu, zini, zina*, no como *strādāt*. Su pasado, en cambio, sigue la fórmula general: *dziedāju*, *zināju*.
+
+## En contexto
+
+```ejemplo
+# Presente y pasado, frente a frente
+Es strādāju bankā. | Trabajo en un banco.
+Pagājušajā gadā es strādāju skolā. | El año pasado trabajé en una escuela. | misma forma; *pagājušajā gadā* marca el pasado
+Mēs dzīvojam Rīgā. | Vivimos en Riga.
+Pirms diviem gadiem mēs dzīvojām Spānijā. | Hace dos años vivíamos en España. | dzīvojam → dzīvoj**ām**
+Viņa raksta vēstuli. | Ella escribe una carta.
+Vakar viņa rakstīja vēstuli. | Ayer ella escribió una carta.
+Vai tu redzēji šo filmu? | ¿Viste esta película?
+```
 
 ## Errores comunes
 
-1. **Olvidar -j- en grupo 3**: *Es lasu vakar* ❌ → *Es lasīju vakar* ✅.
-2. **Pensar que 1sg de grupo 2 es distinto en pasado**: no, es igual.
-3. **Vocal corta en 1pl/2pl pasado**: *strādājam* (presente) ≠ *strādājām* (pasado). El alargamiento marca el tiempo.
+1. **Olvidar la vocal y la -j- en el grupo 3**: *Vakar es lasu* ❌ → *Vakar es lasīju* ✅.
+2. **Pensar que la 1sg del grupo 2 es distinta en pasado**: no, es igual.
+3. **Vocal corta en 1pl/2pl del pasado**: *strādājam* (presente) ≠ *strādājām* (pasado). El alargamiento marca el tiempo.
 
 ## Lista de pasado para los verbos top
 
@@ -86,17 +107,13 @@ Mismo patrón:
 
 ## Ejercicios
 
-### Ej. — Pasa al pasado
-
-1. Es _____ (strādāt) vakar visu dienu.
-2. Mēs _____ (lasīt) divas grāmatas pagājušajā mēnesī.
-3. Viņa _____ (rakstīt) vēstuli.
-4. Tu _____ (gribēt) kafiju?
-5. Viņi _____ (dzīvot) Spānijā pirms desmit gadiem.
-
-<details>
-<summary>Respuestas</summary>
-
-1. strādāju · 2. lasījām · 3. rakstīja · 4. gribēji · 5. dzīvoja
-
-</details>
+```practica
+# Pasa al pasado
+> Completa con el **pasado** del verbo entre paréntesis.
+Vakar es ___ visu dienu. (strādāt) => strādāju :: Igual que el presente: *vakar* marca el pasado.
+Pagājušajā mēnesī mēs ___ divas grāmatas. (lasīt) => lasījām | izlasījām
+Viņa ___ vēstuli. (rakstīt) => rakstīja
+Vai tu ___ kafiju? (gribēt) => gribēji
+Pirms desmit gadiem viņi ___ Spānijā. (dzīvot) => dzīvoja :: 3.ª persona: *-ja*, igual en singular y plural.
+Vakar mēs ___ latviski. (runāt) => runājām :: Con **ā** larga; *runājam* sería presente.
+```

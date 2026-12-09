@@ -6,38 +6,63 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Conjuga *iet* y *būt* en pasado completo.
+```practica
+# Repaso exprés — iet y būt en pasado
+> Completa con el **pasado** del verbo entre paréntesis.
+Vakar es ___ mājās. (būt) => biju
+Vai tu vakar ___ darbā? (būt) => biji
+Viņa ___ uz veikalu. (iet) => gāja
+Mēs ___ uz kino. (iet) => gājām
+Vai jūs ___ Rīgā? (būt) => bijāt
+Viņi ___ uz skolu. (iet) => gāja
+```
 
 ---
 
 ## ⏱ Bloque 2 — Negación completa (10 min)
 
-Lee `gramatica/17-negacion-y-preguntas.md`. Esencial:
+La explicación completa está en [Negación y preguntas](#/grammar/17). Aquí va lo esencial.
 
 ### Regla 1: la negación va **pegada al verbo**
 
-- **ne-** + verbo, **sin espacio**.
+**ne-** + verbo, **sin espacio**, en cualquier tiempo y persona:
 
-| Afirm. | Neg. |
-|---|---|
-| es **strādāju** | es **ne**strādāju |
-| viņš **iet** | viņš **ne**iet |
-| mēs **gribējām** | mēs **ne**gribējām |
-| tu **esi** | tu **ne**esi |
+```ejemplo
+# ne- pegado al verbo
+Es nestrādāju. | No trabajo. | strādāju → **ne**strādāju
+Viņš neiet uz darbu. | Él no va al trabajo. | iet → **ne**iet
+Mēs negribējām kafiju. | No queríamos café. | gribējām → **ne**gribējām
+Tu neesi noguris. | No estás cansado. | esi → **ne**esi
+```
 
 ### Regla 2: *ir* → *nav* (excepción)
 
-- viņš ir → viņš **nav**
-- Man nav laika.
+El único verbo con negación propia es *būt* en 3.ª persona. Toca **negativo** para comparar:
+
+```conjugacion
+verbo: būt
+significado: ser / estar — afirmativo y negativo
+tiempos: afirmativo | negativo
+es: es|mu ; nees|mu
+tu: es|i ; nees|i
+viņš/viņa: ir| ; nav|
+mēs: es|am ; nees|am
+jūs: es|at ; nees|at
+viņi/viņas: ir| ; nav|
+nota: *nav* niega también «tener», y entonces la cosa va en genitivo: *Man nav laika*.
+```
 
 ### Regla 3: doble (o triple) negación obligatoria
 
-A diferencia del inglés y de partes del español formal, en letón **se usan TODAS las palabras negativas** en una misma frase:
+En español decimos «nunca voy» (sin *no*). En letón el verbo se niega **siempre**, aunque ya haya otra palabra negativa en la frase:
 
-- **Es nekad neeju uz kino.** — *Nunca voy al cine.* (lit. "yo nunca no voy")
-- **Šeit nav neviena.** — *Aquí no hay nadie.*
-- **Es nekad nedaru neko.** — *Nunca hago nada.*
-- **Viņš nezina neko.** — *Él no sabe nada.*
+```ejemplo
+# Doble negación
+Es nekad neeju uz kino. | Nunca voy al cine. | lit. «yo nunca no voy»
+Šeit nav neviena. | Aquí no hay nadie.
+Es nekad nedaru neko. | Nunca hago nada. | ¡triple negación!
+Viņš nezina neko. | Él no sabe nada.
+```
 
 ### Palabras negativas (siempre con verbo negado)
 
@@ -48,14 +73,14 @@ A diferencia del inglés y de partes del español formal, en letón **se usan TO
 | **nekas** | nada |
 | **nekur** | en ningún lado |
 | **nemaz** | en absoluto |
-| **vēl ne** | aún no |
-| **vairs ne** | ya no |
+| **vēl ne-** | aún no |
+| **vairs ne-** | ya no |
 
 ### Errores comunes
 
 1. **Separar la negación**: *Es ne strādāju* ❌ → *Es nestrādāju* ✅.
 2. **Decir *neir***: ❌ → *nav* ✅.
-3. **Olvidar doblar negación**: *Es nekad iemīlu* ❌ → *Es nekad neiemīlu* ✅ (¡siempre con *ne-* en el verbo!).
+3. **Olvidar doblar la negación**: *Es nekad ēdu gaļu* ❌ → *Es nekad neēdu gaļu* ✅ (¡siempre con *ne-* en el verbo!).
 
 ---
 
@@ -63,42 +88,47 @@ A diferencia del inglés y de partes del español formal, en letón **se usan TO
 
 ### Pregunta de sí/no — *vai*
 
-- **Vai** tu runā latviski? — *¿Hablas letón?*
-- **Vai** viņa ir mājās?
+```ejemplo
+# Preguntas con vai
+Vai tu runā latviski? | ¿Hablas letón?
+Vai viņa ir mājās? | ¿Está ella en casa?
+```
 
 > 💡 *Vai* es opcional en el habla informal — la entonación basta. Pero en escritura formal y en exámenes, ÚSALO.
 
 ### Pregunta con pronombre interrogativo
 
-| Letón | Español | Caso del sustantivo que sigue |
+| Letón | Español | Caso |
 |---|---|---|
-| **kas?** | ¿qué? / ¿quién? *(sujeto)* | — |
-| **ko?** | ¿qué? / ¿a quién? *(objeto)* | — (es acusativo de *kas*) |
-| **kā?** | ¿de qué? / ¿de quién? *(genitivo)* | — |
-| **kam?** | ¿a quién? / ¿para quién? | — (dativo) |
-| **kur?** | ¿dónde? | locativo en respuesta |
-| **uz kurieni?** | ¿hacia dónde? | acusativo |
-| **no kurienes?** | ¿de dónde? | genitivo |
+| **kas?** | ¿qué? / ¿quién? *(sujeto)* | nominativo |
+| **ko?** | ¿qué? / ¿a quién? *(objeto)* | acusativo de *kas* |
+| **kā?** | ¿de qué? / ¿de quién? | genitivo de *kas* |
+| **kam?** | ¿a quién? / ¿para quién? | dativo de *kas* |
+| **kur?** | ¿dónde? | la respuesta va en locativo |
+| **uz kurieni?** | ¿hacia dónde? | respuesta: *uz* + acusativo |
+| **no kurienes?** | ¿de dónde? | respuesta: *no* + genitivo |
 | **kad?** | ¿cuándo? | — |
-| **cikos?** | ¿a qué hora? | — (dat) |
+| **cikos?** | ¿a qué hora? | respuesta en locativo plural: *septiņos, pusdeviņos* |
 | **kāpēc?** | ¿por qué? | — |
-| **kā?** | ¿cómo? | — *(igual ortografía que "de quién"!)* |
-| **cik?** | ¿cuánto? | gen pl tras él |
-| **kāds? / kāda?** | ¿qué tipo? | concuerda con sustantivo |
-| **kurš? / kura?** | ¿cuál? | concuerda |
+| **kā?** | ¿cómo? | — *(¡se escribe igual que «de quién»!)* |
+| **cik?** | ¿cuánto? | + genitivo: *Cik tev gadu?* |
+| **kāds? / kāda?** | ¿qué tipo de? / ¿cómo es? | concuerda con el sustantivo |
+| **kurš? / kura?** | ¿cuál? | concuerda con el sustantivo |
 
-### Ejemplos
-
-- **Kas** tu esi? — ¿Quién eres?
-- **Ko** tu lasi? — ¿Qué lees?
-- **Kā** ir tava māsa? — ¿Cómo está tu hermana?
-- **Kam** tu raksti? — ¿A quién escribes?
-- **Kur** tu dzīvo? — ¿Dónde vives?
-- **No kurienes** tu esi? — ¿De dónde eres?
-- **Kāpēc** tu mācies latviski? — ¿Por qué estudias letón?
-- **Cik** tev gadu? — ¿Cuántos años tienes?
-- **Kāds laiks** šodien? — ¿Qué tiempo hace hoy?
-- **Kurš** ir tavs brālis? — ¿Cuál es tu hermano?
+```ejemplo
+# Interrogativos en acción
+Kas tu esi? | ¿Quién eres?
+Ko tu lasi? | ¿Qué lees?
+Kā klājas tavai māsai? | ¿Cómo le va a tu hermana?
+Kam tu raksti? | ¿A quién escribes?
+Kur tu dzīvo? | ¿Dónde vives?
+No kurienes tu esi? | ¿De dónde eres?
+Kāpēc tu mācies latviešu valodu? | ¿Por qué estudias letón?
+Cik tev gadu? | ¿Cuántos años tienes?
+Cikos tu celies? | ¿A qué hora te levantas?
+Kāds šodien ir laiks? | ¿Qué tiempo hace hoy?
+Kurš ir tavs brālis? | ¿Cuál es tu hermano?
+```
 
 ---
 
@@ -114,114 +144,99 @@ A diferencia del inglés y de partes del español formal, en letón **se usan TO
 | **bailīgs / bailīga** | miedoso/a |
 | **nemierīgs / nemierīga** | inquieto/a |
 | **mierīgs / mierīga** | tranquilo/a |
-| **garlaicīgi** *(adv)* | aburrido (sentir aburrimiento) |
-| **interesanti** *(adv)* | interesante |
+| **garlaicīgi** *(adv)* | aburrido: *Man ir garlaicīgi* (me aburro) |
+| **interesanti** *(adv)* | interesante: *Man ir interesanti* |
 | **slims / slima** | enfermo/a |
 | **vesels / vesela** | sano/a |
 | **gatavs / gatava** | listo/a |
 | **aizņemts / aizņemta** | ocupado/a |
-| **stresots / stresota** | estresado/a |
+| **stresā** *(Es esmu stresā)* | estresado/a (lit. «en estrés») |
 | **iemīlējies / iemīlējusies** | enamorado/a |
 
 ### Estructura para estado de ánimo
 
-- **Es esmu + adjetivo**: Es esmu laimīgs.
-- **Man ir + sustantivo**: Man ir bailes (Tengo miedo).
-- **Es jūtos + adverbio**: Es jūtos labi / slikti. *(jūtos = me siento, de just + ies)*
+- **Es esmu + adjetivo**: Es esmu laimīgs / laimīga.
+- **Man ir + sustantivo**: Man ir bailes (tengo miedo).
+- **Es jūtos + adverbio**: Es jūtos labi / slikti. *(jūtos = me siento, del reflexivo justies)*
 
-### Frases útiles
+```ejemplo
+# Frases útiles
+Kā tev iet? | ¿Cómo te va?
+Kā tu jūties? | ¿Cómo te sientes?
+Es jūtos labi. | Me siento bien.
+Man ir slikti. | Me encuentro mal.
+Es esmu noguris. | Estoy cansado. | una mujer dice: *Es esmu nogurusi*
+```
 
-- **Kā tev iet?** — ¿Cómo te va?
-- **Kā tu jūties?** — ¿Cómo te sientes?
-- **Es jūtos labi.** — Me siento bien.
-- **Man ir slikti.** — Me siento mal.
-- **Es esmu noguris.** — Estoy cansado.
+Repasa estas palabras con el [mazo de la Semana 3](#/cards/3).
 
 ---
 
 ## ⏱ Bloque 5 — Ejercicios (10 min)
 
-### Ejercicio 1 — Niega
+```practica
+# Ejercicio 1 — Niega
+> Escribe la frase en negativo.
+Es esmu laimīgs. => Es neesmu laimīgs
+Viņi grib ēst. => Viņi negrib ēst
+Mēs gājām uz kino. => Mēs negājām uz kino :: *ne-* se pega igual en pasado.
+Man ir nauda. => Man nav naudas :: *ir* → *nav*, y la cosa pasa a genitivo: nauda → naudas.
+Viņš ir mājās. => Viņš nav mājās
+```
 
-1. Es esmu laimīgs. → ___
-2. Viņi grib ēst. → ___
-3. Mēs gājām uz kino. → ___
-4. Man ir nauda. → ___
-5. Viņš ir mājās. → ___
+```practica
+# Ejercicio 2 — Forma preguntas
+> Escribe la pregunta (tratando de *tu*) que corresponde a cada respuesta.
+Es esmu no Spānijas. => No kurienes tu esi
+Man ir 30 gadi. => Cik tev gadu | Cik tev ir gadu | Cik gadu tev ir :: Tras *cik*, genitivo plural: *gadu*.
+Es eju uz darbu. => Uz kurieni tu ej | Kur tu ej :: Dirección → *uz kurieni?* (en el habla también se oye *Kur tu ej?*).
+Tas ir mans brālis. => Kas tas ir | Kas viņš ir
+Es mācos latviešu valodu, jo gribu dzīvot Latvijā. => Kāpēc tu mācies [latviešu valodu/latviski]
+```
 
-### Ejercicio 2 — Forma preguntas
-
-Para cada respuesta, crea la pregunta:
-
-1. Es esmu no Spānijas. → **___?**
-2. Man ir 30 gadi. → **___?**
-3. Es eju uz darbu. → **___?**
-4. Tas ir mans brālis. → **___?**
-5. Es mācos latviski, jo gribu dzīvot Latvijā. → **___?**
-
-### Ejercicio 3 — Doble negación
-
-Traduce:
-
-1. Nunca como carne.
-2. No conozco a nadie aquí.
-3. No tengo nada en el bolso.
-4. Ya no vivo en Madrid.
-5. Aún no he ido a Letonia. *(usa "vēl ne... + pasado")*
+```practica
+# Ejercicio 3 — Doble negación
+> Traduce al letón. Recuerda negar también el verbo.
+Nunca como carne. => (Es) nekad neēdu gaļu | Gaļu (es) nekad neēdu
+No conozco a nadie aquí. => (Es) šeit nevienu nepazīstu | (Es) nevienu šeit nepazīstu | (Es) nepazīstu [šeit nevienu/nevienu šeit] | Šeit (es) nevienu nepazīstu :: *nevienu* = acusativo de *neviens*.
+No tengo nada en el bolso. (bolso = *soma*) => Man somā nekā nav | Man somā nav nekā | Man nav nekā somā | Man nekā nav somā | Somā man nekā nav | Manā somā [nekā nav/nav nekā] :: Tras *nav*, genitivo: nekas → *nekā*.
+Ya no vivo en Madrid. => (Es) vairs nedzīvoju Madridē | Madridē (es) vairs nedzīvoju
+Aún no he estado en Letonia. (he estado = *esmu bijis / bijusi*) => (Es) vēl neesmu [bijis/bijusi] Latvijā | (Es) Latvijā vēl neesmu [bijis/bijusi] :: *vēl* + verbo negado. La negación se pega a *esmu*: **ne**esmu bijis (hombre) / bijusi (mujer).
+```
 
 ---
 
 ## ⏱ Bloque 6 — Mini-quiz (5 min)
 
-1. La negación se pega o se separa del verbo?
-2. ¿Cómo dices "nunca" en letón?
-3. ¿Cuál es el caso de la respuesta a *Kur tu strādā?*
-4. ¿Cuál es el caso de la respuesta a *Uz kurieni tu ej?*
-5. Traduce: "No me siento bien hoy."
+```practica
+# Mini-quiz
+¿Cómo se escribe la negación *ne*? ?? Separada del verbo: ne strādāju | *Pegada al verbo: nestrādāju | Detrás del verbo: strādāju ne
+¿Cómo se dice «nunca» en letón? => nekad :: Siempre con el verbo negado: *Es nekad neeju*.
+¿En qué caso va la respuesta a *Kur tu strādā?* ?? Nominativo | Acusativo | *Locativo :: Por ejemplo: *bankā, skolā, Rīgā*.
+¿Y la respuesta a *Uz kurieni tu ej?* ?? Locativo solo | *uz + acusativo | uz + nominativo :: Por ejemplo: *uz darbu, uz veikalu*.
+Hoy no me siento bien. => (Es) šodien nejūtos labi | Šodien (es) nejūtos labi | (Es) nejūtos labi šodien
+```
 
 ---
 
 ## ⏱ Bloque 7 — Conversación
 
-Escríbeme **"Modo conversación día 17"**. Te haré entre 10 y 15 preguntas variadas (las preguntas más típicas del oral A2). Tu tarea: contestar con frases COMPLETAS, no monosílabos. Reporte de errores al final.
+Diálogo modelo de hoy: preguntas, negaciones y estados de ánimo en una misma charla.
+
+```dialogo
+titulo: Kā tu jūties? (¿cómo te sientes?)
+Laura: Čau, Mārtiņ! Kā tev iet? | ¡Hola, Mārtiņš! ¿Cómo te va?
+Mārtiņš: Ne pārāk labi. Es šodien nejūtos labi. | No muy bien. Hoy no me siento bien.
+Laura: Kāpēc? Vai tu esi slims? | ¿Por qué? ¿Estás enfermo?
+Mārtiņš: Nē, es neesmu slims, bet esmu ļoti noguris. Man nekad nav laika atpūsties. | No, no estoy enfermo, pero estoy muy cansado. Nunca tengo tiempo para descansar.
+Laura: Cikos tu vakar gāji gulēt? | ¿A qué hora te fuiste a dormir ayer?
+Mārtiņš: Ļoti vēlu. Un šorīt es neko neēdu. | Muy tarde. Y esta mañana no he comido nada.
+Laura: Tad ejam uz kafejnīcu! Ko tu gribi ēst? | ¡Pues vamos a la cafetería! ¿Qué quieres comer?
+Mārtiņš: Paldies! Tagad es jau jūtos labāk. | ¡Gracias! Ahora ya me siento mejor.
+```
+
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 17»**: te hará entre 10 y 15 preguntas variadas (las más típicas del oral A2). Tu tarea: contestar con frases COMPLETAS, no monosílabos. Al final te dará el reporte de errores.
 
 ---
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**:
-1. **Es neesmu laimīgs.**
-2. **Viņi negrib ēst.**
-3. **Mēs negājām uz kino.**
-4. **Man nav naudas.** *(¡genitivo tras nav!)*
-5. **Viņš nav mājās.**
-
-**Ej. 2** (modelos):
-1. **No kurienes tu esi?**
-2. **Cik tev gadu?**
-3. **Kur tu ej?**
-4. **Kas tas ir?**
-5. **Kāpēc tu mācies latviski?**
-
-**Ej. 3**:
-1. **Es nekad neēdu gaļu.**
-2. **Es nepazīstu nevienu šeit.**
-3. **Man nav nekā somā.** *(nekā = gen. de nekas)*
-4. **Es vairs nedzīvoju Madridē.**
-5. **Es vēl neesmu bijis Latvijā.** *(perfecto compuesto: neesmu + bijis)*
-
-**Mini-quiz**:
-1. **Se pega** (sin espacio): *nestrādāju*.
-2. **nekad** (siempre con verbo negado: *Es nekad neeju*).
-3. **Locativo**: *darbā* (en el trabajo).
-4. **Acusativo** tras *uz*: *uz darbu* (al trabajo).
-5. **Es šodien nejūtos labi.**
-
-</details>
-
----
-
-**Mañana — Día 18**: **Posesivos y demostrativos** + vocabulario de **compras**. Aprenderás a decir "mi", "tu", "su" con todas sus formas + cómo manejarte en una tienda.
+**Mañana — Día 18**: **Posesivos y demostrativos** + vocabulario de **compras**. Aprenderás a decir «mi», «tu», «su» con todas sus formas + cómo manejarte en una tienda.

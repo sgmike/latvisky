@@ -6,51 +6,75 @@ Verbos cuyo infinitivo termina en **-ties** (equivalente a los pronominales espa
 
 Tienen sus propias terminaciones, fáciles de memorizar.
 
-## Patrón único — *mācīties* (estudiar / aprender)
+## Patrón — *mācīties* (estudiar / aprender)
 
-### Presente
+Toca **pasado** para comparar los dos tiempos:
 
-| Pron. | Forma | Terminación |
-|---|---|---|
-| es | māc**os** | -os |
-| tu | māc**ies** | -ies |
-| viņš/viņa | māc**ās** | -ās |
-| mēs | māc**āmies** | -āmies |
-| jūs | māc**āties** | -āties |
-| viņi/viņas | māc**ās** | -ās |
+```conjugacion
+verbo: mācīties
+significado: estudiar / aprender
+tiempos: presente | pasado
+es: māc|os ; mācīj|os
+tu: māc|ies ; mācīj|ies
+viņš/viņa: māc|ās ; mācīj|ās
+mēs: māc|āmies ; mācīj|āmies
+jūs: māc|āties ; mācīj|āties
+viņi/viņas: māc|ās ; mācīj|ās
+nota: En **pasado** todos los reflexivos terminan igual: **-os, -ies, -ās, -āmies, -āties, -ās**.
+```
 
-### Pasado
+> 🔑 **Truco**: *es* siempre acaba en **-os** y *tu* en **-ies**. Para el resto del presente hay dos series:
+>
+> - con **ā larga**: *mācās, mācāmies, mācāties* (igual *klausīties, skatīties, baidīties*);
+> - con **a corta**: *ceļas, ceļamies, ceļaties* (igual *mazgāties, justies, atpūsties, smieties*… la mayoría).
 
-| Pron. | Forma |
-|---|---|
-| es | mācīj**os** |
-| tu | mācīj**ies** |
-| viņš | mācīj**ās** |
-| mēs | mācīj**āmies** |
-| jūs | mācīj**āties** |
-| viņi | mācīj**ās** |
+Compara con un verbo de la serie corta:
 
-> 🔑 **Truco**: las terminaciones son siempre **-os, -ies, -ās, -āmies, -āties, -ās**, sin importar el grupo verbal. Memorízalas como mantra.
+```conjugacion
+verbo: celties
+significado: levantarse
+tiempos: presente | pasado
+es: ceļ|os ; cēl|os
+tu: cel|ies ; cēl|ies
+viņš/viņa: ceļ|as ; cēl|ās
+mēs: ceļ|amies ; cēl|āmies
+jūs: ceļ|aties ; cēl|āties
+viņi/viņas: ceļ|as ; cēl|ās
+nota: En presente, **a** corta (*ceļas, ceļamies*) y *tu celies* sin ļ. En pasado la raíz cambia a *cēl-*, pero las terminaciones son las de siempre.
+```
 
 ## Verbos -ties top A2
 
-| Inf. | Sig. | es | viņš | mēs |
-|---|---|---|---|---|
-| mācīties | aprender | mācos | mācās | mācāmies |
-| klausīties | escuchar | klausos | klausās | klausāmies |
-| skatīties | mirar | skatos | skatās | skatāmies |
-| runāties | conversar | runājos | runājas | runājamies |
-| atpūsties | descansar | atpūšos | atpūšas | atpūšamies |
-| pamosties | despertarse | pamostos | pamostas | pamostamies |
-| celties | levantarse | ceļos | ceļas | ceļamies |
-| mazgāties | lavarse | mazgājos | mazgājas | mazgājamies |
-| ģērbties | vestirse | ģērbjos | ģērbjas | ģērbjamies |
-| iepirkties | hacer compras | iepērkos | iepērkas | iepērkamies |
-| iepazīties | conocerse | iepazīstos | iepazīstas | iepazīstamies |
-| smieties | reírse | smejos | smejas | smejamies |
-| baidīties | tener miedo | baidos | baidās | baidāmies |
-| justies | sentirse | jūtos | jūtas | jūtamies |
-| doties | dirigirse | dodos | dodas | dodamies |
+| Inf. | Sig. | es | tu | viņš/viņa | mēs |
+|---|---|---|---|---|---|
+| mācīties | aprender | mācos | mācies | mācās | mācāmies |
+| klausīties | escuchar | klausos | klausies | klausās | klausāmies |
+| skatīties | mirar | skatos | skaties | skatās | skatāmies |
+| runāties | conversar | runājos | runājies | runājas | runājamies |
+| atpūsties | descansar | atpūšos | atpūties | atpūšas | atpūšamies |
+| pamosties | despertarse | pamostos | pamosties | pamostas | pamostamies |
+| celties | levantarse | ceļos | celies | ceļas | ceļamies |
+| mazgāties | lavarse | mazgājos | mazgājies | mazgājas | mazgājamies |
+| ģērbties | vestirse | ģērbjos | ģērbies | ģērbjas | ģērbjamies |
+| iepirkties | hacer compras | iepērkos | iepērcies | iepērkas | iepērkamies |
+| iepazīties | conocerse | iepazīstos | iepazīsties | iepazīstas | iepazīstamies |
+| smieties | reírse | smejos | smejies | smejas | smejamies |
+| baidīties | tener miedo | baidos | baidies | baidās | baidāmies |
+| justies | sentirse | jūtos | jūties | jūtas | jūtamies |
+| doties | dirigirse | dodos | dodies | dodas | dodamies |
+
+> 💡 En algunos verbos la 2.ª persona coincide con el infinitivo: *tu pamosties* (te despiertas).
+
+```ejemplo
+# Reflexivos en frases
+Es mācos latviešu valodu. | Estudio letón.
+Kā tu jūties? | ¿Cómo te sientes?
+Viņa ceļas sešos. | Ella se levanta a las seis.
+Mēs klausāmies mūziku. | Escuchamos música.
+Bērni smejas. | Los niños se ríen.
+Vakar es atpūtos visu dienu. | Ayer descansé todo el día. | pasado de *atpūsties*: atpūtos, atpūties, atpūtās
+Mēs iepazināmies Rīgā. | Nos conocimos en Riga. | pasado de *iepazīties*
+```
 
 ## Pares no reflexivo / reflexivo (cambian significado)
 
@@ -64,45 +88,37 @@ Tienen sus propias terminaciones, fáciles de memorizar.
 
 ## Errores comunes
 
-1. **Conjugar como verbo normal**: *es mācu* ("enseño") en lugar de *es mācos* ("estudio").
+1. **Conjugar como verbo normal**: *es mācu* («enseño») en lugar de *es mācos* («estudio»).
 2. **Olvidar -ies en 2sg**: *tu māc* ❌ → *tu mācies* ✅.
 3. **Olvidar terminaciones plurales**: *mēs mācos* ❌ → *mēs mācāmies* ✅.
-4. **Confundir terminaciones presente / pasado**: presente *mācos* / pasado *mācījos* (con -īj-).
+4. **Confundir presente y pasado**: presente *mācos* / pasado *mācījos* (con -īj-).
 
 ## Ejercicios
 
-### Ej. 1 — Presente
+```practica
+# Ej. 1 — Presente
+> Completa con el **presente** del verbo entre paréntesis.
+Es ___ latviešu valodu. (mācīties) => mācos
+Mēs ___ mūziku. (klausīties) => klausāmies
+Viņa ___ no rīta. (mazgāties) => mazgājas :: Con **a** corta: mazgājos, mazgājies, mazgājas.
+Bērni ___ kopā. (spēlēties) => spēlējas :: *spēlēties* = jugar (entretenerse).
+Kā tu ___ šorīt? (justies) => jūties
+Vai tu ___ agri? (pamosties) => pamosties :: 2.ª sg.: pamostos, **pamosties**, pamostas.
+```
 
-1. Es _____ latviski. (mācīties)
-2. Mēs _____ mūziku. (klausīties)
-3. Viņa _____ no rīta. (mazgāties)
-4. Bērni _____ kopā. (spēlēties — jugar refl.)
-5. Tu _____ kā šorīt? (justies)
+```practica
+# Ej. 2 — Pasado
+> Completa con el **pasado** del verbo entre paréntesis.
+Vakar es ___ piecas stundas. (atpūsties) => atpūtos :: Raíz de pasado *atpūt-*: atpūtos, atpūties, atpūtās.
+Mēs ___ Latvijā. (iepazīties) => iepazināmies :: *iepazīties* = conocerse; pasado *iepazin-*.
+Viņi ___ par jaunumiem. (interesēties) => interesējās :: En pasado, 3.ª persona siempre en *-ās*.
+```
 
-### Ej. 2 — Pasado
-
-1. Vakar es _____ piecas stundas. (atpūsties)
-2. Mēs _____ Latvijā. (iepazīties → conocernos en LV)
-3. Viņi _____ par jaunumiem. (interesēties — interesarse)
-
-### Ej. 3 — Traduce
-
-1. Me despierto a las siete cada mañana.
-2. Nos vemos en el cine. *(verse = tikties; nos vemos pres: tiekamies)*
-3. Ayer descansé todo el día.
-4. ¿De qué te ríes?
-
-<details>
-<summary>Respuestas</summary>
-
-**Ej. 1**: 1. mācos · 2. klausāmies · 3. mazgājas · 4. spēlējas · 5. jūties
-
-**Ej. 2**: 1. atpūtos · 2. iepazināmies · 3. interesējās
-
-**Ej. 3**:
-1. **Es pamostos septiņos katru rītu.**
-2. **Mēs tiekamies kino.**
-3. **Vakar es atpūtos visu dienu.**
-4. **No kā tu smejies?** *(no + gen: no kā; smejies = 2sg de smieties)*
-
-</details>
+```practica
+# Ej. 3 — Traduce
+> Traduce al letón.
+Me despierto a las siete cada mañana. => Katru rītu (es) pamostos septiņos | (Es) pamostos septiņos katru rītu | (Es) katru rītu pamostos septiņos :: «A las siete» = locativo plural: *septiņos*.
+Nos vemos en el cine. (verse, quedar = *tikties*) => (Mēs) tiekamies kino :: *tikties*: tiekos, tiecies, tiekas, tiekamies. *kino* no se declina.
+Ayer descansé todo el día. => Vakar (es) atpūtos visu dienu | (Es) vakar atpūtos visu dienu | (Es) vakar visu dienu atpūtos
+¿De qué te ríes? => Par ko tu smejies :: «Reírse de» = *smieties par* + acusativo.
+```

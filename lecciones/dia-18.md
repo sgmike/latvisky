@@ -6,36 +6,59 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Niega:
-- Es esmu laimīgs.
-- Mēs gribam ēst.
-- Viņai ir nauda.
+```practica
+# Repaso exprés — niega
+> Escribe la frase en negativo.
+Es esmu laimīgs. => Es neesmu laimīgs
+Mēs gribam ēst. => Mēs negribam ēst
+Viņai ir nauda. => Viņai nav naudas :: *ir* → *nav* + genitivo: nauda → naudas.
+```
 
 ---
 
 ## ⏱ Bloque 2 — Posesivos (10 min)
 
-Lee `gramatica/18-posesivos-demostrativos.md`. La sorpresa:
+La explicación completa está en [Posesivos y demostrativos](#/grammar/18). La sorpresa: en letón hay posesivos de dos tipos.
 
-### Posesivos en letón — los hay de dos tipos
+### Tipo A: **mans / tavs / savs** — se declinan
 
-#### Tipo A: **mans / tavs** — declinan
+Concuerdan en género, número y caso con el sustantivo poseído (igual que los adjetivos). Toca cada caso para ver un ejemplo:
 
-Estos concuerdan con el sustantivo poseído (igual que adjetivos).
+```declinacion
+palabra: mans
+significado: mi (con sustantivo masculino)
+genero: masculino
+nom: man|s :: **Mans** brālis dzīvo Rīgā. | Mi hermano vive en Riga.
+gen: man|a :: Tā ir **mana** brāļa māja. | Esa es la casa de mi hermano.
+dat: man|am :: Viņa raksta **manam** brālim. | Ella le escribe a mi hermano.
+acc: man|u :: Vai tu redzi **manu** brāli? | ¿Ves a mi hermano?
+loc: man|ā :: **Manā** dzīvoklī ir trīs istabas. | En mi piso hay tres habitaciones.
+nom.pl: man|i :: **Mani** brāļi dzīvo Rīgā. | Mis hermanos viven en Riga.
+gen.pl: man|u
+dat.pl: man|iem
+acc.pl: man|us :: Vai tu redzi **manus** brāļus? | ¿Ves a mis hermanos?
+loc.pl: man|os
+nota: Igual se declinan **tavs** (tu) y **savs** (su propio): tavs, tava, tavam, tavu, tavā…
+```
 
-| | Masc sg | Fem sg | Masc pl | Fem pl |
-|---|---|---|---|---|
-| **mi** | mans | mana | mani | manas |
-| **tu** | tavs | tava | tavi | tavas |
-| **(uso reflexivo de "su propio")** | savs | sava | savi | savas |
+```declinacion
+palabra: mana
+significado: mi (con sustantivo femenino)
+genero: femenino
+nom: man|a :: **Mana** māsa ir ārste. | Mi hermana es médica.
+gen: man|as :: Tas ir **manas** māsas dēls. | Ese es el hijo de mi hermana.
+dat: man|ai :: Viņš palīdz **manai** māsai. | Él ayuda a mi hermana.
+acc: man|u :: Vai tu pazīsti **manu** māsu? | ¿Conoces a mi hermana?
+loc: man|ā :: **Manā** istabā ir liels logs. | En mi habitación hay una ventana grande.
+nom.pl: man|as :: **Manas** māsas ir ārstes. | Mis hermanas son médicas.
+gen.pl: man|u
+dat.pl: man|ām
+acc.pl: man|as :: Vai tu pazīsti **manas** māsas? | ¿Conoces a mis hermanas?
+loc.pl: man|ās
+nota: Igual: **tava** y **sava**. Para empezar, domina el nominativo (mans / mana / mani / manas) y el acusativo (manu / manu / manus / manas).
+```
 
-Ejemplos:
-
-- **mans** suns / **mana** māsa
-- Es redzu **manu** suni / **manu** māsu. *(acc)*
-- Es eju ar **savu** māsu. *(savu = sava+ acc fem: "con mi propia hermana", reflexivo)*
-
-#### Tipo B: **viņa, viņas, mūsu, jūsu, viņu** — invariables
+### Tipo B: **viņa, viņas, mūsu, jūsu, viņu** — invariables
 
 ¡No cambian nunca, sin importar caso, número o género!
 
@@ -45,37 +68,37 @@ Ejemplos:
 - **jūsu** — vuestro/a, su (de usted/es)
 - **viņu** — su (de ellos/as)
 
-Ejemplos:
+```ejemplo
+# Los invariables
+Viņa māja ir liela. | Su casa (de él) es grande.
+Es pazīstu viņas brāli. | Conozco a su hermano (de ella).
+Mūsu dārzā ir ābeles. | En nuestro jardín hay manzanos. | *mūsu* no cambia aunque *dārzā* esté en locativo
+Vai tā ir jūsu soma? | ¿Es ese su bolso (de usted)?
+Viņu bērniem patīk suņi. | A sus hijos (de ellos) les gustan los perros.
+```
 
-- **viņa** māja, **viņa** vīrs, **viņa** māsas. *(todos iguales)*
-- **mūsu** dārzs / **mūsu** istabā / **mūsu** bērniem.
-
-### ¿Y "savs"? — el reflexivo
+### ¿Y «savs»? — el reflexivo
 
 Es **el más importante** y el que más fallan los hispanohablantes:
 
-> **Usa *savs* cuando el poseedor es el SUJETO de la frase.**
+> **Usa *savs* cuando el poseedor es el SUJETO de la frase**, sea cual sea la persona.
 
-Compara:
+```ejemplo
+# savs: el poseedor es el sujeto
+Es mīlu savu māti. | Amo a mi madre.
+Tu mīli savu māti. | Amas a tu madre.
+Viņš mīl savu māti. | Él ama a su (propia) madre.
+Viņš mīl viņa māti. | Él ama a la madre de él (de otro hombre). | ¡otro significado!
+Es eju uz kino ar savu māsu. | Voy al cine con mi hermana.
+```
 
-- ✅ **Viņš mīl savu māti.** — Él ama a SU (propia) madre.
-- ✗ **Viņš mīl viņa māti.** — Él ama a la madre **de otro él** (no la suya).
-
-| Frase español | Letón correcto |
-|---|---|
-| Yo amo a **mi** madre. | Es mīlu **savu** māti. |
-| Tú amas a **tu** madre. | Tu mīli **savu** māti. |
-| Él ama a **su** (propia) madre. | Viņš mīl **savu** māti. |
-| Él ama a la madre **de él** (de otra persona). | Viņš mīl **viņa** māti. |
-
-> 💡 Cuando el "su" español puede ambiguamente referirse al sujeto, el letón distingue: *savs* (su = del sujeto) vs *viņa/viņas/viņu* (su = de otro).
+> 💡 Cuando el «su» español es ambiguo, el letón distingue: *savs* (su = del sujeto) frente a *viņa / viņas / viņu* (su = de otra persona).
 
 ### Errores comunes
 
-1. **Usar *mans* en lugar de *savs*** cuando el sujeto es 1ª persona: gramaticalmente correcto pero suena raro.
-   - "Mīlu savu māsu" se prefiere a "Mīlu manu māsu". Tanto está bien, pero el reflexivo suena más natural.
-2. **Concordar *mūsu, jūsu*** con el sustantivo: ❌ *mūsa māja* → ✅ *mūsu māja* (invariable).
-3. **No declinar *mans, tavs***: ❌ *Es redzu mans suns* → ✅ *Es redzu manu suni* (acc).
+1. **Usar *mans* en lugar de *savs*** cuando el poseedor es el sujeto: *Es mīlu manu māsu* se oye en la calle, pero lo correcto es *Es mīlu **savu** māsu*.
+2. **Declinar *mūsu, jūsu***: ❌ *mūsa māja* → ✅ *mūsu māja* (invariable).
+3. **No declinar *mans, tavs***: ❌ *Vai tu redzi mans suns?* → ✅ *Vai tu redzi manu suni?* (acusativo).
 
 ---
 
@@ -86,15 +109,17 @@ Compara:
 | **este / esta** | šis | šī | šie | šīs |
 | **ese / aquel** | tas | tā | tie | tās |
 
-- **Šis** ir mans brālis. — Este es mi hermano.
-- **Šī** ir mana sieva. — Esta es mi esposa.
-- **Šie** ir mani bērni. — Estos son mis hijos.
-- **Tas** ir labs jautājums. — Esa es una buena pregunta.
+Se declinan en todos los casos, con terminaciones propias. Para A2 enfócate en nominativo y acusativo.
 
-Declinan en todos los casos, igual que adjetivos. Para A2 enfócate en nominativo y acusativo.
-
-- Es pērku **šo** mašīnu. — Compro este coche. *(šo = acc de šī)*
-- Vai tu redzi **tos** vīrus? — ¿Ves a esos hombres? *(tos = acc pl de tas)*
+```ejemplo
+# Demostrativos
+Šis ir mans brālis. | Este es mi hermano.
+Šī ir mana sieva. | Esta es mi esposa.
+Šie ir mani bērni. | Estos son mis hijos.
+Tas ir labs jautājums. | Esa es una buena pregunta.
+Es pērku šo mašīnu. | Compro este coche. | *šo* = acusativo de *šī* (y también de *šis*)
+Vai tu redzi tos vīrus? | ¿Ves a esos hombres? | *tos* = acusativo plural de *tie*
+```
 
 ---
 
@@ -122,17 +147,17 @@ Declinan en todos los casos, igual que adjetivos. Para A2 enfócate en nominativ
 
 | Letón | Español |
 |---|---|
-| **maksāt** | pagar |
+| **maksāt** | pagar; costar |
 | **cena** | precio |
-| **eiro** | euro |
+| **eiro** | euro *(no se declina)* |
 | **centi** | céntimos |
-| **kvīts** | recibo |
-| **maksas karte** | tarjeta |
+| **čeks** | recibo, tique *(también: kvīts)* |
+| **bankas karte** | tarjeta (bancaria) |
 | **skaidra nauda** | efectivo |
 | **akcija** | promoción |
 | **atlaide** | descuento |
-| **lēts / lēta** | barato |
-| **dārgs / dārga** | caro |
+| **lēts / lēta** | barato/a |
+| **dārgs / dārga** | caro/a |
 
 ### Ropa y tallas
 
@@ -147,96 +172,98 @@ Declinan en todos los casos, igual que adjetivos. Para A2 enfócate en nominativ
 | **cepure** | gorro / sombrero |
 | **šalle** | bufanda |
 | **izmērs** | talla |
-| **mērīt** | probarse |
+| **pielaikot / uzlaikot** | probarse (ropa) |
 
 ### Frases-llave para sobrevivir
 
-- **Cik tas maksā?** — ¿Cuánto cuesta?
-- **Vai jums ir _____?** — ¿Tienen _____?
-- **Es meklēju _____.** — Estoy buscando _____.
-- **Vai es varu šo pamērīt?** — ¿Puedo probarme esto?
-- **Tas ir pārāk dārgs.** — Es demasiado caro.
-- **Ņemšu šo.** — Me llevo este.
-- **Vai jūs pieņemat karti?** — ¿Aceptan tarjeta?
-- **Lūdzu, kvīti!** — ¡El recibo, por favor!
+```ejemplo
+# En la tienda
+Cik tas maksā? | ¿Cuánto cuesta?
+Vai jums ir maize? | ¿Tienen pan? | cambia *maize* por lo que busques
+Es meklēju mēteli. | Estoy buscando un abrigo. | *meklēt* + acusativo
+Vai es varu šo pielaikot? | ¿Puedo probarme esto?
+Tas ir pārāk dārgs. | Es demasiado caro.
+Es ņemšu šo. | Me llevo este.
+Vai var maksāt ar karti? | ¿Se puede pagar con tarjeta?
+Čeku, lūdzu! | ¡El recibo, por favor!
+```
+
+Repasa este vocabulario con el [mazo de la Semana 3](#/cards/3).
 
 ---
 
 ## ⏱ Bloque 5 — Ejercicios (10 min)
 
-### Ejercicio 1 — Pon el posesivo correcto
+```practica
+# Ejercicio 1 — Pon el posesivo correcto
+> Completa con el posesivo que corresponde a la pista.
+Es mīlu ___ māti. (mi propia) => savu :: El poseedor es el sujeto (*es*) → *savs*, en acusativo: *savu*.
+Viņa redz ___ māti. (su propia) => savu :: Reflexivo: ella ve a su propia madre.
+Viņš lasa ___ grāmatu. (de él, de otro hombre) => viņa :: No es el sujeto → *viņa*, que además es invariable.
+Viņi strādā ___ birojā. (nuestro) => mūsu :: *mūsu* no cambia aunque *birojā* esté en locativo.
+Vai tā ir ___ soma? (de usted) => jūsu
+```
 
-1. Es mīlu _____ māti. *("mi (propia)")*
-2. Viņa redz _____ māti. *("su (de ella) propia")*
-3. Viņš lasa _____ grāmatu. *("la grāmata de él" — de otro)*
-4. Mēs strādājam _____ birojā. *("nuestro")*
-5. Vai _____ ir gatavi? *("vosotros / ustedes")*
+```practica
+# Ejercicio 2 — Demostrativos
+> Completa con la forma correcta de *šis* o *tas*.
+___ ir mans brālis. (este) => Šis
+___ ir mana māte. (esta) => Šī
+Es pērku ___ kleitu. (este, acusativo) => šo :: Acusativo singular de *šī*: *šo*.
+___ vīri strādā šeit. (esos) => Tie
+```
 
-### Ejercicio 2 — Demostrativos
+```practica
+# Ejercicio 3 — Diálogo en la tienda
+> Traduce al letón cada línea del diálogo.
+¿Tienen pan letón? => Vai jums ir latviešu maize
+Sí, está allí. ¿Cuánto pan quiere? => Jā, [tā/maize] ir tur. Cik (daudz) maizes (jūs) [vēlaties/gribat] :: *cik (daudz)* + genitivo: maize → maizes.
+Una hogaza, por favor. ¿Cuánto cuesta? (hogaza = *klaips*) => Vienu klaipu, lūdzu. Cik [tas/tā] maksā | Vienu klaipu, lūdzu. Cik maksā :: *Vienu klaipu*: acusativo, porque se sobreentiende «quiero».
+Dos euros y cincuenta céntimos. => Divi eiro (un) piecdesmit [centi/centu] | Divus eiro (un) piecdesmit [centus/centu] :: Con decenas redondas (*piecdesmit*) lo tradicional es el genitivo plural (*centu*), pero en el habla es muy común *centi*.
+¿Se puede pagar con tarjeta? => Vai var maksāt ar karti | Vai (es) varu maksāt ar karti
+Sí. Aquí tiene su recibo. => Jā. Lūdzu, jūsu [čeks/kvīts] | Jā. Lūk, jūsu [čeks/kvīts] | Jā. Te ir jūsu [čeks/kvīts]
+```
 
-1. _____ ir mans brālis. *(este, m)*
-2. _____ ir mana māte. *(esta, f)*
-3. Es pērku _____ kleitu. *(este, acc)*
-4. _____ vīri strādā šeit. *(esos, pl)*
-
-### Ejercicio 3 — Diálogo en la tienda
-
-Traduce:
-
-1. — ¿Tienen pan letón?
-2. — Sí, está allí. ¿Cuánto pan quiere?
-3. — Una hogaza, por favor. ¿Cuánto cuesta?
-4. — Dos euros y cincuenta céntimos.
-5. — ¿Acepta tarjeta?
-6. — Sí. Aquí tiene su recibo.
-
-### Ejercicio 4 — Lista de compras
-
-Escribe tu lista de compras semanal en letón con al menos 8 cosas. Incluye cantidades cuando sea posible.
+```practica
+# Ejercicio 4 — Lista de compras
+> Producción libre: escribe tu lista y después compárala con el modelo.
+Escribe tu lista de compras semanal en letón con al menos 8 cosas. Incluye cantidades cuando sea posible. ~> viens klaips maizes\ndivi litri piena\nsešas olas\nkilograms ābolu\npuskilograms siera\npaciņa sviesta\ntrīs pudeles ūdens\nkafija un tēja :: Tras una cantidad (*klaips, litri, kilograms, paciņa, pudele*) el producto va en genitivo: *maizes, piena, ābolu, siera*.
+```
 
 ---
 
 ## ⏱ Bloque 6 — Mini-quiz (5 min)
 
-1. ¿Es *mans* o *savs* en: "Yo amo a mi hermana"?
-2. ¿Cambia *mūsu* en plural?
-3. Traduce: "Compro este libro." *(uso de šis en acc)*
-4. ¿Qué significa *cik tas maksā?*
-5. ¿Cómo dices "aceptan tarjeta"?
+```practica
+# Mini-quiz
+Es mīlu ___ māsu. (mi) => savu :: El poseedor es el sujeto → *savs*. (*manu* se oye, pero lo normativo es *savu*.)
+¿Cambia *mūsu* según el género, el número o el caso? ?? Sí, como mans | Solo en plural | *No, es invariable :: mūsu māja, mūsu bērni, mūsu mājā.
+Compro este libro. => (Es) pērku šo grāmatu :: *šo* = acusativo de *šī* (*grāmata* es femenino).
+¿Qué significa *Cik tas maksā?* ?? ¿Qué es eso? | *¿Cuánto cuesta? | ¿Cuánto tiempo tarda?
+¿Se puede pagar con tarjeta? => Vai var maksāt ar karti | Vai (es) varu maksāt ar karti
+```
 
 ---
 
 ## ⏱ Bloque 7 — Conversación
 
-Escríbeme **"Modo conversación día 18"**. Escenario: estás comprando ropa en el centro comercial Spice Riga. Yo soy la vendedora.
+Escenario de hoy: estás comprando ropa en un centro comercial de Riga. Escucha el diálogo modelo:
 
----
+```dialogo
+titulo: Apģērbu veikalā (en la tienda de ropa)
+Pārdevēja: Labdien! Kā es varu jums palīdzēt? | ¡Buenas tardes! ¿En qué puedo ayudarle?
+Pedro: Labdien! Es meklēju kreklu. Vai jums ir šis krekls zilā krāsā? | ¡Buenas tardes! Busco una camisa. ¿Tienen esta camisa en azul?
+Pārdevēja: Jā, ir. Kāds ir jūsu izmērs? | Sí, la tenemos. ¿Cuál es su talla?
+Pedro: Mans izmērs ir M. Vai es varu šo pielaikot? | Mi talla es la M. ¿Puedo probármela?
+Pārdevēja: Protams! Pielaikošanas kabīne ir tur, pa labi. | ¡Claro! El probador está allí, a la derecha.
+Pedro: Šis krekls man der. Cik tas maksā? | Esta camisa me queda bien. ¿Cuánto cuesta?
+Pārdevēja: Tas maksā divdesmit piecus eiro. Šodien ir atlaide. | Cuesta veinticinco euros. Hoy hay descuento.
+Pedro: Labi, es ņemšu šo. Vai var maksāt ar karti? | Bien, me llevo esta. ¿Se puede pagar con tarjeta?
+Pārdevēja: Jā, protams. Lūdzu, jūsu čeks! | Sí, claro. ¡Aquí tiene su recibo!
+Pedro: Liels paldies! Uz redzēšanos! | ¡Muchas gracias! ¡Adiós!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. **savu** *(o manu — ambos OK, savu más natural)* · 2. **savu** *(reflexivo: ella ama a su propia madre)* · 3. **viņa** *(no es reflexivo)* · 4. **mūsu** · 5. **jūs**
-
-**Ej. 2**: 1. **Šis** · 2. **Šī** · 3. **šo** · 4. **Tie**
-
-**Ej. 3**:
-1. **— Vai jums ir latviešu maize?**
-2. **— Jā, tā ir tur. Cik daudz maizes jūs vēlaties?**
-3. **— Vienu klaipu, lūdzu. Cik tas maksā?**
-4. **— Divi eiro un piecdesmit centi.**
-5. **— Vai jūs pieņemat karti?**
-6. **— Jā. Lūk, jūsu kvīts.**
-
-**Mini-quiz**:
-1. **savu** (reflexivo). Aunque *manu* también es aceptable.
-2. **No**. *Mūsu* es invariable.
-3. **Es pērku šo grāmatu.** *(šo = acc fem de šī)*
-4. **¿Cuánto cuesta?**
-5. **Vai jūs pieņemat karti?**
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 18»**: será la vendedora de una tienda de ropa del centro comercial Spice (Riga) y al final te dará el reporte de errores.
 
 ---
 

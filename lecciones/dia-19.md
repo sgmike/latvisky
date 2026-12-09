@@ -6,83 +6,110 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Posesivos:
-- "mi padre" / "mis padres"
-- "su (de ellos) casa"
-- "yo amo a mi (propia) hermana"
+```practica
+# Repaso exprés — posesivos
+> Traduce al letón.
+mi padre => mans tēvs
+mis padres => mani vecāki
+su casa (de ellos) => viņu māja :: *viņu* es invariable.
+Amo a mi hermana. => (Es) mīlu savu māsu :: El poseedor es el sujeto → *savu*.
+```
 
 ---
 
 ## ⏱ Bloque 2 — Mapa completo de preposiciones (15 min)
 
-Lee `gramatica/19-preposiciones-y-caso.md`. La tabla maestra:
+La explicación completa está en [Preposiciones y casos](#/grammar/19). Aquí va la tabla maestra.
 
-### Preposiciones por caso
+### La regla en dos pasos
 
-#### Con **acusativo singular** (y **dativo plural** — la regla del instrumental fusionado)
+1. **En singular**, cada preposición rige *su* caso: genitivo, acusativo o dativo.
+2. **En plural**, *todas* las preposiciones van con la forma de **dativo**: *bez bērniem, pie vecākiem, pēc pusdienām, uz veikaliem, ar draugiem*.
 
-| Prep. | Sig. | Ejemplo sg | Ejemplo pl |
+Y recuerda: el **locativo** va siempre **sin preposición** (*veikalā* = en la tienda).
+
+#### Con **genitivo** (en singular)
+
+| Prep. | Sig. | Singular | Plural (dativo) |
+|---|---|---|---|
+| **no** | de, desde | no Latvijas, no rīta | no draugiem |
+| **bez** | sin | bez cukura | bez bērniem |
+| **pēc** | después de | pēc darba | pēc pusdienām |
+| **pirms** | antes de | pirms darba | pirms vakariņām |
+| **pie** | junto a / en casa de | pie loga, pie mātes | pie vecākiem |
+| **aiz** | detrás de | aiz mājas | aiz kokiem |
+| **virs** | por encima de | virs galda | virs mājām |
+| **zem** | debajo de | zem galda | zem kokiem |
+| **uz** | encima de, sobre | uz galda | uz galdiem |
+| **ārpus** | fuera de | ārpus pilsētas | ārpus pilsētām |
+
+> *dēļ* («a causa de») va **detrás** del sustantivo y siempre con genitivo: *lietus dēļ* (por la lluvia).
+
+#### Con **acusativo** (en singular)
+
+| Prep. | Sig. | Singular | Plural (dativo) |
 |---|---|---|---|
 | **ar** | con | ar draugu | ar draugiem |
-| **par** | sobre, por | par tevi | par jums |
-| **pret** | contra, hacia | pret sienu | pret viņiem |
-| **caur** | a través | caur logu | caur durvīm |
-| **pa** | por (a lo largo) | pa ielu | pa ielām |
-| **uz** | hacia (dirección) | uz veikalu | uz veikaliem |
+| **par** | sobre, acerca de; como | par tevi, par skolotāju | par bērniem |
+| **pret** | contra | pret sienu | pret viņiem |
+| **caur** | a través de | caur mežu | caur mežiem |
+| **pa** | por (a lo largo de) | pa ielu | pa ielām |
+| **uz** | hacia, a (dirección) | uz veikalu | uz veikaliem |
+| **starp** | entre | starp banku un pastu | starp draugiem |
 
-#### Con **genitivo**
+#### Con **dativo** (en singular y en plural)
 
-| Prep. | Sig. | Ejemplo |
-|---|---|---|
-| **no** | de, desde | no Latvijas, no rīta |
-| **bez** | sin | bez cukura |
-| **pēc** | después de | pēc darba |
-| **pirms** | antes de *(tradicional gen, moderno dat)* | pirms vakara *(gen)* / pirms vakariņām *(dat)* |
-| **pie** | en casa de / junto a | pie mātes, pie loga |
-| **aiz** | detrás de | aiz mājas |
-| **virs** | encima de | virs galda |
-| **zem** | debajo de | zem grāmatas |
-| **dēļ** | a causa de | lietus dēļ |
-| **līdz** | hasta *(tradicional gen)* | līdz rīta *(arc.)*, mejor *līdz rītam* (dat) |
-| **ārpus** | fuera de | ārpus pilsētas |
-| **iekšā** | dentro de | iekšā mājā *(con loc)* |
-| **starp** | entre *(tradicional gen pl)* | starp mums *(con dat moderno)* |
+| Prep. | Sig. | Singular | Plural (dativo) |
+|---|---|---|---|
+| **līdz** | hasta | līdz rītam, līdz stacijai | līdz brīvdienām |
+| **blakus** | al lado de | blakus bankai | blakus veikaliem |
+| **pretī** | enfrente de | pretī muzejam | pretī mājām |
 
-#### Con **dativo**
+Mira cómo cambia una misma palabra según la preposición (toca **Plural** para comprobar la regla del dativo):
 
-| Prep. | Sig. | Ejemplo |
-|---|---|---|
-| **pa** | por (medio, calle) | pa ielai *(o ielu, depende)* |
-| **līdz** | hasta | līdz rītam, līdz pusnaktij |
-| **pirms** *(moderno)* | antes de | pirms vakariņām |
+```declinacion
+palabra: veikals
+significado: tienda — fíjate en la preposición de cada ejemplo
+genero: masc · 1.ª decl.
+nom: veikal|s :: Šis **veikals** ir jauns. | Esta tienda es nueva.
+gen: veikal|a :: Es stāvu pie **veikala**. | Estoy junto a la tienda. (*pie* + genitivo)
+dat: veikal|am :: Aptieka ir blakus **veikalam**. | La farmacia está al lado de la tienda. (*blakus* + dativo)
+acc: veikal|u :: Es eju uz **veikalu**. | Voy a la tienda. (*uz* + acusativo = dirección)
+loc: veikal|ā :: Es esmu **veikalā**. | Estoy en la tienda. (locativo, sin preposición)
+nom.pl: veikal|i :: Šie **veikali** ir jauni. | Estas tiendas son nuevas.
+dat.pl: veikal|iem :: Es eju uz **veikaliem**. Es stāvu pie **veikaliem**. | Voy a las tiendas. Estoy junto a las tiendas. (plural: siempre dativo)
+loc.pl: veikal|os :: Es esmu **veikalos**. | Estoy en las tiendas.
+```
 
 ### Resumen-pasaporte (memorízalo)
 
-> 📌 **uz + acc** = dirección ("hacia")
-> 📌 **caso solo (locativo)** = ubicación ("en")
-> 📌 **ar + acc sg / dat pl** = con
-> 📌 **no + gen** = de, desde
-> 📌 **bez / pēc / pirms / pie / aiz / virs / zem / dēļ + gen** = la mayoría
-> 📌 **par + acc** = sobre, acerca de
+> 📌 **uz + acusativo** = dirección («hacia»): *uz veikalu*
+> 📌 **uz + genitivo** = encima de: *uz galda*
+> 📌 **caso solo (locativo)** = ubicación («en»): *veikalā*
+> 📌 **ar / par / pret / caur / pa + acusativo**
+> 📌 **no / bez / pēc / pirms / pie / aiz / virs / zem + genitivo**
+> 📌 **līdz / blakus / pretī + dativo**
+> 📌 **En plural, siempre dativo**: *ar draugiem, bez bērniem, pie vecākiem*
 
 ### Algunas que pueden confundirte
 
-- **par** (sobre) ≠ **par** (como, en lugar de) ≠ **par** (preposición de tiempo "por"):
-  - *Es runāju par tevi.* (Hablo de/sobre ti.)
-  - *Es strādāju par skolotāju.* (Trabajo como profesor.)
-  - *Es eju kino par dienu.* (Voy al cine por un día.) *(arcaico, no muy usado)*
-
-- **pa** tiene 3 usos clave:
-  - + acc/dat: por (a lo largo) — *pa ielu* (por la calle)
-  - + dat: por la vía de — *pa telefonu* (por teléfono)
-  - + acc: por (al pasar) — *pa logu* (por la ventana)
+```ejemplo
+# par y pa: una preposición, varios usos
+Es runāju par tevi. | Hablo de ti. | *par* = sobre, acerca de
+Es strādāju par skolotāju. | Trabajo como profesor. | *par* = como, en calidad de
+Es maksāju par kafiju. | Pago (por) el café. | *par* = por, a cambio de
+Es eju pa ielu. | Voy por la calle. | *pa* = a lo largo de
+Viņa skatās pa logu. | Ella mira por la ventana. | *pa* = a través de
+Mēs runājam pa telefonu. | Hablamos por teléfono. | *pa* = por un medio
+```
 
 ### Errores comunes
 
-1. **Olvidar caso correcto tras *bez***: *bez cukurs* ❌ → *bez cukura* ✅
+1. **Olvidar el genitivo tras *bez***: *bez cukurs* ❌ → *bez cukura* ✅
 2. **Usar nominativo tras *ar***: *ar piens* ❌ → *ar pienu* ✅
-3. **Confundir *uz* (dirección, acc) vs locativo solo (ubicación)**.
-4. **No declinar el objeto de *pie***: *pie māte* ❌ → *pie mātes* ✅.
+3. **Confundir *uz* + acusativo (dirección) con el locativo solo (ubicación)**: *Es eju uz veikalu* / *Es esmu veikalā*.
+4. **No declinar tras *pie***: *pie māte* ❌ → *pie mātes* ✅.
+5. **Mantener el caso del singular en plural**: *pie vecāku* ❌ → *pie vecākiem* ✅.
 
 ---
 
@@ -90,116 +117,110 @@ Lee `gramatica/19-preposiciones-y-caso.md`. La tabla maestra:
 
 | Letón | Español |
 |---|---|
-| **iet pa kreisi** | girar a la izquierda |
-| **iet pa labi** | girar a la derecha |
+| **pa kreisi** | a la izquierda |
+| **pa labi** | a la derecha |
 | **iet taisni** | seguir recto |
 | **iet atpakaļ** | volver atrás |
-| **iet apkārt** | dar la vuelta |
+| **iet apkārt** | dar la vuelta, rodear |
 | **šķērsot ielu** | cruzar la calle |
-| **nogriezties** | torcer (refl.) |
-| **pirmā krustojumā** | en el primer cruce |
-| **otrajā krustojumā** | en el segundo |
+| **nogriezties** | girar, torcer (refl.) |
+| **pirmajā krustojumā** | en el primer cruce |
+| **otrajā krustojumā** | en el segundo cruce |
 | **uz stūra** | en la esquina |
-| **luksoforā** | en el semáforo |
+| **pie luksofora** | en el semáforo |
 | **blakus _____** | al lado de _____ *(+ dat)* |
 | **pretī _____** | enfrente de _____ *(+ dat)* |
 | **aiz _____** | detrás de _____ *(+ gen)* |
-| **starp _____ un _____** | entre _____ y _____ *(+ dat)* |
-| **pie _____** | en/junto a _____ *(+ gen)* |
+| **starp _____ un _____** | entre _____ y _____ *(+ ac. en singular)* |
+| **pie _____** | junto a _____ *(+ gen)* |
 | **pāri ielai** | al otro lado de la calle |
 
 ### Mini-diálogo modelo
 
-> **A:** Atvainojiet, kur ir tuvākā aptieka?
-> **B:** Ejiet taisni pa Brīvības ielu, tad pirmajā krustojumā nogriezieties pa kreisi. Aptieka ir uz stūra, blakus bankai.
-> **A:** Cik tālu tas ir?
-> **B:** Apmēram piecas minūtes kājām.
-> **A:** Liels paldies!
+```dialogo
+titulo: Kur ir aptieka? (¿dónde está la farmacia?)
+Tūrists: Atvainojiet, kur ir tuvākā aptieka? | Disculpe, ¿dónde está la farmacia más cercana?
+Rīdziniece: Ejiet taisni pa Brīvības ielu, tad pirmajā krustojumā nogriezieties pa kreisi. | Siga recto por la calle Brīvības y en el primer cruce gire a la izquierda.
+Rīdziniece: Aptieka ir uz stūra, blakus bankai. | La farmacia está en la esquina, al lado del banco.
+Tūrists: Cik tālu tas ir? | ¿A qué distancia está?
+Rīdziniece: Apmēram piecas minūtes kājām. | A unos cinco minutos a pie.
+Tūrists: Liels paldies! | ¡Muchas gracias!
+```
+
+Repasa este vocabulario con el [mazo de la Semana 3](#/cards/3).
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Caso correcto
+```practica
+# Ejercicio 1 — Caso correcto
+> Completa con la forma adecuada de la palabra entre paréntesis.
+Es eju uz ___. (skola) => skolu :: *uz* + acusativo = dirección.
+Es esmu ___. (parks) => parkā :: Ubicación → locativo, sin preposición.
+Es runāju ar ___. (māsa) => māsu :: *ar* + acusativo en singular.
+Mēs runājām ar ___. (māsas) => māsām :: En plural, siempre dativo.
+Es nāku no ___. (darbs) => darba :: *no* + genitivo.
+Es dzeru tēju bez ___. (cukurs) => cukura :: *bez* + genitivo.
+Pirms ___ es mazgāju rokas. (vakariņas) => vakariņām :: *vakariņas* es plural → dativo.
+Aiz ___ ir dārzs. (māja) => mājas :: *aiz* + genitivo.
+Mēs sēžam pie ___. (galds) => galda :: *pie* + genitivo.
+Es runāju par ___. (Latvija) => Latviju :: *par* + acusativo.
+Brīvdienās es braucu pie ___. (vecāki) => vecākiem :: *pie* + genitivo en singular, pero en plural siempre dativo.
+```
 
-Completa con la forma adecuada:
+```practica
+# Ejercicio 2 — Da direcciones
+> Producción libre. Estás en Brīvības iela 100 (Rīga): indica cómo llegar a cada lugar y compara con el modelo.
+La farmacia (5 minutos recto). ~> Ejiet taisni piecas minūtes. Aptieka ir labajā pusē.
+El supermercado (gira a la derecha en el primer cruce). ~> Pirmajā krustojumā nogriezieties pa labi. Tur ir supermārkets.
+La estación de tren (sigue 10 minutos recto y luego a la izquierda). ~> Ejiet taisni desmit minūtes un tad nogriezieties pa kreisi. Tur ir dzelzceļa stacija.
+Mi casa (al lado del banco). ~> Mana māja ir blakus bankai. :: *blakus* + dativo: banka → bankai.
+```
 
-1. Es eju **uz _____** (skola).
-2. Es esmu **_____** (parks — loc).
-3. Es runāju **ar _____** (māsa).
-4. Mēs runājām **ar _____** (māsas — pl).
-5. Es nāku **no _____** (darbs).
-6. Tēja **bez _____** (cukurs).
-7. Pirms **_____** (vakariņas — dat pl).
-8. Aiz **_____** (māja).
-9. Mēs sēžam **pie _____** (galds).
-10. Es runāju **par _____** (Latvija).
-
-### Ejercicio 2 — Da direcciones
-
-Estás en Brīvības iela 100 (Rīga). Indica cómo llegar a cada lugar:
-
-1. La farmacia (5 minutos recto)
-2. El supermercado (gira a la derecha en el primer cruce)
-3. La estación de tren (sigue 10 minutos recto y luego a la izquierda)
-4. Mi casa (al lado del banco)
-
-### Ejercicio 3 — Traduce
-
-1. Voy a la oficina en autobús con mi hermano.
-2. Vivo cerca del centro, al lado del parque.
-3. El restaurante está enfrente del museo.
-4. Después del trabajo voy a casa de mis padres.
+```practica
+# Ejercicio 3 — Traduce
+> Traduce al letón.
+Voy a la oficina en autobús con mi hermano. => (Es) braucu uz biroju ar autobusu (kopā) ar (savu) brāli | (Es) ar autobusu braucu uz biroju (kopā) ar (savu) brāli | (Es) (kopā) ar (savu) brāli braucu uz biroju ar autobusu :: En vehículo se usa *braukt*, no *iet*. *kopā ar* («junto con») evita repetir dos *ar* seguidos.
+Vivo cerca del centro, al lado del parque. => (Es) dzīvoju [netālu no centra/tuvu centram/centra tuvumā], blakus parkam :: *netālu no* + genitivo; *blakus* + dativo.
+El restaurante está enfrente del museo. => Restorāns [ir/atrodas] [pretī/iepretim] muzejam | Restorāns [ir/atrodas] muzejam pretī :: *pretī* + dativo.
+Después del trabajo voy a casa de mis padres. => Pēc darba (es) [eju/braucu] pie (saviem) vecākiem | (Es) pēc darba [eju/braucu] pie (saviem) vecākiem :: *pēc* + genitivo (darba); *pie* + plural → dativo (vecākiem).
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. ¿Qué caso lleva *bez*?
-2. ¿Qué caso lleva *uz*?
-3. ¿Qué caso lleva *blakus*?
-4. ¿Cómo dices "a través de la ventana"? *(ventana = logs, m)*
-5. ¿Cómo dices "antes del almuerzo"? *(almuerzo = pusdienas, f pl)*
+```practica
+# Mini-quiz
+¿Qué caso lleva *bez* en singular? ?? Acusativo | *Genitivo | Dativo :: *bez cukura*.
+¿Qué caso lleva *uz* cuando indica dirección («hacia»)? ?? *Acusativo | Genitivo | Locativo :: *uz veikalu*. Con genitivo significa «encima de»: *uz galda*.
+¿Qué caso lleva *blakus*? ?? Genitivo | Acusativo | *Dativo :: *blakus bankai*.
+¿Qué forma llevan todas las preposiciones en plural? ?? Genitivo | Acusativo | *Dativo :: *ar draugiem, bez bērniem, pie vecākiem, uz veikaliem*.
+a través del bosque (bosque = *mežs*) => caur mežu :: *caur* + acusativo.
+antes del almuerzo (almuerzo = *pusdienas*, plural) => pirms pusdienām :: En plural, dativo.
+```
 
 ---
 
 ## ⏱ Bloque 6 — Conversación
 
-Escríbeme **"Modo conversación día 19"**. Escenario: estás en una calle de Rīga preguntando direcciones para llegar a 3 lugares distintos. Yo soy una señora que pasea con su perro y te ayuda.
+Escenario de hoy: estás en una calle de Riga y preguntas cómo llegar a varios sitios. Escucha el diálogo modelo:
 
----
+```dialogo
+titulo: Kā nokļūt līdz stacijai? (¿cómo llego a la estación?)
+Pedro: Atvainojiet, kā es varu nokļūt līdz dzelzceļa stacijai? | Disculpe, ¿cómo puedo llegar a la estación de tren?
+Kundze: Ejiet taisni pa šo ielu līdz luksoforam. | Siga recto por esta calle hasta el semáforo.
+Pedro: Un pēc tam? | ¿Y después?
+Kundze: Pie luksofora nogriezieties pa labi un šķērsojiet ielu. Stacija ir aiz parka. | En el semáforo gire a la derecha y cruce la calle. La estación está detrás del parque.
+Pedro: Vai tas ir tālu no šejienes? | ¿Está lejos de aquí?
+Kundze: Nē, tikai piecas minūtes kājām. | No, solo cinco minutos a pie.
+Pedro: Un vai blakus stacijai ir kafejnīca? | ¿Y hay una cafetería al lado de la estación?
+Kundze: Jā, kafejnīca ir pretī stacijai, starp banku un aptieku. | Sí, la cafetería está enfrente de la estación, entre el banco y la farmacia.
+Pedro: Liels paldies par palīdzību! | ¡Muchas gracias por la ayuda!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**:
-1. uz **skolu** (acc)
-2. **parkā** (loc)
-3. ar **māsu** (acc sg)
-4. ar **māsām** (dat pl)
-5. no **darba** (gen)
-6. bez **cukura** (gen)
-7. pirms **vakariņām** (dat pl moderno)
-8. aiz **mājas** (gen)
-9. pie **galda** (gen)
-10. par **Latviju** (acc)
-
-**Ej. 3**:
-1. **Es braucu uz biroju ar autobusu ar savu brāli.** *(o "kopā ar brāli" para evitar dos "ar")*
-2. **Es dzīvoju netālu no centra, blakus parkam.** *(netālu no + gen; blakus + dat)*
-3. **Restorāns ir pretī muzejam.** *(pretī + dat)*
-4. **Pēc darba es eju pie saviem vecākiem.** *(pie + gen → pie vecākiem; saviem = dat pl)*
-
-**Mini-quiz**:
-1. **Genitivo** (bez cukura).
-2. **Acusativo** (uz veikalu).
-3. **Dativo** (blakus bankai).
-4. **caur logu** (caur + acc).
-5. **pirms pusdienām** (pirms + dat pl moderno).
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 19»**: será una señora que pasea con su perro y te indicará cómo llegar a 3 lugares distintos. Al final te dará el reporte de errores.
 
 ---
 

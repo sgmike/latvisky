@@ -6,16 +6,19 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Pon caso correcto:
-- "después del almuerzo" *(pusdienas, pl)*
-- "con mi madre"
-- "voy a la farmacia"
+```practica
+# Repaso exprés — preposición + caso
+> Traduce al letón.
+después del almuerzo (almuerzo = *pusdienas*, plural) => pēc pusdienām :: En plural, toda preposición va con dativo.
+con mi madre => ar [manu/savu] māti | ar māti :: *ar* + acusativo en singular.
+Voy a la farmacia. => (Es) eju uz aptieku :: *uz* + acusativo = dirección.
+```
 
 ---
 
 ## ⏱ Bloque 2 — Verbos reflexivos -ties (15 min)
 
-Lee `gramatica/20-verbos-reflexivos-ties.md`. Esencial:
+La explicación completa está en [Verbos reflexivos (-ties)](#/grammar/20). Aquí va lo esencial.
 
 ### ¿Qué son?
 
@@ -23,36 +26,42 @@ Verbos cuyo infinitivo termina en **-ties** (equivalente al *-se* español: leva
 
 ### Patrón: *mācīties* (aprender / estudiar)
 
-| Pron. | Presente | Pasado |
-|---|---|---|
-| es | māc**os** | mācīj**os** |
-| tu | māc**ies** | mācīj**ies** |
-| viņš/viņa | māc**ās** | mācīj**ās** |
-| mēs | māc**āmies** | mācīj**āmies** |
-| jūs | māc**āties** | mācīj**āties** |
-| viņi/viņas | māc**ās** | mācīj**ās** |
+```conjugacion
+verbo: mācīties
+significado: aprender / estudiar
+tiempos: presente | pasado
+es: māc|os ; mācīj|os
+tu: māc|ies ; mācīj|ies
+viņš/viņa: māc|ās ; mācīj|ās
+mēs: māc|āmies ; mācīj|āmies
+jūs: māc|āties ; mācīj|āties
+viņi/viņas: māc|ās ; mācīj|ās
+nota: En **pasado** todos los reflexivos terminan igual: **-os, -ies, -ās, -āmies, -āties, -ās**.
+```
 
-> 🔑 **Truco**: en reflexivos, las terminaciones siempre acaban en **-os, -ies, -ās, -āmies, -āties, -ās**. Si lo memorizas en bloque, ya tienes el patrón para todos.
+> 🔑 **Truco**: *es* siempre acaba en **-os** y *tu* en **-ies**. En presente hay dos series para el resto: con **ā larga** (*mācās, mācāmies, mācāties*; igual *klausīties, skatīties, baidīties*) y con **a corta** (*ceļas, ceļamies, ceļaties*; igual *mazgāties, justies, atpūsties*…). En la tabla de abajo ves cuál lleva cada verbo.
 
 ### Verbos reflexivos esenciales A2
 
-| Inf. | Sig. | es | viņš | mēs |
-|---|---|---|---|---|
-| **mācīties** | aprender | mācos | mācās | mācāmies |
-| **klausīties** | escuchar | klausos | klausās | klausāmies |
-| **skatīties** | mirar | skatos | skatās | skatāmies |
-| **runāties** | conversar | runājos | runājas | runājamies |
-| **atpūsties** | descansar | atpūšos | atpūšas | atpūšamies |
-| **pamosties** | despertarse | pamostos | pamostas | pamostamies |
-| **celties** | levantarse | ceļos | ceļas | ceļamies |
-| **mazgāties** | lavarse | mazgājos | mazgājas | mazgājamies |
-| **ģērbties** | vestirse | ģērbjos | ģērbjas | ģērbjamies |
-| **iepirkties** | ir de compras | iepērkos | iepērkas | iepērkamies |
-| **iepazīties** | conocerse | iepazīstos | iepazīstas | iepazīstamies |
-| **smieties** | reírse | smejos | smejas | smejamies |
-| **baidīties** | tener miedo | baidos | baidās | baidāmies |
-| **justies** | sentirse | jūtos | jūtas | jūtamies |
-| **doties** | dirigirse | dodos | dodas | dodamies |
+| Inf. | Sig. | es | tu | viņš/viņa | mēs |
+|---|---|---|---|---|---|
+| **mācīties** | aprender | mācos | mācies | mācās | mācāmies |
+| **klausīties** | escuchar | klausos | klausies | klausās | klausāmies |
+| **skatīties** | mirar | skatos | skaties | skatās | skatāmies |
+| **runāties** | conversar | runājos | runājies | runājas | runājamies |
+| **atpūsties** | descansar | atpūšos | atpūties | atpūšas | atpūšamies |
+| **pamosties** | despertarse | pamostos | pamosties | pamostas | pamostamies |
+| **celties** | levantarse | ceļos | celies | ceļas | ceļamies |
+| **mazgāties** | lavarse | mazgājos | mazgājies | mazgājas | mazgājamies |
+| **ģērbties** | vestirse | ģērbjos | ģērbies | ģērbjas | ģērbjamies |
+| **iepirkties** | ir de compras | iepērkos | iepērcies | iepērkas | iepērkamies |
+| **iepazīties** | conocerse | iepazīstos | iepazīsties | iepazīstas | iepazīstamies |
+| **smieties** | reírse | smejos | smejies | smejas | smejamies |
+| **baidīties** | tener miedo | baidos | baidies | baidās | baidāmies |
+| **justies** | sentirse | jūtos | jūties | jūtas | jūtamies |
+| **doties** | dirigirse | dodos | dodies | dodas | dodamies |
+
+> 💡 En algunos verbos la 2.ª persona coincide con el infinitivo: *tu pamosties* (te despiertas) = *pamosties* (despertarse).
 
 ### Diferencia entre verbo y su reflexivo
 
@@ -67,10 +76,10 @@ A veces el reflexivo cambia el significado:
 
 ### Errores comunes
 
-1. **Conjugar como verbo normal**: *es mācīju* ❌ (eso es presente de *mācīt*, "enseño") → *es mācos* ✅ ("estudio").
-2. **Olvidar la -s final**: *es jūtu* ❌ ("siento algo en alguien") → *es jūtos* ✅ ("me siento").
-3. **Confundir *klausīt* y *klausīties***.
-4. **Decir *es pamostu*** ❌ → *es pamostos* ✅ ("me despierto").
+1. **Conjugar como verbo normal**: *es mācu* ❌ (eso es «enseño», de *mācīt*) → *es mācos* ✅ («estudio»).
+2. **Olvidar la marca reflexiva**: *es jūtu* ❌ (eso es «siento algo», de *just*) → *es jūtos* ✅ («me siento»).
+3. **Confundir *klausīt* (obedecer) y *klausīties* (escuchar)**.
+4. **Decir *es pamostu*** ❌ → *es pamostos* ✅ («me despierto»).
 
 ---
 
@@ -80,7 +89,7 @@ A veces el reflexivo cambia el significado:
 
 | Letón | Español |
 |---|---|
-| **ārsts / ārste** | médico |
+| **ārsts / ārste** | médico / médica |
 | **medmāsa** | enfermera |
 | **slimnīca** | hospital |
 | **poliklīnika** | centro de salud |
@@ -101,14 +110,14 @@ A veces el reflexivo cambia el significado:
 | **galvassāpes** | dolor de cabeza |
 | **vēdersāpes** | dolor de estómago |
 | **kakla sāpes** | dolor de garganta |
-| **drudzis** | fiebre |
-| **temperatūra** | temperatura |
-| **iesnas** | resfriado *(pl)* |
+| **temperatūra** | temperatura; en el día a día, también «fiebre» |
+| **drudzis** | fiebre (con escalofríos) |
+| **iesnas** | resfriado nasal, mocos *(pl)* |
 | **klepus** | tos |
 | **gripa** | gripe |
 | **alerģija** | alergia |
 | **slimība** | enfermedad |
-| **savainojums** | herida |
+| **savainojums** | lesión, herida |
 | **lūzums** | fractura |
 | **stress** | estrés |
 
@@ -123,103 +132,95 @@ A veces el reflexivo cambia el significado:
 | **uzlabojas** | está mejorando |
 | **pasliktinās** | empeora |
 
-### Frases que SÍ vas a usar
+```ejemplo
+# Frases que SÍ vas a usar
+Man sāp galva. | Me duele la cabeza. | *Man sāp* + lo que duele, en nominativo
+Es esmu slims. | Estoy enfermo. | una mujer dice: *Es esmu slima*
+Man ir temperatūra. | Tengo fiebre. | también: *Man ir drudzis*
+Man ir augsta temperatūra, trīsdesmit astoņi grādi. | Tengo fiebre alta: treinta y ocho grados.
+Es jūtos slikti. | Me siento mal.
+Man vajag pierakstu pie ārsta. | Necesito cita con el médico.
+Vai jums ir kaut kas pret galvassāpēm? | ¿Tienen algo para el dolor de cabeza? | *pret* + plural → dativo
+Cik bieži man jādzer zāles? | ¿Cada cuánto tengo que tomar el medicamento?
+```
 
-- **Man sāp _____.** — Me duele _____.
-- **Es esmu slims / slima.** — Estoy enfermo/a.
-- **Man ir drudzis.** — Tengo fiebre.
-- **Man ir 38 grādi.** — Tengo 38 grados.
-- **Es jūtos slikti.** — Me siento mal.
-- **Man vajag pierakstu pie ārsta.** — Necesito cita con el médico.
-- **Vai jums ir kaut kas pret galvassāpēm?** — ¿Tienen algo para el dolor de cabeza?
-- **Cik bieži man jādzer zāles?** — ¿Cuán a menudo tengo que tomar las medicinas?
+Repasa este vocabulario con el [mazo de la Semana 3](#/cards/3).
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Conjuga reflexivos (presente)
-
-1. Es _____ latviešu valodu. *(mācīties)*
-2. Mēs _____ mūziku. *(klausīties)*
-3. Viņa _____ spogulī. *(skatīties)*
-4. Tu _____ astoņos? *(pamosties)*
-5. Bērni _____ rīta. *(mazgāties)*
-6. Vai jūs _____ no suņa? *(baidīties)*
-
-### Ejercicio 2 — Pasado
-
-Pasa al pasado:
-
-1. Es mācos latviešu valodu. → ___
-2. Mēs skatāmies filmu. → ___
-3. Viņi atpūšas. → ___
-
-### Ejercicio 3 — En el médico
-
-Traduce:
-
-1. Me duele la cabeza desde ayer.
-2. Tengo fiebre y tos.
-3. Necesito una cita para mañana.
-4. Me siento mal por la mañana.
-5. ¿Tienen un medicamento para el resfriado?
-
-### Ejercicio 4 — Cuéntame tu día
-
-Escribe 8 frases describiendo tu día normal, usando al menos **5 verbos reflexivos** en presente:
-
+```practica
+# Ejercicio 1 — Conjuga reflexivos (presente)
+> Completa con el **presente** del verbo entre paréntesis.
+Es ___ latviešu valodu. (mācīties) => mācos
+Mēs ___ mūziku. (klausīties) => klausāmies
+Viņa ___ spogulī. (skatīties) => skatās
+Vai tu ___ astoņos? (pamosties) => pamosties :: 2.ª sg. en *-ies*: pamostos, **pamosties**, pamostas. Aquí coincide con el infinitivo.
+Bērni ___ no rīta. (mazgāties) => mazgājas :: Con **a** corta: mazgājos, mazgājies, mazgājas.
+Vai jūs ___ no suņa? (baidīties) => baidāties :: *baidīties no* + genitivo: suns → suņa.
 ```
-Es _____ septiņos. (pamosties)
-Tad es _____ un _____. (mazgāties, ģērbties)
-...
+
+```practica
+# Ejercicio 2 — Pasado
+> Escribe la frase en pasado.
+Es mācos latviešu valodu. => Es mācījos latviešu valodu
+Mēs skatāmies filmu. => Mēs skatījāmies filmu
+Viņi atpūšas. => Viņi atpūtās :: *atpūsties* cambia la raíz en pasado: atpūtos, atpūties, atpūtās.
+```
+
+```practica
+# Ejercicio 3 — En el médico
+> Traduce al letón.
+Me duele la cabeza desde ayer. => Man sāp galva [no/kopš] vakardienas | Man [no/kopš] vakardienas sāp galva | Man (jau) kopš vakar sāp galva | Man sāp galva kopš vakar :: *no* + genitivo: vakardiena → vakardienas.
+Tengo fiebre y tos. => Man ir [temperatūra/drudzis] un klepus | Man ir klepus un [temperatūra/drudzis]
+Necesito una cita para mañana. => Man vajag pierakstu [uz rītdienu/rīt] | Man [uz rītdienu/rīt] vajag pierakstu :: *vajag* + acusativo: pieraksts → pierakstu.
+Me siento mal por la mañana. => (Es) jūtos slikti no rīta | No rīta (es) jūtos slikti | (Es) no rīta jūtos slikti | No rītiem (es) jūtos slikti
+¿Tienen un medicamento para el resfriado? (resfriado = *iesnas*) => Vai jums ir zāles pret iesnām | Vai jums ir kādas zāles pret iesnām :: *pret* + acusativo en singular (*pret klepu*); en plural, dativo: *pret iesnām*.
+```
+
+```practica
+# Ejercicio 4 — Cuéntame tu día
+> Primero completa; después escribe tu propio texto y compáralo con el modelo.
+Es ___ septiņos. (pamosties) => pamostos
+Tad es ___ un ___. (mazgāties, ģērbties) => mazgājos ; ģērbjos
+Escribe 8 frases describiendo tu día normal, con al menos **5 verbos reflexivos** en presente. ~> Es pamostos septiņos un uzreiz ceļos.\nTad es mazgājos un ģērbjos.\nPēc brokastīm es dodos uz darbu.\nPusdienlaikā es satiekos ar kolēģiem.\nVakarā es mācos latviešu valodu.\nPēc tam es skatos filmu vai klausos mūziku.\nSestdienās es iepērkos un atpūšos.\nEs eju gulēt vienpadsmitos.
 ```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. Presente 1sg de *mācīties*: ___
-2. Presente 3pl de *atpūsties*: ___
-3. ¿Cuál es la diferencia entre *mācīt* y *mācīties*?
-4. Traduce: "Me lavo cada mañana."
-5. Traduce: "Tengo dolor de estómago." *(estómago = vēders)*
+```practica
+# Mini-quiz
+Presente de *mācīties*, 1.ª sg. (*es…*) => (es) mācos
+Presente de *atpūsties*, 3.ª persona (*viņi…*) => (viņi) atpūšas
+¿Cuál es la diferencia entre *mācīt* y *mācīties*? ?? Significan lo mismo | *mācīt = enseñar; mācīties = estudiar, aprender | mācīt = estudiar; mācīties = enseñar :: *mācīt* lo hace el profesor; *mācīties*, el alumno.
+Me lavo cada mañana. => (Es) mazgājos katru rītu | Katru rītu (es) mazgājos
+Tengo dolor de estómago. (estómago = *vēders*) => Man sāp vēders | Man ir vēdersāpes | Man ir sāpes vēderā | Man ir vēdera sāpes
+```
 
 ---
 
 ## ⏱ Bloque 6 — Conversación
 
-Escríbeme **"Modo conversación día 20"**. Escenario: vas al médico porque no te sientes bien. Yo soy la doctora. Vas a tener que describir síntomas, responder preguntas, y entender mis instrucciones para el tratamiento.
+Escenario de hoy: vas al médico porque no te sientes bien. Escucha el diálogo modelo:
 
----
+```dialogo
+titulo: Pie ārstes (en la consulta de la doctora)
+Ārste: Labdien! Kā jūs jūtaties? | ¡Buenos días! ¿Cómo se siente?
+Pedro: Labdien! Es jūtos slikti. Man sāp galva un kakls. | ¡Buenos días! Me siento mal. Me duelen la cabeza y la garganta.
+Ārste: Kad tas sākās? | ¿Cuándo empezó?
+Pedro: Vakar vakarā. Man ir arī klepus un temperatūra. | Ayer por la noche. También tengo tos y fiebre.
+Ārste: Cik augsta ir temperatūra? | ¿Cuánta fiebre tiene?
+Pedro: Šorīt bija trīsdesmit astoņi grādi. | Esta mañana tenía treinta y ocho grados.
+Ārste: Jums ir gripa. Dzeriet daudz tējas un atpūtieties! | Tiene gripe. ¡Beba mucho té y descanse!
+Pedro: Vai man vajag zāles? | ¿Necesito medicamentos?
+Ārste: Jā, lūk, recepte. Dzeriet šīs zāles trīs reizes dienā. | Sí, aquí tiene la receta. Tome este medicamento tres veces al día.
+Pedro: Liels paldies! Uz redzēšanos! | ¡Muchas gracias! ¡Adiós!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. mācos · 2. klausāmies · 3. skatās · 4. pamosties *(forma de pamodies para tu)* → **pamosties** (sí, igual ortografía) · 5. mazgājas · 6. baidāties
-
-**Ej. 2**:
-1. **Es mācījos latviešu valodu.**
-2. **Mēs skatījāmies filmu.**
-3. **Viņi atpūtās.** *(atpūsties: pasado 3pl = atpūtās)*
-
-**Ej. 3**:
-1. **Man sāp galva no vakardienas.** *(no + gen: vakardiena → vakardienas)*
-2. **Man ir drudzis un klepus.**
-3. **Man vajag pierakstu rīt.** *(o "uz rītdienu")*
-4. **Es jūtos slikti no rīta.**
-5. **Vai jums ir zāles pret iesnām?** *(pret + acc/dat: pret iesnām, dat pl)*
-
-**Mini-quiz**:
-1. **mācos**
-2. **atpūšas**
-3. *mācīt* = enseñar (lo hace el profesor). *mācīties* = estudiar / aprender (lo hace el alumno).
-4. **Es mazgājos katru rītu.**
-5. **Man sāp vēders.**
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 20»**: será la doctora. Tendrás que describir tus síntomas, responder a sus preguntas y entender sus instrucciones. Al final te dará el reporte de errores.
 
 ---
 

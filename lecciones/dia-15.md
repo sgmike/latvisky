@@ -6,57 +6,77 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Sin mirar, conjuga el **presente** de:
-- runāt (grupo 2)
-- lasīt (grupo 3)
+Sin mirar, completa con el **presente** de *runāt* (grupo 2) y *lasīt* (grupo 3):
+
+```practica
+# Repaso exprés — presente
+Es ___ latviski. (runāt) => runāju
+Viņa ___ latviski. (runāt) => runā
+Mēs ___ latviski. (runāt) => runājam
+Es ___ grāmatu. (lasīt) => lasu
+Tu ___ grāmatu. (lasīt) => lasi
+Jūs ___ grāmatu. (lasīt) => lasāt
+```
 
 ---
 
 ## ⏱ Bloque 2 — Pagātne grupos 2 y 3 (15 min)
 
-Lee `gramatica/15-pasado-grupos-2-3.md`. Esencial:
+La explicación completa está en [Pasado: grupos 2 y 3](#/grammar/15). Aquí va lo esencial.
 
 ### Patrón del pasado (pagātne) en letón
 
-Una sola forma de pasado — equivalente a nuestro **pretérito perfecto + imperfecto** del español, sin distinción de aspecto.
+Un solo pasado simple, que equivale a nuestro **indefinido + imperfecto** (y muchas veces también al perfecto), sin distinción de aspecto.
 
 > *Es runāju* = hablé / hablaba / he hablado / estuve hablando
 
 El contexto decide.
 
-### Grupo 2 (-āt, -ot) — pasado
+La fórmula es la misma para los dos grupos: **infinitivo sin -t + -j- + terminación** (-u, -i, -a, -ām, -āt, -a).
 
-Toma el stem del infinitivo + las terminaciones del pasado.
+### Grupo 2 (strādāt, runāt, dzīvot) — pasado
 
-#### Modelo: *strādāt* (trabajar)
+Toca **pasado** y compara persona por persona con el presente:
 
-| Pron. | Presente | **Pasado** |
-|---|---|---|
-| es | strādāju | strādāju |
-| tu | strādā | strādāj**i** |
-| viņš | strādā | strādāj**a** |
-| mēs | strādājam | strādāj**ām** |
-| jūs | strādājat | strādāj**āt** |
-| viņi | strādā | strādāj**a** |
+```conjugacion
+verbo: strādāt
+significado: trabajar
+tiempos: presente | pasado
+es: strādā|ju ; strādā|ju
+tu: strādā| ; strādā|ji
+viņš/viņa: strādā| ; strādā|ja
+mēs: strādā|jam ; strādā|jām
+jūs: strādā|jat ; strādā|jāt
+viņi/viņas: strādā| ; strādā|ja
+nota: La 1.ª sg. es **idéntica** en presente y pasado (*strādāju*): el contexto (*vakar, šodien*) decide. Las demás personas sí cambian; en *mēs* y *jūs* la única diferencia es la **ā** larga: strādājam → strādāj**ām**.
+```
 
-> ⚠️ **1ª singular = igual en presente y pasado** (*strādāju*). Esto es así en letón: el contexto temporal (*vakar, šodien, rīt*) distingue. **2ª persona y plurales SÍ son diferentes** (vocal alargada -ā).
+### Grupo 3 (lasīt, rakstīt, redzēt) — pasado
 
-### Grupo 3 (-īt, -ēt) — pasado
+¡Aquí es más claro! El presente pierde la vocal temática (*las-u*), pero el pasado la recupera y añade **-j-**:
 
-¡Aquí es más claro! Se reincorpora la vocal temática + -j-:
+```conjugacion
+verbo: lasīt
+significado: leer
+tiempos: presente | pasado
+es: las|u ; las|īju
+tu: las|i ; las|īji
+viņš/viņa: las|a ; las|īja
+mēs: las|ām ; las|ījām
+jūs: las|āt ; las|ījāt
+viņi/viņas: las|a ; las|īja
+nota: Truco del grupo 3: pasado = infinitivo **sin -t** + **-j-** + terminación. *lasī(t)* → lasīj-u, -i, -a, -ām, -āt, -a.
+```
 
-#### Modelo: *lasīt* (leer)
-
-| Pron. | Presente | **Pasado** |
-|---|---|---|
-| es | lasu | **lasīj**u |
-| tu | lasi | lasīji |
-| viņš | lasa | lasīja |
-| mēs | lasām | lasījām |
-| jūs | lasāt | lasījāt |
-| viņi | lasa | lasīja |
-
-> 🔑 **Truco grupo 3**: pasado = infinitivo SIN -t + -j- + terminaciones. *lasī(t) → lasīj-u, -i, -a, -ām, -āt, -a*.
+```ejemplo
+# Presente y pasado, frente a frente
+Šodien es strādāju mājās. | Hoy trabajo en casa.
+Vakar es strādāju birojā. | Ayer trabajé en la oficina. | misma forma: *vakar* marca el pasado
+Mēs bieži runājam latviski. | Hablamos letón a menudo.
+Vakar mēs runājām latviski. | Ayer hablamos en letón. | solo cambia la **ā** larga
+Viņa lasa grāmatu. | Ella lee un libro.
+Šorīt viņa lasīja grāmatu. | Esta mañana ella leyó un libro.
+```
 
 ### Verbos comunes en pasado
 
@@ -76,9 +96,9 @@ Toma el stem del infinitivo + las terminaciones del pasado.
 
 ### Errores comunes
 
-1. **Pensar que la 1sg de pasado siempre es diferente del presente**: en grupo 2 son idénticas. Solo grupo 3 cambia visiblemente.
-2. **Olvidar la -j- en grupo 3**: *Es lasu vakar* ❌ → *Es lasīju vakar* ✅.
-3. **Calcar la diferencia perfecto/imperfecto del español**: no existe en letón. *Es strādāju vakar* puede ser "trabajé / estuve trabajando / he trabajado".
+1. **Pensar que la 1sg de pasado siempre es diferente del presente**: en el grupo 2 son idénticas. Solo el grupo 3 cambia visiblemente.
+2. **Olvidar la -ī-/-ē- y la -j- en el grupo 3**: *Vakar es lasu* ❌ → *Vakar es lasīju* ✅.
+3. **Calcar la diferencia indefinido/imperfecto del español**: no existe en letón. *Vakar es strādāju* puede ser «trabajé», «trabajaba» o «estuve trabajando».
 
 ---
 
@@ -94,7 +114,7 @@ Toma el stem del infinitivo + las terminaciones del pasado.
 | **pagājušajā mēnesī** | el mes pasado |
 | **pagājušajā gadā** | el año pasado |
 | **iepriekšējā gadā** | el año anterior |
-| **pirms _____** | hace _____ *(+ gen)* |
+| **pirms _____** | hace _____ / antes de _____ *(+ gen. en singular: pirms gada; en plural, dativo: pirms diviem gadiem)* |
 | **šorīt** | esta mañana |
 | **šovakar** | esta noche |
 | **nedēļas nogale / brīvdienas** | fin de semana |
@@ -122,78 +142,70 @@ Toma el stem del infinitivo + las terminaciones del pasado.
 | **iepirkties** | ir de compras |
 | **strādāt dārzā** | trabajar en el jardín |
 
+Repasa estas palabras con el [mazo de la Semana 3](#/cards/3).
+
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Pasa al pasado
+```practica
+# Ejercicio 1 — Pasa al pasado
+> Completa con el **pasado** del verbo entre paréntesis.
+Vakar es ___ visu dienu. (strādāt) => strādāju :: 1.ª sg.: igual que el presente; *vakar* marca el pasado.
+Pagājušajā nedēļā mēs ___ tikai latviski. (runāt) => runājām :: Con **ā** larga: *runājam* es presente, *runājām* es pasado.
+Šorīt viņa ___ grāmatu. (lasīt) => lasīja :: Grupo 3: recupera la *-ī-* y añade *-j-*.
+Vai tu vakar vakarā ___ vēstuli? (rakstīt) => rakstīji
+¿En qué tiempo está *Viņi gribēja kafiju*? ?? Presente | *Pasado | Puede ser cualquiera de los dos :: Presente: *viņi grib*. Pasado: *viņi gribēja*.
+```
 
-1. Es strādāju katru dienu. *(añade vakar)*
-2. Mēs runājam latviski. *(añade pagājušajā nedēļā)*
-3. Viņa lasa grāmatu. *(añade šorīt)*
-4. Tu raksti vēstuli? *(añade vakar vakarā)*
-5. Viņi gribēja kafiju. *(¿ya está en pasado? ¡sí!)*
+```practica
+# Ejercicio 2 — Tu fin de semana
+> Producción libre: escribe tu texto y después compáralo con el modelo.
+Escribe 6-8 frases en pasado sobre tu último fin de semana. Usa al menos 3 verbos del grupo 2 (*strādāt, dejot, ceļot…*), 3 del grupo 3 (*lasīt, rakstīt, redzēt…*) y 2 marcadores temporales (*vakar, pagājušajā…*). ~> Pagājušajā sestdienā es strādāju dārzā.\nPēc tam es gatavoju pusdienas.\nVakarā mēs ar draugiem dejojām.\nSvētdien es ilgi gulēju un lasīju grāmatu.\nPēc pusdienām es rakstīju vēstuli māsai.\nVakar vakarā es redzēju labu filmu.
+```
 
-### Ejercicio 2 — Tu fin de semana
-
-Escribe 6-8 frases en pasado contando qué hiciste el fin de semana pasado. Usa al menos:
-- 3 verbos del grupo 2 (strādāt, dzīvot, dejot, ceļot…)
-- 3 verbos del grupo 3 (lasīt, rakstīt, redzēt, gribēt…)
-- 2 marcadores temporales (*vakar, pagājušajā…*)
-
-### Ejercicio 3 — Traduce
-
-1. Ayer trabajé 8 horas.
-2. La semana pasada leí dos libros.
-3. ¿Qué hiciste ayer por la noche?
-4. Mis padres vivieron 20 años en España.
-5. Estudié letón antes de viajar a Letonia. *(antes de + dat: pirms ceļojuma)*
+```practica
+# Ejercicio 3 — Traduce
+> Traduce al letón.
+Ayer trabajé ocho horas. => Vakar (es) strādāju astoņas stundas | (Es) vakar strādāju astoņas stundas | (Es) strādāju vakar astoņas stundas :: Duración → acusativo: *astoņas stundas*.
+La semana pasada leí dos libros. => Pagājušajā nedēļā (es) [izlasīju/lasīju] divas grāmatas | (Es) pagājušajā nedēļā [izlasīju/lasīju] divas grāmatas :: *izlasīju* (con el prefijo *iz-*) = «leí hasta el final»; *lasīju* también vale.
+¿Qué hiciste ayer por la noche? => Ko tu darīji vakar vakarā | Ko tu vakar vakarā darīji
+Mis padres vivieron veinte años en España. => Mani vecāki dzīvoja Spānijā [divdesmit/20] gadus | Mani vecāki [divdesmit/20] gadus dzīvoja Spānijā | Mani vecāki dzīvoja [divdesmit/20] gadus Spānijā :: Duración → acusativo plural: *gadus*.
+Estudié letón antes del viaje a Letonia. (viaje = *ceļojums*) => (Es) mācījos [latviešu valodu/latviski] pirms ceļojuma uz Latviju | Pirms ceļojuma uz Latviju (es) mācījos [latviešu valodu/latviski] :: *pirms* + genitivo: ceļojums → ceļojuma.
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. Pasado 1sg de *runāt*: ___
-2. Pasado 1sg de *lasīt*: ___
-3. Pasado 3sg de *gribēt*: ___
-4. Traduce: "El año pasado viajé a Letonia." *(viajé = ceļoju)*
-5. ¿Cuál es la principal diferencia en pasado entre grupo 2 y grupo 3?
+```practica
+# Mini-quiz
+Pasado de *runāt*, 1.ª sg. (*es…*) => (es) runāju :: Igual que el presente.
+Pasado de *lasīt*, 1.ª sg. (*es…*) => (es) lasīju
+Pasado de *gribēt*, 3.ª persona (*viņš…*) => (viņš) gribēja
+El año pasado viajé a Letonia. => Pagājušajā gadā (es) ceļoju uz Latviju | (Es) pagājušajā gadā ceļoju uz Latviju | Pagājušogad (es) ceļoju uz Latviju
+¿Cuál es la principal diferencia en pasado entre el grupo 2 y el grupo 3? ?? El grupo 2 no tiene pasado propio | *En el grupo 2 la 1.ª sg. es igual al presente; el grupo 3 recupera la vocal y añade -j- | El grupo 3 cambia la raíz por completo :: strādāju = strādāju, pero lasu → lasīju.
+```
 
 ---
 
 ## ⏱ Bloque 6 — Conversación
 
-Escríbeme **"Modo conversación día 15"**. Tema: **kā pagāja brīvdienas?** (¿cómo fue tu fin de semana?). Hablamos solo en pasado.
+Tema de hoy: **Kā pagāja brīvdienas?** (¿cómo fue tu fin de semana?). Escucha el diálogo modelo y luego responde tú a las preguntas de Ilze:
 
----
+```dialogo
+titulo: Kā pagāja brīvdienas? (¿qué tal el fin de semana?)
+Ilze: Sveiks, Pedro! Kā pagāja brīvdienas? | ¡Hola, Pedro! ¿Qué tal fue el fin de semana?
+Pedro: Paldies, labi! Sestdien es strādāju dārzā un vakarā lasīju grāmatu. | ¡Bien, gracias! El sábado trabajé en el jardín y por la noche leí un libro.
+Ilze: Un ko tu darīji svētdien? | ¿Y qué hiciste el domingo?
+Pedro: Svētdien es apciemoju draugus. Mēs kopā gatavojām vakariņas. | El domingo visité a unos amigos. Preparamos la cena juntos.
+Ilze: Cik jauki! Vai jūs runājāt latviski? | ¡Qué bien! ¿Hablasteis en letón?
+Pedro: Jā, mēs runājām tikai latviski! Un ko darīji tu? | Sí, ¡hablamos solo en letón! ¿Y tú qué hiciste?
+Ilze: Es ilgi gulēju, skatījos seriālu un mazliet sportoju. | Dormí mucho, vi una serie e hice un poco de deporte.
+Pedro: Izklausās lieliski! | ¡Suena genial!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**:
-1. **Es strādāju vakar.** *(sí, igual forma — contexto)*
-2. **Mēs runājām latviski pagājušajā nedēļā.** *(runājām con -ā- larga)*
-3. **Viņa lasīja grāmatu šorīt.**
-4. **Tu rakstīji vēstuli vakar vakarā?**
-5. **Viņi gribēja kafiju.** ya estaba en pasado.
-
-**Ej. 3**:
-1. **Vakar es strādāju astoņas stundas.**
-2. **Pagājušajā nedēļā es izlasīju divas grāmatas.** *(izlasīju = "leí completamente" — perfectivo con prefijo iz-)*
-3. **Ko tu darīji vakar vakarā?**
-4. **Mani vecāki dzīvoja Spānijā divdesmit gadus.** *(acusativo de duración)*
-5. **Es mācījos latviešu valodu pirms ceļojuma uz Latviju.**
-
-**Mini-quiz**:
-1. **runāju** *(igual que presente)*
-2. **lasīju**
-3. **gribēja**
-4. **Pagājušajā gadā es ceļoju uz Latviju.**
-5. Grupo 2: la 1ª singular es **idéntica** al presente (*strādāju*). Grupo 3: el pasado **reincorpora la -ī-/-ē-** y añade -j-: *lasu → lasīju*.
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 15»**: hablaréis solo en pasado sobre tu fin de semana y al final te dará el reporte de errores.
 
 ---
 

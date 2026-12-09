@@ -10,98 +10,115 @@
 
 | Día | Tema | Lo crítico |
 |---|---|---|
-| 15 | Pasado grupos 2 y 3 | 1sg gr 2 = igual presente; gr 3 = stem + -ī(j)u |
-| 16 | Pasado grupo 1 | Memorizar: biju, gāju, devu, ēdu, dzēru, ņēmu, nācu, pirku |
-| 17 | Negación + preguntas | *ne-* pegado; *nav* irregular; doble negación obligatoria |
-| 18 | Posesivos y demostrativos | *savs* = "su propio" (sujeto); *mūsu/jūsu/viņa* invariables |
-| 19 | Preposiciones + caso | uz+acc; ar (sg acc / pl dat); bez/no/pēc + gen; blakus/pretī + dat |
-| 20 | Verbos reflexivos -ties | Terminaciones: -os, -ies, -ās, -āmies, -āties, -ās |
+| [15](#/day/15) | Pasado grupos 2 y 3 | Gr. 2: 1sg igual que el presente (*strādāju*); gr. 3: recupera la vocal + -j- (*lasu → lasīju*) |
+| [16](#/day/16) | Pasado grupo 1 | Memorizar: biju, gāju, devu, ēdu, dzēru, ņēmu, nācu, pirku |
+| [17](#/day/17) | Negación + preguntas | *ne-* pegado; *nav* irregular; doble negación obligatoria |
+| [18](#/day/18) | Posesivos y demostrativos | *savs* = «su propio» (del sujeto); *mūsu / jūsu / viņa* invariables |
+| [19](#/day/19) | Preposiciones + caso | Singular: uz/ar/par + ac.; bez/no/pēc/pie + gen.; līdz/blakus/pretī + dat. **Plural: siempre dativo** |
+| [20](#/day/20) | Verbos reflexivos -ties | *es* **-os**, *tu* **-ies**; pasado: -os, -ies, -ās, -āmies, -āties, -ās |
 
 ---
 
 ## ⏱ Bloque 2 — Tabla maestra del pasado (memoriza)
 
-### Grupo 2 (-āt, -ot) — patrón regular
+### Grupo 2 (strādāt, runāt, dzīvot) — patrón regular
 
+Infinitivo sin *-t* + **-ju, -ji, -ja, -jām, -jāt, -ja**. Toca **pasado**:
+
+```conjugacion
+verbo: runāt
+significado: hablar
+tiempos: presente | pasado
+es: runā|ju ; runā|ju
+tu: runā| ; runā|ji
+viņš/viņa: runā| ; runā|ja
+mēs: runā|jam ; runā|jām
+jūs: runā|jat ; runā|jāt
+viņi/viņas: runā| ; runā|ja
+nota: 1.ª sg. igual que el presente. En *mēs* y *jūs*, ¡**ā** larga en pasado!
 ```
-es ___ju    mēs ___jām   (¡vocal larga ā en pl!)
-tu ___ji    jūs ___jāt
-viņš ___ja  viņi ___ja
+
+### Grupo 3 (lasīt, rakstīt, redzēt) — recupera la vocal temática
+
+```conjugacion
+verbo: rakstīt
+significado: escribir
+tiempos: presente | pasado
+es: rakst|u ; rakst|īju
+tu: rakst|i ; rakst|īji
+viņš/viņa: rakst|a ; rakst|īja
+mēs: rakst|ām ; rakst|ījām
+jūs: rakst|āt ; rakst|ījāt
+viņi/viņas: rakst|a ; rakst|īja
+nota: El presente pierde la *-ī-*; el pasado la recupera y añade *-j-*. Con *-ēt* es igual: redzu → redzēju.
 ```
 
-### Grupo 3 (-īt, -ēt) — reincorpora la vocal temática
+### Grupo 1 — irregulares (memoriza)
 
-```
-es ___īju   mēs ___ījām
-tu ___īji   jūs ___ījāt
-viņš ___īja viņi ___īja
-```
+| būt | iet | nākt | ēst | dzert | dot | ņemt | pirkt | sākt | saukt |
+|---|---|---|---|---|---|---|---|---|---|
+| biju | gāju | nācu | ēdu | dzēru | devu | ņēmu | pirku | sāku | saucu |
 
-### Grupo 1 — irregulares (memoriza los 12)
-
-| būt | iet | nākt | ēst | dzert | dot | ņemt | pirkt | varēt | redzēt | sākt | saukt |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| biju | gāju | nācu | ēdu | dzēru | devu | ņēmu | pirku | varēju | redzēju | sāku | saucu |
+Y dos regulares del grupo 3 que usarás a diario: *varēt* → **varēju**, *redzēt* → **redzēju**.
 
 ---
 
 ## ⏱ Bloque 3 — Repaso activo (15 min)
 
-### Test relámpago
-
 Sin mirar nada, responde:
 
-1. Pasado 1sg de *strādāt*: ___
-2. Pasado 1sg de *lasīt*: ___
-3. Pasado 1sg de *būt*: ___
-4. Pasado 1sg de *iet*: ___
-5. ¿Qué caso lleva *bez*?
-6. ¿Qué caso lleva *blakus*?
-7. ¿Cuál es la diferencia entre *Viņš mīl viņa māti* y *Viņš mīl savu māti*?
-8. ¿*Mūsu* cambia en plural?
-9. Presente 1sg de *mācīties*: ___
-10. Niega: *Viņi gāja kino*.
-
-### Auto-corrección
-
-<details>
-<summary>Respuestas</summary>
-
-1. **strādāju** (igual que presente)
-2. **lasīju**
-3. **biju**
-4. **gāju**
-5. **Genitivo** (bez cukura)
-6. **Dativo** (blakus bankai)
-7. *Viņa māti* = la madre de otro hombre. *Savu māti* = SU propia madre (reflexivo).
-8. **No**, *mūsu* es invariable.
-9. **mācos**
-10. **Viņi negāja kino.**
-
-</details>
+```practica
+# Test relámpago
+Pasado de *strādāt*, 1.ª sg. (*es…*) => (es) strādāju :: Igual que el presente.
+Pasado de *lasīt*, 1.ª sg. (*es…*) => (es) lasīju
+Pasado de *būt*, 1.ª sg. (*es…*) => (es) biju
+Pasado de *iet*, 1.ª sg. (*es…*) => (es) gāju
+¿Qué caso lleva *bez* en singular? ?? Acusativo | *Genitivo | Dativo :: *bez cukura*. En plural, dativo: *bez bērniem*.
+¿Qué caso lleva *blakus*? ?? Genitivo | Acusativo | *Dativo :: *blakus bankai*.
+¿Qué significa *Viņš mīl savu māti*? ?? Él ama a la madre de otro hombre | *Él ama a su propia madre | Él ama a nuestra madre :: *savs* = del sujeto. *Viņš mīl viņa māti* sería la madre de otro.
+¿Cambia *mūsu* en plural? ?? Sí: mūsi, mūsas | Solo en dativo | *No, es invariable
+Presente de *mācīties*, 1.ª sg. (*es…*) => (es) mācos
+Niega: *Viņi gāja uz kino.* => Viņi negāja uz kino :: *ne-* se pega al verbo también en pasado.
+```
 
 ---
 
 ## ⏱ Bloque 4 — Quiz Semanal 3
 
-Abre la app → tab **Quiz** → **Quiz Semana 3**, o `quizzes/semana-03.md` (texto).
+Abre el [Quiz Semana 3](#/quiz/3).
 
-10 preguntas, sin consultar, ~15 min. Corrección automática en la app.
+10 preguntas, sin consultar, ~15 min. La app lo corrige automáticamente.
 
-**Objetivo**: ≥7/10. Si fallas 4+, repasamos antes de avanzar al futuro.
+**Objetivo**: ≥7/10. Si fallas 4 o más, repasa los días flojos (y sus tarjetas en el [mazo de la Semana 3](#/cards/3)) antes de avanzar al futuro.
 
 ---
 
 ## ⏱ Bloque 5 — Conversación de cierre
 
-Escríbeme **"Modo conversación día 21"**. Vamos a tener una conversación libre de **5 minutos en pasado**. Cuéntame:
+Hoy toca una conversación libre de **5 minutos en pasado**. Escucha primero el diálogo modelo:
+
+```dialogo
+titulo: Saruna pagātnē (una charla en pasado)
+Anna: Ko tu darīji pagājušajās brīvdienās? | ¿Qué hiciste el fin de semana pasado?
+Pedro: Sestdien es biju tirgū un pirku dārzeņus. Svētdien es atpūtos mājās. | El sábado estuve en el mercado y compré verduras. El domingo descansé en casa.
+Anna: Un kur tu biji pagājušajā vasarā? | ¿Y dónde estuviste el verano pasado?
+Pedro: Es braucu uz Spāniju pie saviem vecākiem. Mēs daudz runājām un kopā ēdām. | Fui a España a casa de mis padres. Hablamos mucho y comimos juntos.
+Anna: Ko tu studēji? | ¿Qué estudiaste?
+Pedro: Es studēju vēsturi universitātē Madridē. | Estudié historia en la universidad, en Madrid.
+Anna: Un kāds bija tavs pirmais darbs? | ¿Y cuál fue tu primer trabajo?
+Pedro: Es strādāju par viesmīli kafejnīcā. Man tas darbs nepatika! | Trabajé de camarero en una cafetería. ¡No me gustaba ese trabajo!
+Anna: Kāpēc tu pārcēlies uz Latviju? | ¿Por qué te mudaste a Letonia?
+Pedro: Tāpēc, ka šeit dzīvo mana sieva. | Porque aquí vive mi mujer.
+```
+
+Ahora tú: escríbele a Claude en el chat **«Modo conversación día 21»** y cuéntale:
 
 - Qué hiciste el fin de semana pasado
 - A dónde fuiste el verano pasado
 - Qué estudiaste antes (lugar, materia, año)
 - Tu primer trabajo / lugar donde viviste
 
-Te corregiré en cada turno, sin interrumpir.
+Te corregirá en cada turno, sin interrumpir.
 
 ---
 
