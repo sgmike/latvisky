@@ -1,0 +1,276 @@
+@titulo Latvisky · Día 4 · Trabajo y estudios
+# Guion de la audio-lección del día 4. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día cuatro de Latvisky.
+Hoy vas a aprender a decir a qué te dedicas, dónde trabajas y qué estudias. Son preguntas casi seguras en la parte oral del examen. Y vas a conocer el grupo de verbos más numeroso del letón, con verbos tan útiles como leer, escribir, hacer, querer y estudiar.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del día tres. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Yo trabajo. | es strādāju
+? Vivo en Riga. | Es dzīvoju Rīgā.
+? Hablamos español. | Mēs runājam spāniski.
+? ¿Bailas? | Vai tu dejo?
+? Por la mañana desayuno y voy al trabajo. | No rīta es brokastoju un eju uz darbu.
+? Nunca trabajo los domingos. | Es nekad nestrādāju svētdienās.
+
+== El verbo leer
+Ayer viste verbos como «trabajar», donde «yo» termina en «yu»: {es strādāju}. Hoy toca el otro gran grupo. La diferencia es que aquí no hay «yu». Las terminaciones son más cortas.
+«Leer» se dice:
+>> lasīt
+Escucha y repite las personas.
+>>> Yo leo. | es lasu
+>>> Tú lees. | tu lasi
+>>> Él lee. | viņš lasa
+>>> Ella lee. | viņa lasa
+>>> Nosotros leemos. | mēs lasām
+>>> Ustedes leen. | jūs lasāt
+>>> Ellos leen. | viņi lasa
+Fíjate en los finales. «Yo» termina en u: {lasu}. «Tú» termina en i: {lasi}. «Él» y «ellos» terminan en a: {lasa}.
+Un truco para recordarlo: u, i, a. Yo, tú, él. {lasu}, {lasi}, {lasa}.
+En «nosotros» y «ustedes», la a es larga: {lasām}, {lasāt}.
+Cuidado con un error típico. Existe la forma {lasīju}, pero es pasado: significa «leí». En presente se dice:
+>> es lasu
+
+== Más verbos como leer
+Cuatro verbos más que funcionan exactamente igual.
+Escribir.
+>> rakstīt
+>>> Yo escribo. | es rakstu
+>>> Tú escribes. | tu raksti
+>>> Él escribe. | viņš raksta
+>>> Nosotros escribimos. | mēs rakstām
+Hacer.
+>> darīt
+>>> Yo hago. | es daru
+>>> Tú haces. | tu dari
+>>> Él hace. | viņš dara
+De aquí sale una pregunta que ya conoces: «¿qué haces?»
+>> Ko tu dari?
+Esperar.
+>> gaidīt
+>>> Yo espero. | es gaidu
+>>> Él espera. | viņš gaida
+>>> Espero el autobús. | Es gaidu autobusu.
+Y enseñar.
+>> mācīt
+>>> Yo enseño. | es mācu
+>>> Él enseña. | viņš māca
+
+== Enseñar y estudiar
+Ahora, una pareja que se confunde mucho. «Enseñar» es {mācīt}. Y «estudiar», o «aprender», es casi igual, pero con un final más largo:
+>> mācīties
+Es un verbo reflexivo. Literalmente, «enseñarse a uno mismo». Este lo necesitas completo, porque lo vas a usar todos los días.
+>>> Yo estudio. | es mācos
+>>> Tú estudias. | tu mācies
+>>> Él estudia. | viņš mācās
+>>> Nosotros estudiamos. | mēs mācāmies
+>>> Ustedes estudian. | jūs mācāties
+>>> Ellos estudian. | viņi mācās
+Compara. El profesor enseña, el alumno estudia.
+>> Skolotājs māca, skolēns mācās.
+Y ahora, la frase más importante de todo el curso.
+>>> Estudio letón. | Es mācos latviešu valodu.
+«Idioma» se dice {valoda}. Y «el idioma letón», {latviešu valoda}.
+
+== Querer, ver y dormir
+Hay tres verbos muy usados con una particularidad: en «él» y «ellos» se quedan sin terminación. La palabra queda cortita.
+Querer.
+>> gribēt
+>>> Yo quiero. | es gribu
+>>> Tú quieres. | tu gribi
+>>> Él quiere. | viņš grib
+>>> Nosotros queremos. | mēs gribam
+Ver.
+>> redzēt
+>>> Yo veo. | es redzu
+>>> Tú ves. | tu redzi
+>>> Él ve. | viņš redz
+>>> Nosotros vemos. | mēs redzam
+Dormir.
+>> gulēt
+>>> Yo duermo. | es guļu
+>>> Tú duermes. | tu guli
+>>> Él duerme. | viņš guļ
+>>> Nosotros dormimos. | mēs guļam
+En «dormir» hay un detalle. La ele se ablanda, casi como «li», en todas las personas menos en «tú». Compara: {es guļu}, {tu guli}.
+Con «querer» puedes hacer muchísimas frases. Solo pon después otro verbo en infinitivo, igual que en español.
+>>> Quiero dormir. | Es gribu gulēt.
+>>> Quiero estudiar letón. | Es gribu mācīties latviešu valodu.
+>>> Queremos vivir en Letonia. | Mēs gribam dzīvot Latvijā.
+Una advertencia. No todos los verbos que suenan parecido son de este grupo. «Buscar», por ejemplo, se conjuga como los de ayer.
+> meklēt
+>> es meklēju
+Y lo mismo pasa con «estudiar en la universidad».
+> studēt
+>> es studēju
+Por eso, cuando aprendas un verbo nuevo, apréndelo siempre junto con su forma de «yo».
+
+== Practica los verbos
+Ahora te toca a ti. Yo digo la forma en español, y tú la dices en letón.
+? Yo leo. | es lasu
+? Tú escribes. | tu raksti
+? Ella estudia. | viņa mācās
+? Nosotros leemos. | mēs lasām
+? Yo duermo. | es guļu
+? Ellos quieren. | viņi grib
+? ¿Qué haces? | Ko tu dari?
+? Quiero vivir en Letonia. | Es gribu dzīvot Latvijā.
+
+== Frases con estos verbos
+Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a velocidad normal.
+>>> Yo leo un libro, y mi hermana escribe una carta. | Es lasu grāmatu, un mana māsa raksta vēstuli.
+>>> ¿Ves esa casa? | Vai tu redzi to māju?
+>>> Los niños duermen, pero nosotros todavía no dormimos. | Bērni guļ, bet mēs vēl neguļam.
+>>> ¿Qué escribes ahora? | Ko tu tagad raksti?
+>>> Estudiamos letón porque queremos vivir en Letonia. | Mēs mācāmies latviešu valodu, jo gribam dzīvot Latvijā.
+La palabrita {jo} significa «porque». Y «¿por qué?» se dice:
+>> Kāpēc?
+
+== Las profesiones
+Vamos con las profesiones. Casi todas tienen forma masculina y femenina. La masculina termina en ese o en is. La femenina, en a o en e. En cada pausa, repite las dos: primero la del hombre, y luego la de la mujer.
+>>> Profesor, profesora. | skolotājs, skolotāja
+>>> Médico, médica. | ārsts, ārste
+>>> Ingeniero, ingeniera. | inženieris, inženiere
+>>> Programador, programadora. | programmētājs, programmētāja
+>>> Vendedor, vendedora. | pārdevējs, pārdevēja
+>>> Cocinero, cocinera. | pavārs, pavāre
+>>> Obrero, obrera. | strādnieks, strādniece
+>>> Conductor, conductora. | šoferis, šofere
+>>> Estudiante de universidad. | students, studente
+>>> Jubilado, jubilada. | pensionārs, pensionāre
+>>> Desempleado, desempleada. | bezdarbnieks, bezdarbniece
+>>> Ama de casa. | mājsaimniece
+Otras se parecen al español y son fáciles de reconocer. Policía: {policists}. Gerente: {menedžeris}.
+Para decir tu profesión, usa «yo soy».
+>>> Soy programador. | Es esmu programmētājs.
+>>> Soy programadora. | Es esmu programmētāja.
+>>> Mi madre es médica. | Mana māte ir ārste.
+>>> Soy jubilado. | Es esmu pensionārs.
+Y la pregunta «¿cuál es tu profesión?» es, literalmente, «¿qué eres tú por profesión?»
+>> Kas tu esi pēc profesijas?
+
+== Dónde trabajas
+Ya sabes que el lugar se dice alargando la vocal final, sin preposición. Repite estos lugares, ya en la forma de «en».
+>>> En una oficina. | birojā
+>>> En una tienda. | veikalā
+>>> En una fábrica. | rūpnīcā
+>>> En un hospital. | slimnīcā
+>>> En un restaurante. | restorānā
+>>> En un banco. | bankā
+>>> En una escuela. | skolā
+>>> En la universidad. | universitātē
+>>> En casa. | mājās
+>>> Soy programador y trabajo en una oficina. | Es esmu programmētājs un strādāju birojā.
+>>> Mi madre es médica en un hospital. | Mana māte ir ārste slimnīcā.
+>>> Trabajo en casa. | Es strādāju mājās.
+
+== Los estudios
+Unas palabras de los estudios.
+>>> Curso. | kurss
+>>> Clase, en la universidad. | lekcija
+>>> Examen. | eksāmens
+>>> Diploma. | diploms
+>>> Historia. | vēsture
+>>> Matemáticas. | matemātika
+>>> Ella estudia en la universidad. | Viņa mācās universitātē.
+Y una expresión que necesitas para el diálogo: «me gusta».
+>> man patīk
+Funciona como «tener». Literalmente, «a mí gusta».
+>>> ¿Te gusta? | Vai tev patīk?
+>>> Me gusta mucho mi trabajo. | Man ļoti patīk mans darbs.
+
+== El diálogo
+El diálogo de hoy. Ana y Pedro hablan de su trabajo y de sus estudios. Primero escúchalo entero.
+[0.4]
+A> Kas tu esi pēc profesijas?
+B> Es esmu programmētājs. Es strādāju birojā Rīgā.
+A> Vai tev patīk tavs darbs?
+B> Jā, man ļoti patīk. Un ko tu dari?
+A> Es esmu studente. Es mācos universitātē.
+B> Ko tu studē?
+A> Es studēju vēsturi. Un vakaros es strādāju veikalā.
+B> Tu daudz strādā! Es vakaros mācos latviešu valodu.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Cuál es tu profesión? | Kas tu esi pēc profesijas?
+B>>> Soy programador. | Es esmu programmētājs.
+B>>> Trabajo en una oficina en Riga. | Es strādāju birojā Rīgā.
+A>>> ¿Te gusta tu trabajo? | Vai tev patīk tavs darbs?
+B>>> Sí, me gusta mucho. ¿Y tú qué haces? | Jā, man ļoti patīk. Un ko tu dari?
+A>>> Soy estudiante. Estudio en la universidad. | Es esmu studente. Es mācos universitātē.
+B>>> ¿Qué estudias? | Ko tu studē?
+A>>> Estudio historia. | Es studēju vēsturi.
+A>>> Y por las tardes trabajo en una tienda. | Un vakaros es strādāju veikalā.
+B>>> ¡Trabajas mucho! | Tu daudz strādā!
+B>>> Yo por las tardes estudio letón. | Es vakaros mācos latviešu valodu.
+Un detalle. Ayer aprendiste {vakarā}, que es «por la noche», hablando de un día. Hoy oíste {vakaros}, que es «por las noches», en general, como costumbre.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus datos reales. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cuál es tu profesión?
+A> Kas tu esi pēc profesijas?
+[6]
+B> Es esmu inženieris.
+Una mujer diría: {Es esmu inženiere}.
+[1]
+Segunda. ¿Dónde trabajas?
+A> Kur tu strādā?
+[6]
+B> Es strādāju birojā Rīgā.
+[1]
+Tercera. ¿Te gusta tu trabajo?
+A> Vai tev patīk tavs darbs?
+[6]
+B> Jā, man ļoti patīk mans darbs.
+[1]
+Cuarta. ¿Qué estudias?
+A> Ko tu mācies?
+[6]
+B> Es mācos latviešu valodu.
+[1]
+Quinta. Esta te la pueden hacer en el examen. ¿Por qué estudias letón?
+A> Kāpēc tu mācies latviešu valodu?
+[8]
+B> Es mācos latviešu valodu, jo gribu dzīvot Latvijā.
+[1]
+Y la última. ¿Qué haces por las noches?
+A> Ko tu dari vakaros?
+[7]
+B> Vakaros es lasu un mācos latviešu valodu.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Yo leo. | es lasu
+? Él escribe. | viņš raksta
+? Yo duermo. | es guļu
+? Estudio letón. | Es mācos latviešu valodu.
+? Quiero estudiar letón. | Es gribu mācīties latviešu valodu.
+? Soy profesora. | Es esmu skolotāja.
+? Mi padre es médico. | Mans tēvs ir ārsts.
+? Trabajo en una tienda. | Es strādāju veikalā.
+? ¿Cuál es tu profesión? | Kas tu esi pēc profesijas?
+? Queremos vivir en Letonia. | Mēs gribam dzīvot Latvijā.
+Y ahora, dos preguntas rápidas. Dime quién lo hace: el profesor o el alumno.
+Primera.
+> viņš mācās
+[3]
+El alumno. Significa «él estudia».
+Segunda.
+> viņš māca
+[3]
+El profesor. Significa «él enseña».
+
+== Resumen
+Resumen del día cuatro.
+Uno. En los verbos como «leer», las terminaciones son u, i, a: {lasu}, {lasi}, {lasa}. No llevan «yu».
+Dos. «Querer», «ver» y «dormir» se quedan sin terminación en «él» y «ellos»: {grib}, {redz}, {guļ}.
+Tres. «Enseñar» es {mācīt}. «Estudiar» es {mācīties}. Y «yo estudio» se dice {es mācos}.
+Cuatro. Las profesiones tienen masculino y femenino: {skolotājs}, {skolotāja}. {ārsts}, {ārste}.
+Cinco. «Querer» va seguido de un infinitivo: {Es gribu dzīvot Latvijā}.
+Tu tarea. Preséntate en voz alta con cuatro frases: tu profesión, dónde trabajas, qué estudias, y algo que quieres hacer.
+En la próxima lección, el día cinco, aprenderás los verbos irregulares más usados, como ir, comer y beber, y todo lo necesario para pedir en un restaurante.
+Hasta la próxima.
+[1]

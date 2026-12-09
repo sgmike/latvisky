@@ -85,6 +85,9 @@ const QUIZZES = [
 const AUDIO_LESSONS = [
   { day: 1, title: "Día 1 · Preséntate en letón", topic: "Saludos, pronombres, verbo būt, «tener» y tu presentación", file: "audiolecciones/dia-01.mp3", minutes: 20 },
   { day: 2, title: "Día 2 · El género y la familia", topic: "Masculino y femenino, el plural, la familia y el estado civil", file: "audiolecciones/dia-02.mp3", minutes: 24 },
+  { day: 3, title: "Día 3 · La rutina diaria", topic: "Verbos como strādāt y runāt, el lugar sin preposición, tu día y la hora", file: "audiolecciones/dia-03.mp3", minutes: 26 },
+  { day: 4, title: "Día 4 · Trabajo y estudios", topic: "Verbos como lasīt y gribēt, mācīties, profesiones y lugares de trabajo", file: "audiolecciones/dia-04.mp3", minutes: 28 },
+  { day: 5, title: "Día 5 · Comida y bebida", topic: "Verbos irregulares (iet, ēst, dzert, pirkt), alimentos y frases del restaurante", file: "audiolecciones/dia-05.mp3", minutes: 29 },
 ];
 
 const GRAMMAR_TOPICS = [

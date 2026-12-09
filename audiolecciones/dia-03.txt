@@ -1,0 +1,263 @@
+@titulo Latvisky · Día 3 · La rutina diaria
+# Guion de la audio-lección del día 3. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día tres de Latvisky.
+Hoy vas a aprender a contar tu día, desde que te despiertas hasta que te vas a dormir. Para eso necesitas verbos. Así que vas a conocer el primer gran grupo de verbos del letón, que además es el más fácil.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del día dos. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Mi madre y mi padre. | mana māte un mans tēvs
+? Dos hermanos y dos hermanas. | divi brāļi un divas māsas
+? Tengo una hermana. | Man ir viena māsa.
+? Mis padres viven en México. | Mani vecāki dzīvo Meksikā.
+? No tengo hermano. | Man nav brāļa.
+
+== El verbo trabajar
+En español decimos «trabajo, trabajas, trabaja». El final del verbo cambia según la persona. En letón pasa lo mismo, y hoy vas a ver el modelo más regular de todos.
+«Trabajar» se dice:
+>> strādāt
+Esa es la forma del diccionario, el infinitivo. En letón, el infinitivo casi siempre termina en te.
+Ahora escucha y repite las personas.
+>>> Yo trabajo. | es strādāju
+>>> Tú trabajas. | tu strādā
+>>> Él trabaja. | viņš strādā
+>>> Ella trabaja. | viņa strādā
+>>> Nosotros trabajamos. | mēs strādājam
+>>> Ustedes trabajan. | jūs strādājat
+>>> Ellos trabajan. | viņi strādā
+Fíjate en dos cosas.
+La primera. Hay una forma que sirve para tres personas. «Tú trabajas», «él trabaja» y «ellos trabajan» se dicen igual:
+>> strādā
+Es simplemente el infinitivo sin la te final. Por eso el pronombre es importante: {tu strādā}, {viņš strādā}, {viņi strādā}.
+La segunda. En las otras tres personas, a esa forma se le añade un final. Para «yo», se añade «yu»:
+>> strādāju
+Para «nosotros», se añade «yam»:
+>> strādājam
+Y para «ustedes», se añade «yat»:
+>> strādājat
+Recuerda que {jūs} sirve para «ustedes», y también para hablarle de usted a una sola persona.
+El error más común es olvidar ese final en «yo». No se dice {es strādā}. Se dice:
+>> es strādāju
+
+== Más verbos del mismo grupo
+Todos los verbos de este grupo funcionan igual. Su infinitivo suele terminar en «at», con la a larga, o en «ot». Vamos a ver seis. De cada uno oirás el infinitivo, luego «yo», y luego «él».
+Hablar.
+>> runāt
+>>> Yo hablo. | es runāju
+>>> Él habla. | viņš runā
+Vivir.
+>> dzīvot
+>>> Yo vivo. | es dzīvoju
+>>> Él vive. | viņš dzīvo
+Bailar.
+>> dejot
+>>> Yo bailo. | es dejoju
+>>> Él baila. | viņš dejo
+Viajar.
+>> ceļot
+>>> Yo viajo. | es ceļoju
+>>> Él viaja. | viņš ceļo
+Pasear, o caminar.
+>> staigāt
+>>> Yo paseo. | es staigāju
+>>> Él pasea. | viņš staigā
+Jugar.
+>> spēlēt
+>>> Yo juego. | es spēlēju
+>>> Él juega. | viņš spēlē
+Ahora te toca a ti. Yo digo la forma en español, y tú la dices en letón.
+? Nosotros hablamos. | mēs runājam
+? Ella vive. | viņa dzīvo
+? Yo bailo. | es dejoju
+? Ustedes viajan. | jūs ceļojat
+? Tú hablas. | tu runā
+? Ellos juegan. | viņi spēlē
+? Nosotros vivimos. | mēs dzīvojam
+
+== El lugar, sin preposición
+Para decir dónde vives o dónde trabajas, en letón no hay una palabra para «en». Lo que se hace es alargar la vocal final del lugar.
+«Riga» se dice:
+> Rīga
+Y «en Riga»:
+>> Rīgā
+«Oficina» se dice:
+> birojs
+Y «en la oficina»:
+>> birojā
+«Escuela», y «en la escuela»:
+> skola
+>> skolā
+«Parque», y «en el parque»:
+> parks
+>> parkā
+«Hospital», y «en el hospital»:
+> slimnīca
+>> slimnīcā
+Y una forma especial muy útil, «en casa»:
+>> mājās
+A esta forma se le llama locativo, y la estudiarás a fondo más adelante. Por ahora, recuerda: nada de preposición, solo la vocal final larga.
+Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a velocidad normal.
+>>> Yo trabajo en una oficina. | Es strādāju birojā.
+>>> Mi esposa trabaja en una escuela. | Mana sieva strādā skolā.
+>>> Vivimos en Riga y hablamos letón. | Mēs dzīvojam Rīgā un runājam latviski.
+>>> Hablamos inglés y letón. | Mēs runājam angliski un latviski.
+>>> Los niños juegan al fútbol en el parque. | Bērni spēlē futbolu parkā.
+>>> ¿Viajan ustedes a menudo? | Vai jūs bieži ceļojat?
+
+== La rutina diaria
+Ahora, el vocabulario de tu día. Te lo doy ya en la forma de «yo», que es la que vas a usar para hablar de ti.
+>>> Me despierto. | Es pamostos.
+>>> Me levanto. | Es ceļos.
+>>> Me lavo. | Es mazgājos.
+>>> Desayuno. | Es brokastoju.
+>>> Voy al trabajo. | Es eju uz darbu.
+>>> Trabajo. | Es strādāju.
+>>> Almuerzo. | Es pusdienoju.
+>>> Vuelvo a casa. | Es atgriežos mājās.
+>>> Ceno. | Es vakariņoju.
+>>> Veo la televisión. | Es skatos televizoru.
+>>> Leo un libro. | Es lasu grāmatu.
+>>> Escucho música. | Es klausos mūziku.
+>>> Descanso. | Es atpūšos.
+>>> Me voy a dormir. | Es eju gulēt.
+Tres de esos verbos son del grupo de hoy: desayunar, almorzar y cenar. Sus infinitivos son {brokastot}, {pusdienot}, {vakariņot}. Por eso, con «yo», terminan en «yu»: {brokastoju}, {pusdienoju}, {vakariņoju}.
+También habrás notado que varias frases terminan en «os»: {es pamostos}, {es skatos}, {es klausos}. Son verbos reflexivos, como «despertarse» o «lavarse» en español. Tienen sus propias terminaciones, y se estudian más adelante. Por ahora apréndelas tal cual, como frases hechas.
+Y «voy», {es eju}, es un verbo irregular que verás a fondo el día cinco.
+
+== Cuándo y con qué frecuencia
+Para ordenar tu día necesitas tres momentos.
+>>> Por la mañana. | no rīta
+>>> Por la tarde. | pēcpusdienā
+>>> Por la noche. | vakarā
+Y cuatro palabras de frecuencia.
+>>> Siempre. | vienmēr
+>>> A menudo. | bieži
+>>> A veces. | dažreiz
+>>> Nunca. | nekad
+Tres expresiones más que te van a servir.
+>>> Todos los días. | katru dienu
+>>> Los sábados. | sestdienās
+>>> Los domingos. | svētdienās
+
+== Decir que no
+Para negar un verbo, se le pega delante la sílaba «ne», formando una sola palabra.
+>>> Trabajo. | es strādāju
+>>> No trabajo. | es nestrādāju
+>>> Mi esposa no trabaja. | Mana sieva nestrādā.
+Y atención con «nunca». En letón la negación es doble: se dice «nunca», y además se niega el verbo. Literalmente: «yo nunca no trabajo».
+>>> Nunca trabajo los domingos. | Es nekad nestrādāju svētdienās.
+
+== A qué hora
+Los números y la hora completa llegan el día seis. Pero hoy necesitas unas pocas horas para hablar de tu rutina.
+La pregunta «¿a qué hora?» es una sola palabra:
+>> Cikos?
+>>> A las seis. | sešos
+>>> A las siete. | septiņos
+>>> A las ocho. | astoņos
+>>> A las diez. | desmitos
+>>> A las once. | vienpadsmitos
+>>> Me despierto a las siete. | Es pamostos septiņos.
+>>> Me voy a dormir a las once. | Es eju gulēt vienpadsmitos.
+
+== Mi día en frases
+Ahora, un día completo. Repite cada frase.
+>>> Por la mañana siempre desayuno en casa. | No rīta es vienmēr brokastoju mājās.
+>>> Desayuno y voy al trabajo. | Es brokastoju un eju uz darbu.
+>>> Trabajo en una oficina. | Es strādāju birojā.
+>>> Por la tarde, a menudo paseo en el parque. | Pēcpusdienā es bieži staigāju parkā.
+>>> Por la noche, a veces veo la televisión. | Vakarā es dažreiz skatos televizoru.
+>>> Siempre escucho música por la mañana. | Es vienmēr klausos mūziku no rīta.
+>>> Los sábados bailamos. | Sestdienās mēs dejojam.
+>>> Nunca trabajo los domingos. | Es nekad nestrādāju svētdienās.
+
+== El diálogo
+El diálogo de hoy. Ana le pregunta a Pedro por su rutina. Antes, una pregunta que vas a oír varias veces: «¿qué haces?»
+>> Ko tu dari?
+Ahora escucha el diálogo entero.
+[0.4]
+A> Cikos tu pamosties?
+B> Es pamostos septiņos. No rīta es brokastoju un eju uz darbu.
+A> Kur tu strādā?
+B> Es strādāju birojā. Un tu?
+A> Es strādāju skolā. Ko tu dari vakarā?
+B> Vakarā es vakariņoju un klausos mūziku. Dažreiz es skatos televizoru.
+A> Cikos tu ej gulēt?
+B> Es vienmēr eju gulēt vienpadsmitos.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿A qué hora te despiertas? | Cikos tu pamosties?
+B>>> Me despierto a las siete. | Es pamostos septiņos.
+B>>> Por la mañana desayuno y voy al trabajo. | No rīta es brokastoju un eju uz darbu.
+A>>> ¿Dónde trabajas? | Kur tu strādā?
+B>>> Trabajo en una oficina. ¿Y tú? | Es strādāju birojā. Un tu?
+A>>> Yo trabajo en una escuela. | Es strādāju skolā.
+A>>> ¿Qué haces por la noche? | Ko tu dari vakarā?
+B>>> Por la noche ceno y escucho música. | Vakarā es vakariņoju un klausos mūziku.
+B>>> A veces veo la televisión. | Dažreiz es skatos televizoru.
+A>>> ¿A qué hora te vas a dormir? | Cikos tu ej gulēt?
+B>>> Siempre me voy a dormir a las once. | Es vienmēr eju gulēt vienpadsmitos.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tu propio horario. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿A qué hora te despiertas?
+A> Cikos tu pamosties?
+[5.5]
+B> Es pamostos septiņos.
+[1]
+Segunda. ¿Qué haces por la mañana?
+A> Ko tu dari no rīta?
+[7]
+B> No rīta es brokastoju un eju uz darbu.
+[1]
+Tercera. ¿Dónde trabajas?
+A> Kur tu strādā?
+[6]
+B> Es strādāju birojā.
+[1]
+Cuarta. ¿Qué haces por la noche?
+A> Ko tu dari vakarā?
+[7]
+B> Vakarā es vakariņoju un skatos televizoru.
+[1]
+Quinta. ¿A qué hora te vas a dormir?
+A> Cikos tu ej gulēt?
+[6]
+B> Es eju gulēt vienpadsmitos.
+[1]
+Y la última. ¿Qué haces en tu tiempo libre?
+A> Ko tu dari brīvajā laikā?
+[7.5]
+B> Brīvajā laikā es staigāju parkā un klausos mūziku.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Yo trabajo. | es strādāju
+? Él trabaja. | viņš strādā
+? Nosotros hablamos letón. | Mēs runājam latviski.
+? Vivo en Riga. | Es dzīvoju Rīgā.
+? Mi hermana trabaja en un hospital. | Mana māsa strādā slimnīcā.
+? ¿Dónde trabajas? | Kur tu strādā?
+? Por la mañana desayuno. | No rīta es brokastoju.
+? Por la noche escucho música. | Vakarā es klausos mūziku.
+? Me despierto a las siete. | Es pamostos septiņos.
+? Nunca trabajo los domingos. | Es nekad nestrādāju svētdienās.
+Y una pregunta con trampa. «Esperar» se dice:
+> gaidīt
+¿Cómo crees que se dice «yo espero»?
+[3]
+>> es gaidu
+Sin «yu». Aunque se parece a los verbos de hoy, pertenece a otro grupo: el que vas a aprender mañana.
+
+== Resumen
+Resumen del día tres.
+Uno. En los verbos de hoy, «tú», «él» y «ellos» comparten la misma forma, que es el infinitivo sin la te: {strādā}, {runā}, {dzīvo}.
+Dos. «Yo», «nosotros» y «ustedes» añaden un final: {strādāju}, {strādājam}, {strādājat}.
+Tres. El lugar se dice alargando la vocal final, sin preposición: {Rīgā}, {birojā}, {skolā}.
+Cuatro. Para negar, se pega «ne» delante del verbo. Y con «nunca», la negación es doble: {es nekad nestrādāju}.
+Tu tarea. Cuenta tu día en voz alta con seis frases: a qué hora te despiertas, qué haces por la mañana, dónde trabajas, qué haces por la tarde y por la noche, y a qué hora te vas a dormir.
+En la próxima lección, el día cuatro, aprenderás el grupo de verbos más numeroso del letón, y a hablar de tu trabajo y de tus estudios.
+Hasta la próxima.
+[1]

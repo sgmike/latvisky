@@ -1,0 +1,310 @@
+@titulo Latvisky · Día 5 · Comida y bebida
+# Guion de la audio-lección del día 5. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día cinco de Latvisky.
+Hoy vas a aprender a pedir en una cafetería o en un restaurante, y a hablar de lo que comes y bebes. Además vas a conocer los verbos más usados del letón: ir, venir, comer, beber, dar, tomar y comprar. Son cortos, pero irregulares, así que hoy toca repetir mucho.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del día cuatro. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Yo leo un libro. | Es lasu grāmatu.
+? ¿Qué haces? | Ko tu dari?
+? Estudio letón. | Es mācos latviešu valodu.
+? Mi madre es profesora. | Mana māte ir skolotāja.
+? Quiero vivir en Letonia. | Es gribu dzīvot Latvijā.
+Ahora una frase nueva con lo mismo. «Comer» se dice:
+>> ēst
+Entonces, ¿cómo se dice «quiero comer»?
+[3]
+>> Es gribu ēst.
+
+== El verbo ir
+Los verbos de hoy tienen un infinitivo muy corto, de una sola sílaba. Y casi todos cambian algo por dentro al conjugarse. No hay una regla fija: hay que aprenderlos de oído. La buena noticia es que son pocos, y los vas a usar tanto que se te quedan solos.
+Empezamos con «ir».
+>> iet
+>>> Yo voy. | es eju
+>>> Tú vas. | tu ej
+>>> Él va. | viņš iet
+>>> Ella va. | viņa iet
+>>> Nosotros vamos. | mēs ejam
+>>> Ustedes van. | jūs ejat
+>>> Ellos van. | viņi iet
+La raíz cambia por completo. Solo «él» y «ellos» conservan la forma del infinitivo: {viņš iet}. Las demás empiezan distinto: {es eju}, {tu ej}, {mēs ejam}, {jūs ejat}.
+Para decir adónde vas, se usa la palabrita {uz}.
+>>> Voy al trabajo. | Es eju uz darbu.
+>>> Voy a la tienda. | Es eju uz veikalu.
+Con «casa» no hace falta.
+>>> Vamos a casa. | Mēs ejam mājās.
+
+== Venir
+El contrario de «ir» es «venir».
+>> nākt
+>>> Yo vengo. | es nāku
+>>> Tú vienes. | tu nāc
+>>> Él viene. | viņš nāk
+>>> Nosotros venimos. | mēs nākam
+>>> Ustedes vienen. | jūs nākat
+>>> Ellos vienen. | viņi nāk
+Atención a «tú»: el sonido final cambia. Compara: {viņš nāk}, {tu nāc}.
+>>> ¿Cuándo vienes a casa? | Kad tu nāc mājās?
+
+== Comer y beber
+Comer.
+>> ēst
+>>> Yo como. | es ēdu
+>>> Tú comes. | tu ēd
+>>> Él come. | viņš ēd
+>>> Nosotros comemos. | mēs ēdam
+>>> Ustedes comen. | jūs ēdat
+>>> Ellos comen. | viņi ēd
+En el presente aparece una de que no estaba en el infinitivo. Compara: {ēst}, {es ēdu}.
+Beber.
+>> dzert
+>>> Yo bebo. | es dzeru
+>>> Tú bebes. | tu dzer
+>>> Él bebe. | viņš dzer
+>>> Nosotros bebemos. | mēs dzeram
+>>> Ustedes beben. | jūs dzerat
+Este es fácil: «tú» y «él» son el infinitivo sin la te.
+>>> Ella no bebe café, ella bebe té. | Viņa nedzer kafiju, viņa dzer tēju.
+
+== Dar, tomar y comprar
+Dar.
+>> dot
+>>> Yo doy. | es dodu
+>>> Tú das. | tu dod
+>>> Él da. | viņš dod
+>>> Nosotros damos. | mēs dodam
+Tomar, en el sentido de agarrar o de elegir algo.
+>> ņemt
+>>> Yo tomo. | es ņemu
+>>> Tú tomas. | tu ņem
+>>> Él toma. | viņš ņem
+>>> Nosotros tomamos. | mēs ņemam
+Significan lo contrario, así que apréndelos en pareja: {dot}, dar. {ņemt}, tomar.
+Y comprar.
+>> pirkt
+>>> Yo compro. | es pērku
+>>> Tú compras. | tu pērc
+>>> Él compra. | viņš pērk
+>>> Nosotros compramos. | mēs pērkam
+Aquí hay dos cambios. Primero, la vocal: el infinitivo es {pirkt}, pero el presente es {es pērku}. Y segundo, igual que en «venir», la forma de «tú» cambia el sonido final: {tu pērc}.
+
+== Poder
+Un verbo más. No es irregular, pero lo vas a usar a todas horas junto a los de hoy: «poder».
+>> varēt
+>>> Yo puedo. | es varu
+>>> Tú puedes. | tu vari
+>>> Él puede. | viņš var
+>>> Nosotros podemos. | mēs varam
+Se usa como «querer»: con otro verbo en infinitivo detrás.
+>>> Puedo ir. | Es varu iet.
+>>> ¿Puedes venir? | Vai tu vari nākt?
+
+== Practica los verbos
+Ahora te toca a ti. Yo digo la forma en español, y tú la dices en letón.
+? Yo voy. | es eju
+? Él va. | viņš iet
+? Nosotros comemos. | mēs ēdam
+? Yo bebo. | es dzeru
+? Tú vienes. | tu nāc
+? Yo compro. | es pērku
+? Ella compra. | viņa pērk
+? Ellos vienen. | viņi nāk
+? Yo como. | es ēdu
+? Nosotros vamos. | mēs ejam
+
+== Las comidas del día
+Ahora, la comida. Empezamos por las comidas del día.
+>>> El desayuno. | brokastis
+>>> El almuerzo. | pusdienas
+>>> La merienda. | launags
+>>> La cena. | vakariņas
+«Desayuno», «almuerzo» y «cena» son palabras que en letón siempre van en plural.
+Y para decir «en el desayuno», «en el almuerzo» y «en la cena», el final cambia así:
+>> brokastīs
+>> pusdienās
+>> vakariņās
+
+== La comida
+Vamos con los alimentos. Repite cada palabra.
+>>> Pan. | maize
+>>> Queso. | siers
+>>> Mantequilla. | sviests
+>>> Carne. | gaļa
+>>> Pollo. | vista
+>>> Pescado. | zivs
+>>> Huevos. | olas
+>>> Leche. | piens
+>>> Sopa. | zupa
+>>> Ensalada. | salāti
+>>> Arroz. | rīsi
+>>> Papas. | kartupeļi
+>>> Verduras. | dārzeņi
+>>> Frutas. | augļi
+>>> Manzana. | ābols
+>>> Pepino. | gurķis
+>>> Cebolla. | sīpols
+>>> Azúcar. | cukurs
+>>> Sal. | sāls
+Otras se parecen al español y las vas a reconocer enseguida. Tomate: {tomāts}. Plátano: {banāns}. Yogur: {jogurts}. Pasta: {makaroni}. Y la naranja se dice {apelsīns}.
+
+== Las bebidas
+Ahora las bebidas.
+>>> Agua. | ūdens
+>>> Café. | kafija
+>>> Té. | tēja
+>>> Jugo. | sula
+>>> Cerveza. | alus
+>>> Vino. | vīns
+
+== Cómo está la comida
+Algunas palabras para describir la comida.
+>>> Rico, delicioso. | garšīgs
+>>> Caliente. | silts
+>>> Frío. | auksts
+>>> Dulce. | salds
+>>> Salado. | sāļš
+>>> Saludable. | veselīgs
+Estas palabras cambian con el género, como en español. Como «sopa» y «café» son femeninas en letón, la palabra termina en a.
+>>> La sopa está caliente. | Zupa ir silta.
+>>> El café está frío. | Kafija ir auksta.
+Y cuando pruebas algo y te gusta, basta con una palabra:
+>> Garšīgi!
+
+== Lo que comes cambia de final
+Ahora algo importante. Cuando dices lo que comes, lo que bebes, lo que compras o lo que quieres, esa palabra cambia su terminación. Es otro caso, que estudiarás a fondo el día ocho. Hoy solo acostumbra el oído.
+Las palabras que terminan en a pasan a terminar en u. «Sopa», y «quiero sopa»:
+> zupa
+>> Es gribu zupu.
+«Café», y «bebo café»:
+> kafija
+>> Es dzeru kafiju.
+Las que terminan en e pasan a terminar en i. «Pan», y «compro pan»:
+> maize
+>> Es pērku maizi.
+Y las masculinas cambian la ese final por una u. «Queso», y «como queso»:
+> siers
+>> Es ēdu sieru.
+«Leche», y «bebo leche»:
+> piens
+>> Es dzeru pienu.
+La palabra «con» se dice {ar}, y también cambia el final de lo que sigue.
+>>> Café con leche. | kafija ar pienu
+>>> Pan con queso. | maize ar sieru
+>>> Té con azúcar. | tēja ar cukuru
+
+== Frases con comida
+Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a velocidad normal.
+>>> Voy a la tienda y compro pan. | Es eju uz veikalu un pērku maizi.
+>>> ¿Qué comes en el desayuno? | Ko tu ēd brokastīs?
+>>> Por la mañana como pan con queso y bebo café. | No rīta es ēdu maizi ar sieru un dzeru kafiju.
+>>> En el almuerzo como sopa y ensalada. | Pusdienās es ēdu zupu un salātus.
+>>> En la cena comemos pescado con papas. | Vakariņās mēs ēdam zivi ar kartupeļiem.
+>>> Tomamos sopa y ensalada. | Mēs ņemam zupu un salātus.
+>>> Nunca como carne. | Es nekad neēdu gaļu.
+>>> Mi comida favorita es la sopa. | Mans iecienītākais ēdiens ir zupa.
+
+== En el restaurante
+Estas son las frases que necesitas en un restaurante.
+>>> Tengo hambre. Lo dice un hombre. | Es esmu izsalcis.
+>>> Tengo hambre. Lo dice una mujer. | Es esmu izsalkusi.
+>>> Tengo sed. | Man slāpst.
+>>> La carta, por favor. | Lūdzu, ēdienkarti!
+>>> Quiero pedir una sopa. | Es gribu pasūtīt zupu.
+>>> Quiero un café con leche, por favor. | Es gribu kafiju ar pienu, lūdzu.
+>>> Por favor, dame agua. | Lūdzu, dod man ūdeni!
+>>> ¿Cuánto cuesta? | Cik tas maksā?
+>>> ¿Cuánto cuesta el café? | Cik maksā kafija?
+>>> ¡Buen provecho! | Labu apetīti!
+>>> La cuenta, por favor. | Rēķinu, lūdzu!
+
+== El diálogo
+El diálogo de hoy. Pedro está en una cafetería de Riga y pide el desayuno. El camarero le habla de usted, con {jūs}. Primero escúchalo entero.
+[0.4]
+A> Labrīt! Ko jūs vēlaties?
+B> Labrīt! Es gribu kafiju ar pienu, lūdzu.
+A> Labi. Vai jūs gribat arī ēst?
+B> Jā, es esmu izsalcis. Es gribu pasūtīt maizi ar sieru.
+A> Lūdzu, jūsu kafija un maize. Labu apetīti!
+B> Paldies, ļoti garšīgi! Un rēķinu, lūdzu.
+A> Seši eiro, lūdzu.
+B> Lūdzu. Paldies, uz redzēšanos!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenos días! ¿Qué desea? | Labrīt! Ko jūs vēlaties?
+B>>> ¡Buenos días! Quiero un café con leche, por favor. | Labrīt! Es gribu kafiju ar pienu, lūdzu.
+A>>> Muy bien. ¿Quiere también comer? | Labi. Vai jūs gribat arī ēst?
+B>>> Sí, tengo hambre. | Jā, es esmu izsalcis.
+B>>> Quiero pedir pan con queso. | Es gribu pasūtīt maizi ar sieru.
+A>>> Aquí tiene su café y su pan. | Lūdzu, jūsu kafija un maize.
+A>>> ¡Buen provecho! | Labu apetīti!
+B>>> Gracias, ¡está muy rico! | Paldies, ļoti garšīgi!
+B>>> Y la cuenta, por favor. | Un rēķinu, lūdzu.
+A>>> Seis euros, por favor. | Seši eiro, lūdzu.
+B>>> Aquí tiene. Gracias, ¡hasta luego! | Lūdzu. Paldies, uz redzēšanos!
+¿Te fijaste? La palabra {lūdzu} sirve para tres cosas: para decir «por favor», para decir «aquí tiene», y para decir «de nada».
+
+== Te toca responder
+Ahora tú eres el cliente. El camarero te pregunta, y tú respondes en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. Buenas tardes, ¿qué desea?
+A> Labdien! Ko jūs vēlaties?
+[7]
+B> Labdien! Es gribu kafiju ar pienu, lūdzu.
+[1]
+Segunda. ¿Quiere también comer?
+A> Vai jūs gribat arī ēst?
+[7]
+B> Jā, es gribu zupu un maizi.
+[1]
+Ahora te pregunta Ana, sobre lo que comes. Tercera. ¿Qué comes en el desayuno?
+A> Ko tu ēd brokastīs?
+[8]
+B> Brokastīs es ēdu maizi ar sieru un dzeru kafiju.
+[1]
+Cuarta. ¿Comes carne?
+A> Vai tu ēd gaļu?
+[5.5]
+B> Jā, es ēdu gaļu.
+[1]
+Quinta. ¿Dónde compras el pan?
+A> Kur tu pērc maizi?
+[6]
+B> Es pērku maizi veikalā.
+[1]
+Y la última. ¿Cuál es tu comida favorita?
+A> Kāds ir tavs iecienītākais ēdiens?
+[7.5]
+B> Mans iecienītākais ēdiens ir zupa.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Voy a la tienda. | Es eju uz veikalu.
+? Comemos pan y queso. | Mēs ēdam maizi un sieru.
+? ¿Bebes café o té? | Vai tu dzer kafiju vai tēju?
+? Ella compra pan. | Viņa pērk maizi.
+? Ellos vienen a casa. | Viņi nāk mājās.
+? Quiero sopa y pan. | Es gribu zupu un maizi.
+? ¿Cuánto cuesta? | Cik tas maksā?
+? La cuenta, por favor. | Rēķinu, lūdzu!
+? Quiero comprar pan y queso. | Es gribu pirkt maizi un sieru.
+Y la última. Di «tengo hambre». Recuerda que cambia si eres hombre o mujer.
+[4]
+Un hombre dice:
+>> Es esmu izsalcis.
+Y una mujer dice:
+>> Es esmu izsalkusi.
+
+== Resumen
+Resumen del día cinco.
+Uno. «Ir» cambia por completo: {es eju}, {tu ej}, {viņš iet}.
+Dos. «Comer», «dar» y «comprar» cambian por dentro: {es ēdu}, {es dodu}, {es pērku}.
+Tres. En «venir» y «comprar», la forma de «tú» cambia el sonido final: {tu nāc}, {tu pērc}.
+Cuatro. Lo que comes, bebes o compras cambia de terminación: {zupu}, {kafiju}, {maizi}, {sieru}.
+Cinco. Para pedir, di «quiero», y lo que quieres: {Es gribu kafiju ar pienu, lūdzu}.
+Tu tarea. Di en voz alta lo que comes y bebes en un día normal: una frase para el desayuno, una para el almuerzo y una para la cena.
+En la próxima lección, el día seis, aprenderás los números, la hora, los días de la semana y las fechas.
+Hasta la próxima.
+[1]
