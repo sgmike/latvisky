@@ -2,7 +2,7 @@ letón;español;ejemplo_letón;ejemplo_español
 māja;casa;Mana māja ir Rīgā.;Mi casa está en Riga.
 dzīvoklis;apartamento;Mēs pērkam jaunu dzīvokli.;Compramos un apartamento nuevo.
 istaba;habitación;Manā istabā ir liels logs.;En mi habitación hay una ventana grande.
-virtuve;cocina;Es vāru virtuvē.;Cocino en la cocina.
+virtuve;cocina;Es gatavoju virtuvē.;Cocino en la cocina.
 viesistaba;sala de estar;Viesistabā ir dīvāns.;En la sala hay un sofá.
 guļamistaba;dormitorio;Guļamistabā ir gulta.;En el dormitorio hay una cama.
 vannas istaba;baño;Vannas istaba ir maza.;El baño es pequeño.
@@ -19,7 +19,7 @@ lampa;lámpara;Lampa ir uz galda.;La lámpara está encima de la mesa.
 paklājs;alfombra;Paklājs ir mīksts.;La alfombra es blanda.
 logs;ventana;Atver logu, lūdzu!;Abre la ventana, por favor.
 durvis;puerta (siempre plural);Aizver durvis!;Cierra la puerta.
-siena;pared;Uz sienas ir glezna.;En la pared hay un cuadro.
+siena;pared;Pie sienas ir glezna.;En la pared hay un cuadro.
 grīda;suelo;Grīda ir tīra.;El suelo está limpio.
 griesti;techo (siempre plural);Griesti ir balti.;El techo es blanco.
 televizors;televisor;Es skatos televizoru.;Veo la televisión.
@@ -27,7 +27,7 @@ ledusskapis;refrigerador;Ledusskapī ir piens.;En el refrigerador hay leche.
 plīts;estufa;Plīts ir karsta.;La estufa está caliente.
 trauki;platos / vajilla;Trauki ir izlietnē.;Los platos están en el fregadero.
 galva;cabeza;Man sāp galva.;Me duele la cabeza.
-mati;cabello;Maniem matiem ir tumšs tonis.;Mi cabello tiene tono oscuro.
+mati;cabello;Man ir tumši mati.;Tengo el cabello oscuro.
 seja;cara;Viņas seja ir skaista.;Su cara es bonita.
 acs;ojo;Manas acis ir zilas.;Mis ojos son azules.
 acis;ojos (plural);Es aizveru acis.;Cierro los ojos.
@@ -43,7 +43,7 @@ roka;mano / brazo;Dod man savu roku.;Dame tu mano.
 pirksts;dedo;Es ievainoju pirkstu.;Me lastimé un dedo.
 mugura;espalda;Man sāp mugura.;Me duele la espalda.
 vēders;estómago;Man sāp vēders.;Me duele el estómago.
-sirds;corazón;Mana sirds sit ātri.;Mi corazón late rápido.
+sirds;corazón;Mana sirds pukst ātri.;Mi corazón late rápido.
 kāja;pie / pierna;Manas kājas ir nogurušas.;Mis piernas están cansadas.
 ceļgals;rodilla;Mans ceļgals sāp.;Me duele la rodilla.
 āda;piel;Viņas āda ir maiga.;Su piel es suave.
@@ -59,22 +59,22 @@ garšot;gustar (comida);Man garšo zupa.;Me gusta la sopa.
 mīlēt;amar;Es mīlu savu ģimeni.;Amo a mi familia.
 ienīst;odiar;Es ienīstu melus.;Odio las mentiras.
 interesēt;interesar;Mani interesē vēsture.;Me interesa la historia.
-ļoti;mucho;Man ļoti patīk kafija.;Me gusta mucho el café.
+ļoti;muy / mucho;Man ļoti patīk kafija.;Me gusta mucho el café.
 maz;poco;Es maz runāju.;Hablo poco.
 daudz;mucho;Es daudz lasu.;Leo mucho.
-drusku;un poco;Es zinu drusku latviski.;Sé un poco de letón.
-vairāk;más;Man patīk vairāk tēja.;Me gusta más el té.
+drusku;un poco;Es drusku protu latviski.;Sé un poco de letón.
+vairāk;más;Man vairāk patīk tēja.;Me gusta más el té.
 mazāk;menos;Es strādāju mazāk.;Trabajo menos.
 vispār;en general;Vispār man patīk Latvija.;En general me gusta Letonia.
 nekad;nunca;Es nekad neēdu cūkgaļu.;Nunca como cerdo.
-vienmēr;siempre;Es vienmēr piecelos agri.;Siempre me levanto temprano.
+vienmēr;siempre;Es vienmēr pieceļos agri.;Siempre me levanto temprano.
 bieži;a menudo;Es bieži ceļoju.;Viajo a menudo.
-dažreiz;a veces;Dažreiz mēs ejam kino.;A veces vamos al cine.
+dažreiz;a veces;Dažreiz mēs ejam uz kino.;A veces vamos al cine.
 mūzika;música;Man patīk klasiskā mūzika.;Me gusta la música clásica.
-kino;cine;Es eju kino.;Voy al cine.
+kino;cine;Es eju uz kino.;Voy al cine.
 grāmata;libro;Man patīk lasīt grāmatas.;Me gusta leer libros.
 filma;película;Šī filma ir interesanta.;Esta película es interesante.
-sports;deporte;Es spēlēju sportu.;Practico deporte.
+sports;deporte;Es nodarbojos ar sportu.;Practico deporte.
 brīvais laiks;tiempo libre;Brīvajā laikā es ceļoju.;En mi tiempo libre viajo.
 vaļasprieks;hobby;Mans vaļasprieks ir fotografēšana.;Mi hobby es la fotografía.
 lasīt;leer;Es lasu katru vakaru.;Leo cada noche.

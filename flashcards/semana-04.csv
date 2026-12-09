@@ -4,13 +4,13 @@ rīt;mañana;Rīt es strādāšu.;Mañana trabajaré.
 parīt;pasado mañana;Parīt mēs ceļosim.;Pasado mañana viajaremos.
 nākamajā nedēļā;la próxima semana;Nākamajā nedēļā būs eksāmens.;La próxima semana habrá examen.
 nākamajā mēnesī;el próximo mes;Nākamajā mēnesī pārcelšos.;El próximo mes me mudaré.
-nākamajā gadā;el próximo año;Nākamajā gadā kāršošu A2.;El próximo año me presentaré al A2.
+nākamajā gadā;el próximo año;Nākamajā gadā kārtošu A2 eksāmenu.;El próximo año me presentaré al examen A2.
 drīz;pronto;Drīz būs pavasaris.;Pronto será primavera.
 vēlāk;más tarde;Es piezvanīšu vēlāk.;Llamaré más tarde.
 kādreiz;algún día;Kādreiz es runāšu perfekti.;Algún día hablaré perfectamente.
 plāns;plan;Kāds ir tavs plāns šovakar?;¿Cuál es tu plan para esta noche?
 plānot;planear;Mēs plānojam ceļojumu.;Planeamos un viaje.
-atvaļinājums;vacaciones (largas);Es došos atvaļinājumā augustā.;Me iré de vacaciones en agosto.
+atvaļinājums;vacaciones (del trabajo);Es došos atvaļinājumā augustā.;Me iré de vacaciones en agosto.
 ceļojums;viaje;Mans ceļojums uz Latviju bija jauks.;Mi viaje a Letonia fue agradable.
 bagāža;equipaje;Mana bagāža ir smaga.;Mi equipaje es pesado.
 pase;pasaporte;Pase ir derīga.;El pasaporte está vigente.
@@ -47,12 +47,12 @@ saulains;soleado;Šodien ir saulains.;Hoy está soleado.
 mākoņains;nublado;Vakar bija mākoņains.;Ayer estaba nublado.
 lietains;lluvioso;Aprīlis ir lietains.;Abril es lluvioso.
 sniegs;nieve;Bērni spēlējas sniegā.;Los niños juegan en la nieve.
-lietus;lluvia;Lietus krīt visu dienu.;La lluvia cae todo el día.
+lietus;lluvia;Lietus līst visu dienu.;Llueve todo el día.
 vējš;viento;Pūš stiprs vējš.;Sopla un viento fuerte.
 saule;sol;Saule spīd skaisti.;El sol brilla bonito.
 mākoņi;nubes (pl);Mākoņi sedz debesis.;Las nubes cubren el cielo.
 negaiss;tormenta;Rīt būs negaiss.;Mañana habrá tormenta.
-grādi;grados (pl);Šodien ir 20 grādi.;Hoy hace 20 grados.
+grādi;grados (pl);Šodien ir 22 grādi.;Hoy hace 22 grados.
 temperatūra;temperatura;Temperatūra krīt.;La temperatura baja.
 līst;llueve;Šodien līst.;Hoy llueve.
 snieg;nieva;Ziemā bieži snieg.;En invierno nieva a menudo.
@@ -60,21 +60,21 @@ un;y;Es lasu un rakstu.;Leo y escribo.
 bet;pero;Es gribu, bet nevaru.;Quiero, pero no puedo.
 vai;o;Tēja vai kafija?;¿Té o café?
 jo;porque;Es nemācos, jo esmu noguris.;No estudio porque estoy cansado.
-tāpēc;por eso;Bija lietus, tāpēc palicām mājās.;Llovió, por eso nos quedamos en casa.
+tāpēc;por eso;Bija lietus, tāpēc palikām mājās.;Llovió, por eso nos quedamos en casa.
 ja;si (condicional);Ja būs silts, iesim pludmalē.;Si hace calor, iremos a la playa.
-kad;cuándo;Kad biju mazs, dzīvoju Spānijā.;Cuando era pequeño, vivía en España.
-kamēr;mientras;Kamēr tu lasi, es vārīšu.;Mientras tú lees, yo cocino.
+kad;cuando;Kad biju mazs, dzīvoju Spānijā.;Cuando era pequeño, vivía en España.
+kamēr;mientras;Kamēr tu lasi, es gatavoju vakariņas.;Mientras tú lees, yo preparo la cena.
 arī;también;Es arī gribu nākt.;Yo también quiero venir.
 tomēr;sin embargo;Esmu noguris, tomēr strādāju.;Estoy cansado, sin embargo trabajo.
 lai gan;aunque;Lai gan līst, es eju.;Aunque llueve, voy.
-piemēram;por ejemplo;Patīk daudzi sporti, piemēram peldēšana.;Me gustan muchos deportes, por ejemplo natación.
+piemēram;por ejemplo;Man patīk daudzi sporta veidi, piemēram, peldēšana.;Me gustan muchos deportes, por ejemplo, la natación.
 beidzot;finalmente;Beidzot ir piektdiena.;Finalmente es viernes.
 vispirms;primero;Vispirms paēd, tad strādā.;Primero come, luego trabaja.
-viesmīlis;camarero;Viesmīlis bija ļoti laipnis.;El camarero fue muy amable.
+viesmīlis;camarero;Viesmīlis bija ļoti laipns.;El camarero fue muy amable.
 ēdienkarte;carta / menú;Lūdzu, ēdienkarti!;¡La carta, por favor!
 pasūtīt;pedir;Es gribētu pasūtīt zupu.;Quisiera pedir sopa.
 rēķins;cuenta;Rēķinu, lūdzu!;¡La cuenta, por favor!
-dzeramnaudu;propina;Es atstāju dzeramnaudu.;Dejo propina.
+dzeramnauda;propina;Es atstāju dzeramnaudu.;Dejo propina.
 dienas piedāvājums;menú del día;Dienas piedāvājums maksā 10 eiro.;El menú del día cuesta 10 euros.
 veģetārietis;vegetariano;Es esmu veģetārietis.;Soy vegetariano.
 deserts;postre;Vai jūs gribat desertu?;¿Quiere postre?
@@ -91,12 +91,12 @@ dzimšanas vieta;lugar de nacimiento;Dzimšanas vieta — Madride.;Lugar de naci
 dzimums;sexo (formulario);Dzimums: vīrietis.;Sexo: hombre.
 pilsonība;nacionalidad;Spānijas pilsonība.;Nacionalidad española.
 personas kods;código personal letón;Man nav personas koda.;No tengo código personal.
-adrese;dirección;Mana adrese ir Brīvības 100.;Mi dirección es Brīvības 100.
+adrese;dirección;Mana adrese ir Brīvības iela 100.;Mi dirección es Brīvības iela 100.
 pasta indekss;código postal;Pasta indekss — LV-1010.;Código postal — LV-1010.
 ģimenes stāvoklis;estado civil;Ģimenes stāvoklis — precējies.;Estado civil — casado.
 profesija;profesión;Profesija — inženieris.;Profesión — ingeniero.
-darba vieta;lugar de trabajo;Darba vieta — SIA Latvenergo.;Lugar de trabajo — SIA Latvenergo.
-izglītība;educación;Izglītība — augstskola.;Educación — universidad.
+darba vieta;lugar de trabajo;Darba vieta — AS Latvenergo.;Lugar de trabajo — AS Latvenergo.
+izglītība;educación;Izglītība — augstākā.;Educación — superior.
 dzimtā valoda;lengua materna;Dzimtā valoda — spāņu.;Lengua materna — español.
 paraksts;firma;Paraksts ir obligāts.;La firma es obligatoria.
 datums;fecha;Datums: 25.05.2026.;Fecha: 25.05.2026.

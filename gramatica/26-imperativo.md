@@ -1,14 +1,14 @@
 # 26 — Imperativo
 
-## Imperativo 2ª singular (familiar, "¡tú!")
+## Imperativo 2.ª singular (familiar, «¡tú!»)
 
-Toma la **2ª persona presente** del verbo y quita la **-i** final si la tiene. Generalmente queda solo el stem.
+Es **igual que la 2.ª persona del presente** (*tu*), sin pronombre. No hay que quitar ni añadir nada.
 
-| Inf. | 2ª pres. | Imperativo |
+| Inf. | Presente (tu) | Imperativo |
 |---|---|---|
 | runāt | runā | **runā!** |
 | strādāt | strādā | **strādā!** |
-| lasīt | lasi | **lasi!** *(la -i queda)* |
+| lasīt | lasi | **lasi!** |
 | rakstīt | raksti | **raksti!** |
 | iet | ej | **ej!** |
 | nākt | nāc | **nāc!** |
@@ -18,9 +18,9 @@ Toma la **2ª persona presente** del verbo y quita la **-i** final si la tiene. 
 
 ## Imperativo formal y plural (jūs)
 
-Añade **-iet** al stem:
+Parte de la forma de *tu* y añade **-iet** (si ya termina en *-i*, esa *-i* se funde: *lasi* → *lasiet*). Si termina en otra vocal, añade **-jiet** (*runā* → *runājiet*).
 
-| Inf. | Imperativo |
+| Inf. | Imperativo (jūs) |
 |---|---|
 | runāt | runājiet! |
 | strādāt | strādājiet! |
@@ -30,68 +30,93 @@ Añade **-iet** al stem:
 | ēst | ēdiet! |
 | dot | dodiet! |
 
+El imperativo solo tiene estas dos personas. Compáralas con el presente:
+
+```conjugacion
+verbo: nākt
+significado: venir
+tiempos: presente | imperativo
+tu: nāc| ; nāc|!
+jūs: nāk|at ; nāc|iet!
+nota: Con *tu*, el imperativo es igual que el presente. Con *jūs* se construye sobre la forma de *tu* (**nāc-** + *-iet*), no sobre *nākat*.
+```
+
+```conjugacion
+verbo: runāt
+significado: hablar
+tiempos: presente | imperativo
+tu: runā| ; runā|!
+jūs: runā|jat ; runā|jiet!
+nota: Tras vocal, la terminación de *jūs* es **-jiet**.
+```
+
 ## Reflexivos
 
-- 2sg: **stem + -ies**: *mācies!, atpūties!, celies!, klausies!*
-- jūs: **stem + -ieties**: *mācieties!, atpūtieties!, celieties!, klausieties!*
+- *tu*: terminan en **-ies**: *mācies!, atpūties!, celies!, klausies!*
+- *jūs*: terminan en **-ieties**: *mācieties!, atpūtieties!, celieties!, klausieties!*
 
 ## Negativo: *ne-* + imperativo
 
-- Nesaki! (¡No digas!)
-- Neej! (¡No vayas!)
-- Nelasiet! (¡No lean!)
-- Nemācies! (¡No estudies!)
+```ejemplo
+# Órdenes negativas
+**Nesaki!** | ¡No digas!
+**Neej!** | ¡No vayas!
+**Nelasiet!** | ¡No lean!
+**Nemācies!** | ¡No estudies!
+```
 
 ## Cortesía: cómo suavizar órdenes
 
-> Las órdenes directas suenan rudas. Para pedir educadamente:
+> Las órdenes directas suenan bruscas. Para pedir educadamente:
 
 | Forma | Sirve para |
 |---|---|
-| **Lūdzu, _____ ** | Por favor, _____ |
+| **Lūdzu, _____** | Por favor, _____ |
 | **Vai jūs varētu _____ ?** | ¿Podría usted _____? |
 | **Vai es drīkstu _____ ?** | ¿Me permite _____? |
 | **Es gribētu _____** | Quisiera _____ |
-| **Atvainojiet, vai _____ ?** | Disculpe, ¿podría _____? |
+| **Atvainojiet, vai _____ ?** | Disculpe, ¿_____? |
 
-Ejemplos:
-- *Atver durvis!* (¡Abre la puerta!) — directo
-- *Vai jūs varētu atvērt durvis?* (¿Podría abrir la puerta?) — cortés
+```ejemplo
+# De la orden a la petición
+Atver durvis! | ¡Abre la puerta! | directo
+Lūdzu, atveriet durvis! | Abra la puerta, por favor. | formal + lūdzu
+Vai jūs varētu atvērt durvis? | ¿Podría abrir la puerta? | cortés
+Vai es drīkstu ienākt? | ¿Me permite pasar?
+Es gribētu kafiju, lūdzu. | Quisiera un café, por favor.
+```
 
 ## Errores comunes
 
 1. **Usar el infinitivo como imperativo**: *Lasīt!* ❌ → *Lasi!* ✅
-2. **Olvidar -iet en formal/plural**: *Nāc!* a tu jefe → mal. *Nāciet!* ✅
-3. **Olvidar -ies/-ieties en reflexivos**: *Māci!* (= ¡enseña!) ≠ *Mācies!* (= ¡estudia!)
-4. **Pegar el imperativo a un infinitivo en negativo**: *Ne ej!* ❌ → *Neej!* ✅
+2. **Olvidar *-iet* en formal / plural**: *Nāc!* a tu jefe → mal. *Nāciet!* ✅
+3. **Olvidar *-ies / -ieties* en reflexivos**: *Māci!* (= ¡enseña!) ≠ *Mācies!* (= ¡estudia!)
+4. **Separar *ne* del verbo en el negativo**: *Ne ej!* ❌ → *Neej!* ✅
 
 ## Ejercicios
 
-### Ej. 1 — Imperativo 2sg
+```practica
+# Ejercicio 1 — Imperativo familiar (tu)
+> Escribe la orden para una persona a la que tuteas.
+lasīt (leer) => lasi
+iet (ir) => ej
+nākt (venir) => nāc
+ēst (comer) => ēd
+atpūsties (descansar) => atpūties :: Reflexivo: termina en *-ies*.
+```
 
-1. lasīt → ___
-2. iet → ___
-3. nākt → ___
-4. ēst → ___
-5. atpūsties → ___
+```practica
+# Ejercicio 2 — Imperativo formal / plural (jūs)
+> Escribe la orden para un grupo o para alguien a quien tratas de usted.
+lasīt => lasiet
+iet => ejiet
+atpūsties => atpūtieties :: Reflexivo: termina en *-ieties*.
+```
 
-### Ej. 2 — Imperativo formal
-
-1. lasīt → ___
-2. iet → ___
-3. atpūsties → ___
-
-### Ej. 3 — Cortés
-
-Suaviza: *Saki man, kur ir banka!* → ___
-
-<details>
-<summary>Respuestas</summary>
-
-**Ej. 1**: lasi!, ej!, nāc!, ēd!, atpūties!
-
-**Ej. 2**: lasiet!, ejiet!, atpūtieties!
-
-**Ej. 3**: **Atvainojiet, vai jūs varētu pateikt, kur ir banka?**
-
-</details>
+```practica
+# Ejercicio 3 — Cortés
+> Suaviza la orden.
+Saki man, kur ir banka! (empieza con *Atvainojiet, vai jūs varētu…*) => Atvainojiet, vai jūs varētu [pateikt/man pateikt/pateikt man/teikt/man teikt], kur ir banka :: *Varētu* + infinitivo. *Pateikt* = decir (una vez).
+¿Cuál es la forma cortés de pedir un café? ?? Dod kafiju! | *Es gribētu kafiju, lūdzu. | Kafiju dot!
+Niega la orden: *Smēķējiet šeit!* => Nesmēķējiet šeit | Šeit nesmēķējiet :: *ne-* va pegado al verbo.
+```

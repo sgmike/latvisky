@@ -1,56 +1,87 @@
 # Día 11 — Locativo + Ciudad y orientación
 
-**Objetivo del día**: dominar el locativo (el caso de "en, dentro de") y manejar vocabulario para moverte por la ciudad.
+**Objetivo del día**: dominar el locativo (el caso de «en, dentro de») y manejar vocabulario para moverte por la ciudad.
 
 ---
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Sin mirar, di el dativo de:
-- māte, brālis, bērni, māsas
-
-¿Qué verbo rige dativo para gustos? ¿Y para comida específicamente?
+```practica
+# Repaso — Dativo
+> Sin mirar la lección de ayer.
+Dativo de *māte*. => mātei
+Dativo de *brālis*. => brālim
+Dativo plural de *bērni*. => bērniem
+Dativo plural de *māsas*. => māsām
+¿Qué verbo expresa gustos en general, con la persona en dativo? ?? mīlēt | *patikt | gribēt :: *Man patīk…*
+¿Y cuál se usa solo para comida y bebida? ?? patikt | dzert | *garšot :: *Man garšo zupa.*
+```
 
 ---
 
 ## ⏱ Bloque 2 — El locativo (15 min)
 
-Lee `gramatica/11-locativo.md`. Núcleo:
+La explicación completa está en [Locativo](#/grammar/11). Aquí va lo esencial.
 
-### Terminaciones de locativo
+### Las formas del locativo
 
-| Decl. | Nom. sg | Loc. sg | Nom. pl | Loc. pl |
-|---|---|---|---|---|
-| 1 (m) | vīr**s** | vīr**ā** | vīri | vīr**os** |
-| 2 (m) | brāl**is** | brāl**ī** | brāļi | brāļ**os** |
-| 3 (m) | tirg**us** | tirg**ū** | tirgi | tirg**os** |
-| 4 (f) | mās**a** | mās**ā** | māsas | mās**ās** |
-| 5 (f) | māt**e** | māt**ē** | mātes | māt**ēs** |
-| 6 (f) | gov**s** | gov**ī** | govis | gov**īs** |
+Con el locativo ya tienes el paradigma completo. Toca cada caso:
 
-> 🔑 **Truco mental**: locativo termina casi siempre en **vocal larga** (ā, ī, ū, ē) en singular, y en **-os/-ās/-ēs/-īs** en plural. Es el caso más "redondeado".
+```declinacion
+palabra: veikals
+significado: tienda
+genero: masc · 1.ª decl.
+nom: veikal|s :: **Veikals** ir atvērts. | La tienda está abierta.
+gen: veikal|a :: Es nāku no **veikala**. | Vengo de la tienda.
+dat: veikal|am :: Blakus **veikalam** ir aptieka. | Al lado de la tienda hay una farmacia.
+acc: veikal|u :: Es eju uz **veikalu**. | Voy a la tienda.
+loc: veikal|ā :: Es esmu **veikalā**. | Estoy en la tienda.
+nom.pl: veikal|i :: **Veikali** ir atvērti. | Las tiendas están abiertas.
+gen.pl: veikal|u :: Rīgā ir daudz **veikalu**. | En Riga hay muchas tiendas.
+dat.pl: veikal|iem :: Mēs braucam uz **veikaliem**. | Vamos a las tiendas.
+acc.pl: veikal|us :: Es redzu **veikalus**. | Veo las tiendas.
+loc.pl: veikal|os :: **Veikalos** ir daudz cilvēku. | En las tiendas hay mucha gente.
+nota: Compara *uz veikalu* (voy **a** la tienda) con *veikalā* (estoy **en** la tienda). En plural, tras una preposición se usa siempre la forma de dativo: *uz veikaliem*.
+```
 
-### Pronombres en locativo
+Y así queda en las seis declinaciones:
 
-- *manī* (en mí), *tevī* (en ti), *viņā* (en él), *viņā* (en ella) — *manī sirds priecājas* es poético; rara vez se usan en habla normal.
+| Decl. | Nom. → **Loc.** singular | Nom. → **Loc.** plural |
+|---|---|---|
+| 1 (m) | vīr**s** → vīr**ā** | vīri → vīr**os** |
+| 2 (m) | brāl**is** → brāl**ī** | brāļi → brāļ**os** |
+| 3 (m) | tirg**us** → tirg**ū** | tirgi → tirg**os** |
+| 4 (f) | mās**a** → mās**ā** | māsas → mās**ās** |
+| 5 (f) | māt**e** → māt**ē** | mātes → māt**ēs** |
+| 6 (f) | gov**s** → gov**ī** | govis → gov**īs** |
+
+> 🔑 **Truco mental**: el locativo termina siempre en **vocal larga** (ā, ī, ū, ē) en singular, y en **-os / -ās / -ēs / -īs** en plural.
+
+Los pronombres también tienen locativo (*manī*, *tevī*, *viņā*), pero en A2 casi no los necesitarás.
 
 ### Cuándo se usa
 
-#### 1. Ubicación física (¡el uso reina!)
+#### 1. Ubicación física (¡el uso rey!)
 
-- Es dzīvoju **Rīgā**. (Vivo en Riga.)
-- Mēs strādājam **birojā**. (Trabajamos en una oficina.)
-- Bērns guļ **gultā**. (El niño duerme en la cama.)
-- **Latvijā** ir auksts. (En Letonia hace frío.)
+```ejemplo
+# ¿Dónde? — Kur?
+Es dzīvoju **Rīgā**. | Vivo en Riga.
+Mēs strādājam **birojā**. | Trabajamos en una oficina.
+Bērns guļ **gultā**. | El niño duerme en la cama.
+**Latvijā** ir auksts. | En Letonia hace frío.
+```
 
-> 💡 **Sin preposición**. El locativo solo ya significa "en". Los hispanohablantes intentan poner *iekšā* o *uz* — NO hace falta.
+> 💡 **Sin preposición**. El locativo solo ya significa «en». Los hispanohablantes intentan poner *iekšā* o *uz*: NO hace falta.
 
 #### 2. Tiempo (meses, años, partes del día)
 
-- **Janvārī** ir auksts. (En enero hace frío.)
-- **2026. gadā** es ceļošu uz Latviju. (En 2026 viajaré a Letonia.)
-- **Vakarā** mēs vakariņojam. (Por la noche cenamos.)
-- **Pēcpusdienā** es atpūšos. (Por la tarde descanso.)
+```ejemplo
+# ¿Cuándo? — Kad?
+**Janvārī** ir auksts. | En enero hace frío.
+**2026. gadā** es ceļošu uz Latviju. | En 2026 viajaré a Letonia.
+**Vakarā** mēs vakariņojam. | Por la noche cenamos.
+**Pēcpusdienā** es atpūšos. | Por la tarde descanso.
+```
 
 #### 3. Estados / situaciones abstractas
 
@@ -68,14 +99,14 @@ Esta es **la** distinción clave del día:
 
 El verbo dicta cuál:
 - *būt, dzīvot, strādāt, gulēt, sēdēt, gaidīt, palikt* → locativo
-- *iet, braukt, ceļot, lidot* → uz + acusativo
+- *iet, braukt, ceļot, lidot* → *uz* + acusativo
 
 ### Errores comunes
 
-1. **Calcar "en" español con preposición**: *Es esmu iekšā veikals* ❌ → *Es esmu veikalā* ✅.
-2. **Decir "Es eju veikalā"**: gramaticalmente posible pero significa "yo voy DENTRO de la tienda" (acción dentro), no "yo voy A la tienda". Usa *Es eju uz veikalu*.
-3. **Olvidar la vocal larga**: *veikala* ❌ → *veikalā* ✅. Sin la macron, parece genitivo.
-4. **Plural: -os vs -as**: *birojas* ❌ → *birojos* ✅.
+1. **Calcar el «en» español con una preposición**: *Es esmu iekšā veikals* ❌ → *Es esmu veikalā* ✅.
+2. **Usar el locativo para decir adónde vas**: con verbos de movimiento, lo seguro es *uz* + acusativo: *Es eju uz veikalu*. (Oirás a los letones decir *iet veikalā* o *iet skolā* con el sentido de «entrar en / asistir a»; entiéndelo, pero en A2 quédate con *uz* + acusativo.)
+3. **Olvidar la vocal larga**: *veikala* ❌ → *veikalā* ✅. Sin la raya parece genitivo.
+4. **Plural: -os, no -as**: *birojas* ❌ → *birojos* ✅.
 
 ---
 
@@ -118,11 +149,11 @@ El verbo dicta cuál:
 | **taisni** | recto |
 | **atpakaļ** | atrás |
 | **uz priekšu** | adelante |
-| **blakus** | al lado de |
-| **pretī** | enfrente de |
-| **aiz** | detrás de |
-| **priekšā** | delante de |
-| **starp** | entre |
+| **blakus** *(+ dativo)* | al lado de |
+| **pretī** *(+ dativo)* | enfrente de |
+| **aiz** *(+ genitivo)* | detrás de |
+| **priekšā** *(genitivo + priekšā)* | delante de |
+| **starp** *(+ acusativo)* | entre |
 | **tālu** | lejos |
 | **tuvu** | cerca |
 | **stūris** | esquina |
@@ -130,100 +161,91 @@ El verbo dicta cuál:
 | **gājēju pāreja** | paso de peatones |
 | **luksofors** | semáforo |
 
-### Frases-puente
-
-- **Kur ir _____ ?** — ¿Dónde está _____?
-- **Tas ir _____ ielā.** — Eso está en la calle _____.
-- **Lūdzu, parādiet uz kartes!** — Por favor, muéstreme en el mapa.
-- **Cik tālu ir _____ ?** — ¿Cuán lejos está _____?
-- **Vai jūs varat man palīdzēt?** — ¿Puede ayudarme?
-- **Es esmu apmaldījies / apmaldījusies.** — Estoy perdido/a (m/f).
+```ejemplo
+# Frases puente
+Kur ir aptieka? | ¿Dónde está la farmacia?
+Tas ir Brīvības ielā. | Eso está en la calle Brīvības.
+Aptieka ir **blakus bankai**. | La farmacia está al lado del banco. | blakus + dativo: banka → bankai
+Lūdzu, parādiet kartē! | Por favor, muéstremelo en el mapa.
+Cik tālu ir stacija? | ¿A qué distancia está la estación?
+Vai jūs varat man palīdzēt? | ¿Puede ayudarme?
+Es esmu apmaldījies. | Estoy perdido. | Una mujer dice: *Es esmu apmaldījusies.*
+```
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Pasar al locativo
+```practica
+# Ejercicio 1 — Pasar al locativo
+> Escribe la forma de locativo («en…»).
+Locativo de *Rīga*. => Rīgā
+Locativo de *veikals*. => veikalā
+Locativo de *dzīvoklis*. => dzīvoklī :: 2.ª decl.: -is → -ī.
+Locativo de *māja*. => mājā
+Locativo de *skola*. => skolā
+Locativo de *centrs*. => centrā
+Locativo de *parks*. => parkā
+Locativo plural de *parki*. => parkos :: Masculino plural: -os.
+```
 
-1. Rīga → ___
-2. veikals → ___
-3. dzīvoklis → ___
-4. māja → ___
-5. skola → ___
-6. centrs → ___
-7. parks → ___
-8. parki (pl) → ___
+```practica
+# Ejercicio 2 — ¿Locativo o uz + acusativo?
+> Completa con la palabra entre paréntesis. Si hay movimiento hacia el lugar, añade *uz*.
+Es dzīvoju ___. (Rīga) => Rīgā :: Ubicación → locativo.
+Es eju ___. (veikals) => uz veikalu :: Movimiento → *uz* + acusativo.
+Mēs strādājam ___. (birojs) => birojā
+Viņš brauc ___. (Latvija) => uz Latviju
+Bērni spēlē ___. (parks) => parkā :: Están dentro del parque: ubicación.
+Mēs ceļojam ___. (Itālija) => uz Itāliju
+```
 
-### Ejercicio 2 — Loc. vs *uz* + acc.
-
-Completa con la forma correcta:
-
-1. Es dzīvoju ___ (Rīga).
-2. Es eju ___ (uz + veikals).
-3. Mēs strādājam ___ (birojs).
-4. Viņš brauc ___ (uz + Latvija).
-5. Bērni spēlē ___ (parks).
-6. Mēs ceļojam ___ (uz + Itālija).
-
-### Ejercicio 3 — Pedir y dar direcciones
-
-Traduce:
-
-1. ¿Dónde está la farmacia?
-2. La farmacia está en la calle Brīvības.
-3. Sigue recto y gira a la izquierda.
-4. Está al lado del banco.
-5. Estoy perdido. ¿Puede ayudarme?
+```practica
+# Ejercicio 3 — Pedir y dar direcciones
+> Traduce al letón.
+¿Dónde está la farmacia? => Kur ir aptieka
+La farmacia está en la calle Brīvības. => Aptieka ir Brīvības ielā :: iela → ielā (locativo).
+Sigue recto y gira a la izquierda. => Ej taisni un [nogriezies/pagriezies/griezies] pa kreisi | Ejiet taisni un [nogriezieties/pagriezieties/griezieties] pa kreisi :: La segunda forma (*ejiet… nogriezieties*) es la de usted.
+Está al lado del banco. => [Tas/Tā/Aptieka] ir blakus bankai :: *Blakus* + dativo: banka → bankai.
+Estoy perdido/a. => (Es) esmu [apmaldījies/apmaldījusies] :: *apmaldījies* (hombre), *apmaldījusies* (mujer).
+¿Puede ayudarme? => Vai (jūs) varat man palīdzēt :: *Palīdzēt* + dativo: *man*.
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. Locativo singular de *māja*: ___
-2. Locativo plural de *bērns*: ___
-3. ¿Qué prepositi'on (si alguna) lleva el locativo?
-4. Traduce: "Trabajo en una escuela." (escuela = skola, f4)
-5. Traduce: "Voy a la escuela." (cambia el caso correctamente)
+```practica
+# Mini-quiz
+Locativo singular de *māja*. => mājā
+Locativo plural de *bērns*. => bērnos :: Masculino plural: -os.
+¿Qué preposición lleva el locativo? ?? uz | iekšā | *Ninguna :: El locativo se usa sin preposición: la terminación ya significa «en».
+Trabajo en una escuela. => (Es) strādāju skolā
+Voy a la escuela. => (Es) [eju/braucu] uz skolu :: Movimiento → *uz* + acusativo: skola → skolu.
+```
 
 ---
 
-## ⏱ Bloque 6 — Conversación
+## ⏱ Bloque 6 — Conversación (15 min)
 
-Escríbeme **"Modo conversación día 11"**. Escenario: estás en Riga preguntando direcciones a un local. Yo soy un señor letón que te ayuda. Practicamos *kur ir...*, *pa kreisi*, *taisni*, etc.
+Este es el diálogo modelo de hoy. Escúchalo entero y luego intenta decir las líneas de Pedro sin mirar:
 
----
+```dialogo
+titulo: Kur ir aptieka? (¿dónde está la farmacia?)
+Pedro: Atvainojiet, vai jūs varat man palīdzēt? | Disculpe, ¿puede ayudarme?
+Kungs: Jā, protams. Ko jūs meklējat? | Sí, claro. ¿Qué busca?
+Pedro: Kur šeit ir aptieka? | ¿Dónde hay una farmacia por aquí?
+Kungs: Aptieka ir Brīvības ielā, blakus bankai. | La farmacia está en la calle Brīvības, al lado del banco.
+Pedro: Vai tas ir tālu? | ¿Está lejos?
+Kungs: Nē, tas ir tuvu. Ejiet taisni un pie luksofora nogriezieties pa kreisi. | No, está cerca. Siga recto y en el semáforo gire a la izquierda.
+Pedro: Taisni un tad pa kreisi. Un kur ir autoosta? | Recto y luego a la izquierda. ¿Y dónde está la estación de autobuses?
+Kungs: Autoosta ir centrā, pretī tirgum. | La estación de autobuses está en el centro, enfrente del mercado.
+Pedro: Liels paldies! | ¡Muchas gracias!
+Kungs: Lūdzu! Visu labu! | ¡De nada! ¡Que le vaya bien!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. Rīgā · 2. veikalā · 3. dzīvoklī · 4. mājā · 5. skolā · 6. centrā · 7. parkā · 8. parkos
-
-**Ej. 2**:
-1. **Rīgā** *(loc)*
-2. **uz veikalu** *(uz + acc)*
-3. **birojā** *(loc)*
-4. **uz Latviju** *(uz + acc)*
-5. **parkā** *(loc — están jugando dentro)*
-6. **uz Itāliju**
-
-**Ej. 3**:
-1. **Kur ir aptieka?**
-2. **Aptieka ir Brīvības ielā.** *(ielā = locativo)*
-3. **Ej taisni un nogriezies pa kreisi.**
-4. **Tas ir blakus bankai.** *(blakus + dat)*
-5. **Es esmu apmaldījies. Vai jūs varat man palīdzēt?**
-
-**Mini-quiz**:
-1. **mājā**
-2. **bērnos** *(loc pl masc decl 1: -os)*
-3. **Ninguna**. El locativo se usa **sin preposición**.
-4. **Es strādāju skolā.**
-5. **Es eju uz skolu.** *(skolu = acc sg)*
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 11»**. Escenario: estás en Riga y le preguntas direcciones a un vecino. Claude será un señor letón que te ayuda; practicarás *kur ir…*, *pa kreisi*, *taisni*, etc.
 
 ---
 
-**Mañana — Día 12**: **Instrumental** + la preposición **ar** (con) + vocabulario de **transporte**. Vas a poder decir cómo llegas a sitios.
+**Mañana — Día 12**: **Instrumental** + la preposición **ar** (con) + vocabulario de **transporte**. Vas a poder decir cómo llegas a los sitios.

@@ -10,16 +10,16 @@
 
 | Día | Caso | Pista mnemónica |
 |---|---|---|
-| 8 | **Nominativo / Acusativo** | Sujeto / Objeto directo |
-| 9 | **Genitivo** | "de…" + *nav* + *bez/no/pēc* |
-| 10 | **Dativo** | "a / para" + *patikt* + "tener" |
-| 11 | **Locativo** | "en…" (sin preposición) |
-| 12 | **Instrumental con *ar*** | sg → acc, pl → dat |
-| 13 | **Adjetivos** | Concuerdan en género, número, caso |
+| [8](#/day/8) | **Nominativo / Acusativo** | Sujeto / Objeto directo |
+| [9](#/day/9) | **Genitivo** | «de…» + *nav* + *bez / no / pēc* |
+| [10](#/day/10) | **Dativo** | «a / para» + *patikt* + «tener» |
+| [11](#/day/11) | **Locativo** | «en…» (sin preposición) |
+| [12](#/day/12) | **Instrumental con *ar*** | sg → acusativo, pl → dativo |
+| [13](#/day/13) | **Adjetivos** | Concuerdan en género, número y caso |
 
 ---
 
-## ⏱ Bloque 2 — Tabla maestra de los casos (para imprimir / memorizar)
+## ⏱ Bloque 2 — Tabla maestra de los casos (para memorizar)
 
 Singular:
 
@@ -41,69 +41,71 @@ Plural:
 | **Dat** | vīriem | brāļiem | māsām | mātēm |
 | **Loc** | vīros | brāļos | māsās | mātēs |
 
-> 💡 **Truco**: el plural masculino tiene **mismo final para todas las decl.**: -i, -us, -u, -iem, -os. Lo mismo pasa con el femenino: -as/-es, -as/-es (igual al nom), -u, -ām/-ēm, -ās/-ēs.
+> 💡 **Truco**: el plural masculino tiene **el mismo final en todas las declinaciones**: -i, -us, -u, -iem, -os. Y el femenino casi igual: -as/-es, -as/-es (igual que el nominativo), -u, -ām/-ēm, -ās/-ēs.
+>
+> ⚠️ **Preposiciones**: en singular cada una rige su caso (*no, bez, pēc, pirms, pie* + genitivo; *uz, ar, par* + acusativo; *līdz, blakus* + dativo). En **plural, todas** van con la forma de dativo: *bez bērniem, pie vecākiem, ar draugiem*.
 
 ---
 
 ## ⏱ Bloque 3 — Repaso activo (15 min)
 
-### Test relámpago — sin mirar nada
+```practica
+# Test relámpago — sin mirar nada
+¿Qué caso rige *uz* cuando indica dirección? ?? Genitivo | *Acusativo | Locativo :: Es eju *uz veikalu*.
+¿Qué caso rige *bez* (sin) en singular? ?? *Genitivo | Dativo | Acusativo :: Kafija *bez cukura*. En plural, forma de dativo: *bez bērniem*.
+¿En qué caso va la persona con *patikt*? ?? Nominativo | Acusativo | *Dativo :: *Man* patīk…
+¿Qué caso es *Rīgā* («en Riga»)? ?? Genitivo | *Locativo | Dativo :: El locativo va sin preposición.
+Después de *nav*, la cosa va en… ?? Nominativo | Acusativo | *Genitivo :: Man nav *laika*.
+Dativo singular de *tēvs*. => tēvam
+Dativo singular de *māte*. => mātei
+Dativo singular de *brālis*. => brālim
+Locativo singular de *dzīvoklis*. => dzīvoklī
+Locativo singular de *parks*. => parkā
+Genitivo plural de *māte*. => māšu :: 5.ª decl.: la consonante se ablanda (t → š).
+Es eju ___. (veikals) => uz veikalu :: Voy hacia allí: *uz* + acusativo. Si ya estoy dentro: *Es esmu veikalā* (locativo).
+con mis hermanos => ar [brāļiem/maniem brāļiem/saviem brāļiem] :: *Ar* + plural → forma de dativo.
+___ māja (jauns) => jauna :: *Māja* es femenino singular.
+```
 
-Responde mental o por escrito:
-
-1. ¿Qué caso lleva *uz* (hacia)?
-2. ¿Qué caso lleva *bez* (sin)?
-3. ¿Qué caso pide *patikt*?
-4. ¿Qué caso es "en Riga" (Rīgā)?
-5. Después de *nav*, el objeto va en…
-6. Pasa al **dativo singular**: tēvs, māte, bērns, brālis.
-7. Pasa al **locativo singular**: dzīvoklis, māja, parks.
-8. *Es eju ___ veikalu / veikalā* — ¿cuál?
-9. ¿Cómo dices "con mis hermanos"? (pl)
-10. ¿Cómo concuerda *jauns* con *māja*?
-
-### Auto-corrección
-
-<details>
-<summary>Respuestas</summary>
-
-1. **Acusativo** (uz veikalu)
-2. **Genitivo** (bez cukura)
-3. **Dativo** (Man patīk…)
-4. **Locativo** (Rīgā)
-5. **Genitivo** (Man nav laika)
-6. tēvam, mātei, bērnam, brālim
-7. dzīvoklī, mājā, parkā
-8. Si vas hacia él: **uz veikalu** (acc). Si estás dentro: **veikalā** (loc).
-9. **ar brāļiem** (dat pl)
-10. **jauna māja** (fem sg)
-
-</details>
+Si fallaste más de tres, vuelve a la lección del caso que te costó (enlaces en la tabla del Bloque 1) antes de hacer el quiz.
 
 ---
 
 ## ⏱ Bloque 4 — Quiz Semanal 2
 
-Abre la app web → tab **Quiz** → **Quiz Semana 2**, o `quizzes/semana-02.md`.
+Abre el [Quiz Semana 2](#/quiz/2).
 
-**10 preguntas, ~15 min.** Sin consultar.
+**10 preguntas, ~15 min.** Sin consultar. La app lo corrige al instante y te explica cada pregunta.
 
-- En la app: corrección automática + explicación por pregunta.
-- Si lo haces en chat: escribe tus respuestas y dime **"quiz 2 listo"** → te lo corrijo.
-
-**Objetivo**: ≥7/10. Si fallas 4 o más, **repasamos antes de avanzar al pasado**.
+**Objetivo**: ≥7/10. Si fallas 4 o más, **repasa antes de avanzar al pasado**.
 
 ---
 
-## ⏱ Bloque 5 — Conversación
+## ⏱ Bloque 5 — Conversación (10 min)
 
-Escríbeme **"Modo conversación día 14"**. Tema libre, pero te pondré 3 micro-escenarios que cubren toda la semana:
+Este diálogo modelo junta toda la semana: *ar* y *bez*, locativo, *uz* + acusativo, *patikt* y *garšot*, adjetivos:
 
-1. **En una cafetería**: pides algo. Conversación corta. *(uso de uz/acc, ar/instrumental, locativo)*
+```dialogo
+titulo: Kafejnīcā (en la cafetería)
+Viesmīle: Labdien! Ko jūs vēlaties? | ¡Buenas tardes! ¿Qué desea?
+Pedro: Labdien! Man, lūdzu, kafiju ar pienu, bet bez cukura. | ¡Buenas tardes! Para mí, por favor, un café con leche, pero sin azúcar.
+Viesmīle: Vai vēl kaut ko? Mums ir garšīgas kūkas. | ¿Algo más? Tenemos pasteles deliciosos.
+Pedro: Jā, man garšo kūkas. Vienu šokolādes kūku, lūdzu. | Sí, me gustan los pasteles. Un pastel de chocolate, por favor.
+Viesmīle: Vai jūs dzīvojat Rīgā? | ¿Vive usted en Riga?
+Pedro: Jā, es dzīvoju centrā, mazā dzīvoklī ar balkonu. | Sí, vivo en el centro, en un apartamento pequeño con balcón.
+Viesmīle: Un vai jums patīk Rīga? | ¿Y le gusta Riga?
+Pedro: Ļoti! Brīvdienās es eju uz parku ar draugiem. | ¡Mucho! Los fines de semana voy al parque con amigos.
+Viesmīle: Lūdzu, jūsu kafija un kūka. | Aquí tiene su café y su pastel.
+Pedro: Paldies! | ¡Gracias!
+```
+
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 14»**. Tema libre, pero te pondrá tres microescenarios que cubren toda la semana:
+
+1. **En una cafetería**: pides algo. Conversación corta. *(uz + acusativo, ar, locativo)*
 2. **Hablando de tu casa**: descripción. *(locativo + adjetivos)*
-3. **Conociéndonos**: te pregunto qué te gusta hacer. *(patikt + dativo)*
+3. **Para conocerse**: te pregunta qué te gusta hacer. *(patikt + dativo)*
 
-Al final reporte detallado.
+Al final te dará un reporte detallado.
 
 ---
 
@@ -119,6 +121,6 @@ Al final reporte detallado.
 | 20 | **Verbos reflexivos -ties** + salud y médico |
 | 21 | Quiz Semanal 3 |
 
-> Al final de la semana 3 vas a poder **contar tu vida** desde que naciste hasta hoy — biografía completa en letón. Ese es el corazón del oral del examen A2.
+> Al final de la semana 3 vas a poder **contar tu vida** desde que naciste hasta hoy: biografía completa en letón. Ese es el corazón del oral del examen A2.
 
 ¡Hasta mañana! **Veiksmi!** 🍀

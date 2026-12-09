@@ -1,27 +1,32 @@
 # Día 26 — Imperativo + frases sociales + Restaurante y hotel
 
-**Objetivo del día**: dar órdenes correctamente, pedir educadamente, y manejarte en restaurantes, hoteles y otros contextos formales.
+**Objetivo del día**: dar órdenes correctamente, pedir educadamente y manejarte en restaurantes, hoteles y otros contextos formales.
+
+**Tiempo**: 40 min lección + 10 min flashcards + 15 min conversación.
 
 ---
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Conecta:
-- Tengo hambre. No tengo tiempo. *(bet)*
-- Llueve. Me quedo en casa. *(tāpēc)*
-- Mañana hará calor. Iré a la playa. *(ja)*
+```practica
+# Repaso — Conectores
+> Traduce y une las dos ideas con el conector indicado.
+Tengo hambre. No tengo tiempo. (bet) => (Es) esmu [izsalcis/izsalkusi], bet man nav laika | Man gribas ēst, bet man nav laika
+Llueve. Me quedo en casa. (tāpēc) => Līst, tāpēc (es) palieku mājās | Līst lietus, tāpēc (es) palieku mājās
+Mañana hará calor. Iré a la playa. (ja) => Ja rīt būs [silts/karsts], (es) iešu uz pludmali | Ja rīt būs [silts/karsts], (es) iešu pludmalē :: La condición con *ja* también va en futuro.
+```
 
 ---
 
 ## ⏱ Bloque 2 — El imperativo (10 min)
 
-Lee `gramatica/26-imperativo.md`. Lo esencial:
+La explicación completa está en [Imperativo](#/grammar/26). Lo esencial:
 
-### Imperativo familiar (2ª singular — *tú*)
+### Imperativo familiar (2.ª singular — *tu*)
 
-Toma la **2ª persona presente** del verbo y QUITA la **-i** final (si la tiene). Generalmente queda solo el stem.
+Es **idéntico a la 2.ª persona del presente**, solo que sin pronombre: *tu lasi* (lees) → **Lasi!** (¡lee!).
 
-| Inf. | 2ª pres. (tu) | **Imperativo (¡tú!)** |
+| Inf. | Presente (tu) | **Imperativo (¡tú!)** |
 |---|---|---|
 | runāt | runā | **runā!** |
 | strādāt | strādā | **strādā!** |
@@ -34,11 +39,11 @@ Toma la **2ª persona presente** del verbo y QUITA la **-i** final (si la tiene)
 | dzert | dzer | **dzer!** |
 | pirkt | pērc | **pērc!** |
 
-### Imperativo formal y plural (jūs)
+### Imperativo formal y plural (*jūs*)
 
-Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
+Parte de la forma de *tu* y añade **-iet** (si ya termina en *-i*, esa *-i* se funde: *lasi* → *lasiet*). Si termina en otra vocal, añade **-jiet** (*runā* → *runājiet*).
 
-| Inf. | **Imperativo (jūs/ustedes)** |
+| Inf. | **Imperativo (jūs / usted, ustedes)** |
 |---|---|
 | runāt | **runājiet!** |
 | strādāt | **strādājiet!** |
@@ -49,29 +54,43 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 | dot | **dodiet!** |
 | pirkt | **pērciet!** |
 
+Compara en un mismo verbo el presente y el imperativo:
+
+```conjugacion
+verbo: lasīt
+significado: leer
+tiempos: presente | imperativo
+tu: las|i ; las|i!
+jūs: las|āt ; las|iet!
+nota: El imperativo solo tiene estas dos personas. Con *tu* es igual que el presente; con *jūs* cambia la terminación: *-āt* → **-iet**.
+```
+
 ### Reflexivos
 
-- 2sg: stem + **-ies**: *mācies!* (¡estudia!), *atpūties!* (¡descansa!), *celies!* (¡levántate!), *klausies!*
-- jūs: stem + **-ieties**: *mācieties!*, *atpūtieties!*, *celieties!*, *klausieties!*
+- *tu*: terminan en **-ies**: *mācies!* (¡estudia!), *atpūties!* (¡descansa!), *celies!* (¡levántate!), *klausies!* (¡escucha!)
+- *jūs*: terminan en **-ieties**: *mācieties!*, *atpūtieties!*, *celieties!*, *klausieties!*
 
 ### Negativo: *ne-* + imperativo
 
-- **Nesaki!** (¡No digas!)
-- **Neej!** (¡No vayas!)
-- **Nelasiet!** (¡No lean!)
-- **Nemācies!** (¡No estudies!)
+```ejemplo
+# Órdenes negativas
+**Nesaki!** | ¡No digas!
+**Neej!** | ¡No vayas!
+**Nelasiet!** | ¡No lean!
+**Nemācies!** | ¡No estudies!
+```
 
 ### Errores comunes
 
 1. **Usar el infinitivo como orden**: *Lasīt!* ❌ → *Lasi!* ✅
-2. **Olvidar -iet en plural/formal**: *Nāc!* a un grupo o a tu jefe → ❌. *Nāciet!* ✅
-3. **Olvidar -ies/-ieties en reflexivos**: *Māci!* (significa "¡enseña!", no "estudia") → *Mācies!* ✅
+2. **Olvidar *-iet* en plural / formal**: *Nāc!* a un grupo o a tu jefe → ❌. *Nāciet!* ✅
+3. **Olvidar *-ies / -ieties* en reflexivos**: *Māci!* significa «¡enseña!», no «¡estudia!» → *Mācies!* ✅
 
 ---
 
 ## ⏱ Bloque 3 — Frases sociales: cortesía (5 min)
 
-### Para suavizar peticiones (no parecer ordinario)
+### Para suavizar peticiones (y no sonar brusco)
 
 | Letón | Español |
 |---|---|
@@ -82,15 +101,16 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 | **Atvainojiet, _____** | Disculpe, _____ |
 | **Vai jums būtu _____ ?** | ¿Tendría usted _____? *(condicional)* |
 
-### Frases de saludo/despedida formal
-
-- **Labdien!** — Buenos días/tardes (formal).
-- **Sveicināti!** — ¡Saludos! (formal).
-- **Uz redzēšanos!** — Hasta luego (formal).
-- **Visu labu!** — ¡Que le vaya bien!
-- **Veiksmi!** — ¡Suerte!
-- **Priecājos jūs satikt!** — Encantado de conocerle.
-- **Liels paldies par jūsu palīdzību.** — Muchas gracias por su ayuda.
+```ejemplo
+# Saludos y despedidas formales
+Labdien! | Buenos días / buenas tardes. | formal
+Sveicināti! | ¡Saludos! | formal
+Uz redzēšanos! | Hasta luego.
+Visu labu! | ¡Que le vaya bien!
+Veiksmi! | ¡Suerte!
+Priecājos jūs satikt! | Encantado/a de conocerle.
+Liels paldies par jūsu palīdzību. | Muchas gracias por su ayuda.
+```
 
 ---
 
@@ -102,12 +122,12 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 |---|---|
 | **restorāns** | restaurante |
 | **kafejnīca** | cafetería |
-| **viesmīlis / viesmīle** | camarero/a |
+| **viesmīlis / viesmīle** | camarero / camarera |
 | **galds** | mesa |
 | **ēdienkarte** | carta / menú |
 | **dzērienu karte** | carta de bebidas |
 | **pasūtīt** | pedir |
-| **dzeramnaudu** | propina |
+| **dzeramnauda** | propina |
 | **rēķins** | cuenta |
 | **brokastis** | desayuno |
 | **pusdienas** | almuerzo |
@@ -115,18 +135,19 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 | **uzkoda** | aperitivo |
 | **galvenais ēdiens** | plato principal |
 | **deserts** | postre |
-| **veģetārietis** | vegetariano |
+| **veģetārietis / veģetāriete** | vegetariano / vegetariana |
 
-### Frases para sobrevivir en un restaurante
-
-- **Vai ir brīvs galds?** — ¿Hay mesa libre?
-- **Vai es drīkstu rezervēt galdu uz divām personām?** — ¿Puedo reservar mesa para dos personas?
-- **Lūdzu, ēdienkarti.** — La carta, por favor.
-- **Es gribētu _____.** — Quisiera _____.
-- **Kāds ir dienas piedāvājums?** — ¿Cuál es el menú del día?
-- **Vai šeit ir veģetāras opcijas?** — ¿Hay opciones vegetarianas?
-- **Ļoti garšīgi, paldies!** — ¡Muy delicioso, gracias!
-- **Rēķinu, lūdzu!** — ¡La cuenta, por favor!
+```ejemplo
+# Frases para sobrevivir en un restaurante
+Vai ir brīvs galds? | ¿Hay mesa libre?
+Vai es drīkstu rezervēt galdu divām personām? | ¿Puedo reservar una mesa para dos personas? | «para X personas» → dativo
+Lūdzu, ēdienkarti. | La carta, por favor.
+Es gribētu zupu. | Quisiera una sopa. | Es gribētu + acusativo
+Kāds ir dienas piedāvājums? | ¿Cuál es el menú del día?
+Vai jums ir veģetāri ēdieni? | ¿Tienen platos vegetarianos?
+Ļoti garšīgi, paldies! | ¡Muy rico, gracias!
+Rēķinu, lūdzu! | ¡La cuenta, por favor!
+```
 
 ### En el hotel
 
@@ -134,7 +155,7 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 |---|---|
 | **viesnīca** | hotel |
 | **reģistratūra** | recepción |
-| **administrators** | recepcionista |
+| **administrators / administratore** | recepcionista |
 | **istaba** | habitación |
 | **vienvietīga istaba** | habitación individual |
 | **divvietīga istaba** | habitación doble |
@@ -146,109 +167,117 @@ Añade **-iet** al stem (o **-jiet** si el stem termina en vocal):
 | **rezervācija** | reserva |
 | **izrakstīšanās** | check-out |
 
-### Frases para el hotel
-
-- **Man ir rezervācija uz vārda _____.** — Tengo una reserva a nombre de _____.
-- **Es vēlos rezervēt istabu uz trim naktīm.** — Quisiera reservar habitación tres noches.
-- **Cikos sākas brokastis?** — ¿A qué hora empieza el desayuno?
-- **Vai istabā ir Wi-Fi?** — ¿Hay Wi-Fi en la habitación?
-- **Es vēlos izrakstīties.** — Quisiera hacer check-out.
+```ejemplo
+# Frases para el hotel
+Man ir rezervācija uz vārda García. | Tengo una reserva a nombre de García.
+Es vēlos rezervēt istabu uz trim naktīm. | Quisiera reservar una habitación para tres noches.
+Cikos sākas brokastis? | ¿A qué hora empieza el desayuno?
+Vai istabā ir Wi-Fi? | ¿Hay wifi en la habitación?
+Es vēlos izrakstīties. | Quisiera hacer el check-out.
+```
 
 ---
 
 ## ⏱ Bloque 5 — Ejercicios (10 min)
 
-### Ejercicio 1 — Imperativo familiar (2sg)
+```practica
+# Ejercicio 1 — Imperativo familiar (tu)
+> Escribe la orden para una persona a la que tuteas.
+lasīt (leer) => lasi
+iet (ir) => ej
+nākt (venir) => nāc
+ēst (comer) => ēd
+dot (dar) => dod
+atpūsties (descansar) => atpūties :: Reflexivo: termina en *-ies*.
+mācīties (estudiar) => mācies :: *Māci!* sería «¡enseña!».
+```
 
-Forma el imperativo:
+```practica
+# Ejercicio 2 — Imperativo formal / plural (jūs)
+> Escribe la orden para un grupo o para alguien a quien tratas de usted.
+lasīt => lasiet
+nākt => nāciet :: Se parte de *nāc* (tu), no de *nākat*.
+dot => dodiet
+atpūsties => atpūtieties :: Reflexivo: termina en *-ieties*.
+```
 
-1. lasīt → ___
-2. iet → ___
-3. nākt → ___
-4. ēst → ___
-5. dot → ___
-6. atpūsties → ___
-7. mācīties → ___
+```practica
+# Ejercicio 3 — Suaviza la orden
+> Convierte la orden en una petición cortés.
+Dod man kafiju! (empieza con *Vai jūs varētu…*) => Vai jūs varētu dot man kafiju | Vai jūs varētu [man dot/man iedot/iedot man] kafiju :: *Varētu* + infinitivo. El objeto sigue en acusativo: kafiju.
+Saki man! → «Quisiera preguntarle algo.» (empieza con *Es gribētu…*) => Es gribētu jums kaut ko [jautāt/pajautāt] | Es gribētu kaut ko [jautāt/pajautāt]
+Pide algo de comer empezando con *Es gribētu pasūtīt…* ~> Es gribētu pasūtīt zupu un salātus.
+```
 
-### Ejercicio 2 — Imperativo formal/plural (jūs)
-
-1. lasīt → ___
-2. nākt → ___
-3. dot → ___
-4. atpūsties → ___
-
-### Ejercicio 3 — Suavizar órdenes
-
-Pasa estas órdenes a forma cortés:
-
-1. Dod man kafiju! → Vai jūs varētu ___?
-2. Saki man! → Es gribētu ___ jautāt.
-3. Pasūtīt! → Es gribētu pasūtīt ___.
-
-### Ejercicio 4 — Diálogo en el restaurante
-
-Traduce:
-
-1. — Buenos días, ¿hay mesa libre para tres personas?
-2. — Sí, por favor pase. ¿Qué desean beber?
-3. — Yo quisiera agua, mi esposa un café.
-4. — ¿Tienen opciones vegetarianas?
-5. — La cuenta, por favor. ¿Aceptan tarjeta?
-6. — Sí, claro. Aquí tiene su recibo. ¡Que les vaya bien!
+```practica
+# Ejercicio 4 — Diálogo en el restaurante
+> Traduce cada línea. En las frases largas hay varias formas correctas: compara con el modelo.
+Buenos días, ¿hay mesa libre para tres personas? ~> Labdien! Vai ir brīvs galds trim personām?
+Sí, pase, por favor. ¿Qué desean beber? ~> Jā, lūdzu, ienāciet! Ko jūs vēlaties dzert?
+Yo quisiera agua, y mi esposa, un café. ~> Es gribētu ūdeni, mana sieva — kafiju.
+¿Tienen opciones vegetarianas? => Vai jums ir veģetāri ēdieni | Vai jums ir veģetārie ēdieni :: En letón se dice «platos vegetarianos»: *veģetāri ēdieni*.
+La cuenta, por favor. => Rēķinu, lūdzu | Lūdzu, rēķinu :: Acusativo: rēķins → rēķinu (se sobreentiende «tráigame»).
+¿Aceptan tarjeta? => Vai (jūs) pieņemat [karti/kartes] | Vai var maksāt ar karti
+Sí, claro. Aquí tiene su recibo. ¡Que les vaya bien! ~> Jā, protams. Lūk, jūsu kvīts. Visu labu!
+```
 
 ---
 
 ## ⏱ Bloque 6 — Mini-quiz (5 min)
 
-1. Imperativo 2sg de *runāt*: ___
-2. Imperativo formal de *iet*: ___
-3. Imperativo de *mācīties* (familiar): ___
-4. Traduce: "Por favor, no fume aquí." *(fumar = smēķēt)*
-5. Traduce: "¿Podría darme el menú?"
+```practica
+# Mini-quiz
+Imperativo de *runāt* (tu) => runā
+Imperativo de *iet* (jūs) => ejiet
+Imperativo de *mācīties* (tu) => mācies
+¿Qué le dices a tu jefe para que pase? ?? Nāc! | *Nāciet! | Nākt! :: Formal o plural → *-iet*. El infinitivo no sirve como orden.
+Por favor, no fume aquí. (fumar = *smēķēt*) => Lūdzu, nesmēķējiet šeit | Lūdzu, šeit nesmēķējiet | Šeit, lūdzu, nesmēķējiet :: Negativo: *ne-* pegado al verbo. smēķē → smēķējiet.
+¿Podría darme la carta? => Vai jūs varētu [man iedot/iedot man/dot man/man dot/man atnest/atnest man] ēdienkarti
+```
 
 ---
 
-## ⏱ Bloque 7 — Conversación
+## ⏱ Bloque 7 — Flashcards (10 min)
 
-Escríbeme **"Modo conversación día 26"**. Escenario doble:
-1. Estás cenando en un restaurante en Rīga.
-2. Después llegas a un hotel a registrarte.
-
-Yo soy el camarero / recepcionista. Tienes que usar imperativos + frases corteses + vocabulario nuevo.
+Abre el [mazo de la Semana 4](#/cards/4) y repasa hoy el vocabulario de restaurante y hotel (*viesmīlis, ēdienkarte, rēķins, atslēga, rezervācija…*). Di cada frase de ejemplo en voz alta.
 
 ---
 
-## Respuestas
+## ⏱ Bloque 8 — Conversación (15 min)
 
-<details>
-<summary>Click para ver</summary>
+Hoy el escenario es doble: primero cenas en un restaurante de Riga y después llegas a un hotel. Escucha los dos diálogos modelo y fíjate en los imperativos formales (*nāciet, atnesiet, parādiet*):
 
-**Ej. 1**: 1. lasi! · 2. ej! · 3. nāc! · 4. ēd! · 5. dod! · 6. atpūties! · 7. mācies!
+```dialogo
+titulo: Restorānā (en el restaurante)
+Viesmīlis: Labvakar! Vai jums ir rezervācija? | ¡Buenas noches! ¿Tienen reserva?
+Pedro: Nē. Vai ir brīvs galds divām personām? | No. ¿Hay una mesa libre para dos personas?
+Viesmīlis: Jā, lūdzu, nāciet! Lūk, ēdienkarte. | Sí, pasen, por favor. Aquí tienen la carta.
+Pedro: Paldies. Es gribētu zupu un zivi, lūdzu. | Gracias. Quisiera sopa y pescado, por favor.
+Viesmīlis: Un ko jūs vēlaties dzert? | ¿Y qué desean beber?
+Pedro: Ūdeni, lūdzu. Un atnesiet, lūdzu, maizi. | Agua, por favor. Y traiga pan, por favor.
+Viesmīlis: Protams. Labu apetīti! | Por supuesto. ¡Buen provecho!
+Pedro: Paldies, bija ļoti garšīgi. Rēķinu, lūdzu! | Gracias, estaba muy rico. ¡La cuenta, por favor!
+```
 
-**Ej. 2**: 1. lasiet! · 2. nāciet! · 3. dodiet! · 4. atpūtieties!
+```dialogo
+titulo: Viesnīcā (en el hotel)
+Administratore: Labdien! Kā es varu jums palīdzēt? | ¡Buenas tardes! ¿En qué puedo ayudarle?
+Pedro: Labdien! Man ir rezervācija uz trim naktīm. | ¡Buenas tardes! Tengo una reserva para tres noches.
+Administratore: Lūdzu, parādiet savu pasi. | Por favor, muéstreme su pasaporte.
+Pedro: Lūdzu. Cikos sākas brokastis? | Aquí tiene. ¿A qué hora empieza el desayuno?
+Administratore: Septiņos. Lūk, jūsu atslēga. Istaba ir trešajā stāvā. | A las siete. Aquí tiene su llave. La habitación está en el tercer piso.
+Pedro: Liels paldies! | ¡Muchas gracias!
+```
 
-**Ej. 3**:
-1. **Vai jūs varētu dot man kafiju?**
-2. **Es gribētu jums kaut ko jautāt.**
-3. **Es gribētu pasūtīt salātus / zupu / etc.**
-
-**Ej. 4**:
-1. **Labdien, vai ir brīvs galds trim personām?**
-2. **Jā, lūdzu, ienāciet. Ko jūs vēlaties dzert?**
-3. **Es gribētu ūdeni, mana sieva — kafiju.**
-4. **Vai jums ir veģetāras opcijas?**
-5. **Rēķinu, lūdzu. Vai jūs pieņemat karti?**
-6. **Jā, protams. Lūk, jūsu kvīts. Visu labu!**
-
-**Mini-quiz**:
-1. **runā!**
-2. **ejiet!**
-3. **mācies!**
-4. **Lūdzu, nesmēķējiet šeit.** *(o **lūdzu, nesmēķē** si tuteas)*
-5. **Vai jūs varētu dot man ēdienkarti?**
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 26»**: hará de camarero y después de recepcionista. Tienes que usar imperativos, frases corteses y el vocabulario nuevo.
 
 ---
 
-**Mañana — Día 27**: **Escritura A2: formularios (anketa)** — la parte 1 de la escritura del examen. Vas a aprender a rellenar cualquier formulario letón.
+## Tu deber para mañana
+
+Antes del día 27 debes poder decir **en voz alta y sin leer**:
+
+- Cinco órdenes en las dos formas: *nāc! / nāciet!*, *lasi! / lasiet!*…
+- Cómo pedir mesa, pedir un plato y pedir la cuenta en un restaurante.
+
+Mañana: **la escritura del examen** — describir a una persona y poner palabras en la forma correcta.

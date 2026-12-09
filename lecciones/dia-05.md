@@ -6,38 +6,44 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Traduce:
-
-- "Leo un libro."
-- "Quiero comer." *(pista: usa gribēt + infinitivo)*
-- "¿Qué haces?"
+```practica
+# Repaso del grupo 3
+> Traduce al letón.
+Leo un libro. => (Es) lasu grāmatu
+Quiero comer. (pista: *gribēt* + infinitivo; comer = *ēst*) => (Es) gribu ēst
+¿Qué haces? => Ko (tu) dari
+```
 
 ---
 
 ## ⏱ Bloque 2 — Verbos grupo 1: irregulares monosilábicos (15 min)
 
-Lee `gramatica/06-verbos-grupo-1-presente.md`. Idea clave:
+La explicación completa está en [Verbos del grupo 1](#/grammar/6). Idea clave:
 
-**Patrón**: verbos con infinitivo **monosilábico** (raíz de una sílaba + -t). Tienen **alternancias** entre infinitivo y presente (ablaut o cambio de consonante).
+**Patrón**: verbos con infinitivo **monosilábico** (raíz de una sílaba + -t). Tienen **alternancias** entre infinitivo y presente (cambio de vocal o de consonante).
 
 Aquí no hay regla 100% predecible — hay que memorizar los más comunes. La buena noticia: son **pocos pero muy usados**.
 
 ### Modelo: *iet* (ir)
 
-| Pronombre | Forma |
-|---|---|
-| es | **eju** |
-| tu | ej |
-| viņš / viņa | iet |
-| mēs | ejam |
-| jūs | ejat |
-| viņi / viņas | iet |
+Toca cada persona para ver y oír la forma:
 
-> 🔑 Stem cambia: infinitivo *iet* → presente *ej-*.
+```conjugacion
+verbo: iet
+significado: ir
+tiempo: presente
+es: ej|u
+tu: ej|
+viņš/viņa: iet|
+mēs: ej|am
+jūs: ej|at
+viņi/viņas: iet|
+nota: La raíz cambia: infinitivo *iet* → presente **ej-**. Solo la 3.ª persona conserva la forma **iet**.
+```
 
-### Los 10 verbos del grupo 1 que más vas a usar
+### Los verbos del grupo 1 que más vas a usar
 
-| Inf. | Sig. | Stem pres. | es | tu | viņš | mēs | jūs | viņi |
+| Inf. | Sig. | Raíz pres. | es | tu | viņš | mēs | jūs | viņi |
 |---|---|---|---|---|---|---|---|---|
 | **iet** | ir | ej- | eju | ej | iet | ejam | ejat | iet |
 | **nākt** | venir | nāk- | nāku | nāc | nāk | nākam | nākat | nāk |
@@ -48,24 +54,33 @@ Aquí no hay regla 100% predecible — hay que memorizar los más comunes. La bu
 | **pirkt** | comprar | pērk- | pērku | pērc | pērk | pērkam | pērkat | pērk |
 | **saukt** | llamar | sauc- | saucu | sauc | sauc | saucam | saucat | sauc |
 | **sākt** | empezar | sāk- | sāku | sāc | sāk | sākam | sākat | sāk |
-| **varēt** | poder | var- | varu | vari | var | varam | varat | var |
 
-> ⚠️ *varēt* tiene infinitivo bisilábico pero el presente conjuga como grupo 1: *varu, vari, var…*. Es la excepción que confirma la regla.
+> ➕ **varēt** (poder) lo vas a usar a todas horas junto a estos verbos (*Es varu iet*, puedo ir): **varu, vari, var, varam, varat, var**. Ojo: no es del grupo 1; su infinitivo tiene dos sílabas y se conjuga como *gribēt* (grupo 3).
 
 ### Patrones repetidos que te ayudan
 
-- **iet → ej-**, **ņemt → ņem-** : pierde la consonante final del inf.
-- **pirkt → pērk- / pērc-**: cambio de vocal i→ē y palatalización en 2sg.
-- **dot → dod-, ēst → ēd-**: la consonante muda se hace sonora.
-- **dzert → dzer-, saukt → sauc-**: cae la -t final.
+- **dzert → dzer-**, **ņemt → ņem-**, **nākt → nāk-**: basta con quitar la -t del infinitivo.
+- **dot → dod-**, **ēst → ēd-**: en presente aparece una **-d-** en la raíz.
+- **pirkt → pērk-**: cambio de vocal i → ē.
+- **nākt, sākt, pirkt → tu nāc, sāc, pērc**: en la 2.ª sg. la k se convierte en **c**.
+- **iet → ej-**: raíz totalmente distinta; apréndela de memoria.
+
+```ejemplo
+# El grupo 1 en frases
+Es eju uz veikalu un pērku maizi. | Voy a la tienda y compro pan.
+Ko tu ēd brokastīs? | ¿Qué comes en el desayuno?
+Viņa nedzer kafiju, viņa dzer tēju. | Ella no bebe café, bebe té.
+Kad tu nāc mājās? | ¿Cuándo vienes a casa?
+Mēs ņemam zupu un salātus. | Tomamos sopa y ensalada.
+```
 
 ### Errores comunes
 
-1. **Decir *es ietu*** ❌ en vez de *es eju*. *iet* nunca conserva su forma de infinitivo en presente.
+1. **Decir *es ietu*** ❌ en vez de *es eju*. En presente, *iet* solo conserva su forma en la 3.ª persona.
 2. **Decir *es ēstu*** ❌ → *es ēdu*.
 3. **Decir *es pirku*** ❌ → *es pērku*.
-4. **Confundir *ņemt* (tomar/agarrar) con *dot* (dar)**: ortografía parecida, sentidos opuestos.
-5. **Olvidar la palatalización en 2sg**: *tu pirc* ❌ → *tu pērc*.
+4. **Confundir *ņemt* (tomar/agarrar) con *dot* (dar)**: significan lo contrario; apréndelos como pareja.
+5. **Olvidar el cambio k → c en 2sg**: *tu pērk* ❌ → *tu pērc* ✅.
 
 ---
 
@@ -136,91 +151,85 @@ Aquí no hay regla 100% predecible — hay que memorizar los más comunes. La bu
 
 ### Frases del restaurante
 
-| Letón | Español |
-|---|---|
-| Es gribu pasūtīt… | Quiero pedir… |
-| Lūdzu, ēdienkarti! | ¡La carta, por favor! |
-| Cik tas maksā? | ¿Cuánto cuesta? |
-| Rēķinu, lūdzu! | ¡La cuenta, por favor! |
-| Garšīgi! | ¡Está delicioso! |
-| Es esmu izsalcis / izsalkusi | Tengo hambre (m/f) |
-| Man slāpst | Tengo sed |
+```ejemplo
+# Frases del restaurante
+Es gribu pasūtīt zupu. | Quiero pedir una sopa. | *Es gribu pasūtīt…* = Quiero pedir…
+Lūdzu, ēdienkarti! | ¡La carta, por favor!
+Cik tas maksā? | ¿Cuánto cuesta?
+Rēķinu, lūdzu! | ¡La cuenta, por favor!
+Garšīgi! | ¡Está delicioso!
+Es esmu izsalcis. | Tengo hambre. | lo dice un hombre (lit. «estoy hambriento»)
+Es esmu izsalkusi. | Tengo hambre. | lo dice una mujer
+Man slāpst. | Tengo sed.
+```
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Conjuga
-
-1. Es _____ uz veikalu. *(iet)*
-2. Mēs _____ maizi un sieru. *(ēst)*
-3. Vai tu _____ kafiju vai tēju? *(dzert)*
-4. Viņa _____ jaunu kleitu. *(pirkt — ojo)*
-5. Lūdzu, _____ man ūdeni! *(dot — imperativo: dod)*
-6. Viņi _____ mājās. *(nākt)*
-
-### Ejercicio 2 — Pedido en un restaurante
-
-Pide en letón:
-
-1. Quiero una sopa y pan.
-2. ¿Cuánto cuesta el café?
-3. Tengo hambre.
-4. ¡La cuenta, por favor!
-5. Está delicioso, gracias.
-
-### Ejercicio 3 — Tu día con comida
-
-Escribe 5 frases describiendo qué comes y bebes en un día normal:
-
+```practica
+# Ejercicio 1 — Conjuga
+> Completa con el verbo en la forma correcta.
+Es ___ uz veikalu. (iet) => eju
+Mēs ___ maizi un sieru. (ēst) => ēdam
+Vai tu ___ kafiju vai tēju? (dzert) => dzer
+Viņa ___ jaunu kleitu. (pirkt) => pērk :: Ojo al cambio de vocal: pirkt → pērk-.
+Lūdzu, ___ man ūdeni! (dot, imperativo) => dod :: El imperativo de *tu* coincide con la 2.ª sg.: *dod!*
+Viņi ___ mājās. (nākt) => nāk
 ```
-No rīta es ēdu _____ un dzeru _____.
-Pusdienās es _____.
-Vakariņās mēs _____.
-Es nekad neēdu _____.
-Mans iecienītākais ēdiens ir _____.
+
+```practica
+# Ejercicio 2 — Pedido en un restaurante
+> Pide en letón.
+Quiero una sopa y pan. => (Es) gribu zupu un maizi :: Lo que pides va en acusativo: zupa → zupu, maize → maizi (lo vemos el día 8).
+¿Cuánto cuesta el café? => Cik maksā kafija
+Tengo hambre. => (Es) esmu [izsalcis/izsalkusi] :: *izsalcis* si eres hombre, *izsalkusi* si eres mujer.
+¡La cuenta, por favor! => Rēķinu, lūdzu | Lūdzu, rēķinu
+Está delicioso, gracias. => Garšīgi, paldies | Ļoti garšīgi, paldies
+```
+
+```practica
+# Ejercicio 3 — Tu día con comida
+> Completa cada frase con lo que comes y bebes en un día normal y compárala con el modelo.
+*No rīta es ēdu … un dzeru …* ~> No rīta es ēdu maizi ar sieru un dzeru kafiju.
+*Pusdienās es …* ~> Pusdienās es ēdu zupu un salātus.
+*Vakariņās mēs …* ~> Vakariņās mēs ēdam zivi ar kartupeļiem.
+*Es nekad neēdu …* ~> Es nekad neēdu gaļu.
+*Mans iecienītākais ēdiens ir …* ~> Mans iecienītākais ēdiens ir zupa.
 ```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. 1ª singular de *iet*: ___
-2. 3ª persona de *pirkt*: ___
-3. ¿Cómo dices "Tengo hambre" (mujer)?
-4. Traduce: "Quiero comprar pan y queso." *(pista: querer + infinitivo)*
-5. ¿*Brokastis* es singular o plural?
+```practica
+# Mini-quiz
+Es ___ uz darbu. (iet) => eju
+Viņš ___ maizi. (pirkt) => pērk
+Tengo hambre. (lo dice una mujer) => (Es) esmu izsalkusi
+Quiero comprar pan y queso. (pista: querer + infinitivo) => (Es) gribu [pirkt/nopirkt] maizi un sieru :: *gribēt* + infinitivo; los objetos, en acusativo.
+¿*Brokastis* es singular o plural? ?? Singular | *Siempre plural | Depende del contexto :: Igual que *pusdienas* y *vakariņas*.
+```
 
 ---
 
 ## ⏱ Bloque 6 — Conversación
 
-Escríbeme **"Modo conversación día 5"**. Tema: **ēdiens** (comida). Escenario: estás en una cafetería en Riga pidiendo el desayuno. Yo soy el camarero.
+Tema de hoy: **ēdiens** (comida). Escenario: estás en una cafetería en Riga pidiendo el desayuno. Escucha el diálogo modelo y luego haz tú de Pedro:
 
----
+```dialogo
+titulo: Kafejnīcā (en la cafetería)
+Viesmīlis: Labrīt! Ko jūs vēlaties? | ¡Buenos días! ¿Qué desea?
+Pedro: Labrīt! Es gribu kafiju ar pienu, lūdzu. | ¡Buenos días! Quiero un café con leche, por favor.
+Viesmīlis: Labi. Vai jūs gribat arī ēst? | Muy bien. ¿Quiere también comer?
+Pedro: Jā, es esmu izsalcis. Es gribu pasūtīt maizi ar sieru. | Sí, tengo hambre. Quiero pedir pan con queso.
+Viesmīlis: Lūdzu, jūsu kafija un maize. Labu apetīti! | Aquí tiene su café y su pan. ¡Buen provecho!
+Pedro: Paldies, ļoti garšīgi! Un rēķinu, lūdzu. | ¡Gracias, está muy rico! Y la cuenta, por favor.
+Viesmīlis: Seši eiro, lūdzu. | Seis euros, por favor.
+Pedro: Lūdzu. Paldies, uz redzēšanos! | Aquí tiene. ¡Gracias, hasta luego!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. eju · 2. ēdam · 3. dzer · 4. pērk · 5. dod · 6. nāk
-
-**Ej. 2**:
-1. **Es gribu zupu un maizi.** *(acusativo: zupu, maizi — lo vemos día 8)*
-2. **Cik maksā kafija?**
-3. **Es esmu izsalcis** (m) / **izsalkusi** (f).
-4. **Rēķinu, lūdzu!**
-5. **Garšīgi, paldies!**
-
-**Mini-quiz**:
-1. **eju**
-2. **pērk**
-3. **Es esmu izsalkusi.**
-4. **Es gribu pirkt maizi un sieru.** *(gribēt + infinitivo, los objetos en acusativo)*
-5. **Plural** (siempre). Lo mismo *pusdienas, vakariņas*.
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 5»**: hará de camarero y te hablará solo en letón; al final te dará el reporte de errores.
 
 ---
 

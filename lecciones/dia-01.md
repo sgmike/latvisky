@@ -19,7 +19,7 @@ Mana ģimene ir liela: māte, tēvs un trīs brāļi. | Mi familia es grande: ma
 Vai jūs runājat angliski? Jā, mazliet. | ¿Habla usted inglés? Sí, un poco.
 ```
 
-> Recuerda: el acento **siempre** cae en la primera sílaba, y las vocales con raya (ā ē ī ū) duran el doble.
+> Recuerda: el acento cae **casi siempre** en la primera sílaba (excepciones: *paldies, labdien, labrīt, labvakar*, que se acentúan en la segunda), y las vocales con raya (ā ē ī ū) duran el doble.
 
 ---
 

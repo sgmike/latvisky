@@ -1,84 +1,105 @@
 # Día 13 — Adjetivos: concordancia + colores y descripciones
 
-**Objetivo del día**: usar adjetivos correctamente concordados con sustantivos en género, número y caso. Describir personas, lugares y objetos.
+**Objetivo del día**: usar los adjetivos bien concordados con el sustantivo en género, número y caso. Describir personas, lugares y objetos.
 
 ---
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Traduce con *ar* + caso correcto:
-- "con mi madre" (sg)
-- "con mis amigos" (pl)
-- "con leche"
+```practica
+# Repaso — *ar* + caso correcto
+> Traduce al letón.
+con mi madre => ar [māti/manu māti/savu māti] :: Singular → acusativo.
+con mis amigos => ar [draugiem/maniem draugiem/saviem draugiem] :: Plural → forma de dativo.
+con leche => ar pienu
+```
 
 ---
 
 ## ⏱ Bloque 2 — Adjetivos: concordancia (15 min)
 
-Lee `gramatica/13-adjetivos-concordancia.md`. Lo esencial:
+La explicación completa está en [Adjetivos: concordancia](#/grammar/13). Aquí va lo esencial.
 
 ### Regla de oro
 
 > **El adjetivo siempre concuerda con el sustantivo en GÉNERO, NÚMERO y CASO.**
 
-### Terminaciones de adjetivos (forma indefinida, nominativo)
+### Terminaciones de los adjetivos (forma indefinida, nominativo)
 
 | | Masculino | Femenino |
 |---|---|---|
 | singular | **-s** (jauns, liels, mazs) | **-a** (jauna, liela, maza) |
 | plural | **-i** (jauni, lieli, mazi) | **-as** (jaunas, lielas, mazas) |
 
-### Ejemplos
+```ejemplo
+# Adjetivo + sustantivo
+**liels** vīrs | un hombre grande | masculino singular
+**liela** māja | una casa grande | femenino singular
+**lieli** vīri | hombres grandes | masculino plural
+**lielas** mājas | casas grandes | femenino plural
+**mazs** bērns | un niño pequeño
+**garš** brālis | un hermano alto | Algunos adjetivos acaban en -š: garš, zaļš, vājš.
+**balta** māja | una casa blanca
+```
 
-| Sustantivo (n.sg) | Adjetivo + sustantivo |
-|---|---|
-| vīrs (m) | **liels vīrs** (un hombre grande) |
-| māsa (f) | **liela māsa** (una hermana mayor) |
-| vīri (m pl) | **lieli vīri** |
-| māsas (f pl) | **lielas māsas** |
-| bērns (m) | **mazs bērns** |
-| māte (f) | **vecā māte** *(definida — culta, "la madre vieja")* |
-| brālis (m, decl. 2) | **garais brālis** *(definido)* o **garš brālis** *(indef.)* |
-| māja (f) | **balta māja** (una casa blanca) |
+### Concordancia con el caso
 
-### Concordancia con caso
+El adjetivo **también cambia con el caso**, en paralelo al sustantivo. Para A2 basta dominar **nominativo + acusativo**, pero aquí tienes todos. Toca cada caso:
 
-El adjetivo **también cambia con el caso**, paralelamente al sustantivo. Para A2 basta dominar **nominativo + acusativo**:
+```declinacion
+palabra: jauns
+significado: joven, nuevo (con sustantivos masculinos)
+genero: adjetivo · masc.
+nom: jaun|s :: Tas ir **jauns** veikals. | Esa es una tienda nueva.
+gen: jaun|a :: Man nav **jauna** telefona. | No tengo un teléfono nuevo.
+dat: jaun|am :: Es palīdzu **jaunam** kolēģim. | Ayudo a un colega nuevo.
+acc: jaun|u :: Mēs pērkam **jaunu** dīvānu. | Compramos un sofá nuevo.
+loc: jaun|ā :: Es dzīvoju **jaunā** dzīvoklī. | Vivo en un apartamento nuevo.
+nom.pl: jaun|i :: Man ir **jauni** draugi. | Tengo amigos nuevos.
+acc.pl: jaun|us :: Es meklēju **jaunus** draugus. | Busco amigos nuevos.
+```
 
-| Caso | M sg | F sg |
-|---|---|---|
-| **Nom** | jauns vīrs | jauna māsa |
-| **Acc** | jaunu vīru | jaunu māsu |
-| **Gen** | jauna vīra | jaunas māsas |
-| **Dat** | jaunam vīram | jaunai māsai |
-| **Loc** | jaunā vīrā | jaunā māsā |
+```declinacion
+palabra: jauna
+significado: joven, nueva (con sustantivos femeninos)
+genero: adjetivo · fem.
+nom: jaun|a :: Tā ir **jauna** māja. | Esa es una casa nueva.
+gen: jaun|as :: Man nav **jaunas** mašīnas. | No tengo un coche nuevo.
+dat: jaun|ai :: Es palīdzu **jaunai** kolēģei. | Ayudo a una colega nueva.
+acc: jaun|u :: Es lasu **jaunu** grāmatu. | Leo un libro nuevo.
+loc: jaun|ā :: Mēs dzīvojam **jaunā** mājā. | Vivimos en una casa nueva.
+nom.pl: jaun|as :: Man ir **jaunas** kurpes. | Tengo zapatos nuevos.
+acc.pl: jaun|as :: Es pērku **jaunas** kurpes. | Compro zapatos nuevos.
+```
 
-> 🔑 **Observa**: en acusativo singular **tanto m como f acaban en -u**. Es el patrón más común y predecible.
+> 🔑 **Observa**: las terminaciones del adjetivo son las mismas que las de *vīrs* (masculino) y *māsa* (femenino). Y en acusativo singular **tanto el masculino como el femenino acaban en -u**: *jaunu vīru*, *jaunu māsu*.
 
 ### Posición
 
-El adjetivo va **ANTES del sustantivo** (como inglés, no como español):
+El adjetivo va **ANTES del sustantivo** (como en inglés, no como en español):
 
 - ✅ **balta māja** (una casa blanca)
 - ❌ *māja balta*
 
+Otra cosa es la frase con *ir*: *Māja **ir** balta* (la casa es blanca).
+
 ### Forma definida vs indefinida (vista rápida — A2 mínimo)
 
-Letón tiene dos formas para casi todos los adjetivos:
+El letón tiene dos formas para casi todos los adjetivos:
 
 | Indefinida | Definida |
 |---|---|
 | balts vīrs (un hombre blanco) | baltais vīrs (el hombre blanco) |
-| balta māja | baltā māja |
+| balta māja (una casa blanca) | baltā māja (la casa blanca) |
 
-Para A2 con la **forma indefinida** basta. La definida la encontrarás leyendo, no es prioritaria producirla.
+Para A2 basta con la **forma indefinida**. La definida la encontrarás leyendo; no es prioritario producirla.
 
 ### Errores comunes
 
-1. **No cambiar el adjetivo con el sustantivo en femenino**: *liels māja* ❌ → *liela māja* ✅.
-2. **Posición tras el sustantivo**: *māja balta* ❌ → *balta māja* ✅.
-3. **Olvidar caso en acusativo**: *Es redzu balts vīrs* ❌ → *Es redzu baltu vīru* ✅.
-4. **Concordancia parcial**: cambiar solo el sustantivo, no el adjetivo. *Es redzu liels vīru* ❌ → *Es redzu lielu vīru* ✅.
+1. **No cambiar el adjetivo con un sustantivo femenino**: *liels māja* ❌ → *liela māja* ✅.
+2. **Ponerlo detrás del sustantivo**: *māja balta* ❌ → *balta māja* ✅.
+3. **Olvidar el caso en acusativo**: *Es redzu balts vīrs* ❌ → *Es redzu baltu vīru* ✅.
+4. **Concordancia a medias**: cambiar solo el sustantivo y no el adjetivo. *Es redzu liels vīru* ❌ → *Es redzu lielu vīru* ✅.
 
 ---
 
@@ -129,7 +150,7 @@ Para A2 con la **forma indefinida** basta. La definida la encontrarás leyendo, 
 
 ### Descripción de personas
 
-| Letón | Español |
+| Letón m / f | Español |
 |---|---|
 | **resns / resna** | gordo/a |
 | **tievs / tieva** | delgado/a |
@@ -139,89 +160,89 @@ Para A2 con la **forma indefinida** basta. La definida la encontrarás leyendo, 
 | **stulbs / stulba** | tonto/a *(coloquial fuerte)* |
 | **jautrs / jautra** | divertido/a |
 | **nopietns / nopietna** | serio/a |
-| **laipnis / laipnā** | amable *(forma definida común)* |
+| **laipns / laipna** | amable |
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Concordancia (nominativo)
+```practica
+# Ejercicio 1 — Concordancia (nominativo)
+> Escribe el adjetivo entre paréntesis en la forma correcta.
+___ māja (liels) => liela :: *Māja* es femenino singular: -a.
+___ ābols (sarkans) => sarkans :: *Ābols* es masculino singular: no cambia.
+___ māsa (jauns) => jauna
+___ istabas (skaists) => skaistas :: Femenino plural: -as.
+___ suņi (mazs) => mazi :: Masculino plural: -i.
+___ kafija (karsts) => karsta :: *Kafija* es femenino.
+```
 
-Pon el adjetivo en la forma correcta:
+```practica
+# Ejercicio 2 — Concordancia (acusativo)
+> El sustantivo ya está en acusativo. Pon el adjetivo en el mismo caso.
+Es redzu ___ vīru. (liels) => lielu
+Mēs pērkam ___ māju. (jauns) => jaunu
+Es lasu ___ grāmatu. (interesants) => interesantu
+Viņa pērk ___ kleitu. (sarkans) => sarkanu :: kleita = vestido.
+Es redzu ___ suņus. (mazs) => mazus :: Masculino plural en acusativo: -us, igual que el sustantivo.
+```
 
-1. **(liels)** māja
-2. **(sarkans)** ābols
-3. **(jauns)** māsa
-4. **(skaists)** istabas
-5. **(mazs)** suņi
-6. **(balta)** kafija — *¿es correcto así?*
+```practica
+# Ejercicio 3 — Describe
+> Traduce al letón.
+Tengo un perro pequeño y negro. => Man ir mazs un melns suns | Man ir mazs, melns suns
+Mi casa es grande y blanca. => Mana māja ir liela un balta
+Esta sopa es muy deliciosa. => Šī zupa ir ļoti garšīga :: *Šī* = esta (femenino).
+Mi hermana es alta y delgada. => Mana māsa ir gara un [tieva/slaida]
+El café está caliente. => Kafija ir karsta :: *Kafija* es femenino → *karsta*.
+Los niños pequeños duermen mucho. => [Mazi/Mazie] bērni daudz guļ | [Mazi/Mazie] bērni guļ daudz
+```
 
-### Ejercicio 2 — Concordancia (acusativo)
-
-1. Es redzu **(liels)** vīr**u**.
-2. Mēs pērkam **(jauns)** māj**u**.
-3. Es lasu **(interesants)** grāmat**u**.
-4. Viņa pērk **(sarkans)** kleit**u**. *(kleita = vestido f4)*
-
-### Ejercicio 3 — Describe
-
-Escribe en letón:
-
-1. Tengo un perro pequeño y negro.
-2. Mi casa es grande y blanca.
-3. Esta sopa es muy deliciosa.
-4. Mi hermana es alta y delgada.
-5. El café está caliente. *(usa *ir karsta***)*
-6. Los niños pequeños duermen mucho.
-
-### Ejercicio 4 — Tu retrato
-
-Escribe 5 frases describiéndote físicamente y por carácter. Usa al menos 5 adjetivos concordados.
+```practica
+# Ejercicio 4 — Tu retrato
+> Descríbete en cinco frases, por fuera y por dentro. Usa al menos cinco adjetivos bien concordados y compara con el modelo.
+Di cómo eres de estatura. ~> Es esmu garš. (mujer: Es esmu gara.)
+Di cómo es tu pelo. ~> Man ir īsi, melni mati.
+Di de qué color son tus ojos. ~> Man ir brūnas acis.
+Di cómo es tu carácter. ~> Es esmu jautrs un laipns. (mujer: Es esmu jautra un laipna.)
+Di cómo no eres. ~> Es neesmu nopietns. (mujer: Es neesmu nopietna.)
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. "Una casa blanca" en letón: ___
-2. "Veo una casa blanca": ___
-3. ¿Va el adjetivo antes o después del sustantivo?
-4. "Hombres altos" en nominativo: ___
-5. Traduce: "Mi madre es vieja y baja." *(baja = maza)*
+```practica
+# Mini-quiz
+una casa blanca => balta māja
+Veo una casa blanca. => (Es) redzu baltu māju :: En acusativo cambian los dos: *baltu māju*.
+¿Dónde va el adjetivo? ?? *Antes del sustantivo | Después del sustantivo | Da igual :: Se dice *balta māja*, como en inglés.
+hombres altos (en nominativo) => gari vīri
+Mi madre es vieja y baja. => Mana māte ir veca un maza :: Aquí «baja» = *maza*.
+¿Cuál es correcta? ?? Es redzu liels vīru. | Es redzu lielu vīrs. | *Es redzu lielu vīru. :: Adjetivo y sustantivo van los dos en acusativo.
+```
 
 ---
 
-## ⏱ Bloque 6 — Conversación
+## ⏱ Bloque 6 — Conversación (15 min)
 
-Escríbeme **"Modo conversación día 13"**. Tema: **portrets** (retrato). Vas a describir físicamente y por personalidad a 2 personas (tu pareja, padre, amigo). Yo te corrijo concordancia.
+Este es el diálogo modelo de hoy. Escúchalo entero y luego describe tú a alguien de tu familia:
 
----
+```dialogo
+titulo: Kāds viņš ir? (¿cómo es él?)
+Anna: Pedro, vai tev ir brālis? | Pedro, ¿tienes un hermano?
+Pedro: Jā, man ir brālis. Viņu sauc Luiss. | Sí, tengo un hermano. Se llama Luis.
+Anna: Kāds viņš ir? | ¿Cómo es?
+Pedro: Viņš ir garš un stiprs. Viņam ir melni mati un brūnas acis. | Es alto y fuerte. Tiene el pelo negro y los ojos marrones.
+Anna: Un kāds ir viņa raksturs? | ¿Y cómo es su carácter?
+Pedro: Viņš ir jautrs un ļoti laipns. Un kāda ir tava māsa? | Es divertido y muy amable. ¿Y cómo es tu hermana?
+Anna: Mana māsa ir maza un tieva. Viņai ir gari, gaiši mati. | Mi hermana es bajita y delgada. Tiene el pelo largo y rubio.
+Pedro: Vai viņa arī ir jautra? | ¿Ella también es divertida?
+Anna: Nē, viņa ir nopietna, bet ļoti gudra. | No, es seria, pero muy lista.
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. **liela** māja · 2. **sarkans** ābols · 3. **jauna** māsa · 4. **skaistas** istabas · 5. **mazi** suņi · 6. La forma del adjetivo es correcta (*balta* fem sg para fem sg *kafija*). ✓
-
-**Ej. 2**: 1. **lielu** · 2. **jaunu** · 3. **interesantu** · 4. **sarkanu**
-
-**Ej. 3**:
-1. **Man ir mazs un melns suns.**
-2. **Mana māja ir liela un balta.**
-3. **Šī zupa ir ļoti garšīga.** *(šī = esta, fem)*
-4. **Mana māsa ir gara un tieva.**
-5. **Kafija ir karsta.**
-6. **Mazi bērni daudz guļ.** *(daudz + guļ; "duermen mucho")*
-
-**Mini-quiz**:
-1. **balta māja**
-2. **Es redzu baltu māju.** *(acc, adjetivo y sustantivo concuerdan)*
-3. **Antes.**
-4. **gari vīri**
-5. **Mana māte ir veca un maza.**
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 13»**. Tema: **portrets** (retrato). Vas a describir físicamente y por su personalidad a dos personas (tu pareja, tu padre, un amigo…). Claude te corregirá la concordancia.
 
 ---
 
-**Mañana — Día 14**: **Quiz Semanal 2** + repaso de los 5 casos vistos (Nom, Acc, Gen, Dat, Loc, instrumental con *ar*). El más importante de los quizzes hasta ahora.
+**Mañana — Día 14**: **Quiz Semanal 2** + repaso de los casos vistos (nominativo, acusativo, genitivo, dativo, locativo e instrumental con *ar*). El quiz más importante hasta ahora.

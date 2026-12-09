@@ -2,40 +2,51 @@
 
 ## Qué es
 
-El dativo expresa **a quién / para quién**. Responde a *Kam?* (¿A quién?). Es uno de los casos más usados en letón porque:
+El dativo expresa **a quién / para quién**. Responde a *Kam?* (¿a quién?). Es uno de los casos más usados en letón porque:
 
-- Construye "tener" (Man ir...)
-- Construye gustos (Man patīk...)
-- Marca destinatarios
+- Construye «tener» (*Man ir…*)
+- Construye los gustos (*Man patīk…*)
+- Marca al destinatario
 - Lo rigen muchos verbos comunes
 
 ## Terminaciones
 
-### Dativo singular
+Toca cada caso para ver y oír la forma, en singular y en plural:
 
-| Decl. | Nom. sg | Dat. sg |
+```declinacion
+palabra: draugs
+significado: amigo
+genero: masc · 1.ª decl.
+nom: draug|s :: Mans **draugs** dzīvo Rīgā. | Mi amigo vive en Riga.
+dat: draug|am :: Es rakstu **draugam**. | Le escribo a un amigo.
+nom.pl: draug|i :: Mani **draugi** ir latvieši. | Mis amigos son letones.
+dat.pl: draug|iem :: Es rakstu **draugiem**. | Les escribo a mis amigos.
+nota: Masculino: dativo singular en **-m** (-am / -im / -um), dativo plural siempre en **-iem**.
+```
+
+```declinacion
+palabra: māsa
+significado: hermana
+genero: fem · 4.ª decl.
+nom: mās|a :: Mana **māsa** dzīvo Rīgā. | Mi hermana vive en Riga.
+dat: mās|ai :: Es dodu **māsai** dāvanu. | Le doy un regalo a mi hermana.
+nom.pl: mās|as :: Manas **māsas** ir studentes. | Mis hermanas son estudiantes.
+dat.pl: mās|ām :: Es rakstu **māsām**. | Les escribo a mis hermanas.
+nota: Femenino: dativo singular en **-i** (-ai / -ei / -ij), dativo plural en **-ām / -ēm / -īm**.
+```
+
+### Las seis declinaciones
+
+| Decl. | Nom. → Dat. singular | Nom. → Dat. plural |
 |---|---|---|
-| 1 (m) | vīr**s** | vīr**am** |
-| 2 (m) | brāl**is** | brāl**im** |
-| 3 (m) | tirg**us** | tirg**um** |
-| 4 (f) | mās**a** | mās**ai** |
-| 5 (f) | māt**e** | māt**ei** |
-| 6 (f) | gov**s** | gov**ij** |
+| 1 (m) | vīr**s** → vīr**am** | vīr**i** → vīr**iem** |
+| 2 (m) | brāl**is** → brāl**im** | brāļ**i** → brāļ**iem** |
+| 3 (m) | tirg**us** → tirg**um** | tirg**i** → tirg**iem** |
+| 4 (f) | mās**a** → mās**ai** | mās**as** → mās**ām** |
+| 5 (f) | māt**e** → māt**ei** | māt**es** → māt**ēm** |
+| 6 (f) | gov**s** → gov**ij** | gov**is** → gov**īm** |
 
-> 🔑 **Memo**: masc dat. sg termina en **-m** (am/im/um). Fem dat. sg termina en **-i** (ai/ei/ij).
-
-### Dativo plural
-
-| Decl. | Nom. pl | Dat. pl |
-|---|---|---|
-| 1 (m) | vīr**i** | vīr**iem** |
-| 2 (m) | brāļ**i** | brāļ**iem** |
-| 3 (m) | tirg**i** | tirg**iem** |
-| 4 (f) | mās**as** | mās**ām** |
-| 5 (f) | māt**es** | māt**ēm** |
-| 6 (f) | gov**is** | gov**īm** |
-
-> 🔑 **Memo**: dat. pl masc → **-iem** siempre. Dat. pl fem → **-ām/-ēm/-īm**.
+> 📌 *Suns* (perro) es de la 2.ª declinación: dativo *sunim*.
 
 ## Pronombres en dativo
 
@@ -52,17 +63,20 @@ El dativo expresa **a quién / para quién**. Responde a *Kam?* (¿A quién?). E
 
 ## Cuándo se usa el dativo
 
-### 1. Objeto indirecto ("a quien")
+### 1. Objeto indirecto («a quién»)
 
-- Es dodu **māsai** dāvanu. — Le doy un regalo a mi hermana.
-- Viņš raksta **mātei**. — Le escribe a su madre.
-- Skolotāja māca **bērniem** matemātiku.
+```ejemplo
+# ¿A quién? — Kam?
+Es dodu **māsai** dāvanu. | Le doy un regalo a mi hermana.
+Viņš raksta **mātei**. | Le escribe a su madre.
+Skolotāja māca **bērniem** matemātiku. | La maestra les enseña matemáticas a los niños.
+```
 
-### 2. Construcción "tener"
+### 2. Construcción «tener»
 
 - **Man** ir suns. — Tengo un perro.
-- **Tev** nav laika.
-- **Mums** ir liela ģimene.
+- **Tev** nav laika. — No tienes tiempo.
+- **Mums** ir liela ģimene. — Tenemos una familia grande.
 
 ### 3. Verbos que rigen dativo
 
@@ -75,97 +89,90 @@ El dativo expresa **a quién / para quién**. Responde a *Kam?* (¿A quién?). E
 | **piedot** | perdonar |
 | **ticēt** | creer (a alguien) |
 | **sekot** | seguir |
-| **kavēt** | molestar / interrumpir |
-| **derēt** | quedar/sentar bien (ropa) |
+| **derēt** | quedar / sentar bien (ropa) |
 
 ### 4. Edad
 
-- **Man** ir 30 gadi.
-- **Cik tev** ir gadu?
+- **Man** ir trīsdesmit gadi. — Tengo 30 años.
+- Cik **tev** gadu? — ¿Cuántos años tienes?
 
-### 5. Algunas preposiciones modernas
+### 5. Con preposiciones
 
-- **pa** + dat. (por, a lo largo de): pa **ielu** (por la calle)
-- **līdz** + dat. (hasta): līdz **rītam** (hasta mañana)
-- **pirms** + dat. (antes de): pirms **vakariņām**
+- En singular rigen dativo **līdz** (hasta), **blakus** (al lado de) y **pretī** (enfrente de): *līdz rītam* (hasta mañana), *blakus bankai* (al lado del banco), *pretī tirgum* (enfrente del mercado).
+- En **plural, todas las preposiciones** van con la forma de dativo, aunque en singular rijan genitivo o acusativo: *pirms vakariņām* (antes de la cena), *pēc pusdienām* (después del almuerzo), *bez bērniem* (sin niños), *pie vecākiem* (en casa de los padres), *uz veikaliem* (a las tiendas), *ar draugiem* (con amigos).
 
 ### 6. Necesidad impersonal
 
-- **Man** vajag naudas. — Necesito dinero. (lit. "a mí hace falta dinero")
-- **Tev** jāstrādā. — Tienes que trabajar. *(introduciremos *jā-* día 23)*
+- **Man** vajag naudas. — Necesito dinero. (lit. «a mí hace falta dinero»)
+- **Tev** jāstrādā. — Tienes que trabajar. (La construcción con *jā-* llega el día 23.)
 
-## La estructura "Man patīk X"
+## La estructura «Man patīk X»
 
 Es la más usada para expresar gustos. Memoriza la fórmula:
 
-> **[dativo persona]** + **patīk / nepatīk** + **[nominativo cosa o infinitivo]**
+> **[persona en dativo]** + **patīk / nepatīk** + **[cosa en nominativo o infinitivo]**
 
-- Man patīk **kafija**. (sg → patīk)
-- Man patīk **kafija un tēja**. (pl → patīk también, igual forma)
-- Bērniem patīk **suņi**. (a los niños les gustan los perros)
-- Man patīk **lasīt**. (me gusta leer)
-- Man nepatīk, ka… (no me gusta que…)
+```ejemplo
+# Man patīk…
+Man patīk **kafija**. | Me gusta el café. | una cosa → patīk
+Man patīk **kafija un tēja**. | Me gustan el café y el té. | varias cosas → patīk también
+Bērniem patīk **suņi**. | A los niños les gustan los perros.
+Man patīk **lasīt**. | Me gusta leer. | con infinitivo
+```
 
-> ⚠️ Recuerda: **el verbo concuerda con el NOMINATIVO** (la cosa), no con el dativo (la persona). *Mums **patīk** ābols / āboli* — siempre es *patīk* (3ª persona).
+También puedes continuar con una frase: *Man nepatīk, ka…* (no me gusta que…).
+
+> ⚠️ Recuerda: **el verbo concuerda con el NOMINATIVO** (la cosa), no con el dativo (la persona). *Mums **patīk** ābols / āboli*: siempre es *patīk* (3.ª persona).
 
 ## *Patikt* vs *garšot*
 
 - **patikt** = gustar (general: cualquier cosa)
-- **garšot** = saber a, gustar de comida y bebida
+- **garšot** = saber bien, gustar (solo comida y bebida)
 
-| Frase correcta | Frase incorrecta |
+| Frase correcta | Comentario |
 |---|---|
-| Man patīk Rīga. | ❌ Man garšo Rīga (Riga no se come) |
-| Man garšo zupa. | Man patīk zupa también vale, pero es más débil |
-| Man patīk lasīt. | ❌ Man garšo lasīt |
+| Man patīk Rīga. | ❌ *Man garšo Rīga* (Riga no se come) |
+| Man garšo zupa. | *Man patīk zupa* también vale, pero es menos específico |
+| Man patīk lasīt. | ❌ *Man garšo lasīt* |
 
 ## Errores comunes
 
-1. **Calcar "yo gusto"** (estructura española) — ❌ *Es patīk kafija* → ✅ *Man patīk kafija*.
+1. **Calcar «yo gusto»** (estructura española) — ❌ *Es patīk kafija* → ✅ *Man patīk kafija*.
 2. **Concordar el verbo con la persona en dativo** — ❌ *Man patīku kafija* → ✅ *Man patīk kafija*.
-3. **Confundir dat. sg con dat. pl**: *mātei* (a la madre, sg) vs *mātēm* (a las madres, pl).
-4. **Olvidar la "i" final fem**: ❌ *mātea* → ✅ *mātei*.
+3. **Confundir dativo singular con dativo plural**: *mātei* (a la madre, sg.) vs *mātēm* (a las madres, pl.).
+4. **Usar el nominativo para la persona**: ❌ *Māte patīk kafija* → ✅ *Mātei patīk kafija*.
 
 ## Ejercicios
 
-### Ej. 1 — Pasa al dativo
+```practica
+# Ej. 1 — Pasa al dativo
+> Escribe la forma de dativo.
+Dativo de *tēvs*. => tēvam
+Dativo de *māte*. => mātei
+Dativo de *brālis*. => brālim
+Dativo de *māsa*. => māsai
+Dativo de *bērns*. => bērnam
+Dativo plural de *brāļi*. => brāļiem :: Masculino plural: siempre -iem.
+Dativo plural de *māsas*. => māsām
+```
 
-1. tēvs → ___
-2. māte → ___
-3. brālis → ___
-4. māsa → ___
-5. bērns → ___
-6. brāļi → ___
-7. māsas → ___
+```practica
+# Ej. 2 — ¿Patīk o garšo?
+> Completa con el verbo más adecuado.
+banco: patīk | garšo
+Man ___ klasiskā mūzika. => patīk
+Bērniem ___ saldējums. => garšo | patīk :: Helado: comida → lo natural es *garšot*.
+Vai jums ___ Latvija? => patīk :: Un país no se come: *patikt*.
+Viņai ___ kafija ar pienu. => garšo | patīk
+Man ___ ceļot. => patīk :: Con infinitivo, siempre *patikt*.
+```
 
-### Ej. 2 — *Patikt* / *garšot*
-
-1. Man _____ klasiskā mūzika.
-2. Bērniem _____ saldējums.
-3. Vai jums _____ Latvija?
-4. Viņai _____ kafija ar pienu.
-5. Man _____ ceļot.
-
-### Ej. 3 — Traduce
-
-1. Le doy un libro a mi hermano.
-2. ¿Te gusta el café?
-3. A los niños les gustan los perros.
-4. La camisa le queda bien a él. *(camisa = krekls; quedar bien = derēt)*
-5. Tengo 25 años.
-
-<details>
-<summary>Respuestas</summary>
-
-**Ej. 1**: 1. tēvam · 2. mātei · 3. brālim · 4. māsai · 5. bērnam · 6. brāļiem · 7. māsām
-
-**Ej. 2**: 1. patīk · 2. garšo · 3. patīk · 4. garšo (o patīk) · 5. patīk *(infinitivo)*
-
-**Ej. 3**:
-1. **Es dodu brālim grāmatu.**
-2. **Vai tev garšo kafija?** (o **patīk kafija**)
-3. **Bērniem patīk suņi.**
-4. **Krekls viņam der.** *(der = 3sg de derēt; der → dat. de la persona)*
-5. **Man ir divdesmit pieci gadi.**
-
-</details>
+```practica
+# Ej. 3 — Traduce
+> Traduce al letón.
+Le doy un libro a mi hermano. => (Es) dodu [brālim/savam brālim/manam brālim] grāmatu | (Es) dodu grāmatu [brālim/savam brālim/manam brālim]
+¿Te gusta el café? => (Vai) tev [garšo/patīk] kafija
+A los niños les gustan los perros. => Bērniem patīk suņi
+La camisa le queda bien a él. => Krekls viņam (labi) der | Viņam (labi) der krekls :: *Der* = 3.ª persona de *derēt*. La persona va en dativo: *viņam*.
+Tengo 25 años. => Man ir divdesmit pieci gadi :: 25 acaba en *pieci* → nominativo plural: *gadi*.
+```

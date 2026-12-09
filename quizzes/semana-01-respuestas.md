@@ -4,8 +4,8 @@
 
 ## Respuestas y rúbrica
 
-### 1. Pronunciación → **b) PAL-dies**
-El acento en letón **siempre** cae en la primera sílaba.
+### 1. Pronunciación → **b) VA-lo-da**
+El acento en letón cae **casi siempre** en la primera sílaba. Excepciones conocidas: *paldies, labdien, labrīt, labvakar* (segunda sílaba).
 
 ### 2. *būt* → **esat**
 *Jūs esat* (formal singular o plural).

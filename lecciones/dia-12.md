@@ -1,80 +1,92 @@
 # Día 12 — Instrumental + preposición *ar* + Transporte
 
-**Objetivo del día**: usar correctamente la preposición *ar* ("con") con el caso correcto, y manejar el vocabulario de medios de transporte.
+**Objetivo del día**: usar la preposición *ar* («con») con el caso correcto y manejar el vocabulario de los medios de transporte.
 
 ---
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Pasa al locativo:
-- veikals, dzīvoklis, Latvija, parki (pl)
-
-¿Cuál es la diferencia entre *Es esmu birojā* y *Es eju uz biroju*?
+```practica
+# Repaso — Locativo
+> Sin mirar la lección de ayer.
+Locativo de *veikals*. => veikalā
+Locativo de *dzīvoklis*. => dzīvoklī
+Locativo de *Latvija*. => Latvijā
+Locativo plural de *parki*. => parkos
+¿Qué diferencia hay entre *Es esmu birojā* y *Es eju uz biroju*? ?? No hay diferencia | La primera dice adónde voy y la segunda dónde estoy | *La primera dice dónde estoy (locativo) y la segunda adónde voy (uz + acusativo)
+```
 
 ---
 
 ## ⏱ Bloque 2 — El instrumental y *ar* (15 min)
 
-Lee `gramatica/12-instrumental-y-ar.md`. Esencial:
+La explicación completa está en [Instrumental y preposición *ar*](#/grammar/12). Aquí va lo esencial.
 
-### El "caso instrumental" en letón
+### El «caso instrumental» en letón
 
-El instrumental (lo que indica "con qué" o "con quién") **no tiene terminaciones propias** en letón moderno. Se ha fusionado con otros casos:
+El instrumental (lo que indica «con qué» o «con quién») **no tiene terminaciones propias** en letón moderno. Toma prestadas las de otros casos:
 
-> 👉 **En singular** → se usa **acusativo**
-> 👉 **En plural** → se usa **dativo**
+> 👉 **En singular** → forma de **acusativo**
+> 👉 **En plural** → forma de **dativo**
 
-Y SIEMPRE va acompañado de la preposición **ar** (con).
+Y va SIEMPRE con la preposición **ar** (con).
 
 ### Fórmula práctica
 
-| Número | Caso | Ejemplo |
-|---|---|---|
-| singular | **ar + acusativo** | ar **maizi** (con pan), ar **draugu** (con un amigo) |
-| plural | **ar + dativo** | ar **draugiem** (con amigos), ar **māsām** (con hermanas) |
+Toca los casos y compara: el instrumental es igual al acusativo en singular y al dativo en plural.
 
-### Ejemplos completos
+```declinacion
+palabra: draugs
+significado: amigo
+genero: masc · 1.ª decl.
+nom: draug|s :: Mans **draugs** dzīvo Rīgā. | Mi amigo vive en Riga.
+dat: draug|am :: Es rakstu **draugam**. | Le escribo a un amigo.
+acc: draug|u :: Es gaidu **draugu**. | Espero a un amigo.
+ins: ar draug|u :: Es runāju **ar draugu**. | Hablo con un amigo.
+nom.pl: draug|i :: Mani **draugi** ir latvieši. | Mis amigos son letones.
+dat.pl: draug|iem :: Es rakstu **draugiem**. | Les escribo a mis amigos.
+acc.pl: draug|us :: Es gaidu **draugus**. | Espero a mis amigos.
+ins.pl: ar draug|iem :: Es dzīvoju **ar draugiem**. | Vivo con amigos.
+nota: Singular: *ar* + acusativo (*ar draugu*, *ar maizi*). Plural: *ar* + dativo (*ar draugiem*, *ar māsām*).
+```
 
-| Letón | Español | Análisis |
-|---|---|---|
-| Es dzeru kafiju **ar pienu**. | Bebo café con leche. | ar + acc sg (piens → pienu) |
-| Es eju kino **ar draugu**. | Voy al cine con un amigo. | ar + acc sg |
-| Mēs ceļojam **ar mašīnu**. | Viajamos en coche. | ar + acc sg (medio) |
-| Bērns spēlē **ar kaķi**. | El niño juega con el gato. | ar + acc sg |
-| Es dzīvoju **ar vecākiem**. | Vivo con mis padres. | ar + dat pl |
-| Mēs runājam **ar bērniem**. | Hablamos con los niños. | ar + dat pl |
+```ejemplo
+# Ar en frases completas
+Es dzeru kafiju **ar pienu**. | Bebo café con leche. | singular: piens → pienu
+Es eju uz kino **ar draugu**. | Voy al cine con un amigo. | singular: draugs → draugu
+Mēs ceļojam **ar mašīnu**. | Viajamos en coche. | singular: el medio de transporte también va con *ar*
+Bērns spēlējas **ar kaķi**. | El niño juega con el gato. | singular: kaķis → kaķi · *spēlēties ar* = jugar con
+Es dzīvoju **ar vecākiem**. | Vivo con mis padres. | plural: vecāki → vecākiem
+Mēs runājam **ar bērniem**. | Hablamos con los niños. | plural: bērni → bērniem
+```
 
 ### Los 4 usos de *ar*
 
-1. **Compañía** (con quién):
-   - Es runāju **ar māti**. (Hablo con mi madre.)
+```ejemplo
+# Para qué sirve ar
+Es runāju **ar māti**. | Hablo con mi madre. | 1. Compañía: ¿con quién?
+Es rakstu **ar pildspalvu**. | Escribo con bolígrafo. | 2. Instrumento: ¿con qué?
+Mēs braucam **ar autobusu**. | Vamos en autobús. | 2. Medio de transporte
+vīrs **ar bārdu** | un hombre con barba | 3. Característica
+māja **ar dārzu** | una casa con jardín | 3. Característica
+tēja **ar medu** | té con miel | 4. Acompañamiento de comida y bebida
+maize **ar sieru** | pan con queso | 4. Acompañamiento de comida y bebida
+```
 
-2. **Instrumento / medio** (con qué):
-   - Es rakstu **ar pildspalvu**. (Escribo con bolígrafo.)
-   - Mēs braucam **ar autobusu**. (Vamos en autobús.)
+### «A pie» — caso especial
 
-3. **Característica** (con qué tiene):
-   - Vīrs **ar bārdu**. (Un hombre con barba.)
-   - Māja **ar dārzu**. (Una casa con jardín.)
-
-4. **Acompañamiento de comida/bebida**:
-   - Tēja **ar medu**. (Té con miel.)
-   - Maize **ar sieru**. (Pan con queso.)
-
-### "A pie" — caso especial
-
-Para "a pie" se usa **kājām** (literalmente "a las piernas" en dativo plural):
+Para «a pie» se usa **kājām** (forma de dativo plural de *kāja*, sin preposición):
 
 - Es eju **kājām**. (Voy a pie.)
 
-NO se dice *ar kājām* (suena como "con piernas").
+NO se dice *ar kājām* (sonaría a «con piernas»).
 
 ### Errores comunes
 
-1. **Decir *ar piens*** ❌ → *ar pienu* ✅ (acc sg).
-2. **Decir *ar draugi*** ❌ → *ar draugiem* ✅ (dat pl).
-3. **Usar *ar* para significar "en" (locativo)**: *Es esmu ar biroju* ❌ → *Es esmu birojā* ✅.
-4. **Olvidar que *ar* + plural usa dativo, no acusativo**: *Mēs runājam ar bērnus* ❌ → *...ar bērniem* ✅.
+1. **Decir *ar piens*** ❌ → *ar pienu* ✅ (acusativo singular).
+2. **Decir *ar draugi*** ❌ → *ar draugiem* ✅ (dativo plural).
+3. **Usar *ar* para decir «en» (locativo)**: *Es esmu ar biroju* ❌ → *Es esmu birojā* ✅.
+4. **Olvidar que *ar* + plural pide dativo, no acusativo**: *Mēs runājam ar bērnus* ❌ → *…ar bērniem* ✅.
 
 ---
 
@@ -107,96 +119,91 @@ NO se dice *ar kājām* (suena como "con piernas").
 | **lidot** | volar | Lidmašīna lido virs Latvijas. |
 | **kuģot** | navegar | Mēs kuģojam pa upi. |
 | **skriet** | correr | Es skreju katru rītu. |
-| **doties** | dirigirse | Es dodos uz Rīgu. *(refl. -ties)* |
+| **doties** | dirigirse | Es dodos uz Rīgu. *(reflexivo, -ties)* |
 
-> 💡 **Iet vs braukt**: si vas a pie, usa **iet**. Si vas en cualquier vehículo, **braukt**. El verbo cambia, *no la preposición*.
+> 💡 **Iet vs braukt**: si vas a pie, usa **iet**. Si vas en cualquier vehículo, **braukt**. Cambia el verbo, *no la preposición*.
 
-### Frases de transporte
-
-- **Cikos atiet autobuss?** — ¿A qué hora sale el autobús?
-- **Cik maksā biļete?** — ¿Cuánto cuesta el boleto?
-- **Vienu biļeti uz Rīgu, lūdzu.** — Un boleto a Riga, por favor.
-- **Vai šis vilciens iet uz Liepāju?** — ¿Este tren va a Liepāja?
-- **Es kavējos.** — Llego tarde.
-- **Es laikā.** — Llego a tiempo.
+```ejemplo
+# Frases de transporte
+Cikos atiet autobuss? | ¿A qué hora sale el autobús?
+Cik maksā biļete? | ¿Cuánto cuesta el boleto?
+Vienu biļeti uz Rīgu, lūdzu. | Un boleto a Riga, por favor.
+Vai šis vilciens iet uz Liepāju? | ¿Este tren va a Liepāja?
+Es kavējos. | Llego tarde.
+Es būšu laikā. | Llegaré a tiempo.
+```
 
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — *ar* + caso correcto
+```practica
+# Ejercicio 1 — *ar* + caso correcto
+> Escribe la palabra entre paréntesis en la forma que pide *ar*.
+Es runāju ar ___. (māte) => māti :: Singular → acusativo.
+Mēs braucam ar ___. (vilciens) => vilcienu
+Bērns spēlējas ar ___. (suns) => suni :: *Suns* es de la 2.ª decl.: acusativo *suni*.
+Es dzīvoju ar ___. (draugi) => draugiem :: Plural → forma de dativo.
+Tēja ar ___. (citrons) => citronu :: citrons = limón.
+Viņa raksta ar ___. (pildspalva) => pildspalvu
+Es eju uz kino ar ___. (māsa) => māsu
+Mēs runājam ar ___. (skolotāji) => skolotājiem :: Plural → forma de dativo.
+```
 
-Completa:
+```practica
+# Ejercicio 2 — ¿Iet o braukt?
+> Completa con la forma correcta de *iet* (a pie) o *braukt* (en vehículo).
+Es ___ uz darbu ar autobusu. => braucu :: En vehículo → *braukt*.
+Es ___ uz veikalu kājām. => eju :: A pie → *iet*.
+Mēs ___ uz Liepāju ar vilcienu. => braucam
+Vai tu ___ uz darbu kājām? => ej :: *Iet*: es eju, tu ej, viņš iet.
+Vai jūs ___ uz Rīgu ar mašīnu? => braucat
+```
 
-1. Es runāju ___ (māte). *(sg)*
-2. Mēs braucam ___ (vilciens).
-3. Bērns spēlē ___ (suns). *(sg)*
-4. Es dzīvoju ___ (draugi). *(pl)*
-5. Tēja ___ (citrons). *(limón → sg)*
-6. Viņa raksta ___ (pildspalva).
-7. Es eju kino ___ (māsa). *(sg)*
-8. Mēs runājam ___ (skolotāji). *(pl)*
-
-### Ejercicio 2 — *iet* vs *braukt*
-
-Elige el verbo correcto:
-
-1. Es _____ uz darbu ar autobusu.
-2. Es _____ uz veikalu kājām.
-3. Mēs _____ uz Liepāju ar vilcienu.
-4. Tu _____ kājām vai ar mašīnu?
-
-### Ejercicio 3 — Traduce
-
-1. Voy al trabajo en coche.
-2. Vivo con mi familia.
-3. Tomamos café con leche.
-4. ¿A qué hora sale el tren a Riga?
-5. Tres boletos a Liepāja, por favor.
+```practica
+# Ejercicio 3 — Traduce
+> Traduce al letón.
+Voy al trabajo en coche. => (Es) braucu uz darbu ar [mašīnu/auto]
+Vivo con mi familia. => (Es) dzīvoju ar [savu ģimeni/ģimeni/manu ģimeni] | (Es) dzīvoju kopā ar [savu ģimeni/ģimeni/manu ģimeni] :: *Savu* = «mi propia» (posesivo reflexivo, lo vemos el día 18).
+Tomamos café con leche. => (Mēs) dzeram kafiju ar pienu
+¿A qué hora sale el tren a Riga? => Cikos atiet vilciens uz Rīgu | Cikos vilciens atiet uz Rīgu
+Tres boletos a Liepāja, por favor. => Trīs biļetes uz Liepāju, lūdzu
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. ¿*Ar* + acc o + dat para "con mi padre"? (sg)
-2. ¿*Ar* + acc o + dat para "con mis padres"? (pl)
-3. ¿Cómo dices "a pie"?
-4. Traduce: "Hablo con mis hermanas." *(hermanas pl)*
-5. ¿*Iet* o *braukt* para ir en bici?
+```practica
+# Mini-quiz
+¿Qué forma sigue a *ar* en «con mi padre» (singular)? ?? Dativo: ar tēvam | *Acusativo: ar tēvu | Nominativo: ar tēvs
+¿Y en «con mis padres» (plural)? ?? Acusativo: ar vecākus | *Dativo: ar vecākiem | Genitivo: ar vecāku
+¿Cómo se dice «a pie»? => kājām :: Sin *ar*: *Es eju kājām*.
+Hablo con mis hermanas. => (Es) runāju ar [māsām/savām māsām/manām māsām] :: Plural → forma de dativo: *māsām*, no *māsas*.
+¿Qué verbo usas para ir en bici? ?? iet | *braukt | lidot :: La bici es un vehículo: *braukt ar velosipēdu*.
+```
 
 ---
 
-## ⏱ Bloque 6 — Conversación
+## ⏱ Bloque 6 — Conversación (15 min)
 
-Escríbeme **"Modo conversación día 12"**. Escenario: estás comprando un boleto de tren en la estación de Rīga Centrāla. Yo soy el cajero.
+Este es el diálogo modelo de hoy. Escúchalo entero y luego intenta decir las líneas de Pedro sin mirar:
 
----
+```dialogo
+titulo: Stacijas kasē (en la taquilla de la estación)
+Pedro: Labdien! Trīs biļetes uz Liepāju, lūdzu. | ¡Buenas tardes! Tres boletos a Liepāja, por favor.
+Kasiere: Labdien! Vai jūs braucat ar bērniem? | ¡Buenas tardes! ¿Viaja con niños?
+Pedro: Nē, es braucu ar draugiem. Cikos atiet vilciens? | No, viajo con amigos. ¿A qué hora sale el tren?
+Kasiere: Vilciens atiet sešos vakarā no trešā perona. | El tren sale a las seis de la tarde del andén tres.
+Pedro: Cik maksā viena biļete? | ¿Cuánto cuesta un boleto?
+Kasiere: Astoņus eiro. Vai jūs maksājat ar karti vai skaidrā naudā? | Ocho euros. ¿Paga con tarjeta o en efectivo?
+Pedro: Ar karti, lūdzu. | Con tarjeta, por favor.
+Kasiere: Lūdzu, jūsu biļetes. Laimīgu ceļu! | Aquí tiene sus boletos. ¡Buen viaje!
+Pedro: Liels paldies! Uz redzēšanos! | ¡Muchas gracias! ¡Hasta luego!
+```
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. ar māti · 2. ar vilcienu · 3. ar suni · 4. ar draugiem · 5. ar citronu · 6. ar pildspalvu · 7. ar māsu · 8. ar skolotājiem
-
-**Ej. 2**: 1. **braucu** (autobús) · 2. **eju** (a pie) · 3. **braucam** (tren) · 4. **ej** (kājām → iet) o **brauc** (mašīna → braukt) — depende qué uses al final.
-
-**Ej. 3**:
-1. **Es braucu uz darbu ar mašīnu.**
-2. **Es dzīvoju ar savu ģimeni.** *(savu = posesivo reflexivo, día 18)*
-3. **Mēs dzeram kafiju ar pienu.**
-4. **Cikos atiet vilciens uz Rīgu?**
-5. **Trīs biļetes uz Liepāju, lūdzu.**
-
-**Mini-quiz**:
-1. **ar + acc**: ar tēvu (sg)
-2. **ar + dat**: ar vecākiem (pl)
-3. **kājām**
-4. **Es runāju ar māsām.** *(dat pl, no "māsas")*
-5. **braukt** *(la bici es un vehículo)*
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 12»**. Escenario: compras un boleto de tren en la Estación Central de Riga (*Rīgas Centrālā stacija*). Claude será el cajero.
 
 ---
 
-**Mañana — Día 13**: **Adjetivos** — cómo concuerdan con sustantivos en género, número y caso. Colores y descripciones. Vas a poder describir personas, lugares y objetos.
+**Mañana — Día 13**: **Adjetivos** — cómo concuerdan con los sustantivos en género, número y caso. Colores y descripciones. Vas a poder describir personas, lugares y objetos.

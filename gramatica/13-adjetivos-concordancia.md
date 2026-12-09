@@ -5,61 +5,81 @@
 El adjetivo siempre concuerda con el sustantivo en:
 - **Género** (masculino / femenino)
 - **Número** (singular / plural)
-- **Caso** (nom, acc, gen, dat, loc)
+- **Caso** (nom, gen, dat, acc, loc)
 
 ## Forma indefinida (la que usas en A2)
 
-### Nominativo
+Toca cada caso para ver y oír la forma, en singular y en plural. Hay un paradigma para los sustantivos masculinos y otro para los femeninos:
 
-| | Masc sg | Fem sg | Masc pl | Fem pl |
+```declinacion
+palabra: jauns
+significado: joven, nuevo (con sustantivos masculinos)
+genero: adjetivo · masc.
+nom: jaun|s :: Tas ir **jauns** veikals. | Esa es una tienda nueva.
+gen: jaun|a :: Man nav **jauna** telefona. | No tengo un teléfono nuevo.
+dat: jaun|am :: Es palīdzu **jaunam** kolēģim. | Ayudo a un colega nuevo.
+acc: jaun|u :: Mēs pērkam **jaunu** dīvānu. | Compramos un sofá nuevo.
+loc: jaun|ā :: Es dzīvoju **jaunā** dzīvoklī. | Vivo en un apartamento nuevo.
+nom.pl: jaun|i :: Man ir **jauni** draugi. | Tengo amigos nuevos.
+gen.pl: jaun|u :: Man nav **jaunu** draugu. | No tengo amigos nuevos.
+dat.pl: jaun|iem :: Es rakstu **jauniem** draugiem. | Les escribo a mis amigos nuevos.
+acc.pl: jaun|us :: Es meklēju **jaunus** draugus. | Busco amigos nuevos.
+loc.pl: jaun|os :: Mēs dzīvojam **jaunos** dzīvokļos. | Vivimos en apartamentos nuevos.
+nota: Son las mismas terminaciones que las de un sustantivo de la 1.ª declinación (*vīrs*).
+```
+
+```declinacion
+palabra: jauna
+significado: joven, nueva (con sustantivos femeninos)
+genero: adjetivo · fem.
+nom: jaun|a :: Tā ir **jauna** māja. | Esa es una casa nueva.
+gen: jaun|as :: Man nav **jaunas** mašīnas. | No tengo un coche nuevo.
+dat: jaun|ai :: Es palīdzu **jaunai** kolēģei. | Ayudo a una colega nueva.
+acc: jaun|u :: Es lasu **jaunu** grāmatu. | Leo un libro nuevo.
+loc: jaun|ā :: Mēs dzīvojam **jaunā** mājā. | Vivimos en una casa nueva.
+nom.pl: jaun|as :: Man ir **jaunas** kurpes. | Tengo zapatos nuevos.
+gen.pl: jaun|u :: Man nav **jaunu** grāmatu. | No tengo libros nuevos.
+dat.pl: jaun|ām :: Es rakstu **jaunām** draudzenēm. | Les escribo a mis amigas nuevas.
+acc.pl: jaun|as :: Es pērku **jaunas** kurpes. | Compro zapatos nuevos.
+loc.pl: jaun|ās :: Viņi dzīvo **jaunās** mājās. | Viven en casas nuevas.
+nota: Son las mismas terminaciones que las de un sustantivo de la 4.ª declinación (*māsa*).
+```
+
+### Resumen de terminaciones
+
+| Caso | Masc. sg | Fem. sg | Masc. pl | Fem. pl |
 |---|---|---|---|---|
-| **terminación** | -s | -a | -i | -as |
-| ejemplo | jaun**s** vīrs | jaun**a** māsa | jaun**i** vīri | jaun**as** māsas |
+| **Nom** | jaun**s** vīrs | jaun**a** māsa | jaun**i** vīri | jaun**as** māsas |
+| **Gen** | jaun**a** vīra | jaun**as** māsas | jaun**u** vīru | jaun**u** māsu |
+| **Dat** | jaun**am** vīram | jaun**ai** māsai | jaun**iem** vīriem | jaun**ām** māsām |
+| **Acc** | jaun**u** vīru | jaun**u** māsu | jaun**us** vīrus | jaun**as** māsas |
+| **Loc** | jaun**ā** vīrā | jaun**ā** māsā | jaun**os** vīros | jaun**ās** māsās |
 
-### Acusativo
-
-| | Masc sg | Fem sg | Masc pl | Fem pl |
-|---|---|---|---|---|
-| **terminación** | -u | -u | -us | -as |
-| ejemplo | jaun**u** vīr**u** | jaun**u** mās**u** | jaun**us** vīr**us** | jaun**as** mās**as** |
-
-### Genitivo
-
-| | Masc sg | Fem sg | Masc/Fem pl |
-|---|---|---|---|
-| **terminación** | -a | -as | -u |
-| ejemplo | jaun**a** vīra | jaun**as** māsas | jaun**u** vīru / māsu |
-
-### Dativo
-
-| | Masc sg | Fem sg | Masc pl | Fem pl |
-|---|---|---|---|---|
-| **terminación** | -am | -ai | -iem | -ām |
-| ejemplo | jaun**am** vīram | jaun**ai** māsai | jaun**iem** vīriem | jaun**ām** māsām |
-
-### Locativo
-
-| | Masc sg | Fem sg | Masc pl | Fem pl |
-|---|---|---|---|---|
-| **terminación** | -ā | -ā | -os | -ās |
-| ejemplo | jaun**ā** vīrā | jaun**ā** māsā | jaun**os** vīros | jaun**ās** māsās |
+> 🔑 El adjetivo indefinido se declina igual que *vīrs* (masculino) o *māsa* (femenino), sea cual sea la declinación del sustantivo: **jauns** brālis → **jaunu** brāli, **jauna** māte → **jaunu** māti.
 
 ## Forma definida (info opcional A2)
 
-Marca "el/la específico/a". En A2 no la necesitas producir, pero la encontrarás leyendo:
+Marca «el / la» concreto. En A2 no necesitas producirla, pero la encontrarás leyendo:
 
-- *baltā māja* (la casa blanca) vs *balta māja* (una casa blanca)
-- *jaunais vīrs* (el hombre joven) vs *jauns vīrs* (un hombre joven)
+```ejemplo
+# Indefinida y definida
+**balta** māja | una casa blanca | indefinida
+**baltā** māja | la casa blanca | definida
+**jauns** vīrs | un hombre joven | indefinida
+**jaunais** vīrs | el hombre joven | definida
+```
 
 ## Posición
 
-> Adjetivo **ANTES** del sustantivo. SIEMPRE.
+> Como atributo, el adjetivo va **ANTES** del sustantivo. SIEMPRE.
 
 - ✅ **liela māja**
 - ❌ *māja liela*
 
 Si hay varios adjetivos, todos van delante:
-- **liela balta māja** (una casa grande blanca)
+- **liela balta māja** (una casa grande y blanca)
+
+Con el verbo *būt* el adjetivo va detrás, como en español, y también concuerda: *Māja **ir** liela* (la casa es grande).
 
 ## Adjetivos top A2
 
@@ -85,37 +105,28 @@ Si hay varios adjetivos, todos van delante:
 | silts / silta | cálido |
 | garšīgs / garšīga | delicioso |
 | interesants / interesanta | interesante |
+| laipns / laipna | amable |
 
 ## Errores comunes
 
-1. **No cambiar el adjetivo con género**: *liels māja* ❌ → *liela māja* ✅.
+1. **No cambiar el adjetivo con el género**: *liels māja* ❌ → *liela māja* ✅.
 2. **No declinar en acusativo**: *Es redzu liels vīrs* ❌ → *Es redzu lielu vīru* ✅.
-3. **Posición postpuesta** (calco español): *māja balta* ❌ → *balta māja* ✅.
-4. **Solo declinar el sustantivo**: *Es redzu liels vīru* ❌ → *Es redzu lielu vīru* ✅.
+3. **Posición pospuesta** (calco del español): *māja balta* ❌ → *balta māja* ✅.
+4. **Declinar solo el sustantivo**: *Es redzu liels vīru* ❌ → *Es redzu lielu vīru* ✅.
 
 ## Ejercicios
 
-### Ej. — Concuerda
-
-1. **(liels)** māja
-2. **(jauns)** māsas
-3. **(skaists)** bērni
-4. Es redzu **(mazs)** suni.
-5. Mēs pērkam **(jauns)** māju.
-6. Es dzīvoju **(liels)** dzīvoklī. *(loc)*
-7. **(sarkans)** kleita
-8. Es runāju ar **(jauns)** vīrieti. *(ar + acc sg)*
-
-<details>
-<summary>Respuestas</summary>
-
-1. **liela** māja
-2. **jaunas** māsas
-3. **skaisti** bērni
-4. **mazu** suni
-5. **jaunu** māju
-6. **lielā** dzīvoklī *(loc m sg)*
-7. **sarkana** kleita
-8. **jaunu** vīrieti
-
-</details>
+```practica
+# Ej. — Concuerda
+> Escribe el adjetivo entre paréntesis en la forma correcta.
+___ māja (liels) => liela :: Femenino singular: -a.
+___ māsas (jauns) => jaunas :: Femenino plural: -as.
+___ bērni (skaists) => skaisti :: Masculino plural: -i.
+Es redzu ___ suni. (mazs) => mazu :: Acusativo singular: -u.
+Mēs pērkam ___ māju. (jauns) => jaunu
+Es dzīvoju ___ dzīvoklī. (liels) => lielā :: Locativo masculino singular: -ā.
+___ kleita (sarkans) => sarkana
+Es runāju ar ___ vīrieti. (jauns) => jaunu :: *Ar* + acusativo singular.
+Man nav ___ mašīnas. (jauns) => jaunas :: Tras *nav*, genitivo: femenino singular -as.
+Es dodu grāmatu ___ māsai. (mazs) => mazai :: Dativo femenino singular: -ai.
+```

@@ -2,22 +2,26 @@
 
 ## ¿Qué es el grupo 1?
 
-Verbos con infinitivo **monosilábico** (raíz de una sílaba + -t). Tienen **cambios de raíz** (ablaut, palatalización, alternancias consonánticas) entre infinitivo y presente. **Hay que memorizarlos**, no son predecibles.
+Verbos con infinitivo **monosilábico** (raíz de una sílaba + -t). Tienen **cambios de raíz** (cambio de vocal, alternancias consonánticas) entre infinitivo y presente. **Hay que memorizarlos**, no son predecibles.
 
 Pero la buena noticia: son **pocos en cantidad pero altísima frecuencia de uso**. Aprende los 10-15 más usados y resuelves el 80% del idioma.
 
 ## Modelo: *iet* (ir)
 
-| Persona | Forma |
-|---|---|
-| es | **eju** |
-| tu | ej |
-| viņš/viņa | **iet** |
-| mēs | ejam |
-| jūs | ejat |
-| viņi/viņas | **iet** |
+Toca cada persona para ver y oír la forma:
 
-> 🔑 Observa: el stem del **infinitivo** (*iet-*) **no se usa** en presente para 1sg y plurales; aparece solo en 3ª persona. Las otras formas usan el stem *ej-*.
+```conjugacion
+verbo: iet
+significado: ir
+tiempo: presente
+es: ej|u
+tu: ej|
+viņš/viņa: iet|
+mēs: ej|am
+jūs: ej|at
+viņi/viņas: iet|
+nota: La forma del infinitivo (**iet**) solo aparece en la 3.ª persona; las demás usan la raíz **ej-**.
+```
 
 ## Los verbos grupo 1 más esenciales
 
@@ -32,35 +36,47 @@ Pero la buena noticia: son **pocos en cantidad pero altísima frecuencia de uso*
 | **pirkt** | comprar | pērku | pērc | pērk | pērkam | pērkat | pērk |
 | **saukt** | llamar | saucu | sauc | sauc | saucam | saucat | sauc |
 | **sākt** | empezar | sāku | sāc | sāk | sākam | sākat | sāk |
-| **dzīt** | conducir | dzenu | dzen | dzen | dzenam | dzenat | dzen |
+| **dzīt** | arrear, perseguir | dzenu | dzen | dzen | dzenam | dzenat | dzen |
 | **kāpt** | subir | kāpju | kāp | kāpj | kāpjam | kāpjat | kāpj |
 | **just** | sentir | jūtu | jūti | jūt | jūtam | jūtat | jūt |
-| **varēt** | poder | varu | vari | var | varam | varat | var |
 | **slēgt** | cerrar | slēdzu | slēdz | slēdz | slēdzam | slēdzat | slēdz |
 | **vest** | llevar | vedu | ved | ved | vedam | vedat | ved |
 
+> ➕ **varēt** (poder) se usa constantemente con estos verbos (*Es varu iet*, puedo ir): **varu, vari, var, varam, varat, var**. Ojo: no es del grupo 1; tiene infinitivo de dos sílabas y se conjuga como *gribēt* ([grupo 3](#/grammar/5)).
+
+```ejemplo
+# El grupo 1 en frases
+Es eju uz darbu. | Voy al trabajo.
+Kad tu nāc mājās? | ¿Cuándo vienes a casa?
+Mēs ēdam maizi un dzeram tēju. | Comemos pan y bebemos té.
+Viņa pērk jaunu kleitu. | Ella compra un vestido nuevo.
+Lūdzu, dod man ūdeni! | ¡Dame agua, por favor!
+Ko jūs ņemat — kafiju vai tēju? | ¿Qué toma usted, café o té?
+```
+
 ## Patrones que se repiten
 
-### 1. Stem se acorta o pierde la -t final
+### 1. Basta con quitar la -t del infinitivo
 
-- **iet** (ej-): pierde -t
-- **dzert** (dzer-): pierde -t
-- **saukt** (sauc-): pierde -t
+- **dzert** → **dzer-**
+- **ņemt** → **ņem-**
+- **nākt** → **nāk-**, **sākt** → **sāk-**
 
-### 2. Cambio de consonante (sonorización o palatalización)
+### 2. Cambio de consonante
 
-- **ēst** → **ēd-** (t → d sonora)
-- **dot** → **dod-** (t → d)
+- **ēst** → **ēd-**, **vest** → **ved-** (la -s- del infinitivo esconde una -d-)
+- **dot** → **dod-** (se añade -d-)
 - **slēgt** → **slēdz-** (g → dz)
-- **dzīt** → **dzen-** (t → n)
-- **vest** → **ved-** (st → d)
+- **saukt** → **sauc-** (k → c)
+- **kāpt** → **kāpj-** (se añade -j-, menos en *tu kāp*)
 
-### 3. Cambio de vocal (ablaut)
+### 3. Cambio de vocal
 
 - **pirkt** → **pērk-** (i → ē)
 - **just** → **jūt-** (u → ū)
+- **dzīt** → **dzen-** (ī → en)
 
-### 4. Palatalización en 2sg
+### 4. Cambio k → c en 2sg
 
 - **pirkt → tu pērc** (k → c)
 - **sākt → tu sāc** (k → c)
@@ -70,46 +86,41 @@ Pero la buena noticia: son **pocos en cantidad pero altísima frecuencia de uso*
 
 1. **Calcar el infinitivo en el presente**: *Es ietu* ❌ → *Es eju* ✅.
 2. **Decir *es pirku*** ❌ → *es pērku* ✅ (cambio de vocal).
-3. **Decir *tu pirc*** suena bien, pero ojo: en 2sg es *tu pērc*, mantiene la palatalización pero con la vocal cambiada.
-4. **Confundir *dot* (dar) y *ņemt* (tomar)**: significados opuestos, formas similares.
+3. **Olvidar el cambio k → c en 2sg**: *tu pērk* ❌ → *tu pērc* ✅ (con la vocal ya cambiada: tampoco *tu pirc*).
+4. **Confundir *dot* (dar) y *ņemt* (tomar)**: significan lo contrario; apréndelos como pareja.
 
 ## Ejercicios
 
-### Ej. 1 — Conjuga en las 6 personas
+```practica
+# Ej. 1 — Conjuga en las 6 personas
+> Escribe las seis formas del presente de cada verbo.
+es ___, tu ___, viņš ___ (ēst) => ēdu ; ēd ; ēd
+mēs ___, jūs ___, viņi ___ (ēst) => ēdam ; ēdat ; ēd
+es ___, tu ___, viņa ___ (pirkt) => pērku ; pērc ; pērk :: i → ē en todo el presente; k → c en *tu pērc*.
+mēs ___, jūs ___, viņas ___ (pirkt) => pērkam ; pērkat ; pērk
+es ___, tu ___, viņš ___ (varēt) => varu ; vari ; var :: *varēt* va como *gribēt* (grupo 3).
+mēs ___, jūs ___, viņi ___ (varēt) => varam ; varat ; var
+```
 
-1. **ēst** (comer)
-2. **pirkt** (comprar)
-3. **varēt** (poder)
-
-### Ej. 2 — Completa
-
-1. Es _____ uz darbu. *(iet)*
-2. Viņi _____ vakariņas. *(ēst)*
-3. Tu _____ kafiju? *(dzert)*
-4. Mēs _____ jaunu māju. *(pirkt — ojo a la vocal)*
-5. Vai jūs _____ runāt latviski? *(varēt)*
-
-<details>
-<summary>Respuestas</summary>
-
-**Ej. 1**:
-- **ēst**: ēdu, ēd, ēd, ēdam, ēdat, ēd
-- **pirkt**: pērku, pērc, pērk, pērkam, pērkat, pērk
-- **varēt**: varu, vari, var, varam, varat, var
-
-**Ej. 2**: 1. eju · 2. ēd · 3. dzer · 4. pērkam · 5. varat
-
-</details>
+```practica
+# Ej. 2 — Completa
+> Completa con el verbo en la forma correcta.
+Es ___ uz darbu. (iet) => eju
+Viņi ___ vakariņas. (ēst) => ēd
+Tu ___ kafiju? (dzert) => dzer
+Mēs ___ jaunu māju. (pirkt) => pērkam :: Ojo a la vocal: pirkt → pērk-.
+Vai jūs ___ runāt latviski? (varēt) => varat
+```
 
 ## Resumen-flashcard
 
 ```
 Grupo 1 (monosilábicos): IRREGULARES, memorízalos en bloques.
 
-Top frecuencia: iet, nākt, ēst, dzert, dot, ņemt, pirkt, varēt.
+Top frecuencia: iet, nākt, ēst, dzert, dot, ņemt, pirkt (+ varēt, que es del grupo 3).
 
-Patrón fonético frecuente:
-  -t → -d (ēst → ēd-, dot → dod-)
-  -kt → -c en 2sg (pirkt → tu pērc, sākt → tu sāc)
+Patrones frecuentes:
+  aparece -d- (ēst → ēd-, dot → dod-)
+  k → c en 2sg (pirkt → tu pērc, sākt → tu sāc)
   i → ē (pirkt → pērku)
 ```

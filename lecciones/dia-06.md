@@ -6,29 +6,42 @@
 
 ## ⏱ Bloque 1 — Repaso (2 min)
 
-Sin mirar arriba, conjuga *iet* y *ēst* en yo, tú, nosotros.
+Sin mirar la lección de ayer:
+
+```practica
+# Repaso del grupo 1
+> Conjuga *iet* y *ēst* en yo, tú y nosotros.
+es ___, tu ___, mēs ___ (iet) => eju ; ej ; ejam
+es ___, tu ___, mēs ___ (ēst) => ēdu ; ēd ; ēdam
+```
 
 ---
 
 ## ⏱ Bloque 2 — Números (10 min)
 
-Lee `gramatica/07-numeros-hora-fechas.md`. Lo crítico:
+La referencia completa está en [Números, hora, fechas](#/grammar/7). Lo crítico:
 
 ### Del 0 al 20
 
 | | | | |
 |---|---|---|---|
-| 0 nulle | 6 seši | 12 divpadsmit | 18 astoņpadsmit |
-| 1 viens / viena | 7 septiņi | 13 trīspadsmit | 19 deviņpadsmit |
-| 2 divi / divas | 8 astoņi | 14 četrpadsmit | 20 divdesmit |
-| 3 trīs | 9 deviņi | 15 piecpadsmit | |
+| 0 nulle | 6 seši / sešas | 12 divpadsmit | 18 astoņpadsmit |
+| 1 viens / viena | 7 septiņi / septiņas | 13 trīspadsmit | 19 deviņpadsmit |
+| 2 divi / divas | 8 astoņi / astoņas | 14 četrpadsmit | 20 divdesmit |
+| 3 trīs | 9 deviņi / deviņas | 15 piecpadsmit | |
 | 4 četri / četras | 10 desmit | 16 sešpadsmit | |
 | 5 pieci / piecas | 11 vienpadsmit | 17 septiņpadsmit | |
 
-> ⚠️ **Concordancia de género**: *viens, divi, četri, pieci…* tienen forma femenina *viena, divas, četras, piecas*. Úsala según el sustantivo.
-> - **viens vīrs** (un hombre) / **viena māsa** (una hermana)
-> - **divi brāļi** (dos hermanos) / **divas māsas** (dos hermanas)
-> Desde 11 (vienpadsmit) en adelante **no cambia** por género.
+> ⚠️ **Concordancia de género**: del 1 al 9 (menos *trīs*) los números tienen forma masculina y femenina. Úsala según el sustantivo. *Desmit*, los números 11–19 y las decenas **no cambian**; en los compuestos solo cambia la última cifra (*divdesmit divas māsas*).
+
+```ejemplo
+# Los números concuerdan en género
+viens vīrs | un hombre | masculino
+viena māsa | una hermana | femenino
+divi brāļi | dos hermanos
+divas māsas | dos hermanas
+četri dēli un četras meitas | cuatro hijos y cuatro hijas
+```
 
 ### Decenas y combinaciones
 
@@ -42,7 +55,7 @@ Lee `gramatica/07-numeros-hora-fechas.md`. Lo crítico:
 
 ### Truco para escribir cualquier número
 
-Letón pega las decenas como una sola palabra:
+Cada decena es una sola palabra (*četrdesmit*); el resto va separado, de mayor a menor y sin «y»:
 - **246** = *divi simti četrdesmit seši*
 - **1987** = *tūkstotis deviņi simti astoņdesmit septiņi*
 
@@ -54,19 +67,19 @@ Letón pega las decenas como una sola palabra:
 
 - **Cik ir pulkstenis?** — ¿Qué hora es?
 - **Pulkstenis ir + número** — Es la / Son las…
-- **Cikos?** — ¿A qué hora?
+- **Cikos?** — ¿A qué hora? → la hora va en **locativo plural**: *astoņos* (a las ocho), *pussešos* (a las cinco y media).
 
-### Ejemplos
+```ejemplo
+# ¿Qué hora es?
+Pulkstenis ir astoņi. | Son las ocho. | 8:00
+Pulkstenis ir viens. | Es la una. | 13:00 — si hace falta, añade *pēcpusdienā*
+Pulkstenis ir pusseši. | Son las cinco y media. | 17:30 — lit. «media-seis»
+Pulkstenis ir ceturksnis pāri septiņiem. | Son las siete y cuarto. | 7:15 — «un cuarto pasadas las siete»
+Pulkstenis ir bez ceturkšņa astoņi. | Son las ocho menos cuarto. | 7:45 — «sin un cuarto, las ocho»
+Cikos tu ej uz darbu? — Astoņos. | ¿A qué hora vas al trabajo? — A las ocho.
+```
 
-| Hora | Letón |
-|---|---|
-| 8:00 | Pulkstenis ir **astoņi**. |
-| 13:00 | Pulkstenis ir **viens** (pēcpusdienā). |
-| 17:30 | Pulkstenis ir **pusseši** *(literal: "media-seis", o sea media para las 6 = 5:30)* |
-| 7:15 | Pulkstenis ir **ceturksnis pāri septiņiem** *(cuarto pasado las 7)* |
-| 7:45 | Pulkstenis ir **bez ceturkšņa astoņi** *(sin cuarto las 8 = falta un cuarto para las 8)* |
-
-> 💡 **Truco importante**: la palabra **pusseši (5:30)** se forma con *pus-* + el número de la hora que sigue. *Pussešos* = a las 5:30. Para hispanohablantes es contraintuitivo: *pusseši* NO es las 6:30, es las 5:30. Imagina "a medio camino hacia las seis".
+> 💡 **Truco importante**: la palabra **pusseši (5:30)** se forma con *pus-* + el número de la hora que sigue. *Pussešos* = a las 5:30. Para hispanohablantes es contraintuitivo: *pusseši* NO es las 6:30, es las 5:30. Imagina «a medio camino hacia las seis».
 
 ### Partes del día
 
@@ -93,10 +106,13 @@ Letón pega las decenas como una sola palabra:
 
 > 💡 **Memo**: *pirm-* (primer), *otr-* (segundo), *treš-* (tercero), *ceturt-* (cuarto), *piekt-* (quinto), *sest-* (sexto), *svēt-* (sagrado/santo, por domingo).
 
-### Para decir "el lunes" (sin preposición)
+### Para decir «el lunes» (sin preposición)
 
-- *pirmdien* → forma adverbial. *Es nestrādāju **pirmdien**.* (No trabajo el lunes.)
-- *pirmdienās* → los lunes (recurrente).
+```ejemplo
+# «El lunes» y «los lunes»
+Es nestrādāju pirmdien. | No trabajo el lunes. | *pirmdien* = forma adverbial, un lunes concreto
+Pirmdienās es strādāju mājās. | Los lunes trabajo en casa. | *pirmdienās* = todos los lunes (recurrente)
+```
 
 ### Meses
 
@@ -117,99 +133,93 @@ Letón pega las decenas como una sola palabra:
 
 ### Fechas
 
-Formato: **día (ordinal locativo) + mes (genitivo) + año (genitivo)**
+Para decir cuándo pasa algo: **día (ordinal) + mes, los dos en locativo**. Si añades el año, va delante y en genitivo: *2026. gada 16. maijā*.
 
-- **16. maijā** = el 16 de mayo (*16. = sešpadsmitajā*)
+- **16. maijā** = el 16 de mayo
 - **3. janvārī** = el 3 de enero
-- **2026. gadā** = en el año 2026 (lit. "en el año 2026")
+- **2026. gadā** = en el año 2026
 
-> 🔥 Para A2 con que digas **"16. maijā"** y **"2026. gadā"** ya estás bien. La forma ordinal completa (*sešpadsmitajā*) suena culta pero el número en cifras funciona.
+> 🔥 Por escrito, para A2 basta la cifra con punto: **16. maijā**, **2026. gadā**. Al hablar, ese punto se lee como ordinal en locativo:
+
+```ejemplo
+# Así se leen las fechas
+sešpadsmitajā maijā | el 16 de mayo | se escribe *16. maijā*
+trešajā janvārī | el 3 de enero | se escribe *3. janvārī*
+divi tūkstoši divdesmit sestajā gadā | en el año 2026 | se escribe *2026. gadā*
+```
 
 ---
 
 ## ⏱ Bloque 5 — Ejercicios (8 min)
 
-### Ejercicio 1 — Lee en voz alta y escribe en letras
+```practica
+# Ejercicio 1 — Números con letras
+> Di cada número en voz alta y escríbelo con letras.
+17 => septiņpadsmit
+38 => trīsdesmit astoņi
+145 => simts četrdesmit pieci | viens simts četrdesmit pieci | simt četrdesmit pieci
+1992 => [tūkstotis/tūkstoš/viens tūkstotis] [deviņi simti/deviņsimt] deviņdesmit divi
+2026 => divi tūkstoši divdesmit seši | divtūkstoš divdesmit seši
+```
 
-1. 17
-2. 38
-3. 145
-4. 1992
-5. 2026
+```practica
+# Ejercicio 2 — La hora
+> Escribe en letón.
+Son las 3:00. => Pulkstenis ir trīs | Ir trīs
+Son las 9 de la mañana. => Pulkstenis ir deviņi no rīta | Ir deviņi no rīta
+¿A qué hora vienes? => Cikos (tu) [nāc/nāksi] :: El presente vale con sentido de futuro; el futuro *nāksi* lo verás el día 22.
+Son las 5:30. (usa *pus-*) => Pulkstenis ir pusseši | Ir pusseši :: *pus-* + la hora siguiente: «media hacia las seis».
+```
 
-### Ejercicio 2 — La hora
-
-Escribe en letón:
-
-1. Son las 3:00.
-2. Son las 9 de la mañana.
-3. ¿A qué hora vienes?
-4. Son las 5:30. *(usa pusseši)*
-
-### Ejercicio 3 — Calendario personal
-
-Traduce:
-
-1. Mi cumpleaños es el 12 de noviembre.
-2. El lunes voy al trabajo a las 8.
-3. Estamos en 2026.
-4. Los sábados no trabajo.
+```practica
+# Ejercicio 3 — Calendario personal
+> Traduce al letón.
+Mi cumpleaños es el 12 de noviembre. (cumpleaños = *dzimšanas diena*) => Mana dzimšanas diena ir [12./divpadsmitajā] novembrī :: Día y mes en locativo; en voz alta, *divpadsmitajā novembrī*.
+El lunes voy al trabajo a las 8. => Pirmdien (es) eju uz darbu [astoņos/pulksten astoņos] | Es pirmdien eju uz darbu astoņos :: «A las ocho» = locativo plural: *astoņos*.
+Estamos en 2026. => [Tagad/Šobrīd] ir 2026. gads | Ir 2026. gads | (Mēs) esam 2026. gadā :: Lo más natural es *Tagad ir 2026. gads* («ahora es el año 2026»).
+Los sábados no trabajo. => Sestdienās (es) nestrādāju | Es sestdienās nestrādāju | Es nestrādāju sestdienās
+```
 
 ---
 
 ## ⏱ Bloque 6 — Mini-quiz (5 min)
 
-1. ¿Cómo se dice "dos hermanas"?
-2. ¿Cómo se dice "dos hermanos"?
-3. ¿Qué hora es *pusseši*? *(¡cuidado, trampa!)*
-4. ¿Cómo se dice "el martes" como adverbio?
-5. Traduce: "Estoy en Letonia desde 2024." *(desde = no + genitivo)*
+```practica
+# Mini-quiz
+¿Cómo se dice «dos hermanas»? => divas māsas :: Femenino: *divas*.
+¿Cómo se dice «dos hermanos»? => divi brāļi :: Masculino: *divi*.
+¿Qué hora es *pusseši*? (¡cuidado, trampa!) ?? 6:30 | *5:30 | 6:15 :: «Media hacia las seis», no las seis y media.
+¿Cómo se dice «el martes» como adverbio? => otrdien
+Estoy en Letonia desde 2024. (desde = *no* + genitivo) => (Es) esmu Latvijā [no/kopš] 2024. gada :: *no* + genitivo: *2024. gada*.
+```
 
 ---
 
 ## ⏱ Bloque 7 — Conversación
 
-Escríbeme **"Modo conversación día 6"**. Tema: **kalendārs** (calendario). Te haré preguntas como:
+Tema de hoy: **kalendārs** (calendario). Escucha el diálogo modelo y luego intenta decir las líneas de Pedro con tus propias fechas y horarios:
 
-- Kāds šodien datums?
-- Cikos tu pamosties?
-- Kad ir tava dzimšanas diena?
-- Kuras dienas tu strādā?
+```dialogo
+titulo: Kalendārs (calendario)
+Anna: Kāds šodien ir datums? | ¿Qué fecha es hoy?
+Pedro: Šodien ir sešpadsmitais maijs. | Hoy es 16 de mayo.
+Anna: Kad ir tava dzimšanas diena? | ¿Cuándo es tu cumpleaños?
+Pedro: Mana dzimšanas diena ir divpadsmitajā novembrī. Un tava? | Mi cumpleaños es el 12 de noviembre. ¿Y el tuyo?
+Anna: Mana ir trešajā janvārī. Kurās dienās tu strādā? | El mío es el 3 de enero. ¿Qué días trabajas?
+Pedro: Es strādāju no pirmdienas līdz piektdienai. Sestdienās un svētdienās es nestrādāju. | Trabajo de lunes a viernes. Los sábados y los domingos no trabajo.
+Anna: Un cikos tu sāc darbu? | ¿Y a qué hora empiezas a trabajar?
+Pedro: Deviņos no rīta. Es pamostos pusastoņos. | A las nueve de la mañana. Me despierto a las siete y media.
+```
 
----
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 6»**: te hablará solo en letón sobre fechas y horarios y al final te dará el reporte de errores. Te hará preguntas como estas:
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**:
-1. **septiņpadsmit**
-2. **trīsdesmit astoņi**
-3. **viens simts četrdesmit pieci** (o *simts četrdesmit pieci*)
-4. **tūkstotis deviņi simti deviņdesmit divi**
-5. **divi tūkstoši divdesmit seši**
-
-**Ej. 2**:
-1. **Pulkstenis ir trīs.**
-2. **Pulkstenis ir deviņi no rīta.**
-3. **Cikos tu nāksi?** *(futuro, lo vemos día 22)* o **Cikos tu nāc?** (presente con sentido futuro, válido en A2).
-4. **Pulkstenis ir pusseši.**
-
-**Ej. 3**:
-1. **Mana dzimšanas diena ir 12. novembrī.** *(divpadsmitajā novembrī si lo dices culto)*
-2. **Pirmdien es eju uz darbu astoņos.**
-3. **Mēs esam 2026. gadā.** o más natural: **Tagad ir 2026. gads.**
-4. **Sestdienās es nestrādāju.**
-
-**Mini-quiz**:
-1. **divas māsas** (fem!)
-2. **divi brāļi** (masc)
-3. **5:30** — *pusseši* = "media para las 6", no las 6:30
-4. **otrdien**
-5. **Es esmu Latvijā no 2024. gada.** *(no + genitivo: 2024. gada)*
-
-</details>
+```ejemplo
+# Preguntas que te pueden hacer
+Kāds šodien ir datums? | ¿Qué fecha es hoy?
+Cikos tu pamosties? | ¿A qué hora te despiertas?
+Kad ir tava dzimšanas diena? | ¿Cuándo es tu cumpleaños?
+Kurās dienās tu strādā? | ¿Qué días trabajas?
+```
 
 ---
 

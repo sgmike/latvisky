@@ -8,45 +8,68 @@
 
 ## ⏱ Bloque 1 — Repaso rápido (3 min)
 
-Sin mirar, conjuga *būt*:
+Sin mirar la lección de ayer:
 
-- es ___, tu ___, viņš ___, mēs ___, jūs ___, viņi ___
-
-Traduce: "No tenemos hijos" (hijos = *bērni*, gen. *bērnu*).
-
-> Respuestas al final.
+```practica
+# Repaso — būt y «tener»
+> Conjuga *būt* y traduce la frase.
+es ___, tu ___, viņš ___ (būt) => esmu ; esi ; ir
+mēs ___, jūs ___, viņi ___ (būt) => esam ; esat ; ir :: La 3.ª persona es *ir* también en plural.
+No tenemos hijos. (hijos = *bērni*, gen. *bērnu*) => Mums nav bērnu :: Tras *nav*, genitivo: bērni → bērnu.
+```
 
 ---
 
 ## ⏱ Bloque 2 — Las 6 declinaciones (15 min)
 
-Lee `gramatica/03-sustantivos-genero-declinaciones.md` completo. Lo esencial:
+Lee completo [Sustantivos: género y las 6 declinaciones](#/grammar/3). Lo esencial:
 
-| Decl. | Género | Term. -sg | Ejemplo | Plural |
+| Decl. | Género | Nom. sg. | Ejemplo | Plural |
 |---|---|---|---|---|
-| **1ª** | masc | **-s / -š** | vīrs (hombre), ceļš (camino) | vīri, ceļi |
-| **2ª** | masc | **-is** | brālis (hermano) | brāļi |
-| **3ª** | masc | **-us** | tirgus (mercado) — *rara* | tirgi |
-| **4ª** | fem | **-a** | māsa (hermana) | māsas |
-| **5ª** | fem | **-e** | māte (madre) | mātes |
-| **6ª** | fem | **-s** | govs (vaca), sirds (corazón) — *rara* | govis |
+| **1.ª** | masc | **-s / -š** | vīrs (hombre), ceļš (camino) | vīri, ceļi |
+| **2.ª** | masc | **-is** | brālis (hermano) | brāļi |
+| **3.ª** | masc | **-us** | tirgus (mercado) — *rara* | tirgi |
+| **4.ª** | fem | **-a** | māsa (hermana) | māsas |
+| **5.ª** | fem | **-e** | māte (madre) | mātes |
+| **6.ª** | fem | **-s** | govs (vaca), sirds (corazón) — *rara* | govis, sirdis |
+
+### Qué significa «declinar»
+
+Cada sustantivo cambia de terminación según su papel en la frase (el *caso*). Los casos se estudian uno por uno en la semana 2; hoy solo mira la idea con una palabra de la familia y quédate con el **nominativo** singular y plural:
+
+```declinacion
+palabra: brālis
+significado: hermano
+genero: masc · 2.ª decl.
+nom: brāl|is :: Mans **brālis** dzīvo Rīgā. | Mi hermano vive en Riga.
+gen: brāļ|a :: Man nav **brāļa**. | No tengo hermano.
+dat: brāl|im :: **Brālim** ir suns. | Mi hermano tiene un perro. (lit. «al hermano hay perro»)
+acc: brāl|i :: Es redzu **brāli**. | Veo a mi hermano.
+loc: brāl|ī
+nom.pl: brāļ|i :: Man ir divi **brāļi**. | Tengo dos hermanos.
+nota: Fíjate en la **ļ**: en la 2.ª declinación la consonante se ablanda (palatalización) en el genitivo singular (*brāļa*) y en todo el plural (*brāļi*).
+```
 
 ### Regla práctica (memorízala)
 
-> 👉 **Termina en consonante + s/š** → masculino (decl. 1)
+> 👉 **Termina en consonante + -s / -š** → masculino (decl. 1)
+>
 > 👉 **Termina en -is** → masculino (decl. 2)
+>
 > 👉 **Termina en -a o -e** → femenino (decl. 4 o 5)
+>
 > 👉 **Termina en -us** (rara) → masculino (decl. 3)
+>
 > 👉 **Termina en -s pero es femenino** (rara) → decl. 6 (memorizar lista)
 
 ### Las 6 trampas más comunes
 
-1. **māte** ≠ "mate" → "MAH-te" = madre (fem, -e)
-2. **govs** termina en -s pero es **femenino** → decl. 6 (es una palabra a memorizar)
-3. **suns** (perro) parece -ns pero analiza: **su-ns** = consonante + -s = masc decl. 1
-4. **acs** (ojo) es femenino decl. 6 — memorízalo
-5. **bērns** (niño) es masc decl. 1, pero **bērni** (niños) puede ser mixto en plural
-6. **pilsēta** termina en -a → fem decl. 4 (a pesar de que muchos países con -ija lo son también)
+1. **māte** ≠ «mate» → «MAA-te» = madre (fem, -e).
+2. **govs** termina en -s pero es **femenino** → decl. 6 (es una palabra a memorizar).
+3. **suns** (perro) termina en -s, pero **no** es de la 1.ª: pertenece a un grupito de excepciones de la **2.ª declinación** (como *ūdens*, agua, o *mēness*, luna). Por eso palataliza igual que *brālis*: genitivo *suņa*, plural **suņi**.
+4. **acs** (ojo) es femenino, decl. 6 — memorízalo.
+5. **bērns** (niño/a) es masculino (decl. 1) aunque hables de una niña; el plural *bērni* vale para niños y niñas.
+6. **pilsēta** (ciudad) termina en -a → femenino, decl. 4, igual que los países en *-ija* (*Latvija, Spānija*).
 
 ---
 
@@ -87,88 +110,97 @@ Repasa estas palabras en voz alta:
 
 > 💡 Las terminaciones **-ies / -usies** son típicas de participios reflexivos. Solo memorízalas como pares por ahora.
 
+```ejemplo
+# La familia en frases
+Mans tēvs ir inženieris, un mana māte ir ārste. | Mi padre es ingeniero y mi madre es médica.
+Man ir divi brāļi un viena māsa. | Tengo dos hermanos y una hermana.
+Mana vecmāmiņa dzīvo Meksikā. | Mi abuela vive en México.
+Mans brālis ir precējies, bet mana māsa nav precējusies. | Mi hermano está casado, pero mi hermana no está casada.
+Viņiem ir dēls un meita. | Ellos tienen un hijo y una hija.
+```
+
+Las palabras básicas de la familia están también en el [mazo de la Semana 1](#/cards/1): repásalas al terminar la lección.
+
 ---
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Identifica género y declinación
-
-Marca M (masc) o F (fem) y la declinación (1-6):
-
-1. valoda (idioma) → ___
-2. skolotājs (profesor) → ___
-3. nakts (noche) → ___
-4. ceļš (camino) → ___
-5. upe (río) → ___
-6. brālēns → ___
-7. zivs (pez) → ___
-8. dzīvoklis (apartamento) → ___
-
-### Ejercicio 2 — Plural
-
-Forma el plural nominativo:
-
-1. tēvs → ___
-2. māsa → ___
-3. māte → ___
-4. brālis → ___
-5. meita → ___
-
-### Ejercicio 3 — Describe tu familia
-
-Escribe 5 frases sobre tu familia usando *Man ir...*:
-
+```practica
+# Ejercicio 1 — Identifica género y declinación
+> Mira la terminación y elige.
+**valoda** (idioma) ?? masc · 1.ª | *fem · 4.ª | fem · 5.ª :: Termina en -a → femenino, 4.ª.
+**skolotājs** (profesor) ?? *masc · 1.ª | masc · 2.ª | fem · 6.ª :: Consonante + -s → masculino, 1.ª.
+**nakts** (noche) ?? masc · 1.ª | fem · 5.ª | *fem · 6.ª :: Una de las femeninas en -s: hay que memorizarla.
+**ceļš** (camino) ?? *masc · 1.ª | masc · 3.ª | fem · 6.ª :: Termina en -š → masculino, 1.ª.
+**upe** (río) ?? fem · 4.ª | *fem · 5.ª | masc · 2.ª :: Termina en -e → femenino, 5.ª.
+**brālēns** (primo) ?? *masc · 1.ª | masc · 2.ª | fem · 6.ª :: Ojo: no termina en -is, sino en consonante + -s.
+**zivs** (pez) ?? masc · 1.ª | fem · 4.ª | *fem · 6.ª :: Femenina en -s, como *govs* y *nakts*.
+**dzīvoklis** (apartamento) ?? masc · 1.ª | *masc · 2.ª | masc · 3.ª :: Termina en -is → masculino, 2.ª.
+**suns** (perro) ?? masc · 1.ª | *masc · 2.ª | fem · 6.ª :: Excepción: acaba en -s pero es de la 2.ª (gen. *suņa*, pl. *suņi*).
 ```
-Man ir _____. (relación)
-Mana māte ir _____. (profesión)
-Mans tēvs strādā _____. (lugar)
-Es esmu _____. (estado civil)
-Mēs dzīvojam _____. (lugar)
+
+```practica
+# Ejercicio 2 — Plural
+> Escribe el nominativo plural.
+viens tēvs, divi ___ => tēvi
+viena māsa, divas ___ => māsas
+viena māte, divas ___ => mātes
+viens brālis, divi ___ => brāļi :: 2.ª declinación: l → ļ en plural.
+viena meita, divas ___ => meitas
+viens suns, divi ___ => suņi :: *Suns* es de la 2.ª declinación: n → ņ.
+```
+
+```practica
+# Ejercicio 3 — Describe tu familia
+> Escribe 5 frases sobre tu familia con tus datos y compáralas con el modelo.
+Qué familia tienes: *Man ir…* ~> Man ir sieva un divi bērni.
+La profesión de tu madre: *Mana māte ir…* ~> Mana māte ir skolotāja.
+Dónde trabaja tu padre: *Mans tēvs strādā…* ~> Mans tēvs strādā slimnīcā.
+Tu estado civil: *Es esmu…* ~> Es esmu precējies. (mujer: Es esmu precējusies.)
+Dónde vivís: *Mēs dzīvojam…* ~> Mēs dzīvojam Rīgā.
 ```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz del día (5 min)
 
-1. ¿Qué declinación tiene *māte*?
-2. ¿Cuál es el plural de *brālis*? (cuidado con la "ļ")
-3. *govs* es… (masc/fem) — ¿y en qué declinación?
-4. Traduce: "Tengo dos hermanas y un hermano."
-5. ¿Cómo se dice "soy casado" (mujer)?
+```practica
+# Mini-quiz
+¿Qué declinación tiene *māte*? ?? 4.ª | *5.ª | 6.ª :: Femenino en -e → 5.ª.
+Man ir trīs ___. (brālis) => brāļi :: Cuidado con la **ļ**: palatalización típica de la 2.ª declinación.
+*Govs* es… ?? masculino, 1.ª declinación | femenino, 4.ª declinación | *femenino, 6.ª declinación
+Tengo dos hermanas y un hermano. => Man ir divas māsas un viens brālis :: *divas* para femenino, *viens* para masculino.
+Estoy casada. (lo dice una mujer) => (Es) esmu precējusies
+```
 
 ---
 
-## ⏱ Bloque 6 — Conversación
+## ⏱ Bloque 6 — Conversación (15 min)
 
-Cuando termines, escríbeme: **"Modo conversación día 2"**. Tema: **mana ģimene** (mi familia). Te haré preguntas como:
+Tema de hoy: **mana ģimene** (mi familia). Escucha el diálogo modelo y después intenta decir las líneas de Pedro con tus propios datos:
 
-- Cik liela ir tava ģimene?
-- Vai tev ir brāļi vai māsas?
-- Kur dzīvo tavi vecāki?
-- Ko viņi dara?
-- Vai tu esi precējies/precējusies?
+```dialogo
+titulo: Mana ģimene (mi familia)
+Anna: Pedro, cik liela ir tava ģimene? | Pedro, ¿cómo de grande es tu familia?
+Pedro: Mana ģimene nav liela. Man ir māte, tēvs un viena māsa. | Mi familia no es grande. Tengo madre, padre y una hermana.
+Anna: Kur dzīvo tavi vecāki? | ¿Dónde viven tus padres?
+Pedro: Mani vecāki dzīvo Meksikā. Vai tev ir brāļi vai māsas? | Mis padres viven en México. ¿Tú tienes hermanos o hermanas?
+Anna: Jā, man ir divi brāļi, bet man nav māsas. | Sí, tengo dos hermanos, pero no tengo ninguna hermana.
+Pedro: Vai tu esi precējusies? | ¿Estás casada?
+Anna: Jā, esmu precējusies. Mans vīrs ir ārsts. Un tu? | Sí, estoy casada. Mi marido es médico. ¿Y tú?
+Pedro: Nē, es neesmu precējies. | No, no estoy casado.
+```
 
----
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 2»**: te hablará solo en letón sobre tu familia y al final te dará el reporte de errores. Te hará preguntas como estas:
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Bloque 1**: esmu, esi, ir, esam, esat, ir · *Mums nav bērnu.*
-
-**Ej. 1**: 1. F-4 · 2. M-1 · 3. F-6 · 4. M-1 · 5. F-5 · 6. M-1 · 7. F-6 · 8. M-2
-
-**Ej. 2**: tēvi, māsas, mātes, brāļi *(con palatalización l→ļ)*, meitas
-
-**Mini-quiz**:
-1. 5ª (fem, -e)
-2. **brāļi** (la **l** se vuelve **ļ** en plural — palatalización típica decl. 2)
-3. Femenino, 6ª declinación
-4. **Man ir divas māsas un viens brālis.** *(¡divas para fem, viens para masc!)*
-5. **Es esmu precējusies.**
-
-</details>
+```ejemplo
+# Preguntas que te pueden hacer
+Cik liela ir tava ģimene? | ¿Cómo de grande es tu familia?
+Vai tev ir brāļi vai māsas? | ¿Tienes hermanos o hermanas?
+Kur dzīvo tavi vecāki? | ¿Dónde viven tus padres?
+Ko viņi dara? | ¿A qué se dedican? (lit. «¿qué hacen?»)
+Vai tu esi precējies? | ¿Estás casado? | a una mujer: *Vai tu esi precējusies?*
+```
 
 ---
 

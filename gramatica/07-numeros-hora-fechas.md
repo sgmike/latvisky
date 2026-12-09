@@ -24,7 +24,7 @@
 
 ### Concordancia de género (¡crítico!)
 
-Los números **1, 2, 3 (no), 4, 5, 6, 7, 8, 9** concuerdan con el sustantivo en género:
+Los números **1, 2 y del 4 al 9** concuerdan con el sustantivo en género (el **3**, *trīs*, es invariable):
 
 | # | Masc | Fem |
 |---|---|---|
@@ -38,18 +38,28 @@ Los números **1, 2, 3 (no), 4, 5, 6, 7, 8, 9** concuerdan con el sustantivo en 
 | 8 | astoņi | astoņas |
 | 9 | deviņi | deviņas |
 
-Del **10 en adelante** los números **NO cambian** según género:
+Del **10 al 20** y las decenas (30, 40…) los números **NO cambian** según género:
 
-- desmit cilvēki (10 personas) / desmit māsas (10 hermanas) — igual
-- vienpadsmit grāmatu (11 libros) — gen. pl. (¡ver siguiente sección!)
+- desmit brāļu (10 hermanos) / desmit māsu (10 hermanas) — *desmit* igual
+- vienpadsmit grāmatu (11 libros)
+
+En los compuestos solo concuerda la última cifra: *divdesmit viens gads*, *divdesmit divas māsas*.
 
 ### Caso del sustantivo tras números
 
-- **1**: nominativo singular → *viens vīrs, viena māsa*
-- **2-9**: nominativo plural → *divi vīri, piecas māsas*
-- **11-19**: genitivo plural → *vienpadsmit vīru, piecpadsmit māsu*
-- **20+**: depende del último dígito (si acaba en 1-9 sigue la regla 1/2-9; si acaba en 0 o 10-19, gen. pl.)
+- **1** (y 21, 31…): nominativo singular → *viens vīrs, viena māsa, divdesmit viens gads*
+- **2-9** (y 22-29, 32-39…): nominativo plural → *divi vīri, piecas māsas, divdesmit divi gadi*
+- **10-20 y decenas redondas** (30, 40… 100): tradicionalmente **genitivo plural** → *desmit gadu, piecpadsmit māsu, trīsdesmit gadu*. En el habla actual es muy común el nominativo plural (*desmit gadi*, *Man ir trīsdesmit gadi*): las dos formas se aceptan.
 - Después de **cik** (cuánto) y **daudz** (mucho): **genitivo plural** → *cik cilvēku?*, *daudz cilvēku*
+
+```ejemplo
+# Número + sustantivo
+Man ir viens brālis un divas māsas. | Tengo un hermano y dos hermanas. | 1 → singular; 2-9 → plural
+Nedēļā ir septiņas dienas. | Una semana tiene siete días. | *dienas* es femenino → *septiņas*
+Man ir divdesmit viens gads. | Tengo veintiún años. | acaba en 1 → singular: *gads*
+Man ir trīsdesmit gadi. | Tengo treinta años. | más formal: *trīsdesmit gadu* (genitivo plural)
+Cik tev ir gadu? | ¿Cuántos años tienes? | tras *cik*, genitivo plural
+```
 
 ## Ordinales (1º, 2º…)
 
@@ -64,41 +74,52 @@ Del **10 en adelante** los números **NO cambian** según género:
 - 9. devītais / devītā
 - 10. desmitais / desmitā
 
-> Para A2 basta con escribir el número en cifra + punto: **1. maijā** (el 1 de mayo).
+> Para A2 basta con escribir el número en cifra + punto: **1. maijā** (el 1 de mayo). Al leerlo en voz alta se dice el ordinal: *pirmajā maijā*.
 
 ## La hora
 
-### Preguntas
+### Cómo se pregunta
 
 - **Cik ir pulkstenis?** — ¿Qué hora es?
 - **Cikos?** — ¿A qué hora?
 
-### Respuestas
+### Cómo se responde
 
 | Hora | Letón |
 |---|---|
 | 8:00 | Pulkstenis ir astoņi. |
-| 8:00 (formal) | Pulkstenis ir astoņi rītā. |
+| 8:00 (de la mañana) | Pulkstenis ir astoņi no rīta. |
 | 13:00 | Pulkstenis ir viens (pēcpusdienā). |
 | 14:00 | Pulkstenis ir divi pēcpusdienā. |
 | 20:00 | Pulkstenis ir astoņi vakarā. |
-| 7:15 | Pulkstenis ir ceturksnis pāri septiņiem *(cuarto pasado siete)* |
-| 7:30 | Pulkstenis ir **pusastoņi** *("media-ocho" = 7:30 — ¡cuidado!)* |
-| 7:45 | Pulkstenis ir bez ceturkšņa astoņi *("sin cuarto las ocho" = 7:45)* |
-| 7:05 | Pulkstenis ir pieci pāri septiņiem |
+| 7:05 | Pulkstenis ir pieci pāri septiņiem *(cinco pasadas las siete)* |
+| 7:15 | Pulkstenis ir ceturksnis pāri septiņiem *(un cuarto pasadas las siete)* |
+| 7:30 | Pulkstenis ir **pusastoņi** *(«media-ocho» = 7:30 — ¡cuidado!)* |
+| 7:45 | Pulkstenis ir bez ceturkšņa astoņi *(«sin un cuarto, las ocho» = 7:45)* |
 
-> ⚠️ **El "puslīmenis"**: *pusastoņi* = 7:30, no 8:30. Imagínalo como "media hora **hacia** las ocho". Aplica igual: *puspieci* (4:30), *pusdivi* (1:30), etc.
+> ⚠️ **La media hora mira hacia delante**: *pusastoņi* = 7:30, no 8:30. Imagínalo como «media hora **hacia** las ocho». Aplica igual: *puspieci* (4:30), *pusseši* (5:30), *pusdivi* (1:30), etc.
 
-### "A las X"
+### «A las X»
 
-Usa el dativo:
+Usa el **locativo plural** del número (responde a *cikos?*):
 - Astoņ**os** = a las 8
-- Pus**deviņos** = a las 8:30
+- Pusdeviņ**os** = a las 8:30
+- Vien**os** = a la 1
 - Cikos? = ¿a qué hora?
+
+```ejemplo
+# La hora en frases
+Cik ir pulkstenis? | ¿Qué hora es?
+Pulkstenis ir pusastoņi. | Son las siete y media. | «media hacia las ocho»
+Cikos tu pamosties? | ¿A qué hora te despiertas?
+Es pamostos septiņos. | Me despierto a las siete. | locativo plural: septiņi → septiņos
+Filma sākas pusdeviņos. | La película empieza a las ocho y media.
+Es strādāju no deviņiem līdz pieciem. | Trabajo de nueve a cinco. | *no… līdz…* + dativo plural
+```
 
 ## Días de la semana
 
-| Letón | Español | "El X" (adv.) | "Los X" (recurrente) |
+| Letón | Español | «El X» (adv.) | «Los X» (recurrente) |
 |---|---|---|---|
 | pirmdiena | lunes | pirmdien | pirmdienās |
 | otrdiena | martes | otrdien | otrdienās |
@@ -128,36 +149,36 @@ Usa el dativo:
 | novembris | noviembre |
 | decembris | diciembre |
 
-> Para decir "en mayo" → **maijā** (locativo). "En enero" → **janvārī**.
+> Para decir «en mayo» → **maijā** (locativo). «En enero» → **janvārī**.
 
 ## Fechas completas
 
-Formato letón: **día + . + mes (locativo) + año + . gadā**
+Formato letón: **año + . gada (genitivo) + día + . + mes (locativo)**
 
-- **3. janvārī, 2026. gadā** = el 3 de enero de 2026
+- **3. janvārī** = el 3 de enero
+- **2026. gada 3. janvārī** = el 3 de enero de 2026
+- **2026. gadā** = en (el año) 2026
 - **Šodien ir 16. maijs.** = Hoy es 16 de mayo.
 
 ## Ejercicios
 
-### Ej. — Traduce
+```practica
+# Ej. 1 — Traduce
+> Traduce al letón.
+Tengo 30 años. => Man ir trīsdesmit [gadi/gadu] :: Con decenas redondas valen el nominativo (*gadi*, habitual al hablar) y el genitivo plural (*gadu*, más formal).
+Hay 12 meses en un año. (meses = *mēneši*; en un año = *gadā*) => Gadā ir divpadsmit [mēneši/mēnešu] :: Del 10 al 20 valen el nominativo plural (*mēneši*, habitual al hablar) y el genitivo plural (*mēnešu*, la forma tradicional).
+Son las 4:30. (usa *pus-*) => Pulkstenis ir puspieci | Ir puspieci :: «Media hacia las cinco» = 4:30.
+El martes voy al médico. (al médico = *pie ārsta*) => Otrdien (es) eju pie ārsta | Es otrdien eju pie ārsta :: *pie* + genitivo = «a casa de / donde» alguien.
+Mi cumpleaños es el 7 de septiembre. (cumpleaños = *dzimšanas diena*) => Mana dzimšanas diena ir [7./septītajā] septembrī
+¿Cuántas hermanas tienes? => Cik tev ir māsu | Cik māsu tev ir | Cik tev māsu :: *cik* + genitivo plural: māsas → māsu.
+Compré 15 libros. (compré = *nopirku*, pasado: lo verás el día 15) => (Es) nopirku piecpadsmit [grāmatas/grāmatu] :: Del 11 al 19 valen *grāmatas* (habitual al hablar) y el genitivo plural *grāmatu* (la forma tradicional).
+```
 
-1. Tengo 30 años.
-2. Hay 12 meses en un año. *(meses pl: mēneši; "en un año" = gadā)*
-3. Son las 4:30. *(usa pusu)*
-4. El martes voy al médico.
-5. Mi cumpleaños es el 7 de septiembre. *(cumpleaños = dzimšanas diena)*
-6. ¿Cuántas hermanas tienes?
-7. Compré 15 libros. *(compré = nopirku, pasado — ya lo verás día 15)*
-
-<details>
-<summary>Respuestas</summary>
-
-1. **Man ir trīsdesmit gadi.**
-2. **Gadā ir divpadsmit mēnešu.**
-3. **Pulkstenis ir pusieci.** *(media para las cinco = 4:30)*
-4. **Otrdien es eju pie ārsta.** *(pie + gen. = "donde el médico")*
-5. **Mana dzimšanas diena ir 7. septembrī.**
-6. **Cik tev ir māsu?** *(cik + genitivo plural)*
-7. **Es nopirku piecpadsmit grāmatu.** *(11+ → gen. pl.)*
-
-</details>
+```practica
+# Ej. 2 — ¿A qué hora?
+> Escribe la hora con letras. Recuerda: «a las…» = locativo plural.
+Es pamostos ___. (7:00) => septiņos
+Filma sākas ___. (8:30) => pusdeviņos :: *pus-* + la hora siguiente, en locativo plural.
+Es eju gulēt ___. (11:00) => vienpadsmitos
+¿Qué hora es *pusseši*? ?? 6:30 | *5:30 | 6:15 :: «Media hacia las seis».
+```

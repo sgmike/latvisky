@@ -6,34 +6,39 @@
 
 ## ⏱ Bloque 1 — Repaso (3 min)
 
-Traduce mentalmente:
+Intenta traducir con lo que ya sabes. Si dudas, mira la respuesta: es justo lo que vas a aprender hoy 👇.
 
-- "Vivimos en Riga." (vivir = *dzīvot*)
-- "Mi hermana trabaja." (trabajar = *strādāt*)
-- "¿Hablas letón?" (hablar = *runāt*)
-
-Si dudaste, sigue leyendo 👇.
+```practica
+# Calentamiento
+Vivimos en Riga. (vivir = *dzīvot*) => (Mēs) dzīvojam Rīgā
+Mi hermana trabaja. (trabajar = *strādāt*) => Mana māsa strādā
+¿Hablas letón? (hablar = *runāt*) => (Vai) (tu) runā latviski | (Vai) (tu) runā latviešu valodā
+```
 
 ---
 
 ## ⏱ Bloque 2 — Verbos grupo 2 en presente (15 min)
 
-Lee `gramatica/04-verbos-grupo-2-presente.md`. Núcleo:
+La explicación completa está en [Verbos del grupo 2](#/grammar/4). Núcleo:
 
-**Patrón**: verbos con infinitivo en **-āt, -ēt, -ot, -īt** (algunos) con raíz **bisilábica**. La vocal temática se **mantiene** en el presente.
+**Patrón**: verbos de dos o más sílabas con infinitivo en **-āt** u **-ot**, muchos en **-ēt** y unos pocos en **-īt**. La vocal temática (ā, o, ē) se **mantiene** en el presente.
 
 ### Modelo: *strādāt* (trabajar)
 
-| Pronombre | Forma |
-|---|---|
-| es | **strādāju** |
-| tu | strādā |
-| viņš / viņa | strādā |
-| mēs | strādājam |
-| jūs | strādājat |
-| viņi / viņas | strādā |
+Toca cada persona para ver y oír la forma:
 
-> 🔑 **Truco**: en grupo 2, las personas **1sg, 1pl y 2pl** llevan **-j-** (strādā**j**u, strādā**j**am, strādā**j**at). Las demás solo el stem + vocal temática.
+```conjugacion
+verbo: strādāt
+significado: trabajar
+tiempo: presente
+es: strādā|ju
+tu: strādā|
+viņš/viņa: strādā|
+mēs: strādā|jam
+jūs: strādā|jat
+viņi/viņas: strādā|
+nota: La **-j-** aparece en 1.ª sg., 1.ª pl. y 2.ª pl. (*strādāju, strādājam, strādājat*). Las demás personas son solo la raíz con su vocal temática: *strādā*.
+```
 
 ### Otros verbos comunes del grupo 2
 
@@ -44,18 +49,25 @@ Lee `gramatica/04-verbos-grupo-2-presente.md`. Núcleo:
 | **dejot** | bailar | dejoju | dejo |
 | **ceļot** | viajar | ceļoju | ceļo |
 | **staigāt** | pasear | staigāju | staigā |
-| **dziedāt** | cantar | dziedāju | dziedā |
 | **spēlēt** | jugar | spēlēju | spēlē |
 | **gaidīt** | esperar | gaidu | gaida |
 
 > ⚠️ **gaidīt** parece grupo 2 (-īt) pero la vocal cae en 1sg → es **grupo 3**. Lo veremos mañana. Solo memorízalo distinto.
 
+```ejemplo
+# El grupo 2 en frases
+Es strādāju birojā, bet mana sieva strādā skolā. | Yo trabajo en una oficina, pero mi esposa trabaja en una escuela.
+Mēs dzīvojam Rīgā un runājam latviski. | Vivimos en Riga y hablamos letón.
+Vai jūs bieži ceļojat? | ¿Viaja usted a menudo? | también: «¿viajáis a menudo?»
+Bērni spēlē futbolu parkā. | Los niños juegan al fútbol en el parque.
+Sestdienās viņi dejo. | Los sábados ellos bailan.
+```
+
 ### Errores comunes de hispanohablantes
 
 1. **Olvidar la -j- en 1ª singular**: dicen *es runā* en vez de *es runāju*. ❌
-2. **Calcar "yo trabajo en…" como "es strādāju iekšā…"**: NO, se dice *es strādāju + locativo* (lo veremos), o con preposición *darbā*. *Es strādāju Rīgā.*
+2. **Calcar «yo trabajo en…» como «es strādāju iekšā…»**: NO. El lugar va en **locativo, sin preposición** (lo veremos): *Es strādāju Rīgā. Es strādāju birojā.*
 3. **Confundir *dzīvot* con *dzīvs***: *dzīvot* = vivir (verbo), *dzīvs* = vivo (adjetivo).
-4. **Decir *spēlēju futbolu*** ❌. En letón se dice *spēlēju futbolu* o más natural *es spēlēju futbolu* — está bien, pero también puedes decir *es spēlē futbolā* (locativo) en algunos casos.
 
 ---
 
@@ -92,78 +104,73 @@ Lee `gramatica/04-verbos-grupo-2-presente.md`. Núcleo:
 
 ## ⏱ Bloque 4 — Ejercicios (10 min)
 
-### Ejercicio 1 — Conjuga
+```practica
+# Ejercicio 1 — Conjuga
+> Completa con el verbo en la forma correcta.
+Es ___ Rīgā. (dzīvot) => dzīvoju :: 1.ª sg. → -ju.
+Mana māsa ___ slimnīcā. (strādāt) => strādā :: 3.ª persona: sin -j-.
+Mēs ___ angliski un latviski. (runāt) => runājam
+Vai jūs ___ uz Spāniju? (ceļot) => ceļojat
+Viņi katru rītu ___ parkā. (staigāt) => staigā
+Tu ___ ļoti labi! (dejot) => dejo :: La 2.ª sg. es igual que la 3.ª: sin -j-.
+```
 
-Completa el verbo en la forma correcta:
+```practica
+# Ejercicio 2 — Tu rutina
+> Traduce al letón.
+Por la mañana desayuno y voy al trabajo. => No rīta (es) [ēdu brokastis/brokastoju] un eju uz darbu | Es no rīta [ēdu brokastis/brokastoju] un eju uz darbu :: *ēdu* y *eju* son del grupo 1: los verás el día 5.
+Mi esposa trabaja en una escuela. => Mana sieva strādā skolā :: «En una escuela» = locativo *skolā*, sin preposición.
+Por la noche vemos la tele y leemos. => [Vakarā/Vakaros] (mēs) skatāmies televizoru un lasām | Mēs [vakarā/vakaros] skatāmies televizoru un lasām :: *skatīties* es reflexivo: *mēs skatāmies*.
+Los domingos nunca trabajo. => Svētdienās (es) nekad nestrādāju | Es svētdienās nekad nestrādāju | Es nekad nestrādāju svētdienās :: Doble negación obligatoria: *nekad* + *ne-* pegado al verbo.
+```
 
-1. Es _____ Rīgā. *(dzīvot)*
-2. Mana māsa _____ slimnīcā. *(strādāt)*
-3. Mēs _____ angliski un latviski. *(runāt)*
-4. Vai jūs _____ uz Spāniju? *(ceļot)*
-5. Viņi katru rītu _____ parkā. *(staigāt)*
-6. Tu _____ ļoti labi! *(dziedāt)*
-
-### Ejercicio 2 — Tu rutina
-
-Traduce al letón:
-
-1. Por la mañana yo desayuno y voy al trabajo.
-2. Mi esposa trabaja en una escuela.
-3. Por la noche miramos la tele y leemos.
-4. Los domingos nunca trabajo.
-
-### Ejercicio 3 — Producción libre
-
-Escribe 6 frases sobre tu rutina. Usa al menos:
-- 3 verbos del grupo 2 conjugados
-- los adverbios *vienmēr, bieži, dažreiz, nekad*
-- las partes del día *rītā / pēcpusdienā / vakarā*
+```practica
+# Ejercicio 3 — Producción libre
+> Usa al menos 3 verbos del grupo 2 conjugados, los adverbios *vienmēr, bieži, dažreiz, nekad* y las partes del día *no rīta / pēcpusdienā / vakarā*.
+Escribe 6 frases sobre tu rutina y compáralas con el modelo. ~> No rīta es vienmēr brokastoju mājās.\nEs strādāju birojā.\nPēcpusdienā es bieži staigāju parkā.\nVakarā es dažreiz skatos televizoru.\nSestdienās mēs dejojam.\nEs nekad nestrādāju svētdienās.
+```
 
 ---
 
 ## ⏱ Bloque 5 — Mini-quiz (5 min)
 
-1. ¿Cuál es la 1ª singular de *runāt*?
-2. ¿Y la 1ª plural?
-3. ¿Qué tienen en común *strādāju, dzīvoju, dejoju*?
-4. Traduce: "Yo siempre escucho música por la mañana." *(escuchar = klausīties)*
-5. Verdadero o falso: *gaidīt* es grupo 2.
+```practica
+# Mini-quiz
+Es ___ latviski. (runāt) => runāju
+Mēs ___ latviski. (runāt) => runājam
+¿Qué tienen en común *strādāju, dzīvoju, dejoju*? ?? Son 3.ª persona del grupo 2 | *Son 1.ª sg. del grupo 2 y terminan en -ju | Son infinitivos del grupo 3
+Siempre escucho música por la mañana. (escuchar = *klausīties* → *es klausos*) => (Es) vienmēr klausos mūziku no rīta | No rīta (es) vienmēr klausos mūziku | Es no rīta vienmēr klausos mūziku
+¿Verdadero o falso? *Gaidīt* es del grupo 2. ?? Verdadero | *Falso :: Es del grupo 3: la -ī- desaparece → *es gaidu*, no *gaidīju*.
+```
 
 ---
 
 ## ⏱ Bloque 6 — Conversación
 
-Escríbeme **"Modo conversación día 3"**. Tema: **mana ikdiena** (mi rutina). Preguntas:
+Tema de hoy: **mana ikdiena** (mi rutina). Escucha el diálogo modelo y luego intenta decir las líneas de Pedro con tu propio horario:
 
-- Cikos tu pamosties?
-- Ko tu dari no rīta?
-- Kur tu strādā?
-- Cikos tu ej gulēt?
-- Ko tu dari brīvajā laikā?
+```dialogo
+titulo: Mana ikdiena (mi rutina)
+Anna: Cikos tu pamosties? | ¿A qué hora te despiertas?
+Pedro: Es pamostos septiņos. No rīta es brokastoju un eju uz darbu. | Me despierto a las siete. Por la mañana desayuno y voy al trabajo.
+Anna: Kur tu strādā? | ¿Dónde trabajas?
+Pedro: Es strādāju birojā. Un tu? | Trabajo en una oficina. ¿Y tú?
+Anna: Es strādāju skolā. Ko tu dari vakarā? | Yo trabajo en una escuela. ¿Qué haces por la noche?
+Pedro: Vakarā es vakariņoju un klausos mūziku. Dažreiz es skatos televizoru. | Por la noche ceno y escucho música. A veces veo la tele.
+Anna: Cikos tu ej gulēt? | ¿A qué hora te vas a dormir?
+Pedro: Es vienmēr eju gulēt vienpadsmitos. | Siempre me voy a dormir a las once.
+```
 
----
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 3»**: te hablará solo en letón sobre tu rutina y al final te dará el reporte de errores. Te hará preguntas como estas:
 
-## Respuestas
-
-<details>
-<summary>Click para ver</summary>
-
-**Ej. 1**: 1. dzīvoju · 2. strādā · 3. runājam · 4. ceļojat · 5. staigā · 6. dziedā
-
-**Ej. 2**:
-1. **No rīta es ēdu brokastis un eju uz darbu.** *(ēdu = grupo 1, lo vemos día 5)*
-2. **Mana sieva strādā skolā.**
-3. **Vakarā mēs skatāmies televizoru un lasām.** *(skatīties es reflexivo: mēs skatāmies)*
-4. **Svētdienās es nekad nestrādāju.** *(la negación se pega al verbo: nestrādāju)*
-
-**Mini-quiz**:
-1. **runāju**
-2. **runājam**
-3. Todos son **1ª singular grupo 2** → terminan en **-ju**
-4. **Es vienmēr klausos mūziku no rīta.** *(klausos = klausīties 1sg)*
-5. **FALSO**. *gaidīt* es grupo 3 (la -ī- cae en 1sg → es **gaidu**, no *gaidīju*).
-
-</details>
+```ejemplo
+# Preguntas que te pueden hacer
+Cikos tu pamosties? | ¿A qué hora te despiertas?
+Ko tu dari no rīta? | ¿Qué haces por la mañana?
+Kur tu strādā? | ¿Dónde trabajas?
+Cikos tu ej gulēt? | ¿A qué hora te vas a dormir?
+Ko tu dari brīvajā laikā? | ¿Qué haces en tu tiempo libre?
+```
 
 ---
 

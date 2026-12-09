@@ -9,10 +9,10 @@
 ## Preguntas
 
 ### 1. Pronunciación
-¿Qué palabra está acentuada correctamente?
-a) pal-**DIES**
-b) **PAL**-dies
-c) pa-**LI**-des
+¿Cómo se acentúa la palabra *valoda* (idioma)?
+a) va-**LO**-da
+b) **VA**-lo-da
+c) va-lo-**DA**
 
 ### 2. Conjugación de *būt*
 Completa: "Vai jūs ___ no Latvijas?"

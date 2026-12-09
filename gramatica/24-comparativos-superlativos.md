@@ -4,7 +4,7 @@
 
 ### Fórmula: añadir **-āks (m) / -āka (f)** al adjetivo
 
-| Adj. | Comp m | Comp f |
+| Adj. | Comp. m | Comp. f |
 |---|---|---|
 | liels | lielāks | lielāka |
 | mazs | mazāks | mazāka |
@@ -18,29 +18,35 @@
 | labs | **labāks** | **labāka** |
 | slikts | **sliktāks** | **sliktāka** |
 
-### Adverbios irregulares
+> 💡 En letón *labs* → *labāks* («mejor») y *slikts* → *sliktāks* («peor») son totalmente **regulares**: no hay formas especiales como en español.
+
+### Adverbios: comparativo en **-āk**
 
 | Adv. | Comparativo |
 |---|---|
-| daudz (mucho) | **vairāk** (más) |
-| maz (poco) | **mazāk** (menos) |
 | labi (bien) | **labāk** (mejor) |
 | slikti (mal) | **sliktāk** (peor) |
+| maz (poco) | **mazāk** (menos) |
+| daudz (mucho) | **vairāk** (más) — el único irregular |
 
-### "Más que": *par + acc* o *nekā + nom*
+### «Más que»: *par* + acusativo o *nekā* + nominativo
 
-- A ir lielāks **par B** (acc).
-- A ir lielāks **nekā B** (nom). *(alternativa)*
+- A ir lielāks **par B** (acusativo).
+- A ir lielāks **nekā B** (nominativo). *(alternativa)*
 
-Ejemplos:
-- *Es esmu garāks par tevi.*
-- *Rīga ir lielāka nekā Liepāja.*
+```ejemplo
+# «Más … que»
+Es esmu garāks **par tevi**. | Soy más alto que tú. | par + acusativo: tu → tevi
+Rīga ir lielāka **nekā Liepāja**. | Riga es más grande que Liepāja. | nekā + nominativo
+Latvija ir mazāka **par Spāniju**. | Letonia es más pequeña que España.
+Šodien ir aukstāks **nekā vakar**. | Hoy hace más frío que ayer. | con adverbios, siempre nekā
+```
 
 ## Superlativos
 
 ### Fórmula: **vis-** + comparativo + **-ais (m) / -ā (f)** *(forma definida)*
 
-| Adj. | Sup m | Sup f |
+| Adj. | Sup. m | Sup. f |
 |---|---|---|
 | liels | vislielākais | vislielākā |
 | mazs | vismazākais | vismazākā |
@@ -49,46 +55,44 @@ Ejemplos:
 | skaists | visskaistākais | visskaistākā |
 | ātrs | visātrākais | visātrākā |
 
-### "El más X de…": usa locativo
+### «El más X de…»: usa locativo
 
-- *Rīga ir vislielākā pilsēta **Latvijā***. (locativo)
-- *Tas ir vislabākais restorāns **pilsētā***.
+```ejemplo
+# «El más … de»
+Rīga ir **vislielākā** pilsēta **Latvijā**. | Riga es la ciudad más grande de Letonia. | Latvijā = locativo
+Tas ir **vislabākais** restorāns **pilsētā**. | Es el mejor restaurante de la ciudad.
+Ziema ir **visaukstākais** gadalaiks. | El invierno es la estación más fría. | gadalaiks es masculino
+```
+
+> 💡 También existe la forma sin *vis-*: *lielākā pilsēta* = «la ciudad más grande». Las dos son correctas.
 
 ## Concordancia
 
-El comparativo/superlativo concuerda en género, número y caso con el sustantivo:
+El comparativo y el superlativo concuerdan en género, número y caso con el sustantivo:
 
-- *Es redzu **lielāku** māju.* (acc fem)
-- *Es runāju ar **vislielāko** brāli.* (acc masc — instr.)
+- *Es redzu **lielāku** māju.* (acusativo femenino)
+- *Es runāju ar **visjaunāko** brāli.* (acusativo masculino tras *ar*)
 
 ## Errores comunes
 
-1. **Olvidar concordancia de género**: *Mana māja ir lielāks* ❌ → *Mana māja ir lielāka* ✅.
-2. **Calcar "más que" sin caso**: *par tu* ❌ → *par tevi* ✅ (acc).
-3. **Confundir forma indefinida y definida del superlativo**: *vislielāks* ❌ → *vislielākais* ✅ (siempre definida).
+1. **Olvidar la concordancia de género**: *Mana māja ir lielāks* ❌ → *Mana māja ir lielāka* ✅.
+2. **Calcar «más que» sin caso**: *par tu* ❌ → *par tevi* ✅ (acusativo).
+3. **Usar la forma indefinida en el superlativo**: *vislielāks* ❌ → *vislielākais* ✅ (siempre definida).
 
 ## Ejercicios
 
-### Ej. 1 — Forma comparativos
+```practica
+# Ejercicio 1 — Forma comparativos
+> Escribe primero el comparativo masculino y después el femenino.
+liels, ___, ___ => lielāks ; lielāka
+labs, ___, ___ => labāks ; labāka :: Regular: no hay un «mejor» irregular.
+ātrs, ___, ___ => ātrāks ; ātrāka
+```
 
-1. liels → m: ___ · f: ___
-2. labs → m: ___ · f: ___
-3. ātrs → m: ___ · f: ___
-
-### Ej. 2 — Traduce
-
-1. Soy más alto que mi hermano.
-2. Es la ciudad más grande del país.
-3. Hoy hace más frío que ayer.
-
-<details>
-<summary>Respuestas</summary>
-
-**Ej. 1**: 1. lielāks/lielāka · 2. labāks/labāka · 3. ātrāks/ātrāka
-
-**Ej. 2**:
-1. **Es esmu garāks par savu brāli.**
-2. **Tā ir vislielākā pilsēta valstī.** *(valstī = loc)*
-3. **Šodien ir aukstāks nekā vakar.** o **par vakardienu**.
-
-</details>
+```practica
+# Ejercicio 2 — Traduce
+Soy más alto que mi hermano. => (Es) esmu [garāks/garāka] par [savu/manu] brāli | (Es) esmu [garāks/garāka] nekā mans brālis :: Tras *par*, acusativo: brālis → brāli.
+Es la ciudad más grande del país. => Tā ir [vislielākā/lielākā] pilsēta valstī | Tā ir valsts [vislielākā/lielākā] pilsēta :: «del país» → locativo: valsts → valstī.
+Hoy hace más frío que ayer. => Šodien ir [aukstāks/aukstāk] nekā vakar
+¿Cuál es correcta? ?? Mana māsa ir vecāks par mani. | *Mana māsa ir vecāka par mani. | Mana māsa ir vecāka par es. :: Femenino → -āka; tras *par*, acusativo (*mani*).
+```

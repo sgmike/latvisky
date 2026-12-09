@@ -2,7 +2,7 @@
 
 ## La fusión del instrumental
 
-En letón moderno, el "caso instrumental" **no tiene terminaciones propias**. Se ha fusionado:
+En letón moderno, el «caso instrumental» **no tiene terminaciones propias**. Toma prestadas las de otros casos:
 
 > 🔑 **Singular** → forma de **acusativo**
 > 🔑 **Plural** → forma de **dativo**
@@ -11,40 +11,50 @@ Siempre se usa con la preposición **ar** (con).
 
 ## Fórmula
 
+Toca los casos y compara: el instrumental coincide con el acusativo en singular y con el dativo en plural.
+
+```declinacion
+palabra: draugs
+significado: amigo
+genero: masc · 1.ª decl.
+nom: draug|s :: Mans **draugs** dzīvo Rīgā. | Mi amigo vive en Riga.
+dat: draug|am :: Es rakstu **draugam**. | Le escribo a un amigo.
+acc: draug|u :: Es gaidu **draugu**. | Espero a un amigo.
+ins: ar draug|u :: Es runāju **ar draugu**. | Hablo con un amigo.
+nom.pl: draug|i :: Mani **draugi** ir latvieši. | Mis amigos son letones.
+dat.pl: draug|iem :: Es rakstu **draugiem**. | Les escribo a mis amigos.
+acc.pl: draug|us :: Es gaidu **draugus**. | Espero a mis amigos.
+ins.pl: ar draug|iem :: Es dzīvoju **ar draugiem**. | Vivo con amigos.
+nota: Singular: *ar* + acusativo (*ar draugu*). Plural: *ar* + dativo (*ar draugiem*).
+```
+
 | Número | Estructura | Ejemplo |
 |---|---|---|
-| sg | **ar + acc** | ar **draugu** (con un amigo) |
-| pl | **ar + dat** | ar **draugiem** (con amigos) |
+| sg | **ar + acusativo** | ar **draugu** (con un amigo), ar **māsu** (con la hermana) |
+| pl | **ar + dativo** | ar **draugiem** (con amigos), ar **māsām** (con las hermanas) |
+
+> No es una rareza de *ar*: en plural, **todas** las preposiciones del letón van con la forma de dativo (*bez bērniem*, *pie vecākiem*, *uz veikaliem*).
 
 ## Usos de *ar*
 
-### 1. Compañía
+```ejemplo
+# Para qué sirve ar
+Es runāju **ar māti**. | Hablo con mi madre. | 1. Compañía
+Mēs ceļojam **ar bērniem**. | Viajamos con los niños. | 1. Compañía (plural → dativo)
+Es rakstu **ar pildspalvu**. | Escribo con bolígrafo. | 2. Instrumento
+Mēs braucam **ar mašīnu**. | Vamos en coche. | 2. Medio de transporte
+Bērns spēlējas **ar lelli**. | El niño juega con una muñeca. | 2. Instrumento
+vīrs **ar bārdu** | un hombre con barba | 3. Característica
+māja **ar dārzu** | una casa con jardín | 3. Característica
+tēja **ar medu** | té con miel | 4. Comida y bebida
+kafija **ar pienu** | café con leche | 4. Comida y bebida
+```
 
-- Es runāju **ar māti**.
-- Mēs ceļojam **ar bērniem**. *(pl → dat)*
+## «A pie» — caso especial
 
-### 2. Instrumento / medio
+Para «a pie» se usa **kājām** (forma de dativo plural de *kāja*, sin preposición):
 
-- Es rakstu **ar pildspalvu**. (Escribo con bolígrafo.)
-- Mēs braucam **ar mašīnu**. (Vamos en coche.)
-- Bērns spēlē **ar lelli**. (El niño juega con una muñeca.)
-
-### 3. Característica
-
-- Vīrs **ar bārdu**. (Un hombre con barba.)
-- Māja **ar dārzu**. (Una casa con jardín.)
-
-### 4. Comida y bebida acompañadas
-
-- Tēja **ar medu**. (Té con miel.)
-- Maize **ar sieru**. (Pan con queso.)
-- Kafija **ar pienu**.
-
-## "A pie" — caso especial
-
-Para "a pie" se usa **kājām** (dativo plural sin preposición):
-
-- Es eju **kājām** uz darbu.
+- Es eju **kājām** uz darbu. (Voy a pie al trabajo.)
 
 NO se dice *ar kājām*.
 
@@ -61,7 +71,7 @@ NO se dice *ar kājām*.
 | ar **vilcienu** | en tren |
 | ar **draugu** | con un amigo (sg) |
 | ar **draugiem** | con amigos (pl) |
-| ar **mani / tevi / viņu** | conmigo / contigo / con él/ella |
+| ar **mani / tevi / viņu** | conmigo / contigo / con él o ella |
 
 ## Pronombres con *ar*
 
@@ -73,29 +83,25 @@ NO se dice *ar kājām*.
 | viņa | ar **viņu** *(igual)* |
 | mēs | ar **mums** |
 | jūs | ar **jums** |
-| viņi/viņas | ar **viņiem / viņām** |
+| viņi / viņas | ar **viņiem / viņām** |
 
 ## Errores comunes
 
-1. **Decir *ar piens***: ❌ → *ar pienu* ✅ (acc sg).
-2. **Plural en acc en lugar de dat**: *ar bērnus* ❌ → *ar bērniem* ✅.
-3. **Calcar "a pie" con *ar***: *ar kājām* ❌ → *kājām* ✅.
-4. **Usar *ar* para "en (ubicación)"**: *Es esmu ar biroju* ❌ → *Es esmu birojā* ✅.
+1. **Decir *ar piens***: ❌ → *ar pienu* ✅ (acusativo singular).
+2. **Plural en acusativo en lugar de dativo**: *ar bērnus* ❌ → *ar bērniem* ✅.
+3. **Calcar «a pie» con *ar***: *ar kājām* ❌ → *kājām* ✅.
+4. **Usar *ar* para «en» (ubicación)**: *Es esmu ar biroju* ❌ → *Es esmu birojā* ✅.
 
 ## Ejercicios
 
-### Ej. — Completa con *ar* + caso correcto
-
-1. Es eju kino ___ (māsa). *(sg)*
-2. Mēs strādājam ___ (bērni). *(pl)*
-3. Es dzeru tēju ___ (cukurs). *(sg)*
-4. Viņa runā ___ (skolotāji). *(pl)*
-5. Bērns spēlē ___ (kaķis). *(sg)*
-6. Es braucu uz darbu ___ (autobuss).
-
-<details>
-<summary>Respuestas</summary>
-
-1. ar māsu · 2. ar bērniem · 3. ar cukuru · 4. ar skolotājiem · 5. ar kaķi · 6. ar autobusu
-
-</details>
+```practica
+# Ej. — Ar + caso correcto
+> Escribe la palabra entre paréntesis en la forma que pide *ar*.
+Es eju uz kino ar ___. (māsa) => māsu :: Singular → acusativo.
+Mēs strādājam ar ___. (bērni) => bērniem :: Plural → forma de dativo.
+Es dzeru tēju ar ___. (cukurs) => cukuru
+Viņa runā ar ___. (skolotāji) => skolotājiem :: Plural → forma de dativo.
+Bērns spēlējas ar ___. (kaķis) => kaķi :: 2.ª decl.: -is → -i.
+Es braucu uz darbu ar ___. (autobuss) => autobusu
+Vai tu brauc ar ___? (mēs) => mums :: Los pronombres también: *ar mums*, *ar jums*.
+```
