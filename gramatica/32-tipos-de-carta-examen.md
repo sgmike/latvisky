@@ -264,7 +264,7 @@ uzaiciniet draugus ciemos pie sevis *(invítalos a tu casa)*
 atvadieties *(despídete)*
 == modelo
 Sveiki, Ilze un Juri!
-Liels paldies par jaukajām brīvdienām jūsu lauku mājā! Man ļoti patika pirts, pastaiga pa mežu un Ilzes ābolu kūka. Pie jums laukos ir ļoti skaisti un mierīgi. Tagad es aicinu jūs ciemos pie manis Rīgā. Vai jūs varat atbraukt nākamajā mēnesī?
+Liels paldies par jaukajām brīvdienām jūsu lauku mājā! Man ļoti patika pirts, pastaiga pa mežu un Ilzes ābolu kūka. Pie jums laukos ir ļoti skaisti un mierīgi. Tagad es aicinu jūs ciemos pie sevis Rīgā. Vai jūs varat atbraukt nākamajā mēnesī?
 Vēlreiz paldies! Uz tikšanos!
 Daniels
 ```
