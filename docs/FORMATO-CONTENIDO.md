@@ -137,6 +137,21 @@ id: pludmale
 
 Las escenas están definidas en `js/oral-data.js` (`LV_SCENES`).
 
+## Tablas de vocabulario
+
+Cualquier tabla Markdown cuya **primera cabecera sea `Letón`** se vuelve interactiva sin sintaxis extra:
+
+```
+| Letón | Español |
+|---|---|
+| **māja** | casa |
+| **dzīvoklis** | apartamento |
+```
+
+- Cada palabra de la primera columna se puede tocar para oírla (si tiene audio).
+- Aparece el botón «🙈 Ocultar español» para autoexaminarse: la segunda columna se difumina y se descubre fila a fila al tocarla.
+- La primera columna debe contener solo letón pronunciable: sin fórmulas (`ar + acc.`), flechas ni huecos. Las variantes separadas por ` / ` se leen seguidas; lo que va entre paréntesis no se lee.
+
 ## Audio
 
-`tools/build-audio.py` genera un MP3 por cada texto letón de los bloques `ejemplo`, `conjugacion`, `declinacion`, `dialogo` y por cada frase resuelta de `practica` (además de las flashcards). El botón 🔊 solo aparece si existe audio para ese texto exacto, así que tras editar hay que volver a ejecutar el script.
+`tools/build-audio.py` genera un MP3 por cada texto letón que la app puede reproducir: flashcards, bloques `ejemplo`, `conjugacion`, `declinacion` y `dialogo`, cada frase resuelta de `practica`, la primera columna de las tablas de vocabulario y la práctica oral (`js/oral-data.js`). La lista sale de `tools/collect-speech.js`, que usa el mismo parser que la app. El botón 🔊 solo aparece si existe audio para ese texto exacto, así que tras editar hay que volver a ejecutar el script (`--prune` borra además los MP3 que ya no se usan).

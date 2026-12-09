@@ -169,7 +169,7 @@ Rēķinu, lūdzu! | ¡La cuenta, por favor!
 
 ```ejemplo
 # Frases para el hotel
-Man ir rezervācija uz vārda García. | Tengo una reserva a nombre de García.
+Man ir rezervēts galdiņš. Mans uzvārds ir Garsija. | Tengo una mesa reservada. Mi apellido es García.
 Es vēlos rezervēt istabu uz trim naktīm. | Quisiera reservar una habitación para tres noches.
 Cikos sākas brokastis? | ¿A qué hora empieza el desayuno?
 Vai istabā ir Wi-Fi? | ¿Hay wifi en la habitación?

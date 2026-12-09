@@ -113,6 +113,14 @@ function makeRecorder(label = 'Grabar mi respuesta') {
   if (dbtn) dbtn.addEventListener('click', () => (sr ? sr.stop() : startDict()));
 
   api.stop = () => { stopRec(); if (sr) { try { sr.stop(); } catch (e) {} } };
+  // Para y espera a que la grabación esté lista (o 1,5 s como máximo)
+  api.stopAndWait = () => new Promise(resolve => {
+    if (!media || media.state === 'inactive') { api.stop(); return resolve(); }
+    const prev = api.onrecorded;
+    const timer = setTimeout(resolve, 1500);
+    api.onrecorded = url => { clearTimeout(timer); if (prev) prev(url); resolve(); };
+    api.stop();
+  });
   _activeRecorders.push(api);
   return api;
 }
@@ -546,16 +554,19 @@ function renderOralExam() {
     } else if (s.kind === 'scene') {
       app.querySelector('.sim-scene').appendChild(renderScene(s.id));
     }
-    document.getElementById('sim-next').addEventListener('click', () => {
-      rec.stop();
-      // deja tiempo a que MediaRecorder entregue la grabación
-      setTimeout(() => { s.transcript = rec.transcript; idx++; if (idx >= steps.length) review(); else { step(); window.scrollTo(0, 0); } }, 250);
+    document.getElementById('sim-next').addEventListener('click', async e => {
+      e.currentTarget.disabled = true;
+      await rec.stopAndWait();   // espera a que MediaRecorder entregue la grabación
+      s.transcript = rec.transcript;
+      idx++;
+      if (idx >= steps.length) review(); else { step(); window.scrollTo(0, 0); }
     });
     document.getElementById('sim-quit').addEventListener('click', () => { clearInterval(clock); location.hash = '#/oral'; });
   }
 
   function review() {
     clearInterval(clock);
+    stopSpeaking();
     _activeRecorders = [];
     const mins = Math.max(1, Math.round((Date.now() - t0) / 60000));
     const row = (s, i) => {

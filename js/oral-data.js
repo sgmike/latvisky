@@ -314,9 +314,9 @@ const LV_ORAL_TOPICS = [
   {
     id: 'iepazisanas', lv: 'Iepazīšanās', es: 'Presentación', emoji: '👋',
     qs: [
-      { q: 'Kāds ir jūsu vārds un uzvārds?', es: '¿Cuál es su nombre y apellido?', a: 'Mans vārds ir Aleks, un mans uzvārds ir Rivera.', official: true },
-      { q: 'No kuras valsts jūs esat?', es: '¿De qué país es usted?', a: 'Es esmu no Spānijas.' },
-      { q: 'Kurā pilsētā jūs piedzimāt?', es: '¿En qué ciudad nació?', a: 'Es piedzimu Valensijā.' },
+      { q: 'Kāds ir jūsu vārds un uzvārds?', es: '¿Cuál es su nombre y apellido?', a: 'Mans vārds ir Pedro, un mans uzvārds ir Garsija.', official: true },
+      { q: 'No kuras valsts jūs esat?', es: '¿De qué país es usted?', a: 'Es esmu no Meksikas.' },
+      { q: 'Kurā pilsētā jūs piedzimāt?', es: '¿En qué ciudad nació?', a: 'Es piedzimu Mehiko.' },
       { q: 'Kurā pilsētā jūs dzīvojat?', es: '¿En qué ciudad vive?', a: 'Es dzīvoju Rīgā.', official: true },
       { q: 'Cik ilgi jūs jau dzīvojat šajā vietā?', es: '¿Cuánto tiempo lleva viviendo en este lugar?', a: 'Es šeit dzīvoju jau trīs gadus.', official: true },
       { q: 'Kāda ir jūsu profesija?', es: '¿Cuál es su profesión?', a: 'Es esmu inženieris. Es strādāju būvniecības uzņēmumā.', alt: 'mujer: Es esmu inženiere.', official: true },
@@ -329,7 +329,7 @@ const LV_ORAL_TOPICS = [
     qs: [
       { q: 'Cik liela ir jūsu ģimene?', es: '¿Cómo de grande es su familia?', a: 'Mana ģimene nav liela. Mēs esam četri: es, sieva, dēls un meita.', alt: 'o bien: …es, vīrs, dēls un meita.' },
       { q: 'Cik gadu ir jūsu bērniem?', es: '¿Cuántos años tienen sus hijos?', a: 'Dēlam ir desmit gadi, bet meitai ir seši gadi.' },
-      { q: 'Kur dzīvo jūsu vecāki?', es: '¿Dónde viven sus padres?', a: 'Mani vecāki dzīvo Spānijā, Valensijā.' },
+      { q: 'Kur dzīvo jūsu vecāki?', es: '¿Dónde viven sus padres?', a: 'Mani vecāki dzīvo Meksikā.' },
       { q: 'Ar ko nodarbojas jūsu ģimenes locekļi?', es: '¿A qué se dedican los miembros de su familia?', a: 'Mana sieva strādā skolā par skolotāju. Bērni mācās skolā.', alt: 'o bien: Mans vīrs strādā skolā par skolotāju.' },
       { q: 'Kurus svētkus jūs svinat ģimenē?', es: '¿Qué fiestas celebran en familia?', a: 'Mēs vienmēr kopā svinam Ziemassvētkus un dzimšanas dienas.' }
     ]
@@ -351,7 +351,7 @@ const LV_ORAL_TOPICS = [
       { q: 'Cikos sākas jūsu darba diena?', es: '¿A qué hora empieza su jornada?', a: 'Mana darba diena sākas deviņos un beidzas sešos.' },
       { q: 'Ar kuru transportu jūs braucat uz darbu?', es: '¿En qué transporte va al trabajo?', a: 'Uz darbu es braucu ar autobusu. Brauciens ilgst divdesmit minūtes.' },
       { q: 'Kas jums patīk jūsu darbā?', es: '¿Qué le gusta de su trabajo?', a: 'Man patīk mans darbs, jo tas ir interesants un man ir labi kolēģi.' },
-      { q: 'Kur jūs mācījāties?', es: '¿Dónde estudió?', a: 'Es mācījos universitātē Valensijā. Es studēju ekonomiku.' },
+      { q: 'Kur jūs mācījāties?', es: '¿Dónde estudió?', a: 'Es mācījos universitātē Meksikā. Es studēju ekonomiku.' },
       { q: 'Kuras valodas jūs protat?', es: '¿Qué idiomas sabe?', a: 'Es protu spāņu un angļu valodu, un es mācos latviešu valodu.' },
       { q: 'Kāpēc jūs mācāties latviešu valodu?', es: '¿Por qué estudia letón?', a: 'Es mācos latviešu valodu, jo es dzīvoju Latvijā un gribu šeit strādāt.' }
     ]

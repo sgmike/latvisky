@@ -97,7 +97,7 @@ A veces el reflexivo cambia el significado:
 | **kabinets** | consultorio |
 | **rinda** | turno / fila |
 | **pieraksts** | cita |
-| **veselības karte** | tarjeta sanitaria |
+| **veselības apdrošināšana** | seguro médico |
 | **recepte** | receta |
 | **zāles** | medicamentos *(pl)* |
 | **vakcīna** | vacuna |

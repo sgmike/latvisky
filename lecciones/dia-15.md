@@ -130,7 +130,7 @@ Viņa lasa grāmatu. | Ella lee un libro.
 | Letón | Español |
 |---|---|
 | **atpūsties** | descansar |
-| **gulēt līdz vēlam** | dormir hasta tarde |
+| **ilgi gulēt** | dormir hasta tarde |
 | **iet pastaigā** | dar un paseo |
 | **apmeklēt draugus** | visitar amigos |
 | **gatavot ēst** | cocinar |

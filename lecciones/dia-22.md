@@ -170,7 +170,7 @@ Es **piedalīšos** sapulcē. | Participaré en la reunión. | reflexivo: piedal
 Rīt es lidošu uz Rīgu. | Mañana volaré a Riga.
 Nākamajā mēnesī mēs rezervēsim viesnīcu. | El próximo mes reservaremos el hotel.
 Vasarā es atpūtīšos pludmalē. | En verano descansaré en la playa.
-Pēc gada es runāšu latviski tekoši. | Dentro de un año hablaré letón con fluidez. | pēc + genitivo: gads → gada
+Pēc gada es brīvi runāšu latviski. | Dentro de un año hablaré letón con fluidez. | pēc + genitivo: gads → gada
 ```
 
 ---

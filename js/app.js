@@ -323,6 +323,7 @@ const routes = [
   { match: /^\/day\/(\d+)$/,              handler: renderDay,            tab: 'days' },
   { match: /^\/cards$/,                   handler: renderDecksList,      tab: 'cards' },
   { match: /^\/cards\/(\d+)$/,            handler: renderDeckStudy,      tab: 'cards' },
+  { match: /^\/cards\/(\d+)\/escribir$/,  handler: id => renderDeckWrite(id), tab: 'cards' },
   { match: /^\/quiz$/,                    handler: renderQuizzesList,    tab: 'quiz' },
   { match: /^\/quiz\/(\d+)$/,             handler: renderQuiz,           tab: 'quiz' },
   { match: /^\/me$/,                      handler: renderProgress,       tab: 'me' },
@@ -360,6 +361,9 @@ function route() {
   renderProfilePill();
 
   // Al cambiar de pantalla se corta cualquier audio o grabación en curso
+  // y se cierran las sesiones de estudio a medias
+  studySession = null;
+  writeSession = null;
   stopSpeaking();
   if (typeof oralCleanup === 'function') oralCleanup();
 
@@ -378,6 +382,12 @@ function route() {
 }
 
 window.addEventListener('hashchange', route);
+// Un enlace a la pantalla actual («Otra ronda», «Repetir») no cambia el hash:
+// hay que volver a pintarla a mano.
+document.addEventListener('click', e => {
+  const a = e.target.closest ? e.target.closest('a[href^="#/"]') : null;
+  if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); }
+});
 window.addEventListener('DOMContentLoaded', () => { renderStreakPill(); renderProfilePill(); route(); });
 
 function renderError(e) {
@@ -503,7 +513,9 @@ function renderHome() {
 
 function mdToInline(s) {
   // Minimal inline markdown for italics in titles
-  return escapeHtml(s).replace(/\*([^*]+)\*/g, '<em class="italic font-medium">$1</em>');
+  return escapeHtml(s)
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em class="italic font-medium">$1</em>');
 }
 
 // ============================================================
@@ -675,7 +687,7 @@ function renderDecksList() {
   const decksHtml = DECKS.map(d => {
     const stats = computeDeckStats(d.id);
     return `
-      <a href="#/cards/${d.id}" class="card-action block">
+      <div class="card-action">
         <div class="flex items-start gap-3">
           <div class="text-3xl">🃏</div>
           <div class="flex-1">
@@ -688,7 +700,11 @@ function renderDecksList() {
             </div>
           </div>
         </div>
-      </a>
+        <div class="grid grid-cols-2 gap-2 mt-3">
+          <a href="#/cards/${d.id}" class="bg-lvred rounded-lg py-2 text-center text-sm font-semibold">🔁 Repasar</a>
+          <a href="#/cards/${d.id}/escribir" class="bg-white/10 rounded-lg py-2 text-center text-sm font-semibold">✍️ Escribir</a>
+        </div>
+      </div>
     `;
   }).join('');
 
@@ -708,7 +724,7 @@ function renderDecksList() {
     <div class="fade-in space-y-4">
       <div>
         <h1 class="text-2xl font-bold">Flashcards</h1>
-        <p class="text-sm text-slate-400 mt-1">Mazo por semana, las más usadas primero</p>
+        <p class="text-sm text-slate-400 mt-1"><strong class="text-slate-200">Repasar</strong>: gira la tarjeta y escucha. <strong class="text-slate-200">Escribir</strong>: ves el español y tecleas el letón; se corrige al instante y avisa si solo fallan los signos.</p>
       </div>
       <div class="space-y-2">${decksHtml}${upcoming}</div>
     </div>
@@ -889,9 +905,160 @@ function renderStudyDone() {
   studySession = null;
 }
 
-// Keyboard nav
+// ============================================================
+// FLASHCARDS — MODO ESCRIBIR (español → letón, con corrección inmediata)
+// ============================================================
+
+let writeSession = null;
+
+async function renderDeckWrite(deckIdStr) {
+  const deckId = parseInt(deckIdStr, 10);
+  if (!DECKS.find(d => d.id === deckId)) return renderError(new Error('Mazo no encontrado'));
+  studySession = null;
+  app.innerHTML = `<div class="text-center py-20 text-slate-500 animate-pulse">Cargando mazo…</div>`;
+  const { cards } = await loadDeck(deckId);
+  const known = c => (state.cardStats[c.letón] || {}).known || 0;
+  const usable = cards.filter(c => c.letón && c.español && !/…|\.\.\./.test(c.letón));
+  writeSession = {
+    deckId,
+    cards: shuffle(usable).sort((a, b) => known(a) - known(b)).slice(0, 15),
+    index: 0, correct: 0, wrong: 0
+  };
+  renderWriteCard();
+}
+
+function writeHint(lv) {
+  return lv.split(' ').map(w => w.charAt(0) + ' _'.repeat(Math.max(0, [...w].length - 1))).join('   ');
+}
+
+function renderWriteCard() {
+  const s = writeSession;
+  if (!s) return;
+  if (s.index >= s.cards.length) return renderWriteDone();
+  const card = s.cards[s.index];
+  const total = s.cards.length;
+  let tries = 0, settled = false;
+
+  app.innerHTML = `
+    <div class="fade-in space-y-5">
+      <div class="flex items-center justify-between">
+        <a href="#/cards" class="text-sm text-slate-400">← Volver</a>
+        <div class="text-xs text-slate-400">${s.index + 1} / ${total}</div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" style="width:${(s.index / total) * 100}%"></div></div>
+
+      <div class="lv-widget" style="margin:0">
+        <div class="text-xs uppercase tracking-widest text-slate-400 mb-1">¿Cómo se dice en letón?</div>
+        <div class="text-2xl font-bold mb-1">${escapeHtml(card.español)}</div>
+        ${card.ejemplo_español ? `<div class="text-sm text-slate-400 mb-3">Ej.: ${escapeHtml(card.ejemplo_español)}</div>` : '<div class="mb-3"></div>'}
+        <div id="write-box">
+          <input class="lv-in lv-in-full" style="padding:12px 14px;font-size:1.15rem" placeholder="Raksti latviski…" ${INPUT_ATTRS} />
+        </div>
+        <div class="lv-actions">
+          <button type="button" class="lv-btn" id="w-check">Comprobar</button>
+          <button type="button" class="lv-btn ghost" id="w-hint">💡 Pista</button>
+          <button type="button" class="lv-btn ghost" id="w-show">👁 Respuesta</button>
+        </div>
+        <div class="lv-feedback" id="w-fb"></div>
+      </div>
+      <button id="w-next" class="w-full bg-lvred rounded-xl py-3 font-semibold hidden">Siguiente →</button>
+    </div>
+  `;
+  const box = document.getElementById('write-box');
+  const input = box.querySelector('input');
+  box.insertBefore(makeKeypad(box), input);
+  const fb = document.getElementById('w-fb');
+  const nextBtn = document.getElementById('w-next');
+  input.focus();
+
+  const solution = () => `
+    <div class="lv-answer">
+      <div class="lv-model-text" lang="lv"><strong>${escapeHtml(card.letón)}</strong> ${audioBtn(card.letón)}</div>
+      ${card.ejemplo_letón ? `<div class="lv-alts" lang="lv">${escapeHtml(card.ejemplo_letón)} ${audioBtn(card.ejemplo_letón)}</div>` : ''}
+    </div>`;
+  const settle = right => {
+    if (settled) return;
+    settled = true;
+    const stat = state.cardStats[card.letón] || { seen: 0, known: 0 };
+    stat.seen = (stat.seen || 0) + 1;
+    if (right) { s.correct++; if (tries === 0) stat.known = (stat.known || 0) + 1; }
+    else { s.wrong++; stat.known = Math.max(0, (stat.known || 0) - 1); }
+    state.cardStats[card.letón] = stat;
+    saveState();
+    updateStreak();
+    input.readOnly = true;
+    ['w-check', 'w-hint', 'w-show'].forEach(id => document.getElementById(id).classList.add('hidden'));
+    nextBtn.classList.remove('hidden');
+    wireAudio(fb);
+  };
+  const next = () => { s.index++; renderWriteCard(); };
+  const check = () => {
+    if (settled) return next();
+    const r = LVBlocks.checkAnswer(input.value, [card.letón]);
+    input.classList.remove('good', 'warn', 'bad');
+    if (r.status === 'empty') return input.focus();
+    if (r.status === 'ok') {
+      input.classList.add('good');
+      fb.innerHTML = `<div class="lv-ok">✓ ¡Correcto!</div>${solution()}`;
+      settle(true);
+      if (canSpeak(card.letón)) speak(card.letón);
+      return;
+    }
+    tries++;
+    if (r.status === 'diacritics') {
+      input.classList.add('warn');
+      const marked = [...r.gotNorm].map((ch, i) => r.marks.some(m => m.pos === i) ? `<mark>${escapeHtml(ch)}</mark>` : escapeHtml(ch)).join('');
+      fb.innerHTML = `<div class="lv-warn">🟡 ¡Casi! Las letras están bien, pero falta o sobra algún signo diacrítico: <span class="lv-diff" lang="lv">${marked}</span></div>`;
+    } else if (r.status === 'close') {
+      input.classList.add('warn');
+      fb.innerHTML = '<div class="lv-warn">🟠 Muy cerca: revisa una letra o la terminación.</div>';
+    } else {
+      input.classList.add('bad');
+      fb.innerHTML = '<div class="lv-bad">✗ No es la palabra de esta tarjeta. Prueba otra vez, pide una pista o mira la respuesta.</div>';
+    }
+    input.focus();
+  };
+  document.getElementById('w-check').addEventListener('click', check);
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+  input.addEventListener('input', () => input.classList.remove('good', 'warn', 'bad'));
+  document.getElementById('w-hint').addEventListener('click', () => {
+    tries++;
+    fb.innerHTML = `<div class="lv-hintline">💡 <span lang="lv" style="letter-spacing:.08em">${escapeHtml(writeHint(card.letón))}</span></div>`;
+    input.focus();
+  });
+  document.getElementById('w-show').addEventListener('click', () => {
+    input.classList.add('shown');
+    fb.innerHTML = solution();
+    settle(false);
+  });
+  nextBtn.addEventListener('click', next);
+}
+
+function renderWriteDone() {
+  const s = writeSession;
+  const total = s.correct + s.wrong;
+  const accuracy = total ? Math.round((s.correct / total) * 100) : 0;
+  app.innerHTML = `
+    <div class="fade-in text-center space-y-6 py-8">
+      <div class="text-6xl">${accuracy >= 80 ? '🎉' : accuracy >= 50 ? '👍' : '💪'}</div>
+      <div>
+        <h1 class="text-2xl font-bold">¡Ronda de escritura terminada!</h1>
+        <p class="text-sm text-slate-400 mt-1">${s.correct} de ${total} escritas sin mirar la respuesta (${accuracy} %)</p>
+      </div>
+      <div class="space-y-2 max-w-xs mx-auto">
+        <a href="#/cards/${s.deckId}/escribir" class="block bg-lvred py-3 rounded-xl font-semibold">✍️ Otra ronda</a>
+        <a href="#/cards/${s.deckId}" class="block bg-white/5 py-2.5 rounded-xl text-sm">🔁 Repasar con tarjetas</a>
+        <a href="#/cards" class="block bg-white/5 py-2.5 rounded-xl text-sm">Volver a mazos</a>
+      </div>
+    </div>
+  `;
+  writeSession = null;
+}
+
+// Keyboard nav (solo mientras la tarjeta está en pantalla y no se está escribiendo)
 window.addEventListener('keydown', e => {
-  if (!studySession) return;
+  if (!studySession || !document.getElementById('flashcard')) return;
+  if (/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(e.target.tagName || '')) return;
   if (e.key === ' ' || e.key === 'Enter') {
     studySession.flipped = !studySession.flipped;
     document.getElementById('flashcard')?.classList.toggle('flipped');
@@ -1007,7 +1174,7 @@ function renderQuizQuestion() {
 
       <div class="bg-white/5 rounded-2xl p-5 border border-white/10">
         ${q.context ? `<div class="text-xs uppercase tracking-wider text-slate-400 mb-2">${escapeHtml(q.context)}</div>` : ''}
-        <div class="text-lg font-semibold mb-4 leading-snug">${escapeHtml(q.question)}</div>
+        <div class="text-lg font-semibold mb-4 leading-snug">${mdToInline(q.question)}</div>
         <div class="space-y-2">${inputHtml}</div>
       </div>
 
@@ -1105,14 +1272,14 @@ function renderQuizResults(results, score) {
           <span class="text-xl">${r.correct ? '✅' : nearly ? '🟡' : '❌'}</span>
           <div class="flex-1">
             <div class="text-xs uppercase text-slate-400 mb-1">Pregunta ${i + 1}</div>
-            <div class="font-medium text-sm">${escapeHtml(q.question)}</div>
+            <div class="font-medium text-sm">${mdToInline(q.question)}</div>
           </div>
         </div>
         <div class="text-xs space-y-1 pl-7">
           <div><span class="text-slate-400">Tu respuesta:</span> <span class="${r.correct ? 'text-emerald-300' : nearly ? 'text-amber-300' : 'text-red-300'}">${escapeHtml(String(givenStr))}</span></div>
           ${!r.correct ? `<div><span class="text-slate-400">Correcta:</span> <span class="text-emerald-300">${escapeHtml(String(expectedStr))}</span></div>` : ''}
           ${nearlyMsg ? `<div class="text-amber-300">${nearlyMsg}</div>` : ''}
-          ${q.explanation ? `<div class="mt-1 text-slate-300 italic">💡 ${escapeHtml(q.explanation)}</div>` : ''}
+          ${q.explanation ? `<div class="mt-1 text-slate-300">💡 ${mdToInline(q.explanation)}</div>` : ''}
         </div>
       </div>
     `;
