@@ -363,7 +363,7 @@ const LV_ORAL_TOPICS = [
       { q: 'Ko jūs darāt vakaros pēc darba?', es: '¿Qué hace por las tardes después del trabajo?', a: 'Vakaros es gatavoju vakariņas, skatos filmas vai lasu grāmatu.', official: true },
       { q: 'Ko jūs parasti ēdat brokastīs?', es: '¿Qué suele desayunar?', a: 'Brokastīs es parasti ēdu maizi ar sieru un dzeru kafiju.' },
       { q: 'Kurš ēdiens jums garšo vislabāk?', es: '¿Qué comida le gusta más?', a: 'Man vislabāk garšo zivju zupa un kartupeļi ar gaļu.' },
-      { q: 'Kas jūsu ģimenē gatavo ēst?', es: '¿Quién cocina en su familia?', a: 'Mūsu ģimenē ēst gatavoju es, bet brīvdienās gatavo mana sieva.' }
+      { q: 'Kas jūsu ģimenē gatavo ēst?', es: '¿Quién cocina en su familia?', a: 'Mūsu ģimenē ēst gatavoju es, bet brīvdienās gatavo mana sieva.', alt: 'o bien: …bet brīvdienās gatavo mans vīrs.' }
     ]
   },
   {
@@ -380,7 +380,7 @@ const LV_ORAL_TOPICS = [
     qs: [
       { q: 'Ko jūs darāt sestdienās un svētdienās?', es: '¿Qué hace los sábados y domingos?', a: 'Sestdienās es tīru māju un eju uz veikalu. Svētdienās es atpūšos kopā ar ģimeni.', official: true },
       { q: 'Kā jūs parasti atpūšaties atvaļinājuma laikā?', es: '¿Cómo suele descansar en vacaciones?', a: 'Atvaļinājuma laikā es parasti braucu pie jūras vai ceļoju pa Latviju.', official: true },
-      { q: 'Kā visbiežāk atpūšas jūsu ģimenes locekļi?', es: '¿Cómo descansan normalmente los miembros de su familia?', a: 'Mana sieva daudz lasa, bet bērni spēlē futbolu un brauc ar velosipēdiem.', official: true },
+      { q: 'Kā visbiežāk atpūšas jūsu ģimenes locekļi?', es: '¿Cómo descansan normalmente los miembros de su familia?', a: 'Mana sieva daudz lasa, bet bērni spēlē futbolu un brauc ar velosipēdiem.', alt: 'o bien: Mans vīrs daudz lasa…', official: true },
       { q: 'Kurš sporta veids jums patīk? Kāpēc?', es: '¿Qué deporte le gusta? ¿Por qué?', a: 'Man patīk futbols, jo tā ir interesanta komandas spēle.', official: true },
       { q: 'Kur jūs iegūstat informāciju par aktuālo Latvijā un pasaulē?', es: '¿Dónde se informa de la actualidad de Letonia y del mundo?', a: 'Es lasu ziņas internetā un dažreiz skatos televīziju.', official: true },
       { q: 'Kurš gadalaiks jums vislabāk patīk? Kāpēc?', es: '¿Qué estación le gusta más? ¿Por qué?', a: 'Man vislabāk patīk vasara, jo tad ir silts laiks un var peldēties.' }
@@ -390,7 +390,7 @@ const LV_ORAL_TOPICS = [
     id: 'celojumi', lv: 'Ceļojumi un ekskursijas', es: 'Viajes y excursiones', emoji: '✈️',
     qs: [
       { q: 'Uz kurieni jūs esat ceļojis?', es: '¿Adónde ha viajado?', a: 'Es esmu ceļojis uz Itāliju, Franciju un Igauniju.', alt: 'a una mujer se le pregunta «…esat ceļojusi?» y responde «Es esmu ceļojusi…»', official: true },
-      { q: 'Ar ko kopā jūs ceļojāt?', es: '¿Con quién viajó?', a: 'Es ceļoju kopā ar sievu un bērniem.', official: true },
+      { q: 'Ar ko kopā jūs ceļojāt?', es: '¿Con quién viajó?', a: 'Es ceļoju kopā ar sievu un bērniem.', alt: 'o bien: …kopā ar vīru un bērniem.', official: true },
       { q: 'Ar kādu transportu jūs braucāt?', es: '¿En qué transporte fue?', a: 'Mēs lidojām ar lidmašīnu un pēc tam braucām ar vilcienu.', official: true },
       { q: 'Cik ilgi jūs bijāt ceļojumā?', es: '¿Cuánto tiempo estuvo de viaje?', a: 'Mēs bijām ceļojumā desmit dienas.', official: true },
       { q: 'Kas jums ceļojumā vislabāk patika? Kāpēc?', es: '¿Qué fue lo que más le gustó del viaje? ¿Por qué?', a: 'Man vislabāk patika vecpilsēta, jo tur ir skaista arhitektūra un garšīgs ēdiens.', official: true },
@@ -419,13 +419,13 @@ const LV_ORAL_ADS = [
   { ad: 'Izīrē dzīvokli Rīgas centrā. Istabu skaits: … ? … .', ask: 'Uzziniet istabu skaitu!', es: 'Averigüe el número de habitaciones', answers: ['Cik istabu ir dzīvoklī?', 'Cik istabu ir šajā dzīvoklī?'] },
   { ad: 'Pārdod ziemas jaku. Izmērs: … ? … .', ask: 'Uzziniet izmēru!', es: 'Averigüe la talla', answers: ['Kāds ir jakas izmērs?', 'Kāda izmēra ir jaka?', 'Kāds izmērs ir jakai?', 'Kurš izmērs ir jakai?'] },
   { ad: 'Pārdod suni. Vecums: … ? … .', ask: 'Uzziniet vecumu!', es: 'Averigüe la edad', answers: ['Cik gadu ir sunim?', 'Cik vecs ir suns?'] },
-  { ad: 'Ekskursija uz Siguldu. Ekskursijas ilgums: … ? … .', ask: 'Uzziniet ilgumu!', es: 'Averigüe la duración', answers: ['Cik ilga ir ekskursija (uz Siguldu)?', 'Cik ilgi būs ekskursija (uz Siguldu)?'] },
+  { ad: 'Ekskursija uz Siguldu. Ekskursijas ilgums: … ? … .', ask: 'Uzziniet ilgumu!', es: 'Averigüe la duración', answers: ['Cik ilga ir ekskursija (uz Siguldu)?', 'Cik ilga būs ekskursija (uz Siguldu)?', 'Cik ilgi ilgst ekskursija (uz Siguldu)?', 'Cik ilgi būs ekskursija (uz Siguldu)?'] },
   { ad: 'Grāmatu veikals “Zvaigzne” atrodas … ? … ielā.', ask: 'Uzziniet adresi!', es: 'Averigüe la dirección', answers: ['Kurā ielā atrodas grāmatu veikals (“Zvaigzne”)?', 'Kur atrodas grāmatu veikals (“Zvaigzne”)?', 'Kāda ir grāmatu veikala (“Zvaigzne”) adrese?'] },
   { ad: 'Aptieka darbdienās strādā līdz pulksten … ? … .', ask: 'Uzziniet laiku!', es: 'Averigüe la hora', answers: ['Līdz cikiem (darbdienās) strādā aptieka?', 'Līdz cikiem aptieka strādā darbdienās?'] },
   { ad: 'Baseina apmeklējums bērniem maksā … ? … .', ask: 'Uzziniet cenu!', es: 'Averigüe el precio', answers: ['Cik maksā baseina apmeklējums bērniem?', 'Cik bērniem maksā baseina apmeklējums?'] },
   { ad: 'Pārdod automašīnu. Krāsa: … ? … .', ask: 'Uzziniet krāsu!', es: 'Averigüe el color', answers: ['Kādā krāsā ir automašīna?', 'Kādas krāsas ir automašīna?'] },
   { ad: 'Izstāde muzejā būs atvērta līdz … ? … .', ask: 'Uzziniet datumu!', es: 'Averigüe la fecha', answers: ['Līdz kuram datumam būs atvērta izstāde (muzejā)?', 'Līdz kuram datumam muzejā būs atvērta izstāde?'] },
-  { ad: 'Vilciens no Rīgas līdz Jūrmalai brauc … ? … minūtes.', ask: 'Uzziniet brauciena ilgumu!', es: 'Averigüe cuánto dura el trayecto', answers: ['Cik ilgi brauc vilciens no Rīgas līdz Jūrmalai?', 'Cik minūtes brauc vilciens no Rīgas līdz Jūrmalai?'] },
+  { ad: 'Vilciens no Rīgas līdz Jūrmalai brauc … ? … minūtes.', ask: 'Uzziniet brauciena ilgumu!', es: 'Averigüe cuánto dura el trayecto', answers: ['Cik ilgi brauc vilciens no Rīgas līdz Jūrmalai?', 'Cik minūšu brauc vilciens no Rīgas līdz Jūrmalai?', 'Cik minūtes brauc vilciens no Rīgas līdz Jūrmalai?'] },
   { ad: 'Pavāru kursi notiks … ? … .', ask: 'Uzziniet vietu!', es: 'Averigüe el lugar', answers: ['Kur notiks pavāru kursi?', 'Kurā vietā notiks pavāru kursi?'] },
   { ad: 'Dzimšanas dienas torte. Svars: … ? … kilogrami.', ask: 'Uzziniet svaru!', es: 'Averigüe el peso', answers: ['Cik sver torte?', 'Cik kilogramu sver torte?'] },
   { ad: 'Sporta klubā “Enerģija” jogas nodarbības notiek … ? … reizes nedēļā.', ask: 'Uzziniet nodarbību skaitu!', es: 'Averigüe cuántas clases hay', answers: ['Cik reizes nedēļā notiek jogas nodarbības?', 'Cik reižu nedēļā notiek jogas nodarbības?'] }

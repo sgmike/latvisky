@@ -405,7 +405,7 @@ Más anuncios, con grabadora, en [Formular preguntas](#/oral/jautajumi).
 
 ```practica
 # Practica 4 — ¿Cuál es la correcta?
-Están leyendo. ¿Cómo lo dices de la mujer de la imagen? ?? Sieviete ir lasot grāmatu. | *Sieviete lasa grāmatu. | Sieviete ir lasa grāmatu.
+La mujer está leyendo un libro. ?? Sieviete ir lasot grāmatu. | *Sieviete lasa grāmatu. | Sieviete ir lasa grāmatu.
 La tarta está en la mesa. ?? Uz galds ir torte. | Uz galdu ir torte. | *Uz galda ir torte. :: *uz* (encima de) + genitivo.
 El hombre tiene un paraguas. ?? *Vīrietim ir lietussargs. | Vīrietis ir lietussargu. | Vīrietis ir lietussargs. :: Dativo + *ir* + nominativo.
 Están contentos. ?? Viņi ir priecīgs. | *Viņi ir priecīgi. | Viņi ir priecīga.

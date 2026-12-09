@@ -55,16 +55,16 @@ Viņam var zvanīt pa tālruni 26 111 333. | Se le puede llamar al teléfono 26 
 
 ### Las tres claves gramaticales
 
-1. **«Tener» y «gustar» piden dativo.** *Viņ**am** ir sieva. Viņ**ai** patīk skriet.* Nunca *Viņa ir vīrs* (eso significa «ella es un marido»).
-2. **«Dónde» es locativo, sin preposición.** Copiar la tarjeta tal cual es el error más frecuente. En la tarjeta pone *Salaspils Medicīnas centrs* y *Alojas iela, Rīga*; en tu texto, *centr**ā***, *iel**ā***, *Rīg**ā***.
-3. **El nombre también se declina:** *Sabīne → Sabīne**i** ir… → Sabīne**s** ģimene*. Si dudas, usa el pronombre, que es igual de correcto:
+1. **«Tener» y «gustar» piden dativo.** Viņ**am** ir sieva. Viņ**ai** patīk skriet. Nunca *Viņa ir vīrs* (eso significa «ella es un marido»).
+2. **«Dónde» es locativo, sin preposición.** Copiar la tarjeta tal cual es el error más frecuente. En la tarjeta pone *Salaspils Medicīnas centrs* y *Alojas iela, Rīga*; en tu texto, centr**ā**, iel**ā**, Rīg**ā**.
+3. **El nombre también se declina:** Sabīne → Sabīne**i** ir… → Sabīne**s** ģimene. Si dudas, usa el pronombre, que es igual de correcto:
 
 | | ¿quién? | ¿a quién? (*ir, patīk, var zvanīt*) | ¿de quién? (*… ģimene*) |
 |---|---|---|---|
 | él | viņš | **viņam** | **viņa** |
 | ella | viņa | **viņai** | **viņas** |
 
-> **Para sumar palabras sin riesgo:** *strādā **par*** + acusativo (*Viņš strādā par elektriķ**i***), un detalle de la familia (*Viņiem ir arī suns*), con quién o cuándo practica la afición (*kopā ar ģimeni*, *vasarā*, *brīvdienās*).
+> **Para sumar palabras sin riesgo:** **strādā par** + acusativo (Viņš strādā par elektriķ**i**), un detalle de la familia (*Viņiem ir arī suns*), con quién o cuándo practica la afición (*kopā ar ģimeni*, *vasarā*, *brīvdienās*).
 
 ### Qué mira el corrector (4 puntos)
 

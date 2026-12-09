@@ -109,7 +109,7 @@ En el texto necesitas el nombre en **dativo** (*…ir*, *…patīk*, *…var zva
 | frizētava | frizētav**ā** | | tirgus | tirg**ū** |
 | universitāte | universitāt**ē** | | klīnika | klīnik**ā** |
 
-Si la tarjeta pone **SIA «…»** (una sociedad limitada), lo más fácil es añadir la palabra *uzņēmums* o *firma* y dejar el nombre tal cual: *Viņš strādā uzņēmum**ā** «Baltijas būve».*
+Si la tarjeta pone **SIA «…»** (una sociedad limitada), lo más fácil es añadir la palabra *uzņēmums* o *firma* y dejar el nombre tal cual: Viņš strādā uzņēmum**ā** «Baltijas būve».
 
 ### Domicilio: ciudades en locativo
 
@@ -123,7 +123,7 @@ Si la tarjeta pone **SIA «…»** (una sociedad limitada), lo más fácil es a�
 | Sigulda | Siguld**ā** | | Cēsis | Cēs**īs** |
 | Kuldīga | Kuldīg**ā** | | Tukums | Tukum**ā** |
 
-La calle: *Alojas iela 23 – 17* → *Alojas iel**ā** 23* (23 es la casa y 17 el piso; no hace falta escribir el piso ni el código postal).
+La calle: Alojas iela 23 – 17 → Alojas iel**ā** 23 (23 es la casa y 17 el piso; no hace falta escribir el piso ni el código postal).
 
 ### Familia y números
 
@@ -239,7 +239,7 @@ Sin preposición, pregúntale al titular:
 | ¿qué? (objeto directo) | [acusativo](#/grammar/8) | atklāja **stadionu** · piedāvā **ekskursijas** |
 | tras *daudz, maz, nav* | genitivo | daudz **tūristu** · nav **sniega** |
 
-Verbos que piden dativo de persona: *palīdzēt, zvanīt, rakstīt, dāvināt, ieteikt, patikt, garšot* → *palīdz **bērniem***, *iesaka **tūristiem***.
+Verbos que piden dativo de persona: *palīdzēt, zvanīt, rakstīt, dāvināt, ieteikt, patikt, garšot* → palīdz **bērniem**, iesaka **tūristiem**.
 
 ### Verbos: ¿qué tiempo?
 
@@ -285,7 +285,7 @@ El adjetivo toma el género, el número y el caso del sustantivo al que acompañ
 | acusativo | jaun**u** | jaun**u** | jaun**us** | jaun**as** |
 | locativo | jaun**ā** | jaun**ā** | jaun**os** | jaun**ās** |
 
-*atklāja jaun**u** stadion**u*** · *piedāvā svaig**as** zemen**es*** · *daudz interesant**u** koncert**u***. Si la forma definida tiene sentido (*jauno stadionu*, «el nuevo estadio»), también es correcta.
+Ejemplos: atklāja jaun**u** stadion**u** · piedāvā svaig**as** zemen**es** · daudz interesant**u** koncert**u**. Si la forma definida tiene sentido (*jauno stadionu*, «el nuevo estadio»), también es correcta.
 
 ### Pronombres
 
@@ -298,7 +298,7 @@ El adjetivo toma el género, el número y el caso del sustantivo al que acompañ
 | nosotros | mēs | mūsu | **mums** | **mūs** |
 | ellos / ellas | viņi / viņas | **viņu** | **viņiem / viņām** | **viņus / viņas** |
 
-*Savs* (su propio) y *šis* (este) se declinan como adjetivos: *par **savu** darbu*, ***savā** dzīvoklī*, *ar **saviem** draugiem*; ***šo** grāmatu*, ***šajā** pilsētā*, ***šim** cilvēkam* ([Posesivos y demostrativos](#/grammar/18)).
+*Savs* (su propio) y *šis* (este) se declinan como adjetivos: par **savu** darbu, **savā** dzīvoklī, ar **saviem** draugiem; **šo** grāmatu, **šajā** pilsētā, **šim** cilvēkam ([Posesivos y demostrativos](#/grammar/18)).
 
 ### Errores comunes en la tarea 2
 

@@ -1,6 +1,6 @@
 # 31 — Textos modelo de la tarea 3
 
-Doce textos cortos, de 39 a 48 palabras, para aprender de memoria. Cada uno cumple un plan de cinco puntos como los del examen (la tarea 3 pide **35 palabras** y vale 6 puntos). No son para leer: son para **escuchar, copiar a mano y reescribir** cambiando los datos. Con cuatro o cinco bien aprendidos tienes el esqueleto de cualquier tarea 3.
+Doce textos cortos, de 39 a 47 palabras, para aprender de memoria. Cada uno cumple un plan de cinco puntos como los del examen (la tarea 3 pide **35 palabras** y vale 6 puntos). No son para leer: son para **escuchar, copiar a mano y reescribir** cambiando los datos. Con cuatro o cinco bien aprendidos tienes el esqueleto de cualquier tarea 3.
 
 El método para escribir está en el [Día 31](#/day/31). El catálogo completo de tipos de texto, con sus fórmulas, está en [Todos los tipos de texto de la tarea 3](#/grammar/32).
 
@@ -34,8 +34,8 @@ Quien firma cada texto es hombre o mujer, y eso se nota en algunas formas (*admi
 
 ### 1 · Invitación de cumpleaños
 
-**Situación:** pronto es tu cumpleaños e invitas a un amigo.
-**Plan:** 1) *sasveicinieties* · 2) *uzaiciniet draugu uz savu dzimšanas dienu* · 3) *uzrakstiet, kad un kur būs svinības* · 4) *pastāstiet, kas svinībās būs* · 5) *atvadieties*
+- **Situación:** pronto es tu cumpleaños e invitas a un amigo.
+- **Plan:** 1) *sasveicinieties* · 2) *uzaiciniet draugu uz savu dzimšanas dienu* · 3) *uzrakstiet, kad un kur būs svinības* · 4) *pastāstiet, kas svinībās būs* · 5) *atvadieties*
 
 ```ejemplo
 # 1 · Ielūgums uz dzimšanas dienu (44 palabras)
@@ -51,11 +51,11 @@ Marta | Marta | firma
 
 ### 2 · Invitación a un concierto
 
-**Situación:** has visto el anuncio de un concierto y quieres ir con una amiga.
-**Plan:** 1) *sasveicinieties* · 2) *uzaiciniet draudzeni uz koncertu* · 3) *uzrakstiet, kad un kur notiks koncerts* · 4) *paskaidrojiet, kāpēc jūs gribat iet* · 5) *atvadieties*
+- **Situación:** has visto el anuncio de un concierto y quieres ir con una amiga.
+- **Plan:** 1) *sasveicinieties* · 2) *uzaiciniet draudzeni uz koncertu* · 3) *uzrakstiet, kad un kur notiks koncerts* · 4) *paskaidrojiet, kāpēc jūs gribat iet* · 5) *atvadieties*
 
 ```ejemplo
-# 2 · Uzaicinājums uz koncertu (42 palabras)
+# 2 · Uzaicinājums uz koncertu (43 palabras)
 Sveika, Ilze! | ¡Hola, Ilze! | ① saludo
 Vai Tu gribi iet kopā ar mani uz koncertu? | ¿Quieres ir conmigo a un concierto? | ② invitar con una pregunta
 Piektdien, 5. jūlijā, pulksten septiņos Dzintaru koncertzālē uzstāsies grupa «Zvaigznes». | El viernes 5 de julio, a las siete, actúa en la sala de conciertos de Dzintari el grupo «Zvaigznes». | ③ cuándo y dónde
@@ -72,8 +72,8 @@ Roberts | Roberts | firma
 
 ### 3 · Sí, voy
 
-**Situación:** una amiga te ha invitado a su cumpleaños. Aceptas.
-**Plan:** 1) *sasveicinieties* · 2) *pateicieties par ielūgumu* · 3) *uzrakstiet, ka jūs atnāksiet* · 4) *pajautājiet, ko paņemt līdzi* · 5) *atvadieties*
+- **Situación:** una amiga te ha invitado a su cumpleaños. Aceptas.
+- **Plan:** 1) *sasveicinieties* · 2) *pateicieties par ielūgumu* · 3) *uzrakstiet, ka jūs atnāksiet* · 4) *pajautājiet, ko paņemt līdzi* · 5) *atvadieties*
 
 ```ejemplo
 # 3 · Atbilde uz ielūgumu: jā (41 palabras)
@@ -89,8 +89,8 @@ Jānis | Jānis | firma
 
 ### 4 · No puedo ir
 
-**Situación:** un amigo te ha invitado a su cumpleaños, pero no puedes ir.
-**Plan:** 1) *sasveicinieties* · 2) *pateicieties par ielūgumu* · 3) *paskaidrojiet, kāpēc jūs nevarat atnākt* · 4) *apsveiciet draugu dzimšanas dienā* · 5) *atvadieties*
+- **Situación:** un amigo te ha invitado a su cumpleaños, pero no puedes ir.
+- **Plan:** 1) *sasveicinieties* · 2) *pateicieties par ielūgumu* · 3) *paskaidrojiet, kāpēc jūs nevarat atnākt* · 4) *apsveiciet draugu dzimšanas dienā* · 5) *atvadieties*
 
 ```ejemplo
 # 4 · Atbilde uz ielūgumu: nē (42 palabras)
@@ -111,8 +111,8 @@ Laura | Laura | firma
 
 ### 5 · Felicitación de cumpleaños
 
-**Situación:** tu mejor amiga cumple años.
-**Plan:** 1) *sasveicinieties* · 2) *apsveiciet draudzeni dzimšanas dienā* · 3) *uzrakstiet, ko jūs viņai novēlat* · 4) *uzrakstiet, kad jūs satiksieties* · 5) *atvadieties*
+- **Situación:** tu mejor amiga cumple años.
+- **Plan:** 1) *sasveicinieties* · 2) *apsveiciet draudzeni dzimšanas dienā* · 3) *uzrakstiet, ko jūs viņai novēlat* · 4) *uzrakstiet, kad jūs satiksieties* · 5) *atvadieties*
 
 ```ejemplo
 # 5 · Apsveikums dzimšanas dienā (42 palabras)
@@ -128,8 +128,8 @@ Dace | Dace | firma
 
 ### 6 · Felicitación de Navidad y Año Nuevo
 
-**Situación:** envías una felicitación de Navidad a unos amigos.
-**Plan:** 1) *sasveicinieties* · 2) *apsveiciet draugus svētkos* · 3) *uzrakstiet, ko jūs viņiem novēlat* · 4) *pastāstiet, kā jūs svinēsiet svētkus* · 5) *atvadieties*
+- **Situación:** envías una felicitación de Navidad a unos amigos.
+- **Plan:** 1) *sasveicinieties* · 2) *apsveiciet draugus svētkos* · 3) *uzrakstiet, ko jūs viņiem novēlat* · 4) *pastāstiet, kā jūs svinēsiet svētkus* · 5) *atvadieties*
 
 ```ejemplo
 # 6 · Apsveikums Ziemassvētkos (41 palabras)
@@ -149,11 +149,11 @@ Jūsu Kārlis | Vuestro Kārlis | firma
 
 ### 7 · Agradecimiento
 
-**Situación:** una amiga te regaló un libro por tu cumpleaños.
-**Plan:** 1) *sasveicinieties* · 2) *pateicieties par dāvanu* · 3) *uzrakstiet, kāpēc dāvana jums patīk* · 4) *uzaiciniet draudzeni satikties* · 5) *atvadieties*
+- **Situación:** una amiga te regaló un libro por tu cumpleaños.
+- **Plan:** 1) *sasveicinieties* · 2) *pateicieties par dāvanu* · 3) *uzrakstiet, kāpēc dāvana jums patīk* · 4) *uzaiciniet draudzeni satikties* · 5) *atvadieties*
 
 ```ejemplo
-# 7 · Pateicība par dāvanu (44 palabras)
+# 7 · Pateicība par dāvanu (43 palabras)
 Sveika, Ilze! | ¡Hola, Ilze! | ① saludo
 Liels paldies par dāvanu! | ¡Muchas gracias por el regalo! | ② agradecer
 Grāmata par Latvijas dabu man ļoti patīk, jo tajā ir daudz skaistu fotogrāfiju. | El libro sobre la naturaleza de Letonia me gusta mucho, porque tiene muchas fotos bonitas. | ③ motivo con jo
@@ -166,8 +166,8 @@ Marta | Marta | firma
 
 ### 8 · Disculpa
 
-**Situación:** ayer no fuiste a la cita con un amigo.
-**Plan:** 1) *sasveicinieties* · 2) *atvainojieties* · 3) *paskaidrojiet, kāpēc jūs neatnācāt* · 4) *piedāvājiet satikties citā dienā* · 5) *atvadieties*
+- **Situación:** ayer no fuiste a la cita con un amigo.
+- **Plan:** 1) *sasveicinieties* · 2) *atvainojieties* · 3) *paskaidrojiet, kāpēc jūs neatnācāt* · 4) *piedāvājiet satikties citā dienā* · 5) *atvadieties*
 
 ```ejemplo
 # 8 · Atvainošanās (39 palabras)
@@ -191,7 +191,7 @@ Daniels | Daniels | firma
 **Situación y plan** (los de la muestra oficial): *Iedomājieties, ka jūs bijāt ceļojumā.* 1) *sasveicinieties* · 2) *raksturojiet vietu, kur bijāt* · 3) *pastāstiet, kad jūs bijāt ceļojumā* · 4) *uzrakstiet, kas jums ceļojumā patika un kas nepatika* · 5) *atvadieties*
 
 ```ejemplo
-# 9 · E-pasts par ceļojumu (48 palabras)
+# 9 · E-pasts par ceļojumu (46 palabras)
 Sveika, Laura! | ¡Hola, Laura! | ① saludo
 Kā Tev iet? | ¿Cómo te va?
 Pagājušajā nedēļā es ar draugiem biju Tallinā. | La semana pasada estuve con unos amigos en Tallin. | ③ cuándo
@@ -206,8 +206,8 @@ El orden de los puntos 2 y 3 puede cambiar dentro del texto: lo importante es qu
 
 ### 10 · Sobre un trabajo nuevo
 
-**Situación:** tienes trabajo nuevo y se lo cuentas a un amigo.
-**Plan:** 1) *sasveicinieties* · 2) *uzrakstiet, kur jūs tagad strādājat* · 3) *pastāstiet, ko jūs darbā darāt* · 4) *uzrakstiet, kas jums darbā patīk un kas nepatīk* · 5) *atvadieties*
+- **Situación:** tienes trabajo nuevo y se lo cuentas a un amigo.
+- **Plan:** 1) *sasveicinieties* · 2) *uzrakstiet, kur jūs tagad strādājat* · 3) *pastāstiet, ko jūs darbā darāt* · 4) *uzrakstiet, kas jums darbā patīk un kas nepatīk* · 5) *atvadieties*
 
 ```ejemplo
 # 10 · E-pasts par jauno darbu (45 palabras)
@@ -227,8 +227,8 @@ Ilze | Ilze | firma
 
 ### 11 · Pedir información
 
-**Situación:** has leído un anuncio de cursos de letón y escribes a la escuela.
-**Plan:** 1) *sasveicinieties* · 2) *uzrakstiet, ko jūs gribat mācīties* · 3) *pajautājiet, kad notiek nodarbības* · 4) *pajautājiet par cenu* · 5) *atvadieties*
+- **Situación:** has leído un anuncio de cursos de letón y escribes a la escuela.
+- **Plan:** 1) *sasveicinieties* · 2) *uzrakstiet, ko jūs gribat mācīties* · 3) *pajautājiet, kad notiek nodarbības* · 4) *pajautājiet par cenu* · 5) *atvadieties*
 
 ```ejemplo
 # 11 · Jautājums par kursiem (44 palabras)
@@ -245,8 +245,8 @@ Roberts Kalns | Roberts Kalns | nombre y apellido
 
 ### 12 · Anuncio
 
-**Situación:** quieres alquilar una habitación de tu piso.
-**Plan:** 1) *uzrakstiet, ko jūs izīrējat* · 2) *aprakstiet istabu* · 3) *uzrakstiet, kas atrodas blakus* · 4) *nosauciet cenu* · 5) *uzrakstiet, kā ar jums sazināties*
+- **Situación:** quieres alquilar una habitación de tu piso.
+- **Plan:** 1) *uzrakstiet, ko jūs izīrējat* · 2) *aprakstiet istabu* · 3) *uzrakstiet, kas atrodas blakus* · 4) *nosauciet cenu* · 5) *uzrakstiet, kā ar jums sazināties*
 
 ```ejemplo
 # 12 · Sludinājums: izīrēju istabu (47 palabras)
