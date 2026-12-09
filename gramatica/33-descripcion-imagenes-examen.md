@@ -1,216 +1,428 @@
-# 33 — Descripción de imágenes en el oral A2 (formato oficial real)
+# 33 — Oral: imágenes y preguntas (tareas 2 y 3)
 
-> Basado en los exámenes diagnósticos oficiales de valoda.lv. La tarea de imágenes NO es solo describir — tiene **4 partes**, y la mayoría de la gente falla porque solo hace la primera.
+Ficha de consulta para las dos últimas tareas de la parte oral (*runātprasme*). La técnica paso a paso está en el [Día 33](#/day/33); aquí tienes la plantilla, las frases por tipo de escena y la tabla de preguntas.
 
-## 🎯 La estructura REAL de la tarea (del examen oficial)
+| Tarea | Qué te dan | Consigna oficial | Puntos |
+|---|---|---|---|
+| **2** | Dos imágenes | *Aprakstiet attēlus (personas, darbības, vietu, laiku u.c.)! Runājiet pilnos teikumos!* | 12, junto con la entrevista |
+| **3** | Tres anuncios con un dato que falta | *Uzdodiet jautājumus! Jautājumus formulējiet pilnā teikumā!* | 3 |
 
-La instrucción textual del examen dice:
-
-> *Aplūkojiet attēlus un veiciet uzdevumus!*
-> **Pastāstiet:**
-> 1) **ko dara attēlos redzamie cilvēki** *(qué hacen las personas de las imágenes)*;
-> 2) **kā jūs brīvajā laikā atpūšaties** *(cómo descansas TÚ en tu tiempo libre)*;
-> 3) **kur jūs visbiežāk meklējat informāciju** *(pregunta personal relacionada)*!
-> **Formulējiet 2 jautājumus**, lai iegūtu informāciju par sarunas partnera hobiju!
-> *(Formula 2 preguntas para conocer el hobby de tu interlocutor)*
-
-### ⚠️ El error nº 1 (probablemente el tuyo)
-
-La rúbrica oficial castiga durísimo **no formular preguntas al examinador**:
-
-| Puntos | Qué dice la rúbrica oficial |
-|---|---|
-| 4 | Responde todo con fluidez + **formula preguntas con claridad** |
-| 2 | Responde solo 1-2 cosas + **formula preguntas con dificultad** |
-| 1 | Solo nombra lo que ve + **NO logra formular preguntas** |
-
-> 🔥 Si solo describes la foto y no preguntas nada de vuelta, tu techo es ~2 puntos de 4. **Las preguntas son la mitad del juego.**
+Qué se valora en la tarea 2: que describas personas, objetos, acciones, lugar y tiempo; que des tu opinión y la justifiques en pocas palabras; que hables con autonomía; que el vocabulario te alcance. En la tarea 3: que la pregunta sea una frase completa y precisa.
 
 ---
 
-## 📐 La fórmula de 4 pasos (memorízala)
+## Tarea 2 — La plantilla de 5 pasos
 
-```
-PASO 1 — DESCRIBIR la imagen           (4-6 frases)
-PASO 2 — YO en el pasado / mi vida     (2-3 frases)
-PASO 3 — YO ahora / mis hábitos        (2-3 frases)
-PASO 4 — PREGUNTAR al examinador       (2 preguntas)
+| Paso | Qué dices | Arranques |
+|---|---|---|
+| **1** | Qué es y dónde | *Attēlā es redzu… · Attēlā ir… · Darbība notiek…* |
+| **2** | Cuándo: estación, tiempo, momento del día | *Ir vasara. · Spīd saule. · Ir vakars.* |
+| **3** | Quién hay | *Attēlā ir… · Pa kreisi ir… · Centrā stāv…* |
+| **4** | Qué hacen | *Sieviete lasa. · Bērni spēlē bumbu.* |
+| **5** | Mi opinión y por qué | *Es domāju, ka… · Man patīk šis attēls, jo…* |
+
+Con 5–7 frases cortas por imagen es suficiente. No hay que hablar del pasado ni hacer preguntas al examinador.
+
+```ejemplo
+# La plantilla en siete frases
+Attēlā es redzu pilsētas ielu. | En la imagen veo una calle de ciudad. | paso 1 · *redzu* + acusativo
+Darbība notiek ārā. | La acción ocurre al aire libre. | paso 1
+Ir rudens, un līst lietus. | Es otoño y llueve. | paso 2
+Attēlā ir divi cilvēki: vīrietis un sieviete. | En la imagen hay dos personas: un hombre y una mujer. | paso 3 · *ir* + nominativo
+Viņi stāv pieturā un gaida autobusu. | Están en la parada y esperan el autobús. | paso 4
+Es domāju, ka viņi brauc uz darbu. | Creo que van al trabajo. | paso 5
+Man šis attēls nepatīk, jo man nepatīk lietus. | Esta imagen no me gusta porque no me gusta la lluvia. | paso 5 · opinión + razón
 ```
 
-### Frases de arranque para cada paso
+### Dónde está cada cosa
 
-**PASO 1 — Describir:**
-- *Attēlā es redzu…* — En la imagen veo…
-- *Šeit ir… / Attēlā ir…* — Aquí hay…
-- *Cilvēki / bērni …* + verbo en 3ª persona presente
-- *Viņi izskatās priecīgi / noguruši.* — Se ven contentos / cansados.
-- *Man liekas, ka…* — Me parece que…
+| Letón | Español | Caso que le sigue |
+|---|---|---|
+| **pa kreisi** / **pa labi** | a la izquierda / a la derecha | — |
+| **centrā**, **vidū** | en el centro, en medio | — |
+| **fonā** / **priekšplānā** | al fondo / en primer plano | — |
+| **blakus** | al lado (de) | dativo: *blakus mājai* |
+| **pie** | junto a, a, en (la pared) | genitivo: *pie galda, pie sienas* |
+| **uz** | encima de, en | genitivo: *uz galda* |
+| **zem** | debajo de | genitivo: *zem koka* |
+| **aiz** | detrás de | genitivo: *aiz mājas* |
+| **starp** | entre | acusativo: *starp tēvu un māti* |
+| **priekšā** | delante de | genitivo delante: *mājas priekšā* |
 
-**PASO 2 — Mi pasado:**
-- *Kad es biju bērns, man patika…* — Cuando era niño, me gustaba…
-- *Bērnībā es bieži…* (+ pasado) — En la infancia yo a menudo…
-- *Agrāk es…* — Antes yo…
+Orden habitual: **lugar + verbo + quién**. *Pa labi stāv viesmīlis. Pie sienas ir glezna.* Todas las preposiciones están en [Preposiciones y casos](#/grammar/19).
 
-**PASO 3 — Mi presente:**
-- *Tagad es parasti…* — Ahora normalmente yo…
-- *Brīvajā laikā man patīk…* — En mi tiempo libre me gusta…
-- *Vasarā es…, bet ziemā es…* — En verano yo…, pero en invierno…
+### Qué hacen: 3.ª persona del presente
 
-**PASO 4 — Preguntas al examinador (¡tu as bajo la manga!):**
-- *Un kāds ir jūsu hobijs?* — ¿Y cuál es su hobby?
-- *Ko jūs darāt brīvajā laikā?* — ¿Qué hace usted en su tiempo libre?
-- *Vai jums patīk…?* — ¿A usted le gusta…?
-- *Ko jums bērnībā patika darīt?* — ¿Qué le gustaba hacer de niño?
-- *Kur jūs parasti atpūšaties vasarā?* — ¿Dónde descansa usted normalmente en verano?
+La 3.ª persona es igual en singular y en plural, y no existe «estar + gerundio»: *sieviete lasa* = la mujer lee / está leyendo.
 
----
-
-## 🖼 EJEMPLO COMPLETO 1 — Niños jugando (tema oficial real)
-
-*Imagen: niños jugando afuera — unos en bicicleta, otros con pelota.*
-
-### Respuesta modelo completa
-
-**Paso 1 — Describir:**
-> Attēlā es redzu bērnus, kuri spēlējas ārā. Divi zēni brauc ar velosipēdiem, un trīs bērni spēlē futbolu. Ir silta un saulaina diena — man liekas, ka ir vasara. Bērni izskatās ļoti priecīgi.
-
-**Paso 2 — Mi infancia:**
-> Kad es biju bērns, man arī patika spēlēties ārā. Es bieži spēlēju futbolu ar draugiem un braucu ar velosipēdu pie jūras.
-
-**Paso 3 — Ahora:**
-> Tagad brīvajā laikā es staigāju parkā, lasu grāmatas un dažreiz spēlēju futbolu ar dēlu. Vasarā man patīk peldēties, bet ziemā es vairāk skatos filmas mājās.
-
-**Paso 4 — Preguntas:**
-> Un jūs? Kāds ir jūsu hobijs? Ko jums bērnībā patika darīt brīvajā laikā?
-
----
-
-## 🖼 EJEMPLO COMPLETO 2 — Familia cenando
-
-*Imagen: familia en la mesa, cenando juntos.*
-
-**Paso 1:**
-> Attēlā es redzu ģimeni — māti, tēvu un divus bērnus. Viņi sēž pie galda un vakariņo. Uz galda ir zupa, maize un salāti. Visi runā un smaida. Man liekas, ka viņiem ir jauks vakars.
-
-**Paso 2:**
-> Manā bērnībā mēs arī vienmēr vakariņojām kopā. Mana māte gatavoja ļoti garšīgu ēdienu, un mēs daudz runājām pie galda.
-
-**Paso 3:**
-> Tagad es arī cenšos ēst vakariņas kopā ar ģimeni. Man garšo latviešu ēdieni, piemēram, biešu zupa un kartupeļi ar sieru.
-
-**Paso 4:**
-> Un ko jūsu ģimene parasti ēd vakariņās? Vai jums garšo latviešu ēdieni?
-
----
-
-## 🖼 EJEMPLO COMPLETO 3 — Mercado / compras
-
-*Imagen: gente comprando frutas y verduras en el mercado.*
-
-**Paso 1:**
-> Attēlā ir tirgus. Es redzu cilvēkus, kuri pērk augļus un dārzeņus. Viena sieviete pērk ābolus, un vīrietis izvēlas tomātus. Pārdevēja smaida. Tirgū ir daudz svaigu produktu.
-
-**Paso 2:**
-> Agrāk es vienmēr iepirkos lielveikalā, jo tas bija ātrāk.
-
-**Paso 3:**
-> Tagad man patīk iepirkties tirgū, jo tur produkti ir svaigāki. Es parasti pērku dārzeņus, augļus un sieru. Rīgas Centrāltirgus man ļoti patīk.
-
-**Paso 4:**
-> Un kur jūs parasti iepērkaties? Vai jums patīk Rīgas Centrāltirgus?
-
----
-
-## 🖼 EJEMPLO COMPLETO 4 — Estaciones del año / clima
-
-*Imágenes: gente esquiando en invierno + gente en la playa en verano.*
-
-**Paso 1:**
-> Pirmajā attēlā ir ziema — cilvēki slēpo un viens vīrietis ceļ sniegavīru. Otrajā attēlā ir vasara — cilvēki peldas jūrā un sauļojas pludmalē. Abos attēlos visi izskatās priecīgi.
-
-**Paso 2:**
-> Bērnībā man vairāk patika vasara, jo mēs ar ģimeni braucām pie jūras.
-
-**Paso 3:**
-> Tagad man patīk visi gadalaiki. Ziemā es dažreiz slēpoju, un vasarā es peldos un staigāju pa mežu. Latvijā rudens ir ļoti skaists, bet auksts.
-
-**Paso 4:**
-> Kāds gadalaiks jums patīk vislabāk? Ko jūs darāt ziemā brīvajā laikā?
-
----
-
-## 🖼 EJEMPLO COMPLETO 5 — En el médico
-
-*Imagen: paciente hablando con la doctora en el consultorio.*
-
-**Paso 1:**
-> Attēlā es redzu ārsta kabinetu. Ārste runā ar pacientu. Pacients izskatās slims — man liekas, ka viņam sāp galva vai ir temperatūra. Ārste raksta recepti.
-
-**Paso 2:**
-> Es pagājušajā gadā arī biju pie ārsta, jo man bija gripa. Ārsts man ieteica dzert zāles un daudz gulēt.
-
-**Paso 3:**
-> Tagad es cenšos dzīvot veselīgi — es sportoju, ēdu daudz dārzeņu un eju gulēt agri.
-
-**Paso 4:**
-> Vai jūs bieži ejat pie ārsta? Ko jūs darāt, lai būtu vesels?
-
----
-
-## 🖼 EJEMPLO COMPLETO 6 — Transporte / viaje
-
-*Imagen: gente esperando en una estación de tren / subiendo al autobús.*
-
-**Paso 1:**
-> Attēlā ir dzelzceļa stacija. Cilvēki gaida vilcienu. Viena sieviete nes lielu somu, un vīrietis skatās sarakstā. Man liekas, ka viņi brauc ceļojumā.
-
-**Paso 2:**
-> Es agrāk braucu uz darbu ar mašīnu, bet tas bija dārgi.
-
-**Paso 3:**
-> Tagad es braucu ar sabiedrisko transportu — ar autobusu vai tramvaju. Tas ir lētāk un ērtāk. Vasarā es dažreiz braucu ar velosipēdu.
-
-**Paso 4:**
-> Kā jūs parasti braucat uz darbu? Vai jums patīk ceļot ar vilcienu?
-
----
-
-## 📚 Vocabulario de emergencia para CUALQUIER imagen
-
-### Verbos de acción más probables (3ª persona presente)
-
-| Letón | Español |
+| Tipo | Infinitivo → 3.ª persona |
 |---|---|
-| **sēž** | está(n) sentado(s) |
-| **stāv** | está(n) de pie |
-| **iet / staigā** | camina(n) |
-| **runā** | habla(n) |
-| **smaida** | sonríe(n) |
-| **spēlē / spēlējas** | juega(n) |
-| **ēd / dzer** | come(n) / bebe(n) |
-| **pērk / pārdod** | compra(n) / vende(n) |
-| **lasa / raksta** | lee(n) / escribe(n) |
-| **strādā** | trabaja(n) |
-| **atpūšas** | descansa(n) |
-| **peldas** | se baña(n) |
-| **brauc** | va(n) en vehículo |
-| **gaida** | espera(n) |
-| **gatavo (ēst)** | cocina(n) |
-| **skatās** | mira(n) |
-
-### Si no sabes qué más decir (frases comodín)
-
-- *Attēls man patīk, jo tas ir dzīvespriecīgs.* — La imagen me gusta porque es alegre.
-- *Šī aina man atgādina manu bērnību.* — Esta escena me recuerda mi infancia.
-- *Man liekas, ka cilvēki attēlā ir laimīgi.* — Me parece que la gente de la imagen es feliz.
-- *Diemžēl es neredzu labi, bet man liekas, ka…* — No veo bien, pero me parece que…
+| Postura | sēdēt → **sēž** · stāvēt → **stāv** · gulēt → **guļ** |
+| Movimiento | iet → **iet** · skriet → **skrien** · braukt → **brauc** · peldēt → **peld** · kāpt → **kāpj** |
+| Comida | ēst → **ēd** · dzert → **dzer** · gatavot → **gatavo** · cept → **cep** · klāt galdu → **klāj galdu** |
+| Compras | pirkt → **pērk** · pārdot → **pārdod** · maksāt → **maksā** |
+| Actividades | lasīt → **lasa** · rakstīt → **raksta** · strādāt → **strādā** · spēlēt → **spēlē** · gaidīt → **gaida** · nest → **nes** |
+| Fiesta | svinēt → **svin** · dāvināt → **dāvina** · dziedāt → **dzied** · dejot → **dejo** |
+| Reflexivos | sarunāties → **sarunājas** · atpūsties → **atpūšas** · pastaigāties → **pastaigājas** · peldēties → **peldas** · skatīties → **skatās** · klausīties → **klausās** · mācīties → **mācās** |
+| Caras | smaidīt → **smaida** · smieties → **smejas** · raudāt → **raud** |
 
 ---
 
-## ✅ Checklist mental durante el oral
+## Frases por tipo de escena
 
-1. ¿Describí **quién + qué hace + dónde + cómo se ven**? (4-6 frases)
-2. ¿Conté algo de **MI pasado** relacionado? (usa *bērnībā, agrāk* + pasado)
-3. ¿Conté algo de **MI presente**? (usa *tagad, parasti* + presente)
-4. ¿Hice **2 preguntas** al examinador? ← **NO LO OLVIDES**
-5. ¿Evité pausas largas? (usa *Nu… / Man liekas, ka… / Ļaujiet padomāt…*)
+Elige el tipo de escena que te toque, toma tres o cuatro frases y cambia las personas y los objetos.
+
+```ejemplo
+# Interior — mājās
+Darbība notiek mājās, dzīvojamā istabā. | La acción ocurre en casa, en el salón.
+Ģimene sēž pie galda un vakariņo. | La familia está sentada a la mesa y cena.
+Māte gatavo ēst, un bērni klāj galdu. | La madre cocina y los niños ponen la mesa.
+Tēvs skatās televizoru, bet meita lasa grāmatu. | El padre ve la tele, pero la hija lee un libro.
+Uz dīvāna guļ kaķis. | En el sofá duerme un gato.
+Pie sienas ir glezna un pulkstenis. | En la pared hay un cuadro y un reloj.
+Istaba ir liela un gaiša. | La habitación es grande y luminosa.
+```
+
+```ejemplo
+# Exterior — pilsētā un parkā
+Darbība notiek ārā, pilsētas parkā. | La acción ocurre al aire libre, en un parque de la ciudad.
+Fonā ir augstas mājas un koki. | Al fondo hay edificios altos y árboles.
+Cilvēki pastaigājas pa parku. | La gente pasea por el parque.
+Bērni spēlējas rotaļu laukumā. | Los niños juegan en el parque infantil.
+Jauns vīrietis brauc ar velosipēdu. | Un hombre joven va en bicicleta.
+Uz soliņa sēž vecāka sieviete un baro putnus. | En un banco está sentada una mujer mayor y da de comer a los pájaros.
+Pa ielu brauc mašīnas un autobuss. | Por la calle pasan coches y un autobús.
+```
+
+```ejemplo
+# Tienda y mercado — veikalā un tirgū
+Attēlā ir pārtikas veikals. | En la imagen hay una tienda de alimentación.
+Pārdevēja stāv aiz letes. | La vendedora está detrás del mostrador.
+Sieviete pērk augļus un dārzeņus. | Una mujer compra fruta y verdura.
+Vīrietis maksā pie kases ar karti. | Un hombre paga en la caja con tarjeta.
+Pircēji stāv rindā. | Los clientes hacen cola.
+Plauktos ir maize, piens un siers. | En las estanterías hay pan, leche y queso.
+Sievietei rokā ir iepirkumu grozs. | La mujer lleva en la mano una cesta de la compra.
+```
+
+```ejemplo
+# Fiesta — svētki
+Ģimene svin dzimšanas dienu. | La familia celebra un cumpleaños.
+Uz galda ir torte, augļi un dzērieni. | En la mesa hay tarta, fruta y bebidas.
+Viesi dāvina ziedus un dāvanas. | Los invitados regalan flores y regalos.
+Visi dzied un dejo. | Todos cantan y bailan.
+Istaba ir izrotāta ar baloniem. | La habitación está decorada con globos.
+Bērni ir priecīgi, jo viņi saņem dāvanas. | Los niños están contentos porque reciben regalos.
+Es domāju, ka svētki ir ļoti jautri. | Creo que la fiesta es muy divertida.
+```
+
+```ejemplo
+# Transporte — pieturā un stacijā
+Attēlā ir dzelzceļa stacija. | En la imagen hay una estación de tren.
+Cilvēki uz perona gaida vilcienu. | La gente espera el tren en el andén.
+Sieviete kasē pērk biļeti. | Una mujer compra un billete en la taquilla.
+Vīrietim ir liels koferis. | El hombre tiene una maleta grande.
+Pasažieri kāpj autobusā. | Los pasajeros suben al autobús.
+Autobuss stāv pieturā. | El autobús está parado en la parada.
+Es domāju, ka viņi brauc ceļojumā. | Creo que se van de viaje.
+```
+
+```ejemplo
+# Médico — pie ārsta un aptiekā
+Darbība notiek ārsta kabinetā. | La acción ocurre en la consulta del médico.
+Ārste runā ar pacientu. | La doctora habla con el paciente.
+Pacientam sāp galva un kakls. | Al paciente le duelen la cabeza y la garganta.
+Viņam ir augsta temperatūra. | Tiene fiebre alta.
+Ārste raksta recepti. | La doctora escribe una receta.
+Aptiekā sieviete pērk zāles. | En la farmacia una mujer compra medicinas.
+Es domāju, ka pacientam jāpaliek mājās. | Creo que el paciente tiene que quedarse en casa.
+```
+
+```ejemplo
+# Escuela — skolā un kursos
+Attēlā ir klase, un notiek stunda. | En la imagen hay un aula y se está dando clase.
+Skolotāja stāv pie tāfeles un raksta. | La profesora está junto a la pizarra y escribe.
+Skolēni sēž pie galdiem un klausās. | Los alumnos están sentados en las mesas y escuchan.
+Viena meitene ceļ roku. | Una niña levanta la mano.
+Uz galdiem ir grāmatas un burtnīcas. | En las mesas hay libros y cuadernos.
+Zēns skatās datorā. | Un niño mira el ordenador.
+Es domāju, ka viņi mācās latviešu valodu. | Creo que estudian letón.
+```
+
+```ejemplo
+# Naturaleza — dabā
+Darbība notiek dabā, pie ezera. | La acción ocurre en la naturaleza, junto a un lago.
+Cilvēki peldas un sauļojas. | La gente se baña y toma el sol.
+Vīrietis sēž laivā un makšķerē. | Un hombre está sentado en una barca y pesca.
+Draugi sēž pie ugunskura un cep desiņas. | Unos amigos están sentados junto a la hoguera y asan salchichas.
+Rudenī ģimene mežā lasa sēnes. | En otoño la familia recoge setas en el bosque.
+Ziemā bērni slēpo un brauc ar ragavām. | En invierno los niños esquían y van en trineo.
+Apkārt ir zaļi koki, un debesis ir zilas. | Alrededor hay árboles verdes y el cielo está azul.
+```
+
+---
+
+## Tiempo y estaciones (paso 2)
+
+| Estación | «En…» | Momento del día | «Por la…» |
+|---|---|---|---|
+| pavasaris | pavasarī | rīts | no rīta |
+| vasara | vasarā | diena | dienā |
+| rudens | rudenī | vakars | vakarā |
+| ziema | ziemā | nakts | naktī |
+
+Si la imagen no lo dice claramente, dedúcelo y explica por qué con *jo*: eso ya es opinión justificada.
+
+```ejemplo
+# Qué tiempo hace y cómo lo sé
+Ir pavasaris: kokiem ir zaļas lapas, un zied puķes. | Es primavera: los árboles tienen hojas verdes y hay flores.
+Ir vasara: spīd saule, un ir silts laiks. | Es verano: brilla el sol y hace calor.
+Ir rudens: līst lietus, un pūš vējš. | Es otoño: llueve y sopla el viento.
+Ir ziema: snieg, un ārā ir auksts. | Es invierno: nieva y fuera hace frío.
+Debesis ir pelēkas, un ir mākoņains laiks. | El cielo está gris y está nublado.
+Es domāju, ka ir vasara, jo cilvēki peldas. | Creo que es verano porque la gente se baña.
+Es domāju, ka ir ziema, jo cilvēkiem ir siltas drēbes. | Creo que es invierno porque la gente lleva ropa de abrigo.
+Es domāju, ka ir vakars, jo ārā ir tumšs. | Creo que es de noche porque fuera está oscuro.
+```
+
+---
+
+## Ropa y aspecto (paso 3)
+
+«Llevar puesto» no se dice con un verbo, sino así: **dativo + *mugurā / galvā / kājās / rokā* + *ir* + nominativo**.
+
+| Dónde | Palabra | Ejemplo |
+|---|---|---|
+| en el cuerpo | *mugurā* | Sievietei mugurā ir kleita. |
+| en la cabeza | *galvā* | Zēnam galvā ir cepure. |
+| en los pies | *kājās* | Meitenei kājās ir zābaki. |
+| en la mano / las manos | *rokā / rokās* | Vīrietim rokā ir soma. |
+
+**Ropa**: jaka (chaqueta) · mētelis (abrigo) · kleita (vestido) · svārki (falda) · bikses (pantalones) · krekls (camisa) · džemperis (jersey) · cepure (gorro, sombrero) · šalle (bufanda) · cimdi (guantes) · kurpes (zapatos) · zābaki (botas) · brilles (gafas) · soma (bolso) · lietussargs (paraguas).
+
+**Colores** (concuerdan con el sustantivo): balts · melns · sarkans · zils · zaļš · dzeltens · brūns · pelēks → *sarkana kleita, zils krekls, melnas bikses*.
+
+**Personas**: bērns · zēns · meitene · jaunietis · vīrietis · sieviete · vecāks vīrietis (hombre mayor) · vecāka sieviete (mujer mayor).
+
+```ejemplo
+# Describir a una persona
+Sievietei mugurā ir sarkana kleita. | La mujer lleva un vestido rojo.
+Vīrietim mugurā ir zils krekls un melnas bikses. | El hombre lleva una camisa azul y pantalones negros.
+Zēnam galvā ir cepure. | El niño lleva un gorro.
+Meitenei kājās ir balti zābaki. | La niña lleva botas blancas.
+Vecmāmiņai ir brilles un sirmi mati. | La abuela tiene gafas y el pelo canoso.
+Vīrietim rokā ir soma. | El hombre lleva un bolso en la mano.
+Viņa ir jauna sieviete ar gariem, tumšiem matiem. | Es una mujer joven con el pelo largo y oscuro. | *ar* + dativo plural
+Viņš ir garš vīrietis ar bārdu. | Es un hombre alto con barba.
+```
+
+---
+
+## Emociones (pasos 4 y 5)
+
+| Español | Masculino | Femenino | Plural (grupo o mixto) |
+|---|---|---|---|
+| contento | priecīgs | priecīga | priecīgi |
+| feliz | laimīgs | laimīga | laimīgi |
+| cansado | noguris | nogurusi | noguruši |
+| triste | skumjš | skumja | skumji |
+| enfadado | dusmīgs | dusmīga | dusmīgi |
+| tranquilo | mierīgs | mierīga | mierīgi |
+| enfermo | slims | slima | slimi |
+| ocupado | aizņemts | aizņemta | aizņemti |
+
+```ejemplo
+# Cómo están
+Bērni ir priecīgi un smejas. | Los niños están contentos y se ríen.
+Sieviete izskatās nogurusi. | La mujer parece cansada.
+Vīrietis izskatās noguris. | El hombre parece cansado.
+Zēns ir skumjš, jo viņš ir slims. | El niño está triste porque está enfermo.
+Vīrietis ir dusmīgs, jo autobuss kavējas. | El hombre está enfadado porque el autobús se retrasa.
+Vecmāmiņa ir mierīga un smaida. | La abuela está tranquila y sonríe.
+Visi izskatās laimīgi. | Todos parecen felices.
+Es domāju, ka viņiem ir jautri. | Creo que se lo están pasando bien.
+```
+
+---
+
+## Opinión y cierre (paso 5)
+
+Los criterios piden «formular tu actitud y justificarla brevemente». Una frase con *jo* lo cumple.
+
+```ejemplo
+# Para terminar cada imagen
+Es domāju, ka tā ir ģimene. | Creo que es una familia.
+Es domāju, ka viņi ir draugi vai kolēģi. | Creo que son amigos o compañeros de trabajo.
+Man patīk šis attēls, jo cilvēki tajā ir priecīgi. | Me gusta esta imagen porque la gente está contenta en ella.
+Man šis attēls nepatīk, jo man nepatīk ziema. | Esta imagen no me gusta porque no me gusta el invierno.
+Man arī patīk atpūsties pie ezera. | A mí también me gusta descansar junto a un lago.
+Es arī bieži eju uz tirgu. | Yo también voy a menudo al mercado.
+```
+
+**Con dos imágenes**, marca el cambio y, si puedes, compara:
+
+```ejemplo
+# De una imagen a la otra
+Pirmajā attēlā ir pilsēta, bet otrajā attēlā ir lauki. | En la primera imagen hay una ciudad, pero en la segunda es el campo.
+Pirmajā attēlā cilvēki strādā, bet otrajā attēlā viņi atpūšas. | En la primera imagen la gente trabaja, pero en la segunda descansa.
+Abos attēlos ir ģimene. | En las dos imágenes hay una familia.
+Pirmais attēls man patīk labāk, jo man patīk vasara. | La primera imagen me gusta más porque me gusta el verano.
+```
+
+**Si te falta una palabra**, no te pares:
+
+- *kaut kas* / *kaut ko* (algo): *Vīrietis kaut ko pērk.*
+- *varbūt* (quizá) y *laikam* (probablemente): *Varbūt tā ir viņa māte.*
+- Una palabra más general: *ēdiens* (comida), *dzīvnieks* (animal), *mašīna*, *māja*.
+- *Es nezinu, kā to sauc latviski, bet tas ir liels un sarkans.*
+- *Vēl es redzu…* (además veo…) para añadir cualquier cosa.
+
+---
+
+## Practica con dos imágenes
+
+```escena
+id: kafejnica
+```
+
+```practica
+# Practica 1 — Las preguntas que te haces
+> Completa cada pregunta con una palabra del banco. La respuesta te dice qué se pregunta.
+banco: Kas | Ko | Kur | Cik
+___ notiek darbība? — Darbība notiek kafejnīcā. => Kur
+___ sēž pie galda? — Pie galda sēž vīrietis un sieviete. => Kas
+___ viņi dzer? — Viņi dzer kafiju. => Ko
+___ viņi ēd? — Viņi ēd kūku. => Ko
+___ cilvēku ir attēlā? — Attēlā ir trīs cilvēki. => Cik
+___ stāv viesmīlis? — Viesmīlis stāv pa labi. => Kur
+___ ir pie sienas? — Pie sienas ir glezna. => Kas
+Describe ahora la imagen en voz alta con los cinco pasos. ~> Attēlā ir kafejnīca.\nPie galda sēž vīrietis un sieviete.\nViņi dzer kafiju un ēd kūku.\nViņi sarunājas un smaida.\nPa labi stāv viesmīlis.\nPie sienas ir glezna, un stūrī ir zaļš augs.\nEs domāju, ka tie ir draugi, kuri satikās pēc darba.
+```
+
+```escena
+id: ezers
+```
+
+```practica
+# Practica 2 — ¿Qué frase corresponde a la imagen?
+> Solo una respuesta describe lo que se ve.
+Kur notiek darbība? ?? Pilsētā, pie veikala. | *Ārā, pie ezera. | Skolā.
+Kāds ir gadalaiks? ?? Ziema, jo ir sniegs. | *Vasara, jo spīd saule. | Rudens, jo līst lietus.
+Kas ir pa kreisi? ?? Autobuss. | *Telts. | Sniegavīrs.
+Ko dara sieviete? ?? *Viņa cep desiņas. | Viņa lasa grāmatu. | Viņa pērk dārzeņus.
+Ko dara vīrietis? ?? Viņš peld. | Viņš guļ teltī. | *Viņš makšķerē.
+Kas ir ezerā? ?? Liels kuģis. | *Laiva. | Trīs bērni.
+Describe ahora la imagen en voz alta con los cinco pasos. ~> Attēlā darbība notiek ārā pie ezera.\nIr vasara, un spīd saule.\nPa kreisi ir telts.\nPie ugunskura stāv sieviete un cep desiņas.\nVīrietis makšķerē.\nEzerā ir laiva, un fonā ir mežs.\nEs domāju, ka draugi šeit atpūšas brīvdienās.
+```
+
+Las doce imágenes, con grabadora y descripción modelo, están en [Describir imágenes](#/oral/atteli).
+
+---
+
+## Tarea 3 — Del dato a la pregunta
+
+A cada anuncio le falta un dato («… ? …») y te ordenan averiguarlo: *Uzziniet…!* La pregunta se construye así:
+
+> **palabra interrogativa + verbo del anuncio + de qué hablas**
+
+| Te ordenan… | Preguntas con… | Ejemplo |
+|---|---|---|
+| *Uzziniet **datumu**!* | **Kurā datumā…?** | Kurā datumā notiks koncerts? |
+| *Uzziniet **dienu**!* | **Kurā dienā…?** | Kurā dienā strādā tirgus? |
+| *Uzziniet **laiku**!* | **Cikos…? · No cikiem…? · Līdz cikiem…?** | Cikos sāksies izrāde? |
+| *Uzziniet **cenu**!* | **Cik maksā…?** | Cik maksā biļete? |
+| *Uzziniet **stāvu**!* | **Kurā stāvā…?** | Kurā stāvā atrodas kabinets? |
+| *Uzziniet **adresi**!* | **Kur atrodas…? · Kurā ielā…?** | Kurā ielā atrodas aptieka? |
+| *Uzziniet **vietu**!* | **Kur…? · Kurā vietā…?** | Kur notiks kursi? |
+| *Uzziniet **vecumu**!* | **Cik gadu ir** + dativo? · **Cik vecs / veca ir…?** | Cik gadu ir kaķim? |
+| *Uzziniet **izmēru**!* | **Kāds izmērs ir** + dativo? | Kāds izmērs ir jakai? |
+| *Uzziniet **ilgumu**!* | **Cik ilgi** + verbo? · **Cik ilgs / ilga ir…?** | Cik ilgi brauc vilciens? |
+| *Uzziniet **krāsu**!* | **Kādā krāsā ir…?** | Kādā krāsā ir mašīna? |
+| *Uzziniet **svaru**!* | **Cik sver…?** | Cik sver koferis? |
+| *Uzziniet **daudzumu** / **skaitu**!* | **Cik** + genitivo plural…? | Cik istabu ir dzīvoklī? |
+| *Uzziniet **tālruņa numuru**!* | **Kāds ir** … **tālruņa numurs?** | Kāds ir ārsta tālruņa numurs? |
+| *Uzziniet **peronu** / **platformu**!* | **No kura perona…? · No kuras platformas…?** | No kura perona atiet vilciens? |
+| adónde va | **Uz kurieni…?** | Uz kurieni brauc autobuss? |
+
+Reglas de construcción:
+
+1. **Orden seguro**: interrogativo + verbo + sujeto. *Cikos sāksies koncerts?* La preposición va delante del interrogativo: ***No** kura…? **Līdz** cikiem…? **Uz** kurieni…?*
+2. **El verbo no se toca**: el mismo del anuncio y en el mismo tiempo (*sāksies, notiks, atrodas, maksā, strādā*). Si el anuncio no tiene verbo («Krāsa: … ? …»), usa *ir*.
+3. **Conserva lo que ya sabes**: el día, el lugar, el nombre. *Cikos sestdien sāksies treniņš?*
+4. **Sin *vai***: solo se usa cuando la respuesta es sí o no.
+5. **Dativo** para la edad y la talla: *suns → sunim, kaķis → kaķim, jaka → jakai, mētelis → mētelim, kurpes → kurpēm*. Más en [Dativo](#/grammar/10).
+6. ***Cik* + genitivo plural**: *cik gadu, cik istabu, cik stundu, cik olu*.
+7. **Comodín**: ***Kāds / Kāda ir*** + genitivo + el dato. *Kāda ir biļetes cena? Kāds ir kaķa vecums? Kāds ir jakas izmērs? Kāda ir aptiekas adrese?* (*Kāds* con masculinos: *izmērs, vecums, svars, numurs*; *Kāda* con femeninos: *cena, adrese, krāsa*.)
+
+```practica
+# Practica 3 — Uzdodiet jautājumus!
+> Di la pregunta en voz alta y después escríbela entera.
+Pārdod arbūzus. Viena arbūza svars: … ? … kilogrami. **Uzziniet svaru!** => Cik sver viens arbūzs | Cik sver arbūzs | Cik kilogramu sver (viens) arbūzs | Kāds ir (viena) arbūza svars :: *svaru* → **Cik sver…?**
+Vilciens uz Valmieru atiet no … ? … perona. **Uzziniet peronu!** => No kura perona atiet vilciens uz Valmieru | No kura perona vilciens atiet uz Valmieru :: La preposición del anuncio (*no*) pasa delante: **No kura perona…?**
+Viesnīcā “Jūra” ir … ? … numuri. **Uzziniet numuru skaitu!** => Cik numuru ir viesnīcā | Cik numuru ir viesnīcā “Jūra” | Cik numuru ir šajā viesnīcā | Cik istabu ir viesnīcā (“Jūra”) :: **Cik** + genitivo plural: *numuri → numuru*.
+Pārdod lauku māju. Mājas vecums: … ? … gadi. **Uzziniet vecumu!** => Cik gadu ir lauku mājai | Cik gadu ir mājai | Cik veca ir (lauku) māja | Kāds ir (lauku) mājas vecums :: Con dativo: *māja → mājai*. Sin dativo: *Cik veca ir māja?*
+Informācija par kursiem pa e-pastu: … ? … . **Uzziniet e-pasta adresi!** => Kāda ir kursu e-pasta adrese | Kāda ir e-pasta adrese | Kāda ir e-pasta adrese informācijai (par kursiem) :: El comodín: **Kāda ir** + genitivo + *adrese*.
+Pārdod vīriešu mēteli. Izmērs: … ? … . **Uzziniet izmēru!** => Kāds izmērs ir vīriešu mētelim | [Kāds/Kurš] izmērs ir (vīriešu) mētelim | Kāds ir (vīriešu) mēteļa izmērs | Kāda izmēra ir (vīriešu) mētelis :: *mētelis → mētelim* (dativo).
+Ekskursijas autobuss sestdien brauks uz … ? … . **Uzziniet pilsētu!** => Uz kurieni sestdien brauks ekskursijas autobuss | Uz kurieni brauks ekskursijas autobuss (sestdien) | Uz kuru pilsētu brauks ekskursijas autobuss (sestdien) | Uz kuru pilsētu sestdien brauks ekskursijas autobuss :: **Uz kurieni…?** = ¿adónde?
+```
+
+Más anuncios, con grabadora, en [Formular preguntas](#/oral/jautajumi).
+
+---
+
+## Errores típicos de hispanohablantes
+
+### Al describir imágenes
+
+| ✗ Se nos escapa | ✓ Correcto | Por qué |
+|---|---|---|
+| *Sieviete ir lasot grāmatu.* | Sieviete **lasa** grāmatu. | No existe «estar + gerundio»: presente simple. |
+| *Vīrietis ir sēdēts.* | Vīrietis **sēž**. | «Estar sentado» y «estar de pie» son verbos: *sēdēt, stāvēt*. |
+| *Es redzu viena sieviete.* | Es redzu **sievieti**. · Attēlā ir **sieviete**. | Tras *redzu*, acusativo; con *Attēlā ir*, nominativo. Y no hay artículo «un, una». |
+| *Vīrietis ir lietussargu.* | **Vīrietim ir lietussargs.** | «Tener» = dativo + *ir* + nominativo. |
+| *Sieviete nes sarkanu kleitu.* | **Sievietei mugurā ir** sarkana kleita. | *Nest* es llevar en las manos, no llevar puesto. |
+| *Uz galds ir torte.* | **Uz galda** ir torte. | *uz, pie, zem, aiz* + genitivo. |
+| *Sieviete ar suns.* | Sieviete **ar suni**. | *ar* + acusativo en singular. |
+| *Viņi ir priecīgs.* | Viņi ir **priecīgi**. | El adjetivo concuerda en género y número. |
+| *Ir saule. · Ir lietus.* | **Spīd saule. · Līst lietus.** | El tiempo atmosférico tiene sus propios verbos. |
+| *Tas ir vasara.* | **Ir vasara.** | Sin sujeto «eso». |
+| *Bērni spēlē ar futbolu.* | Bērni **spēlē futbolu**. | *spēlēt* + acusativo, sin preposición. |
+| *Man patīk šo attēlu.* | Man patīk **šis attēls**. | Con *patīk*, lo que gusta va en nominativo. |
+
+### Al formular preguntas
+
+| ✗ Se nos escapa | ✓ Correcto | Por qué |
+|---|---|---|
+| *Cikos?* | Cikos **sāksies koncerts**? | Hace falta una frase completa. |
+| *Vai cikos sākas koncerts?* | **Cikos** sākas koncerts? | Con palabra interrogativa no se pone *vai*. |
+| *Kurā stundā sākas filma?* | **Cikos** sākas filma? | «A qué hora» es una sola palabra. |
+| *Cik ir biļetes cena?* | **Cik maksā** biļete? · **Kāda ir** biļetes cena? | «Cuánto cuesta» = *cik maksā*; «cuál es el precio» = *kāda ir cena*. |
+| *Kāds stāvs ir kabinets?* | **Kurā stāvā** ir kabinets? | «En qué piso» = locativo. |
+| *Cik gadi ir suns?* | **Cik gadu** ir **sunim**? | *cik* + genitivo plural, y quien tiene la edad va en dativo. |
+| *Cik laiks brauc vilciens?* | **Cik ilgi** brauc vilciens? | «Cuánto tiempo» = *cik ilgi*. |
+| *Kāda krāsa ir mašīna?* | **Kādā krāsā** ir mašīna? | «De qué color» = locativo: *kādā krāsā*. |
+| *Kur iela ir aptieka?* | **Kurā ielā** atrodas aptieka? | «En qué calle» = locativo: *kurā ielā*. |
+
+```practica
+# Practica 4 — ¿Cuál es la correcta?
+Están leyendo. ¿Cómo lo dices de la mujer de la imagen? ?? Sieviete ir lasot grāmatu. | *Sieviete lasa grāmatu. | Sieviete ir lasa grāmatu.
+La tarta está en la mesa. ?? Uz galds ir torte. | Uz galdu ir torte. | *Uz galda ir torte. :: *uz* (encima de) + genitivo.
+El hombre tiene un paraguas. ?? *Vīrietim ir lietussargs. | Vīrietis ir lietussargu. | Vīrietis ir lietussargs. :: Dativo + *ir* + nominativo.
+Están contentos. ?? Viņi ir priecīgs. | *Viņi ir priecīgi. | Viņi ir priecīga.
+Me gusta esta imagen. ?? Man patīk šo attēlu. | *Man patīk šis attēls. | Es patīku šis attēls.
+*Uzziniet vecumu!* (suns) ?? Cik gadi ir suns? | Cik gadu ir suns? | *Cik gadu ir sunim? :: *Cik* + genitivo plural y el perro en dativo.
+*Uzziniet laiku!* (koncerts) ?? Vai cikos sākas koncerts? | *Cikos sākas koncerts? | Kurā stundā sākas koncerts?
+*Uzziniet krāsu!* (mašīna) ?? *Kādā krāsā ir mašīna? | Kāda krāsa ir mašīna? | Kādu krāsu ir mašīna?
+```
+
+---
+
+## Comprobación antes del examen
+
+1. ¿Digo los cinco pasos de memoria: dónde → cuándo → quién → qué hacen → mi opinión?
+2. ¿Uso verbos en 3.ª persona y no «*ir* + verbo»?
+3. ¿Termino cada imagen con *Es domāju, ka…* o *Man patīk…, jo…*?
+4. ¿Sé la palabra interrogativa de cada orden *Uzziniet…!* sin mirar la tabla?
+5. ¿Mis preguntas son frases completas, con el verbo del anuncio?
+
+Para practicarlo todo seguido, con reloj y autoevaluación: [Simulacro oral](#/oral/eksamens).
