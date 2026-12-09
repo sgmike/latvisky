@@ -1,6 +1,6 @@
 # Día 1 — Pronombres + verbo *būt* + presentarte
 
-**Objetivo del día**: terminar pudiendo presentarte oralmente en letón en 60 segundos: nombre, edad, nacionalidad, profesión, dónde vives, qué idiomas hablas.
+**Objetivo del día**: terminar pudiendo presentarte oralmente en letón en 60 segundos: nombre, edad, nacionalidad, profesión, dónde vives.
 
 **Tiempo**: 30 min lección + 10 min flashcards + 15 min conversación.
 
@@ -8,162 +8,159 @@
 
 ## ⏱ Bloque 1 — Pronunciación y diacríticos (5 min)
 
-Lee `gramatica/01-alfabeto-pronunciacion.md`. Cuando termines, en voz alta y SIN traducir, lee estas 5 frases:
+Repasa primero [Alfabeto y pronunciación](#/grammar/1). Después escucha cada frase, repítela en voz alta y solo entonces toca para ver la traducción:
 
-1. **Labrīt! Mani sauc Andris.**
-2. **Es esmu no Latvijas, bet tagad dzīvoju Spānijā.**
-3. **Mana ģimene ir liela: māte, tēvs un trīs brāļi.**
-4. **Šodien ir piektdiena, un es eju uz darbu.**
-5. **Vai jūs runājat angliski? Jā, mazliet.**
+```ejemplo
+# Escucha y repite
+Labrīt! Mani sauc Andris. | ¡Buenos días! Me llamo Andris.
+Es esmu no Latvijas, bet tagad dzīvoju Spānijā. | Soy de Letonia, pero ahora vivo en España.
+Mana ģimene ir liela: māte, tēvs un trīs brāļi. | Mi familia es grande: madre, padre y tres hermanos.
+Šodien ir piektdiena, un es eju uz darbu. | Hoy es viernes y voy al trabajo.
+Vai jūs runājat angliski? Jā, mazliet. | ¿Habla usted inglés? Sí, un poco.
+```
 
-> Marca con 🔴 las que sentiste difíciles y dime cuáles para corregir pronunciación en el bloque de conversación.
+> Recuerda: el acento **siempre** cae en la primera sílaba, y las vocales con raya (ā ē ī ū) duran el doble.
 
 ---
 
-## ⏱ Bloque 2 — Gramática core: pronombres + būt (15 min)
+## ⏱ Bloque 2 — Gramática: pronombres + *būt* (15 min)
 
-Lee `gramatica/02-pronombres-y-but.md` completo (todo, incluyendo "tener").
+La explicación completa está en [Pronombres + verbo būt](#/grammar/2). Aquí va lo esencial.
 
-**Lo crítico que NO debes olvidar:**
+### El verbo *būt* (ser / estar)
 
-1. La conjugación de *būt*: **esmu, esi, ir, esam, esat, ir**.
-2. La negación de *ir* es **nav** (no *neir*).
-3. **No existe "tener"** → se dice "a mí hay X" → **Man ir X**.
-4. Tras **nav**, el objeto va en genitivo: *Man nav laika* (no tengo tiempo).
-5. **jūs** = vosotros Y "usted" formal.
+Toca cada persona para ver y oír la forma:
+
+```conjugacion
+verbo: būt
+significado: ser / estar
+tiempo: presente
+es: es|mu
+tu: es|i
+viņš/viņa: ir|
+mēs: es|am
+jūs: es|at
+viņi/viņas: ir|
+nota: La 3.ª persona es siempre **ir**, en singular y en plural. *Jūs* sirve para «vosotros» y también para «usted».
+```
+
+### «Tener» no existe como verbo
+
+En letón se dice «a mí hay X»: **dativo + ir + cosa**. Y al negar, *ir* se convierte en **nav** y la cosa pasa a genitivo.
+
+```ejemplo
+# Así se dice «tener»
+Man ir suns. | Tengo un perro. | lit. «a mí hay perro»
+Tev ir brālis. | Tienes un hermano.
+Viņai ir divas māsas. | Ella tiene dos hermanas.
+Mums nav laika. | No tenemos tiempo. | laiks → laika (genitivo tras *nav*)
+Viņam nav mašīnas. | Él no tiene coche. | mašīna → mašīnas
+```
+
+### Lo que NO debes olvidar
+
+1. *būt*: **esmu, esi, ir, esam, esat, ir**.
+2. La negación se pega al verbo: **neesmu, neesi, neesam, neesat**. Pero *ir* → **nav**.
+3. «Tener» = **Man / tev / viņam / viņai / mums / jums / viņiem ir…**
+4. Después de **nav**, la cosa va en genitivo: *Man nav laika*.
 
 ---
 
 ## ⏱ Bloque 3 — Ejercicios (10 min)
 
-Hazlos en este mismo orden y dime los resultados al final.
+Escribe la respuesta y pulsa **Comprobar** (o Enter). Si te faltan las letras letonas en el teclado, usa los botones amarillos. Con 👁 ves la respuesta ahí mismo.
 
-### Ejercicio 1 — Conjugar *būt*
-
-Completa con la forma correcta de *būt*:
-
-1. Es ___ no Kolumbijas.
-2. Tu ___ skolotājs?
-3. Viņš ___ Rīgā.
-4. Mēs ___ draugi.
-5. Jūs ___ ļoti laipni.
-6. Viņas ___ studentes.
-7. Anna ___ mana māsa.
-8. Vai jūs ___ no Latvijas?
-
-### Ejercicio 2 — Construcción "tener"
-
-Traduce al letón (usando *man/tev/viņam/viņai/mums/jums/viņiem* + *ir/nav*):
-
-1. Tengo un perro.
-2. Ella tiene dos hermanas.
-3. No tenemos tiempo. *(¡cuidado con el genitivo!)*
-4. ¿Tienes hijos?
-5. Él no tiene coche. *(coche = mašīna, genitivo: mašīnas)*
-6. Ustedes tienen una casa grande. *(casa grande = liela māja)*
-
-### Ejercicio 3 — Negación
-
-Niega estas frases:
-
-1. Es esmu noguris. (Estoy cansado.)
-2. Viņa ir mājās.
-3. Mēs esam latvieši.
-4. Tev ir suns. *(ojo con el genitivo)*
-
-### Ejercicio 4 — Producción libre guiada
-
-Escribe **6 frases sobre ti** usando solo lo que hemos visto. Plantilla:
-
-```
-Mani sauc ____.
-Es esmu no ____.
-Tagad es dzīvoju ____ (en X).
-Man ir ____ gadi.
-Es esmu ____ (profesión).
-Man ir ____ (familia o cosas que tienes).
+```practica
+# Ejercicio 1 — Conjuga būt
+> Completa con la forma correcta de *būt*.
+Es ___ no Kolumbijas. => esmu
+Tu ___ skolotājs? => esi
+Viņš ___ Rīgā. => ir
+Mēs ___ draugi. => esam
+Jūs ___ ļoti laipni. => esat :: *Jūs* (ustedes / usted) → esat.
+Viņas ___ studentes. => ir :: La 3.ª persona es *ir* también en plural.
+Anna ___ mana māsa. => ir
+Vai jūs ___ no Latvijas? => esat
 ```
 
-Pega el resultado en el chat y te lo corrijo.
+```practica
+# Ejercicio 2 — «Tener» a la letona
+> Traduce al letón. Recuerda: dativo + *ir* / *nav*.
+Tengo un perro. => Man ir suns
+Ella tiene dos hermanas. => Viņai ir divas māsas :: *divas* (femenino) concuerda con *māsas*.
+No tenemos tiempo. => Mums nav laika :: Tras *nav*, genitivo: laiks → laika.
+¿Tienes hijos? => (Vai) tev ir bērni
+Él no tiene coche. => Viņam nav [mašīnas/auto] :: mašīna → mašīnas (genitivo).
+Ustedes tienen una casa grande. => Jums ir liela māja
+```
+
+```practica
+# Ejercicio 3 — Niega la frase
+> Escribe la frase en negativo.
+Es esmu noguris. => Es neesmu noguris :: La negación *ne-* va pegada al verbo.
+Viņa ir mājās. => Viņa nav mājās :: *ir* → *nav*.
+Mēs esam latvieši. => Mēs neesam latvieši
+Tev ir suns. => Tev nav suņa :: Tras *nav*, genitivo: suns → suņa.
+```
+
+```practica
+# Ejercicio 4 — Preséntate
+> Completa cada frase con tus datos. Aquí no hay una única respuesta: compara con el modelo.
+Di cómo te llamas. ~> Mani sauc Pedro.
+Di de dónde eres. ~> Es esmu no Meksikas.
+Di dónde vives ahora. ~> Tagad es dzīvoju Rīgā.
+Di cuántos años tienes. ~> Man ir trīsdesmit gadi. :: Con 21, 31, 41…: *Man ir trīsdesmit viens gads*.
+Di tu profesión. ~> Es esmu inženieris. (mujer: Es esmu inženiere.)
+Di algo que tienes (familia, mascota…). ~> Man ir sieva un divi bērni.
+```
 
 ---
 
 ## ⏱ Bloque 4 — Mini-quiz del día (5 min)
 
-Responde rápido SIN mirar arriba:
-
-1. ¿Cuál es la negación de *ir*?
-2. ¿Cómo se dice "tengo hambre" sabiendo que "hambre" = *izsalkums* (gen. *izsalkuma*)? *(pista: no usas el verbo "tener")*
-3. ¿*Tu esi* o *Tu esmu*?
-4. ¿Cuál de estas frases está MAL: *Man ir grāmata / Man nav grāmata / Man nav grāmatas*?
-5. ¿*Sveiks* para dirigirte a una mujer es correcto?
+```practica
+# Mini-quiz
+¿Cuál es la negación de *ir*? ?? neir | *nav | nēir :: *Ir* es la única forma de *būt* con negación propia.
+¿Cuál es correcta? ?? Tu esmu students. | *Tu esi students. | Tu ir students.
+¿Qué frase está **mal**? ?? Man ir grāmata. | *Man nav grāmata. | Man nav grāmatas. :: Tras *nav* hace falta genitivo: *grāmatas*.
+¿Cómo saludas a una mujer? ?? Sveiks! | *Sveika! | Sveikas! :: Sveiks (a un hombre), sveika (a una mujer), sveiki (a varios o neutro).
+No tengo tiempo. => Man nav laika
+Estamos en Riga. => (Mēs) esam Rīgā :: Rīga → Rīgā: «en Riga» se dice con locativo, sin preposición.
+```
 
 ---
 
 ## ⏱ Bloque 5 — Flashcards (10 min)
 
-Abre `flashcards/semana-01.csv`. Hoy enfócate en las primeras **50 tarjetas** (saludos, pronombres, *būt*, familia, profesiones). Léelas en voz alta con su ejemplo.
-
-Si quieres importarlas a Anki ahora: separador `;`, codificación UTF-8.
+Abre el [mazo de la Semana 1](#/cards/1) y repasa hoy los saludos, los pronombres, *būt* y la familia. Di cada palabra en voz alta antes de girar la tarjeta.
 
 ---
 
-## ⏱ Bloque 6 — Conversación real (15 min)
+## ⏱ Bloque 6 — Conversación (15 min)
 
-Cuando termines lo anterior, dime: **"Modo conversación día 1"** y te respondo SOLO en letón. El tema del día es **iepazīšanās** (conocernos).
+Este es el diálogo modelo de hoy. Escúchalo entero y luego intenta decir las líneas de Pedro con tus propios datos:
 
-Yo te haré preguntas como:
-- Sveiki! Kā tevi sauc?
-- No kurienes tu esi?
-- Cik tev gadu?
-- Kur tu dzīvo?
-- Ar ko tu strādā?
-- Vai tev ir ģimene?
+```dialogo
+titulo: Iepazīšanās (conocerse)
+Anna: Sveiki! Mani sauc Anna. Kā tevi sauc? | ¡Hola! Me llamo Anna. ¿Cómo te llamas?
+Pedro: Sveika, Anna! Mani sauc Pedro. | ¡Hola, Anna! Me llamo Pedro.
+Anna: No kurienes tu esi? | ¿De dónde eres?
+Pedro: Es esmu no Meksikas, bet tagad dzīvoju Rīgā. | Soy de México, pero ahora vivo en Riga.
+Anna: Cik tev gadu? | ¿Cuántos años tienes?
+Pedro: Man ir trīsdesmit gadi. Un tev? | Tengo treinta años. ¿Y tú?
+Anna: Man ir divdesmit astoņi. Prieks iepazīties! | Tengo veintiocho. ¡Encantada de conocerte!
+Pedro: Man arī prieks! | ¡Igualmente!
+```
 
-Tu respondes lo mejor que puedas. Al final, te doy:
-- Corrección de errores
-- Vocabulario nuevo que surgió
-- Una versión "modelo" de tus respuestas
-
----
-
-## Respuestas a los ejercicios (NO mires hasta terminar)
-
-<details>
-<summary>Click para ver respuestas</summary>
-
-### Ej. 1 — Conjugar būt
-1. esmu  2. esi  3. ir  4. esam  5. esat  6. ir  7. ir  8. esat
-
-### Ej. 2 — "Tener"
-1. **Man ir suns.**
-2. **Viņai ir divas māsas.**
-3. **Mums nav laika.** *(laika = genitivo de laiks)*
-4. **Vai tev ir bērni?**
-5. **Viņam nav mašīnas.** *(genitivo tras nav)*
-6. **Jums ir liela māja.**
-
-### Ej. 3 — Negación
-1. **Es neesmu noguris.**
-2. **Viņa nav mājās.**
-3. **Mēs neesam latvieši.**
-4. **Tev nav suņa.** *(suņa = genitivo de suns)*
-
-### Mini-quiz
-1. **nav**
-2. **Man ir izsalkums** *(o "Es esmu izsalcis" si eres hombre, "izsalkusi" si eres mujer — el ejercicio aceptado en A2 es la primera)*
-3. **Tu esi**
-4. **Man nav grāmata** está mal. Tras *nav* va en genitivo: *Man nav grāmatas*.
-5. **No**. *Sveiks* (m) / *Sveika* (f) / *Sveiki* (neutro o plural). A una mujer le dices *Sveika!*
-
-</details>
+Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 1»**: te hablará solo en letón sobre este tema y al final te dará el reporte de errores.
 
 ---
 
 ## Tu deber para mañana
 
-Antes del día 2, debes poder decir EN VOZ ALTA y sin leer:
-- Tu nombre, edad, origen, dónde vives, profesión.
-- 3 cosas que tienes (familia, mascota, hobby, etc.) usando la construcción correcta de "tener".
+Antes del día 2 debes poder decir **en voz alta y sin leer**:
 
-Mañana cubrimos **género de sustantivos + las 6 declinaciones (overview)** y vocabulario de familia.
+- Tu nombre, edad, origen, dónde vives y tu profesión.
+- Tres cosas que tienes, usando *Man ir…*, y una que no tienes, usando *Man nav…*
+
+Mañana: **género de los sustantivos + las 6 declinaciones** y vocabulario de familia.

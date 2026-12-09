@@ -194,17 +194,16 @@ function renderProfilePill() {
 }
 
 // ============================================================
-// TEXT-TO-SPEECH (Latvian voice cascade)
+// TEXT-TO-SPEECH (audio letón)
 // ============================================================
-//   1) Installed Latvian voice (offline, best quality)
-//      — iOS "Daina", macOS "Tālis", Windows with LV pack
-//   2) Pre-generated MP3 (gTTS Latvian, served from /audio/lv/)
-//      — Works for every user, cached offline after first play.
-//   3) Default voice with lv-LV hint (last-resort fallback)
+//   1) MP3 pregrabado en /audio/lv/ (misma voz letona para todos,
+//      queda en caché y funciona sin conexión)
+//   2) Voz letona instalada en el dispositivo (iOS "Daina", etc.)
+//   3) Voz por defecto con pista lv-LV (último recurso, solo si se pide)
 
 let _lvVoice = null;
 let _ttsAudio = null;
-let _ttsBusy = false;
+let _speakToken = 0;
 let _audioManifest = null;
 
 function _refreshVoices() {
@@ -236,65 +235,61 @@ function getAudioManifest() {
   return _audioManifest;
 }
 
-async function audioHashId(text) {
-  if (!crypto || !crypto.subtle) return null;
-  const buf = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(text));
-  return Array.from(new Uint8Array(buf))
-    .map(b => b.toString(16).padStart(2, '0')).join('')
-    .substring(0, 16);
+function _cleanSpeech(text) { return String(text || '').replace(/\*+/g, '').trim(); }
+function hasLocalAudio(text) { return !!getAudioManifest()[LVBlocks.audioId(_cleanSpeech(text))]; }
+
+// ¿Hay audio letón de verdad para este texto? (para decidir si mostrar 🔊)
+function canSpeak(text) {
+  const t = _cleanSpeech(text);
+  return !!t && (hasLocalAudio(t) || !!_lvVoice);
 }
 
-function playLocalAudio(hash) {
-  return new Promise((resolve, reject) => {
-    _ttsAudio = new Audio(`audio/lv/${hash}.mp3`);
-    _ttsAudio.addEventListener('error', () => reject(new Error('audio load failed')), { once: true });
-    _ttsAudio.play().then(resolve, reject);
+function stopSpeaking() { _speakToken++; _stopAllAudio(); }
+
+// Reproduce un texto letón. La promesa se resuelve cuando TERMINA
+// (true) o si se interrumpe / no hay audio (false).
+function speak(text, opts = {}) {
+  const t = _cleanSpeech(text);
+  if (!t) return Promise.resolve(false);
+  _stopAllAudio();
+  const token = ++_speakToken;
+  return new Promise(resolve => {
+    let settled = false;
+    const done = ok => { if (!settled) { settled = true; resolve(ok && token === _speakToken); } };
+    const viaVoice = voice => {
+      if (!('speechSynthesis' in window)) return done(false);
+      try {
+        const u = new SpeechSynthesisUtterance(t);
+        if (voice) u.voice = voice;
+        u.lang = 'lv-LV';
+        u.rate = opts.rate || 0.9;
+        u.onend = () => done(true);
+        u.onerror = () => done(false);
+        speechSynthesis.speak(u);
+        setTimeout(() => done(true), 4000 + t.length * 140); // por si onend no llega (iOS)
+      } catch (e) { done(false); }
+    };
+    if (hasLocalAudio(t)) {
+      const a = new Audio(`audio/lv/${LVBlocks.audioId(t)}.mp3`);
+      _ttsAudio = a;
+      if (opts.rate) a.playbackRate = opts.rate;
+      a.addEventListener('ended', () => done(true), { once: true });
+      a.addEventListener('error', () => { if (_lvVoice) viaVoice(_lvVoice); else done(false); }, { once: true });
+      a.play().catch(() => done(false));
+      return;
+    }
+    if (_lvVoice) return viaVoice(_lvVoice);
+    if (opts.fallback) return viaVoice(null);
+    done(false);
   });
 }
 
-async function speak(text, lang = 'lv-LV') {
-  if (!text || _ttsBusy) return;
-  _ttsBusy = true;
-  _stopAllAudio();
-  try {
-    // 1) Installed Latvian voice → great quality, offline
-    if (_lvVoice && 'speechSynthesis' in window) {
-      const u = new SpeechSynthesisUtterance(text);
-      u.voice = _lvVoice;
-      u.lang = 'lv-LV';
-      u.rate = 0.85;
-      speechSynthesis.speak(u);
-      return;
-    }
-    // 2) Pre-generated MP3 from our /audio/lv/ folder
-    try {
-      const hid = await audioHashId(text);
-      if (hid && getAudioManifest()[hid]) {
-        await playLocalAudio(hid);
-        return;
-      }
-    } catch (e) {
-      // mp3 missing or playback failed — fall through
-    }
-    // 3) Fallback: default voice with lang hint
-    if ('speechSynthesis' in window) {
-      try {
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'lv-LV';
-        u.rate = 0.85;
-        speechSynthesis.speak(u);
-      } catch (e) {}
-    }
-  } finally {
-    setTimeout(() => { _ttsBusy = false; }, 200);
-  }
-}
-
 function ttsSourceLabel() {
-  if (_lvVoice) return `🟢 Voz local instalada: ${_lvVoice.name}`;
   const manifestSize = Object.keys(getAudioManifest()).length;
-  if (manifestSize > 0) return `🎵 Audio pre-grabado (${manifestSize} archivos disponibles)`;
-  return '⚠️ Sin audio configurado — usará voz por defecto';
+  const parts = [];
+  if (manifestSize > 0) parts.push(`🎵 ${manifestSize} audios pregrabados`);
+  if (_lvVoice) parts.push(`🟢 voz instalada: ${_lvVoice.name}`);
+  return parts.length ? parts.join(' · ') : '⚠️ Sin audio letón disponible en este dispositivo';
 }
 
 function el(html) {
@@ -585,6 +580,7 @@ async function renderDay(dayStr) {
       ${renderDayNav(prev, next, dayNum, isCompleted)}
     </div>
   `;
+  enhanceContent(app.querySelector('.prose-lesson'), lesson.file);
 
   // Wire up "complete" button
   const completeBtn = document.getElementById('mark-complete');
@@ -1180,7 +1176,7 @@ function renderProgress() {
   document.getElementById('tts-test-btn').addEventListener('click', async () => {
     const info = document.getElementById('tts-source-info');
     info.textContent = '⏳ Reproduciendo...';
-    await speak('Sveiki! Mani sauc Latvisky. Es mācu latviešu valodu.');
+    await speak('Sveiki! Mani sauc Latvisky. Es mācu latviešu valodu.', { fallback: true });
     setTimeout(() => { info.textContent = ttsSourceLabel(); }, 500);
   });
 
@@ -1262,6 +1258,7 @@ async function renderGrammarTopic(idStr) {
         <a href="#/grammar" class="text-sm text-slate-400">← Gramática</a>
         <article class="prose-lesson">${marked.parse(body)}</article>
       </div>`;
+    enhanceContent(app.querySelector('.prose-lesson'), t.file);
   } catch (e) { renderError(e); }
 }
 
@@ -1278,6 +1275,7 @@ async function renderExamInfo() {
         <a href="#/me" class="text-sm text-slate-400">← Atrás</a>
         <article class="prose-lesson">${marked.parse(body)}</article>
       </div>`;
+    enhanceContent(app.querySelector('.prose-lesson'), 'examen/estructura-A2.md');
   } catch (e) { renderError(e); }
 }
 

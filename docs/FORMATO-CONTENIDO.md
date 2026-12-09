@@ -1,0 +1,142 @@
+# Formato del contenido interactivo de Latvisky
+
+Las lecciones (`lecciones/`), la gramática (`gramatica/`) y el material de examen (`examen/`) son Markdown normal. Además, la app convierte ciertos **bloques de código con nombre** en componentes interactivos. Este documento es la referencia de ese formato.
+
+Después de editar contenido:
+
+```bash
+node tools/validate-content.js            # comprueba todos los bloques
+python3 tools/build-audio.py              # genera los MP3 que falten
+python3 tools/build-content.py            # reempaqueta js/content.js
+```
+
+## Reglas generales
+
+- Cada bloque empieza con ` ```tipo ` y termina con ` ``` ` en líneas propias.
+- Los separadores llevan **un espacio a cada lado**: ` => `, ` ?? `, ` ~> `, ` :: `, ` | `, ` ; `. No los uses dentro del texto.
+- En enunciados, instrucciones y explicaciones se puede usar `*cursiva*`, `**negrita**` y `` `código` ``.
+- Los enlaces internos de la app son Markdown normal: `[Dativo](#/grammar/10)`, `[mazo de la semana 2](#/cards/2)`, `[Quiz 1](#/quiz/1)`, `[Día 8](#/day/8)`, `[Práctica oral](#/oral)`. El número de `#/grammar/N` es el prefijo numérico del archivo (`gramatica/10-dativo.md` → `10`). **Nunca** escribas rutas de archivo (`gramatica/…md`) en el texto: el estudiante no ve archivos, ve la app.
+
+## `practica` — ejercicios con corrección inmediata
+
+```practica
+# Ejercicio 1 — Conjuga būt
+> Completa con la forma correcta de *būt*.
+Es ___ no Kolumbijas. => esmu
+Viņa ___ grāmatu. (lasīt) => lasa :: Grupo 3, tercera persona.
+Es pērku ___ un ___. (maize, siers) => maizi ; sieru :: Objeto directo → acusativo.
+Tengo un perro. => Man ir suns
+Vivo en Riga. => (Es) dzīvoju Rīgā
+Estoy cansado/a. => Es esmu [noguris/nogurusi]
+¿Cuál es la negación de *ir*? ?? neir | *nav | nēir :: *Ir* tiene forma propia.
+Escribe tres frases sobre tu familia. ~> Man ir divi brāļi.\nMana māte ir ārste.
+```
+
+| Línea | Significa |
+|---|---|
+| `# Título` | Título del bloque (una vez). |
+| `> texto` | Instrucción bajo el título. |
+| `banco: a \| b \| c` | Banco de palabras tocables (opcional; para huecos con opciones). |
+| `enunciado => respuesta` | **Escribir.** El estudiante teclea; se corrige al instante. |
+| `enunciado ?? op1 \| *op2 \| op3` | **Opción múltiple.** Exactamente una opción con `*`. |
+| `enunciado ~> modelo` | **Respuesta abierta.** No se corrige sola: muestra la respuesta modelo. `\n` = salto de línea. |
+| `… :: explicación` | Explicación breve (en español) que aparece al acertar o al ver la respuesta. |
+
+Reglas de los ejercicios de escribir (` => `):
+
+1. **La respuesta siempre es texto en letón** (una palabra o una frase corta). El corrector distingue «correcto», «solo fallan los signos diacríticos», «casi» e «incorrecto». Las preguntas conceptuales o con respuesta en español van como opción múltiple (` ?? `).
+2. `___` (tres o más guiones bajos) es un hueco dentro de una frase **letona**. La pista va entre paréntesis al final: `Es ___ grāmatu. (lasīt)`. Si hay varios huecos, las respuestas van en el mismo orden separadas por ` ; `.
+3. Sin hueco, el enunciado es la consigna (normalmente una frase en español para traducir) y la respuesta es la frase letona completa.
+4. Variantes aceptadas: ` | ` separa alternativas completas; `(…)` marca una parte opcional; `[a/b]` marca alternativas dentro de la frase. La **primera** variante es la que se muestra como solución y la que se usa para el audio: debe ser la más natural.
+5. No importan mayúsculas ni puntuación. Los signos diacríticos **sí** importan.
+6. Frases largas con muchas formas válidas (más de ~8 palabras) → usa ` ~> ` (abierta) en vez de ` => `.
+
+## `ejemplo` — frases con audio y traducción oculta
+
+```ejemplo
+# Así se dice «tener»
+Man ir suns. | Tengo un perro. | lit. «a mí hay perro»
+Viņai **nav** laika. | Ella no tiene tiempo.
+```
+
+Una frase por línea: `letón | español | nota opcional`. `# Título` es opcional.
+
+## `conjugacion` — conjugador animado
+
+```conjugacion
+verbo: strādāt
+significado: trabajar
+tiempo: presente
+es: strādā|ju
+tu: strādā|
+viņš/viņa: strādā|
+mēs: strādā|jam
+jūs: strādā|jat
+viņi/viņas: strādā|
+nota: La **-j-** aparece en 1.ª sg., 1.ª pl. y 2.ª pl.
+```
+
+- `|` separa raíz y terminación (la terminación se resalta y se anima). Sin terminación: `strādā|`.
+- Varios tiempos en el mismo widget: `tiempos: presente | pasado | futuro` y en cada persona las formas separadas por ` ; ` en el mismo orden: `es: strādā|ju ; strādā|ju ; strādā|šu`.
+- Las personas se muestran en el orden escrito. Usa siempre las seis.
+- Reflexivos igual: `es: māc|os`.
+
+## `declinacion` — casos con terminación animada
+
+```declinacion
+palabra: māsa
+significado: hermana
+genero: fem · 4.ª decl.
+nom: mās|a :: **Māsa** lasa grāmatu. | La hermana lee un libro.
+gen: mās|as :: Tā ir **māsas** māja. | Esa es la casa de la hermana.
+dat: mās|ai :: Es dodu **māsai** dāvanu. | Le doy un regalo a mi hermana.
+acc: mās|u :: Es redzu **māsu**. | Veo a mi hermana.
+loc: mās|ā :: Es ticu **māsā**. | Creo en mi hermana.
+nom.pl: mās|as
+acc.pl: mās|as
+```
+
+Casos: `nom`, `gen`, `dat`, `acc`, `ins`, `loc`, `voc`; con `.pl` para el plural. Tras ` :: ` va una frase de ejemplo `letón | español` (opcional pero recomendable en singular).
+
+## `dialogo` — burbujas con audio
+
+```dialogo
+titulo: Kafejnīcā
+modo: lectura
+Viesmīle: Labrīt! Ko jūs vēlaties? | ¡Buenos días! ¿Qué desea?
+Klients: Kafiju ar pienu, lūdzu. | Un café con leche, por favor.
+```
+
+- Cada línea: `Hablante: frase letona | traducción`. La traducción es opcional.
+- `modo: escucha` oculta el texto hasta que el estudiante pulsa «Mostrar transcripción» (comprensión auditiva de verdad). Para anuncios o monólogos usa un solo hablante (`Paziņojums: …`).
+- `nota:` añade una instrucción bajo el título.
+
+## `escritura` — redacción con contador de palabras
+
+```escritura
+# Tarea 3 — E-pasts draugam
+min: 35
+== consigna
+Iedomājieties, ka jūs bijāt ceļojumā. Uzrakstiet draugam e-pastu, kurā:
+== puntos
+sasveicinieties
+raksturojiet vietu, kur bijāt
+atvadieties
+== modelo
+Sveika, Anna!
+Es biju Liepājā. …
+```
+
+Secciones: `== consigna` (obligatoria, Markdown), `== tarjeta` (datos tipo tarjeta de visita), `== puntos` (uno por línea; se muestran como lista para marcar), `== modelo` (texto modelo). `min:` activa el contador con mínimo.
+
+## `escena` — imagen para describir
+
+```escena
+id: pludmale
+```
+
+Las escenas están definidas en `js/oral-data.js` (`LV_SCENES`).
+
+## Audio
+
+`tools/build-audio.py` genera un MP3 por cada texto letón de los bloques `ejemplo`, `conjugacion`, `declinacion`, `dialogo` y por cada frase resuelta de `practica` (además de las flashcards). El botón 🔊 solo aparece si existe audio para ese texto exacto, así que tras editar hay que volver a ejecutar el script.
