@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Pre-generate Latvian audio files (MP3) for all flashcards using gTTS.
+Pre-generate Latvian audio files (MP3) with gTTS for every Latvian text the
+app can play: flashcards, interactive lesson blocks and the oral practice.
 
 We do this because Google Translate's TTS endpoint blocks browser-context
 requests (returns HTML instead of audio), making in-browser TTS unreliable.
@@ -11,13 +12,17 @@ Output:
     audio/lv/<sha1-prefix>.mp3   — one MP3 per unique Latvian string
     audio/manifest.json          — { "sha1": true } lookup of what exists
 
-Run after editing flashcards/*.csv:
-    python3 tools/build-audio.py
+Run after editing content (needs Node for tools/collect-speech.js):
+    python3 tools/build-audio.py            # generate what is missing
+    python3 tools/build-audio.py --prune    # …and delete audio no longer used
+    python3 tools/build-audio.py --dry-run  # only report what would be done
 """
 import hashlib
 import json
+import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 try:
@@ -53,70 +58,103 @@ def parse_csv(path: Path):
     return out
 
 
+def clean(text: str) -> str:
+    """Same cleaning as _cleanSpeech() in js/app.js."""
+    return text.replace("*", "").strip()
+
+
 def collect_texts():
     texts = set()
     for csv in sorted(ROOT.glob("flashcards/*.csv")):
         rows = parse_csv(csv)
         for row in rows:
             for key in ("letón", "ejemplo_letón"):
-                v = (row.get(key) or "").strip()
+                v = clean(row.get(key) or "")
                 if v:
                     texts.add(v)
     for t in EXTRA_TEXTS:
         texts.add(t)
+    # Interactive blocks + oral practice (collected by Node, which shares the
+    # block parser with the app so the texts match exactly).
+    try:
+        out = subprocess.run(
+            ["node", str(ROOT / "tools" / "collect-speech.js")],
+            check=True, capture_output=True, text=True, encoding="utf-8",
+        ).stdout
+        for t in json.loads(out):
+            t = clean(t)
+            if t:
+                texts.add(t)
+    except (OSError, subprocess.CalledProcessError, ValueError) as e:
+        sys.exit(f"Could not collect lesson texts with Node: {e}")
     return texts
 
 
+def synth(text: str, out_path: Path) -> None:
+    last = None
+    for attempt in range(4):
+        try:
+            tmp = out_path.with_suffix(".part")
+            gTTS(text, lang="lv", slow=False).save(str(tmp))
+            if tmp.stat().st_size < 400:
+                raise RuntimeError("empty audio")
+            tmp.replace(out_path)
+            return
+        except Exception as e:  # gTTSError, network errors…
+            last = e
+            time.sleep(1.5 * (attempt + 1))
+    raise last
+
+
 def main():
+    prune = "--prune" in sys.argv
+    dry = "--dry-run" in sys.argv
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-    if MANIFEST_PATH.exists():
-        try:
-            manifest = json.loads(MANIFEST_PATH.read_text())
-        except Exception:
-            manifest = {}
-    else:
-        manifest = {}
-
     texts = sorted(collect_texts())
-    total = len(texts)
-    new, skipped, failed = 0, 0, 0
+    wanted = {hash_id(t): t for t in texts}
+    have = {p.stem for p in AUDIO_DIR.glob("*.mp3")}
+    todo = [(h, t) for h, t in wanted.items() if h not in have]
+    orphans = sorted(have - set(wanted))
 
-    print(f"🎙  Generating audio for {total} unique Latvian strings…")
+    print(f"🎙  {len(wanted)} unique Latvian strings · {len(todo)} to generate · {len(orphans)} unused files")
+    if dry:
+        return
 
-    for i, text in enumerate(texts, 1):
-        hid = hash_id(text)
-        out_path = AUDIO_DIR / f"{hid}.mp3"
-        if out_path.exists() and manifest.get(hid):
-            skipped += 1
-            continue
-        try:
-            gTTS(text, lang="lv", slow=False).save(str(out_path))
-            manifest[hid] = True
-            new += 1
-            if new % 20 == 0:
-                MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False))
-                print(f"  [{i}/{total}] {new} new so far…")
-            time.sleep(0.15)  # gentle throttle to avoid rate-limits
-        except gTTSError as e:
-            failed += 1
-            print(f"  [{i}/{total}] ❌ {text[:60]!r}: {e}", file=sys.stderr)
-            time.sleep(2)
-        except Exception as e:
-            failed += 1
-            print(f"  [{i}/{total}] ❌ {text[:60]!r}: {e}", file=sys.stderr)
+    failed = 0
+    if todo:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            futures = {pool.submit(synth, t, AUDIO_DIR / f"{h}.mp3"): (h, t) for h, t in todo}
+            for n, fut in enumerate(as_completed(futures), 1):
+                h, t = futures[fut]
+                try:
+                    fut.result()
+                except Exception as e:
+                    failed += 1
+                    print(f"  ❌ {t[:60]!r}: {e}", file=sys.stderr)
+                if n % 100 == 0:
+                    print(f"  {n}/{len(todo)}…", flush=True)
 
-    MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False))
+    if prune:
+        for h in orphans:
+            (AUDIO_DIR / f"{h}.mp3").unlink()
+    for p in AUDIO_DIR.glob("*.part"):
+        p.unlink()
+
+    manifest = {p.stem: True for p in sorted(AUDIO_DIR.glob("*.mp3"))}
+    MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, separators=(",", ":")))
     total_size = sum(p.stat().st_size for p in AUDIO_DIR.glob("*.mp3"))
     print(
         f"\n✅ Done.\n"
-        f"   new:     {new}\n"
-        f"   skipped: {skipped} (already existed)\n"
+        f"   new:     {len(todo) - failed}\n"
         f"   failed:  {failed}\n"
+        f"   pruned:  {len(orphans) if prune else 0}\n"
         f"   total:   {len(manifest)} files in manifest\n"
         f"   size:    {total_size/1024/1024:.1f} MB"
     )
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
