@@ -1,7 +1,7 @@
 // Service Worker — Latvisky
 // Network-first with cache fallback. Updates content when online.
 
-const VERSION = '10';   // súbelo junto con los ?v= de index.html
+const VERSION = '11';   // súbelo junto con los ?v= de index.html
 const CACHE = 'latvisky-v' + VERSION;
 const SHELL = [
   './',
@@ -16,7 +16,8 @@ const SHELL = [
   './js/oral.js?v=' + VERSION,
   './vendor/tailwind.js',
   './vendor/marked.min.js',
-  './manifest.json'
+  './manifest.json',
+  './descargas/hoja-declinaciones-verbos.pdf'
 ];
 
 self.addEventListener('install', e => {

@@ -8,6 +8,7 @@ Después de editar contenido:
 node tools/validate-content.js            # comprueba todos los bloques
 python3 tools/build-audio.py              # genera los MP3 que falten
 python3 tools/build-content.py            # reempaqueta js/content.js
+NODE_PATH=$(npm root -g) node tools/build-hoja-pdf.js   # solo si cambias gramatica/00-hoja-…: regenera el PDF (necesita Playwright)
 ```
 
 ## Reglas generales

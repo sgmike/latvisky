@@ -478,7 +478,7 @@ function renderHome() {
           <a href="#/grammar" class="card-action">
             <div class="text-xl mb-1">📚</div>
             <div class="font-semibold text-sm">Gramática</div>
-            <div class="text-xs text-slate-400 mt-0.5">Reglas + errores</div>
+            <div class="text-xs text-slate-400 mt-0.5">Reglas + hoja resumen</div>
           </a>
           <a href="#/conversation" class="card-action">
             <div class="text-xl mb-1">💬</div>
@@ -1429,11 +1429,12 @@ function renderQuizHistory() {
 
 function renderGrammarList() {
   const items = GRAMMAR_TOPICS.map(t => `
-    <a href="#/grammar/${t.id}" class="card-action block">
+    <a href="#/grammar/${t.id}" class="card-action block${t.sheet ? ' card-featured' : ''}">
       <div class="flex items-center gap-3">
         <div class="text-3xl">${t.emoji}</div>
         <div class="flex-1">
           <div class="font-semibold">${escapeHtml(t.title)}</div>
+          ${t.note ? `<div class="text-xs text-slate-400 mt-0.5">${escapeHtml(t.note)}</div>` : ''}
         </div>
         <div class="text-slate-500">›</div>
       </div>
@@ -1462,7 +1463,7 @@ async function renderGrammarTopic(idStr) {
     app.innerHTML = `
       <div class="fade-in space-y-4">
         <a href="#/grammar" class="text-sm text-slate-400">← Gramática</a>
-        <article class="prose-lesson">${marked.parse(body)}</article>
+        <article class="prose-lesson${t.sheet ? ' lv-sheet' : ''}">${marked.parse(body)}</article>
       </div>`;
     enhanceContent(app.querySelector('.prose-lesson'), t.file);
   } catch (e) { renderError(e); }
@@ -1691,6 +1692,19 @@ function renderDownloadsPage() {
     </button>
   `).join('');
 
+  const pdfItems = GRAMMAR_TOPICS.filter(g => g.pdf).map(g => `
+    <a href="${g.pdf}" target="_blank" rel="noopener" class="card-action card-featured block">
+      <div class="flex items-center gap-3">
+        <div class="text-xl">${g.emoji}</div>
+        <div class="flex-1">
+          <div class="font-semibold text-sm">${escapeHtml(g.title)} (PDF)</div>
+          <div class="text-xs text-slate-400 mt-0.5">Lista para imprimir en A4</div>
+        </div>
+        <div class="text-slate-500">⬇</div>
+      </div>
+    </a>
+  `).join('');
+
   const grammarItems = GRAMMAR_TOPICS.map(g => `
     <button data-download="${g.file}" data-name="${g.file.split('/').pop()}" class="card-action w-full text-left">
       <div class="flex items-center gap-3">
@@ -1727,7 +1741,7 @@ function renderDownloadsPage() {
 
       <section>
         <h2 class="text-sm uppercase tracking-wider text-slate-300 mb-2 px-1">Referencias gramaticales</h2>
-        <div class="space-y-2">${grammarItems}</div>
+        <div class="space-y-2">${pdfItems}${grammarItems}</div>
       </section>
     </div>`;
 

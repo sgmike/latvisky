@@ -81,6 +81,8 @@ const QUIZZES = [
 ];
 
 const GRAMMAR_TOPICS = [
+  { id: 0, title: "Hoja de referencia: declinaciones y verbos", file: "gramatica/00-hoja-declinaciones-verbos.md", emoji: "🧾",
+    sheet: true, note: "Todas las tablas y reglas básicas juntas · PDF para imprimir", pdf: "descargas/hoja-declinaciones-verbos.pdf" },
   { id: 1, title: "Alfabeto y pronunciación", file: "gramatica/01-alfabeto-pronunciacion.md", emoji: "🔤" },
   { id: 2, title: "Pronombres + verbo būt", file: "gramatica/02-pronombres-y-but.md", emoji: "👥" },
   { id: 3, title: "Sustantivos: género y 6 declinaciones", file: "gramatica/03-sustantivos-genero-declinaciones.md", emoji: "📚" },

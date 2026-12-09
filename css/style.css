@@ -136,6 +136,19 @@ body {
   transition: transform .12s, border-color .12s;
 }
 .card-action:hover { transform: translateY(-2px); border-color: rgb(255 255 255 / 0.2); }
+.card-action.card-featured { border-color: rgb(198 48 53 / 0.55); background: linear-gradient(160deg, rgb(158 27 31 / 0.28), rgb(18 26 50 / 0.85)); }
+
+/* Hoja de referencia (gramática 0): tablas compactas, terminaciones resaltadas */
+.prose-lesson .lv-pdf-btn { display: inline-block; background: #9E1B1F; color: white; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 12px; }
+.prose-lesson .lv-pdf-btn:hover { background: #b52328; }
+.lv-sheet h2 { margin-top: 2rem; padding: 8px 12px; border-radius: 10px; background: rgb(158 27 31 / 0.25); border: 1px solid rgb(198 48 53 / 0.4); }
+.lv-sheet td strong { color: #fda4a4; white-space: nowrap; }
+.lv-sheet td:first-child strong, .lv-sheet th strong { color: white; }
+.prose-lesson.lv-sheet table { font-size: .8em; line-height: 1.35; }
+.lv-sheet th, .lv-sheet td { padding: 4px 6px; vertical-align: top; }
+.lv-sheet td:first-child, .lv-sheet th:first-child { white-space: nowrap; }
+.prose-lesson.lv-sheet .lv-table-wrap table { min-width: 100%; }
+.lv-sheet h3 { margin-top: 1.6rem; }
 
 /* Animations */
 @keyframes fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
