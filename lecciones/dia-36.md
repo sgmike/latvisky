@@ -2,7 +2,7 @@
 
 **Objetivo del día**: tapar los huecos que te dejó el Simulacro 1 y dominar el tema *Svētki* (fiestas), que **sí entra en el A2**: decir cuándo y cómo se celebra, felicitar, hablar de regalos y escribir una felicitación.
 
-**Tiempo**: 20 min de repaso de áreas débiles + 35 min de fiestas y cultura.
+**Tiempo**: unos 60 min — 20 de repaso de áreas débiles + 40 de fiestas y cultura.
 
 > **Un malentendido frecuente.** Para la residencia permanente **no** hay examen de historia ni hay que saberse el himno: eso pertenece al examen de **naturalización** (ciudadanía). Lo que sí figura en el programa oficial del A2 es el tema *Svētki*: fiestas familiares, fiestas del calendario y fiestas nacionales. El marco legal, con calma, en el [Día 38](#/day/38).
 
@@ -83,14 +83,14 @@ Ziedu veikals atrodas … ? … ielā. — Uzziniet adresi! => Kurā ielā atrod
 
 ---
 
-## ⏱ Bloque 3 — *Svētki*: qué se celebra y cuándo (6 min)
+## ⏱ Bloque 3 — *Svētki*: qué se celebra y cuándo (5 min)
 
-El programa oficial del A2 pide tres grupos de fiestas: **ģimenes svētki** (familiares), **gadskārtu svētki** (del calendario) y **valsts svētki** (nacionales). De cada una tienes que saber decir **cuándo es, cómo y dónde se celebra y cómo se felicita**.
+El programa oficial del A2 pide tres grupos de fiestas: **ģimenes svētki** (familiares), **gadskārtu svētki** (del calendario) y **valsts svētki** (nacionales). De cada una tienes que saber decir *kad, kā un kur svin šos svētkus, kā apsveic šajos svētkos* (cuándo, cómo y dónde se celebra y cómo se felicita), y además *ko dāvina citiem, kādas dāvanas patīk pašam* (qué regalas y qué regalos te gustan a ti).
 
 | Fiesta | Cuándo | Qué se hace | Cómo se felicita |
 |---|---|---|---|
 | **dzimšanas diena** (cumpleaños) | — | torte ar svecēm, dāvanas, ziedi | *Daudz laimes dzimšanas dienā!* |
-| **vārda diena** (santo) | según el calendario | ziedi un kūka; kolēģi apsveic darbā | *Sveicu vārda dienā!* |
+| **vārda diena** (santo, onomástico) | según el calendario | ziedi un kūka; kolēģi apsveic darbā | *Sveicu vārda dienā!* |
 | **pirmā skolas diena** | 1. septembris | bērni nes skolotājiem ziedus | — |
 | **izlaidums** (graduación) | parasti jūnijā | ziedi, svinības ar ģimeni | *Sveicu izlaidumā!* |
 | **Ziemassvētki** (Navidad) | 24.–26. decembris | eglīte, dāvanas, piparkūkas | *Priecīgus Ziemassvētkus!* |
@@ -134,7 +134,7 @@ viņš/viņa: svin| ; svin|ēja ; svin|ēs
 mēs: svin|am ; svin|ējām ; svin|ēsim
 jūs: svin|at ; svin|ējāt ; svin|ēsiet
 viņi/viņas: svin| ; svin|ēja ; svin|ēs
-nota: *Svinēt* pide acusativo: *svinam **Jāņus**, **Ziemassvētkus**, **dzimšanas dienu***. Para decir «en» una fiesta, locativo: *Jāņos, Ziemassvētkos, Lieldienās, dzimšanas dienā*.
+nota: *Svinēt* pide acusativo: **svinam Jāņus, Ziemassvētkus, dzimšanas dienu**. Para decir «en» una fiesta, locativo: **Jāņos, Ziemassvētkos, Lieldienās, dzimšanas dienā**.
 ```
 
 Tres construcciones más, todas con casos que ya conoces:
@@ -147,7 +147,7 @@ Tres construcciones más, todas con casos que ya conoces:
 # Cómo se celebra
 Mēs svinam Ziemassvētkus mājās kopā ar ģimeni. | Celebramos la Navidad en casa con la familia.
 Ziemassvētkos mēs pušķojam eglīti un dāvinām dāvanas. | En Navidad adornamos el árbol y hacemos regalos.
-Jaunajā gadā pusnaktī ir salūts. | En Año Nuevo hay fuegos artificiales a medianoche.
+Jaungada naktī ir liels salūts. | La noche de Año Nuevo hay muchos fuegos artificiales.
 Lieldienās mēs krāsojam olas. | En Pascua pintamos huevos.
 Līgo vakarā cilvēki dzied, lec pāri ugunskuram un ēd sieru ar ķimenēm. | La noche de Līgo la gente canta, salta por encima de la hoguera y come queso con alcaravea. | *pāri* + dativo
 Sievietes pin ziedu vainagus, bet vīriešiem ir ozollapu vainagi. | Las mujeres trenzan coronas de flores y los hombres llevan coronas de hojas de roble.
@@ -155,6 +155,7 @@ Astoņpadsmitajā novembrī pie mājām ir karogi, un vakarā ir svētku salūts
 Vienpadsmitajā novembrī cilvēki aizdedz svecītes. | El 11 de noviembre la gente enciende velitas. | se escribe *11. novembrī*
 Dzimšanas dienā es dāvinu draugam grāmatu. | En su cumpleaños le regalo un libro a mi amigo.
 Es ielūdzu tevi uz savu dzimšanas dienu. | Te invito a mi cumpleaños.
+Nāciet sestdien pie mums ciemos! | ¡Vengan a visitarnos el sábado! | *iet / nākt ciemos* = ir de visita
 ```
 
 ```ejemplo
@@ -166,7 +167,8 @@ Priecīgas Lieldienas! | ¡Felices Pascuas! | femenino plural: *priecīgas*
 Priecīgus Līgo svētkus! | ¡Feliz Līgo!
 Sveicu valsts svētkos! | ¡Felicidades en la fiesta nacional!
 Novēlu Tev veselību, laimi un prieku. | Te deseo salud, felicidad y alegría.
-Paldies par apsveikumu! Tev arī! | ¡Gracias por la felicitación! ¡Igualmente!
+Paldies par apsveikumu! | ¡Gracias por la felicitación!
+Paldies, tev arī! | Gracias, igualmente. | la respuesta más útil a cualquier felicitación
 ```
 
 ---
@@ -179,11 +181,11 @@ modo: escucha
 nota: Formato de la tarea 2 de escucha. Oye la conversación dos veces sin leer y contesta después.
 Marta: Sveiks, Andri! Ko tu darīsi Jāņos? | ¡Hola, Andris! ¿Qué vas a hacer en Jāņi?
 Andris: Sveika, Marta! Mēs ar ģimeni brauksim uz laukiem pie maniem vecākiem. | ¡Hola, Marta! Iremos con la familia al campo, a casa de mis padres.
-Marta: Cik jauki! Vai jūs svinēsiet pie ezera? | ¡Qué bien! ¿Lo celebraréis junto al lago?
+Marta: Cik jauki! Vai jūs svinēsiet pie ezera? | ¡Qué bien! ¿Van a celebrarlo junto al lago?
 Andris: Nē, vecāku mājā pie upes. Vakarā iekursim ugunskuru un dziedāsim Līgo dziesmas. | No, en la casa de mis padres, junto al río. Por la noche encenderemos una hoguera y cantaremos canciones de Līgo.
-Marta: Un ko jūs ēdīsiet? | ¿Y qué comeréis?
+Marta: Un ko jūs ēdīsiet? | ¿Y qué van a comer?
 Andris: Mamma pati gatavo Jāņu sieru, un tētis ceps gaļu. Un ko darīsi tu? | Mi madre hace ella misma el queso de Jāņi y mi padre asará carne. ¿Y tú qué harás?
-Marta: Es palikšu Rīgā. Es strādāju slimnīcā, un 24. jūnijā man ir jāstrādā. | Me quedaré en Riga. Trabajo en un hospital y el 24 de junio tengo que trabajar.
+Marta: Es palikšu Rīgā. Es strādāju slimnīcā, un divdesmit ceturtajā jūnijā man ir jāstrādā. | Me quedaré en Riga. Trabajo en un hospital y el 24 de junio tengo que trabajar.
 Andris: Žēl! Un Līgo vakarā? | ¡Qué pena! ¿Y la noche de Līgo?
 Marta: Līgo vakarā es iešu uz koncertu krastmalā kopā ar draudzeni. | La noche de Līgo iré con una amiga a un concierto en el paseo del río.
 Andris: Tad priecīgus Līgo svētkus! | ¡Pues feliz Līgo!
@@ -220,7 +222,7 @@ Kurš apgalvojums ir pareizs? ?? Tirdziņš strādā tikai brīvdienās. | Par i
 
 ---
 
-## ⏱ Bloque 6 — Practica las fiestas (6 min)
+## ⏱ Bloque 6 — Practica las fiestas (7 min)
 
 ```practica
 # Ejercicio 1 — Completa
@@ -228,7 +230,6 @@ Kurš apgalvojums ir pareizs? ?? Tirdziņš strādā tikai brīvdienās. | Par i
 Decembrī mēs svinam ___. (Ziemassvētki) => Ziemassvētkus :: *svinēt* + acusativo (plural).
 ___ mēs krāsojam olas. (Lieldienas) => Lieldienās :: «En Pascua» → locativo plural.
 Es dāvinu ___ ziedus. (mamma) => mammai :: *dāvināt* ¿a quién? → dativo.
-Mēs dāvinām vecmāmiņai ___. (grāmata) => grāmatu :: ¿Qué regalamos? → acusativo.
 Līgo vakarā cilvēki lec pāri ___. (ugunskurs) => ugunskuram :: *pāri* + dativo.
 Jāņos latvieši ēd sieru ar ___. (ķimenes) => ķimenēm :: Plural después de preposición → dativo.
 Novēlu Tev ___ un ___! (veselība, laime) => veselību ; laimi :: *novēlēt* ¿qué? → acusativo.
@@ -278,7 +279,7 @@ atvadieties
 Sveika, Ilze!
 Sirsnīgi sveicu Tevi dzimšanas dienā! Novēlu Tev veselību, laimi un daudz prieka. Diemžēl sestdien es nevarēšu atnākt uz Tavu ballīti, jo man būs jāstrādā. Varbūt satiksimies svētdien kafejnīcā? Es atnesīšu Tev ziedus un mazu dāvanu.
 Uz redzēšanos!
-Alex
+Pedro
 ```
 
 Comprueba tu texto con esta lista: ¿hay saludo y despedida?, ¿has felicitado **y** deseado algo?, ¿hay un *jo* (porque)?, ¿has propuesto un día concreto? Más modelos en [Textos modelo de la tarea 3](#/grammar/31).
@@ -302,7 +303,7 @@ Kā cilvēki Latvijā svin Jāņus? ~> Līgo vakarā cilvēki brauc uz laukiem, 
 Kad ir Latvijas valsts svētki? ~> Latvijas valsts svētki ir 18. novembrī. Tā ir Latvijas Republikas proklamēšanas diena.
 ```
 
-**Si te quedan 3 minutos**, describe esta imagen en voz alta (tarea 2 del oral: *Aprakstiet attēlu — personas, darbības, vietu, laiku!*) y compara con el modelo:
+**Si te quedan 3 minutos**, describe esta imagen en voz alta, como en la tarea 2 del oral (*Aprakstiet attēlus (personas, darbības, vietu, laiku u.c.)! Runājiet pilnos teikumos!*), y compara con el modelo:
 
 ```escena
 id: ziemassvetki
@@ -325,7 +326,7 @@ La escena del cumpleaños (*Dzimšanas diena*) te espera en [Describir imágenes
 
 ## ⏱ Bloque 9 — Flashcards y conversación
 
-Repasa el [mazo de la Semana 5](#/cards/5) y di cada felicitación en voz alta.
+Repasa el [mazo de la Semana 5](#/cards/5) y repite en voz alta, sin leer, las felicitaciones del bloque 4.
 
 Para practicar en vivo, escríbele a Claude en el chat **«Modo conversación día 36»**: te preguntará en letón qué fiestas celebras, cómo las celebras y qué regalas, y al final te dará el reporte de errores.
 

@@ -1,92 +1,92 @@
 {
-  "title": "Quiz Semana 5 — Drills + historia + himno",
-  "description": "10 preguntas sobre escritura A2, oral A2, historia de Letonia y himno nacional (módulo residencia permanente).",
+  "title": "Quiz Semana 5 — Formato del examen 2026 + formas correctas",
+  "description": "10 preguntas sobre el formato real del examen A2 (2026) y las formas que más se fallan: horas, casos tras preposición, futuro y preguntas.",
   "weekRef": 5,
   "questions": [
     {
       "id": 1,
       "type": "multiple_choice",
       "context": "Escritura — número de palabras",
-      "question": "¿Cuál es el rango de palabras correcto para la carta corta del examen A2?",
-      "options": ["30-50 palabras", "50-80 palabras", "80-120 palabras", "120-150 palabras"],
+      "question": "¿Cuántas palabras pide la tarea 3 de escritura (e-pasts, vēstule, ielūgums o sludinājums)?",
+      "options": ["20 palabras", "35 palabras", "50-80 palabras", "100 palabras"],
       "answer": 1,
-      "explanation": "50-80 palabras. Menos = puntos restados. Más = puntos restados. La fórmula 7-9 frases cortas te lleva al rango automáticamente."
+      "explanation": "35 palabras y cinco puntos de plan (saludar, describir, decir cuándo, opinar, invitar, despedirse…). La tarea 1 (texto sobre una persona) pide 30. Lo de «50-80 palabras» viene de materiales antiguos."
     },
     {
       "id": 2,
       "type": "multiple_choice",
       "context": "Escritura — saludo formal",
-      "question": "¿Cuál es el saludo apropiado para una carta a tu jefe o un desconocido formal?",
-      "options": ["Sveiks!", "Atā!", "Cienījamais kungs,", "Skūpstu,"],
+      "question": "Escribes un e-pasts formal a una escuela de idiomas para pedir información. ¿Cuál es el saludo adecuado?",
+      "options": ["Čau!", "Atā!", "Labdien!", "Sveiks, draugs!"],
       "answer": 2,
-      "explanation": "Cienījamais kungs (Sr.) o Cienījamā kundze (Sra.) son las fórmulas formales. Sveiks es informal y Skūpstu/Atā son despedidas, no saludos."
+      "explanation": "Labdien! es el saludo formal neutro. Si conoces el apellido: Cienījamā Ozolas kundze! / Godātais Kalniņa kungs! Čau y Sveiks son informales (a un amigo: Sveiks, Jāni! / Sveika, Anna!) y Atā es una despedida."
     },
     {
       "id": 3,
       "type": "translate",
       "context": "Oral — frase salvavidas",
       "question": "Traduce: 'Disculpe, ¿podría repetir?' (formal)",
-      "answer": ["Atvainojiet, vai jūs varētu atkārtot", "Atvainojiet, vai jūs varētu atkārtot?", "Atvainojiet, vai Jūs varētu atkārtot", "Atvainojiet, vai Jūs varētu atkārtot?"],
-      "explanation": "Atvainojiet (imperativo formal plural de atvainoties) + Vai jūs varētu (condicional cortés) + atkārtot (infinitivo)."
+      "answer": ["Atvainojiet, vai jūs varētu atkārtot?", "Atvainojiet, vai varētu atkārtot?", "Atvainojiet, vai jūs varat atkārtot?", "Atvainojiet, vai varat atkārtot?", "Atvainojiet vai jūs varētu atkārtot?", "Atvainojiet, vai jūs varētu atkārtot, lūdzu?"],
+      "explanation": "Atvainojiet (imperativo de cortesía de atvainot) + vai jūs varētu (condicional cortés de varēt) + atkārtot (infinitivo). En el oral puedes pedir que te repitan la pregunta: no resta puntos."
     },
     {
       "id": 4,
       "type": "fill_blank",
-      "context": "Historia — fundación",
-      "question": "Completa: 'Latvija dibinājās _____ gadā.' (año de fundación)",
-      "answer": ["1918", "1918."],
-      "explanation": "El 18 de noviembre de 1918, día que celebramos como Latvijas dibināšanas diena."
+      "context": "Escucha — la hora con palabras",
+      "question": "Completa con una sola palabra: 'Vilciens atiet ___.' (a las 8:30)",
+      "answer": ["pusdeviņos"],
+      "explanation": "8:30 = «media hacia las nueve»: pusdeviņi. «A las…» (cikos?) va en locativo plural: pusdeviņos. En los audios del examen las horas se dicen así, con palabras."
     },
     {
       "id": 5,
       "type": "fill_blank",
-      "context": "Historia — independencia restaurada",
-      "question": "Completa: 'Latvija atguva neatkarību _____ gadā.' (año de restauración de facto)",
-      "answer": ["1991", "1991."],
-      "explanation": "21 de agosto de 1991: independencia de facto restaurada tras el colapso de la URSS. La declaración fue antes, el 4 de mayo de 1990."
+      "context": "Escritura — tarea 2 (titulares)",
+      "question": "Escribe el verbo en la forma correcta: 'Nākamnedēļ Rīgā ___ grāmatu svētki.' (notikt)",
+      "answer": ["notiks"],
+      "explanation": "Nākamnedēļ (la semana que viene) pide futuro, 3.ª persona: notikt → notiks. En la tarea 2 hay cinco titulares y en cada uno escribes una palabra en su forma correcta."
     },
     {
       "id": 6,
       "type": "multiple_choice",
-      "context": "Geografía",
-      "question": "¿Cuál es el río más largo que atraviesa Letonia?",
-      "options": ["Lielupe", "Venta", "Daugava", "Gauja"],
-      "answer": 2,
-      "explanation": "Daugava (1020 km totales, 352 en Letonia) es el río más largo. Atraviesa Rīga y desemboca en el golfo de Riga."
+      "context": "Formato — cómo se aprueba",
+      "question": "¿Qué necesitas para aprobar el examen A2?",
+      "options": ["36 puntos en total, da igual cómo se repartan", "Mínimo 9 de 15 puntos en cada una de las cuatro partes", "Mínimo 12 de 15 puntos en cada parte", "Aprobar tres de las cuatro partes"],
+      "answer": 1,
+      "explanation": "Son 4 partes de 15 puntos: escucha, lectura, escritura y oral. Hay que sacar al menos 9 puntos (60 %) en CADA una, y solo se evalúa si haces las cuatro."
     },
     {
       "id": 7,
       "type": "multiple_choice",
-      "context": "Geografía cultural",
-      "question": "¿Cuántas regiones culturales (kultūrvēsturiskie novadi) tiene Letonia?",
-      "options": ["3", "4", "5", "6"],
-      "answer": 2,
-      "explanation": "5 regiones: Kurzeme, Vidzeme, Latgale, Zemgale, Sēlija."
+      "context": "Formato — tareas reales",
+      "question": "¿Cuál de estas tareas NO existe en el examen A2 de 2026?",
+      "options": ["Escribir 30 palabras sobre una persona a partir de su tarjeta de visita", "Rellenar un formulario (anketa) con tus datos", "Describir dos imágenes en la parte oral", "Formular preguntas sobre anuncios a los que les falta un dato"],
+      "answer": 1,
+      "explanation": "El formulario (anketa) solo aparece en cuadernos de práctica antiguos. La escritura de 2026 tiene tres tareas: texto sobre una persona (30 palabras), cinco titulares con una palabra que poner en su forma, y un e-pasts, carta, invitación o anuncio de 35 palabras."
     },
     {
       "id": 8,
       "type": "translate",
-      "context": "Himno — primera línea",
-      "question": "Completa la primera línea del himno: '___ , svētī Latviju,'",
-      "answer": ["Dievs"],
-      "explanation": "'Dievs, svētī Latviju!' = 'Dios, bendice a Letonia'. Compuesto por Kārlis Baumanis en 1873."
+      "context": "Oral — tarea 3 (Uzziniet laiku!)",
+      "question": "Al anuncio de un concierto le falta la hora. Traduce la pregunta completa: '¿A qué hora empieza el concierto?'",
+      "answer": ["Cikos sākas koncerts?", "Cikos koncerts sākas?", "Cikos sāksies koncerts?", "Cikos koncerts sāksies?", "Pulksten cikos sākas koncerts?", "Pulksten cikos sāksies koncerts?"],
+      "explanation": "Uzziniet laiku! → Cikos…? (datumu → Kurā datumā…?, stāvu → Kurā stāvā…?, cenu → Cik maksā…?). Hay que decir la pregunta en una frase completa, con su verbo."
     },
     {
       "id": 9,
       "type": "multiple_choice",
-      "context": "Símbolos nacionales",
-      "question": "¿Cuáles son los colores de la bandera letona (de arriba a abajo)?",
-      "options": ["Rojo-blanco-rojo (carmesí)", "Azul-blanco-rojo", "Blanco-rojo-blanco", "Verde-blanco-rojo"],
-      "answer": 0,
-      "explanation": "Carmesí-blanco-carmesí (proporciones 2:1:2). Es uno de los flagos más antiguos del mundo en uso (mencionado por primera vez en 1279)."
+      "context": "Lectura — sinónimos",
+      "question": "En un anuncio lees: «Pirmdiena-piektdiena 9.00-20.00, sestdienās un svētdienās slēgts». ¿Qué afirmación es correcta?",
+      "options": ["Veikals strādā katru dienu bez brīvdienām.", "Sestdienās veikals strādā līdz pusdienlaikam.", "Brīvdienās veikals nestrādā.", "Veikals ir atvērts tikai brīvdienās."],
+      "answer": 2,
+      "explanation": "slēgts = nestrādā; sestdienās un svētdienās = brīvdienās. En la lectura la afirmación correcta suele decir lo mismo que el texto con otras palabras."
     },
     {
       "id": 10,
       "type": "fill_blank",
-      "context": "Parlamento letón",
-      "question": "Completa: 'Latvijas parlaments saucas ___' (con 100 diputados)",
-      "answer": ["Saeima"],
-      "explanation": "La Saeima es el parlamento unicameral de Letonia, con 100 diputados elegidos por 4 años."
+      "context": "Preposición + plural",
+      "question": "Completa: 'Brīvdienās es braukšu pie ___.' (vecāki)",
+      "answer": ["vecākiem"],
+      "explanation": "En plural todas las preposiciones rigen dativo: pie vecākiem, ar draugiem, pēc brīvdienām, bez bērniem. (En singular, pie pide genitivo: pie ārsta.)"
     }
   ]
 }

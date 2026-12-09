@@ -480,7 +480,7 @@ Santa: Svētdien vakarā. Pirmdien man atkal jāiet uz darbu. | El domingo por l
 ```dialogo
 titulo: B · 3. saruna
 modo: escucha
-nota: 3. teikums: *Dzīvoklis atrodas ___ stāvā.*
+nota: 3. teikums: *Dzīvokļa īre ir ___ eiro mēnesī.*
 Sieviete: Labdien! Es zvanu par sludinājumu. Vai dzīvoklis vēl ir brīvs? | Buenos días. Llamo por el anuncio. ¿El piso sigue libre?
 Saimnieks: Jā, ir. Tas ir divistabu dzīvoklis Brīvības ielā. | Sí. Es un piso de dos habitaciones en la calle Brīvības.
 Sieviete: Kurā stāvā tas atrodas? | ¿En qué planta está?
@@ -519,10 +519,10 @@ Vīrietis: Paldies! Es pieteikšos internetā. | Gracias. Me inscribiré por int
 ```practica
 # B — Ievelciet tukšajā vietā!
 > Izvēlieties un ievelciet atbilstošo skaitli vai vārdu! Četras atbildes ir liekas.
-banco: vilcienu | trešajā | 5 | sēņu | piektdienās | autobusu | 12 | tomātu | ceturtdienās
+banco: vilcienu | 350 | 5 | sēņu | piektdienās | autobusu | 12 | tomātu | ceturtdienās
 Vīrietis pasūta ___ zupu. => sēņu :: La de tomate también la hay, pero no la pide.
 Uz laukiem Santa brauks ar ___. => autobusu :: *Nē, ar autobusu. Tas ir ātrāk.*
-Dzīvoklis atrodas ___ stāvā. => trešajā :: Cinco (*pieci stāvi*) son las plantas del edificio.
+Dzīvokļa īre ir ___ eiro mēnesī. => 350 | trīs simti piecdesmit | trīssimt piecdesmit :: *Trīs simti piecdesmit*. El cinco (*pieci stāvi*) son las plantas del edificio.
 Pakas sūtīšana maksā ___ eiro. => 12 | divpadsmit :: Cinco son los días que tarda el paquete.
 Nodarbības notiek otrdienās un ___. => ceturtdienās :: Los viernes hay club de conversación, que no es clase obligatoria.
 ```

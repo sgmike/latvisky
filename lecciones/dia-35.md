@@ -1,129 +1,193 @@
-# Día 35 — Revisión del simulacro 1 + Quiz Semanal 5
+# Día 35 — Revisión + Quiz 5
 
-**Objetivo del día**: analizar el simulacro de ayer, identificar tus áreas débiles, hacer el quiz semanal y armar un plan de los 5 días finales.
+**Objetivo del día**: convertir el simulacro de ayer en un plan. Vas a ver en qué parte te faltan puntos, reforzar las formas que más se fallan y hacer el Quiz 5.
 
-**Tiempo**: 30 min revisión + 15 min quiz + 15 min plan personal.
+**Tiempo**: 10 min análisis + 25 min batería de repaso + 15 min quiz + 5 min plan.
 
 ---
 
-## ⏱ Bloque 1 — Repaso del simulacro 1
+## ⏱ Bloque 1 — Tu simulacro en números (10 min)
 
-Si aún no me has dado tus respuestas del simulacro, hazlo ahora: **"corrección simulacro 1"** en el chat y te paso el desglose pregunta por pregunta.
+Recuerda la regla del examen: cada parte vale **15 puntos** y necesitas **como mínimo 9 en cada una**. Un 14 en lectura no compensa un 8 en escritura.
 
-### Estructura del análisis
+Apunta lo que sacaste ayer en el [Día 34](#/day/34):
 
-Por cada parte, identifica:
+| Parte | Tus puntos | ¿Llegas a 9? |
+|---|---|---|
+| Klausīšanās (escucha) | … / 15 | |
+| Lasītprasme (lectura) | … / 15 | |
+| Rakstītprasme (escritura) | … / 15 | |
+| Runātprasme (oral) | … / 15 | |
 
-- **¿Cuántos puntos sacaste?**
-- **¿Aprobaste el 60% mínimo?**
-- **¿Qué tipo de error fue el más común?**
+> Para la escritura y el oral, pega tus textos en el chat y escribe **«corrección simulacro 1»**: Claude te los puntúa con los criterios oficiales.
 
-### Patrones típicos de error A2
+### ¿Qué te ha pasado? Marca lo que sí hiciste
 
-| Parte | Errores más comunes |
-|---|---|
-| **Klausīšanās** | No captar números/horas, confundir nombres de calles |
-| **Lasīšana** | Leer demasiado rápido y perderse detalles, no responder en orden del texto |
-| **Rakstīšana** | Diacríticos olvidados, número de palabras fuera de 50-80, casos mal puestos |
-| **Runāšana** | Pausas largas, vocabulario muy básico, olvidar género del adjetivo |
+- En la escucha leí la pregunta **antes** de que sonara el audio y no caí en el dato distractor.
+- En la lectura encontré **el detalle cambiado** en las afirmaciones falsas.
+- Mi texto de la tarea 1 de escritura tiene **30 palabras o más** y cuenta profesión, lugar de trabajo, familia, domicilio, afición y contacto.
+- En la tarea 2 de escritura puse las cinco palabras en la forma correcta (caso, tiempo, concordancia).
+- Mi texto de la tarea 3 tiene **35 palabras o más**, cubre **los cinco puntos del plan** y lleva saludo y despedida.
+- En la entrevista respondí siempre con **frases completas**, no con una palabra.
+- Describí las dos imágenes (personas, acciones, lugar, tiempo) y formulé las tres preguntas (*Cikos…? Kurā datumā…? Kurā stāvā…?*).
 
-### Tabla de auto-evaluación
+Con 6 o 7 marcas vas bien. Con 4 o 5, refuerza lo que falta con el bloque 2. Con 3 o menos, dedica los próximos días solo a esas partes antes de pensar en la fecha del examen.
 
-Marca con ✓ o ✗ cada habilidad:
+---
 
+## ⏱ Bloque 2 — Repaso guiado: ve directamente a tu punto débil
+
+No lo repases todo. Elige **la parte en la que tienes menos de 9** (o la más baja) y sigue su ruta.
+
+| Si fallas en… | Lo más habitual es… | Vuelve a… |
+|---|---|---|
+| **Escucha** | no captar horas, fechas y precios; elegir el dato que se oye pero no responde a la pregunta | [Día 29](#/day/29) (calentamiento de números y las dos series) · [Números, hora y fechas](#/grammar/7) |
+| **Lectura** | marcar la afirmación que copia el texto; confundir *izīrē / īrē*, *pārdod / pērk*; fallar los huecos por el caso | [Día 30](#/day/30) · [Preposiciones y caso](#/grammar/19) |
+| **Escritura** | olvidar los signos diacríticos; caso equivocado tras preposición; quedarse corto de palabras; saltarse un punto del plan | [Día 31](#/day/31) · [Escritura: tareas 1 y 2](#/grammar/27) · [Textos modelo de la tarea 3](#/grammar/31) · [Todos los tipos de texto de la tarea 3](#/grammar/32) |
+| **Oral** | responder con una sola palabra; pausas largas; no saber formular la pregunta | [Día 32](#/day/32) · [Día 33](#/day/33) · [Entrevista](#/oral/intervija) · [Describir imágenes](#/oral/atteli) · [Formular preguntas](#/oral/jautajumi) |
+
+Y si el problema es de gramática, la ficha exacta:
+
+- **Casos**: [Acusativo](#/grammar/8) · [Genitivo](#/grammar/9) · [Dativo](#/grammar/10) · [Locativo](#/grammar/11) · [Instrumental y *ar*](#/grammar/12)
+- **Verbos**: [Pasado, grupos 2 y 3](#/grammar/15) · [Pasado, grupo 1](#/grammar/16) · [Futuro](#/grammar/22) · [Reflexivos](#/grammar/20) · [Modales](#/grammar/23)
+- **Frases**: [Negación y preguntas](#/grammar/17) · [Adjetivos](#/grammar/13) · [Conectores](#/grammar/25)
+
+---
+
+## ⏱ Bloque 3 — Batería mixta (25 min)
+
+Cuatro ejercicios cortos con lo que más puntos cuesta en la escritura y en el oral. Escribe sin mirar las fichas; las explicaciones aparecen al comprobar.
+
+### 1. El caso después de la preposición
+
+Regla de oro: en **singular** cada preposición pide su caso; en **plural**, todas piden **dativo**.
+
+```practica
+# Preposición + caso
+> Escribe la palabra entre paréntesis en la forma correcta.
+Es dzīvoju kopā ar ___. (draugi) => draugiem :: Plural → dativo, con cualquier preposición.
+Pēc ___ mēs iesim uz kino. (darbs) => darba :: *pēc* + genitivo.
+Es dzeru kafiju bez ___. (cukurs) => cukura :: *bez* + genitivo.
+Brīvdienās es braukšu pie ___. (vecāki) => vecākiem :: Plural → dativo: *pie vecākiem*.
+Mana māsa strādā par ___. (skolotāja) => skolotāju :: *par* + acusativo.
+Rīt es iešu uz ___. (banka) => banku :: *uz* (dirección) + acusativo.
+Grāmata ir uz ___. (galds) => galda :: *uz* (encima de) + genitivo.
+Aptieka atrodas blakus ___. (stacija) => stacijai :: *blakus* + dativo.
+Veikals ir atvērts līdz ___. (vakars) => vakaram :: *līdz* + dativo.
+Es saņēmu vēstuli no ___. (brālis) => brāļa :: *no* + genitivo; *brālis* → *brāļa* (la l se ablanda).
+Mēs runājām par ___. (eksāmens) => eksāmenu :: *par* + acusativo.
+Bērni spēlējas ar ___. (suns) => suni :: *ar* + acusativo: *suns* → *suni*.
 ```
-[ ] Entendí ≥80% de los audios
-[ ] Pude encontrar info específica en los textos
-[ ] Rellenar la anketa fluyó (≤5 min)
-[ ] La carta tiene 50-80 palabras + estructura completa
-[ ] Las 10 preguntas personales las respondí sin pausa larga
-[ ] Pude describir una imagen con ≥6 frases
-[ ] El roleplay fluyó sin bloqueos
+
+### 2. ¿Pasado o futuro?
+
+La palabra de tiempo te dice qué forma toca: *vakar, pagājušajā nedēļā* → pasado; *rīt, nākamgad, nākamajā sestdienā* → futuro.
+
+```practica
+# Pasado y futuro
+> Escribe el verbo en el tiempo que pide la frase.
+Vakar es ___ uz tirgu. (iet) => gāju :: *iet*: eju – gāju – iešu.
+Rīt mēs ___ uz Jūrmalu. (braukt) => brauksim :: Futuro de *mēs*: -sim.
+Pagājušajā nedēļā viņa ___ slima. (būt) => bija :: *būt*: ir – bija – būs.
+Nākamgad es ___ latviešu valodas eksāmenu. (kārtot) => kārtošu :: Futuro de *es*: -šu.
+Vakar vakarā mēs ___ picu. (ēst) => ēdām :: *ēst*: ēdam (presente) – ēdām (pasado).
+Nākamajā sestdienā pilsētas parkā ___ koncerts. (notikt) => notiks :: Futuro, 3.ª persona: *notiks*.
+Pagājušajā vasarā es ___ Spānijā. (būt) => biju
+Rīt es tev ___ grāmatu. (dot) => došu :: *dot*: dodu – devu – došu.
+Vakar viņš man ___ ziedus. (dot) => deva :: Pasado, 3.ª persona: *deva*.
+Pagājušajā sestdienā mēs ___ uz Siguldu. (braukt) => braucām :: Pasado de *mēs*: *braucām*, con ā larga. *Braucam* es presente.
 ```
 
-> Si tienes 5+ ✓, **vas bien** para el examen real.
-> Si tienes 3-4 ✓, **necesitas reforzar** las áreas con ✗.
-> Si tienes ≤2 ✓, **considera posponer** el examen o duplicar la práctica.
+### 3. Preguntas: *cik, cikos, kurā…*
+
+Las necesitas en la tarea 3 del oral (*Uzdodiet jautājumu!*) y para entender las preguntas de la escucha.
+
+```practica
+# Elige la palabra interrogativa
+___ maksā ekskursija? — Trīsdesmit piecus eiro. ?? *Cik | Cikos | Kurā :: *Cik maksā…?* = ¿cuánto cuesta?
+___ atiet autobuss? — Pusdeviņos. ?? Cik | *Cikos | Kur :: *Cikos?* = ¿a qué hora? La respuesta va en locativo plural.
+___ datumā būs koncerts? — Trešajā maijā. ?? Kur | Cik | *Kurā :: *Kurā datumā?* = ¿en qué fecha?
+___ ilgi būs lekcija? — Divas stundas. ?? *Cik | Cikos | Kurā :: *Cik ilgi?* = ¿cuánto tiempo?
+___ stāvā atrodas kase? — Otrajā. ?? Cik | *Kurā | Cikos :: *Kurā stāvā?* = ¿en qué planta?
+Līdz ___ strādā aptieka? — Līdz deviņiem vakarā. ?? cik | cikos | *cikiem :: *līdz* + dativo: *līdz cikiem?* = ¿hasta qué hora?
+```
+
+Ahora como en el examen: al anuncio le falta un dato. Formula la pregunta **en una frase completa**.
+
+```practica
+# Uzdodiet jautājumu!
+> Lee el anuncio y la orden, y escribe la pregunta.
+«Ekskursija uz Rundāli notiks … jūnijā.» — Uzziniet datumu! => Kurā datumā [notiks/būs/ir] ekskursija | Kurā datumā ekskursija [notiks/būs] | Kad [notiks/būs/ir] ekskursija :: *Uzziniet datumu!* → *Kurā datumā…?*
+«Filma sāksies pulksten …» — Uzziniet laiku! => Cikos [sāksies/sākas/būs] filma | Cikos filma [sāksies/sākas] | Pulksten cikos [sāksies/sākas] filma :: *Uzziniet laiku!* → *Cikos…?*
+«Ārsta kabinets atrodas … stāvā.» — Uzziniet stāvu! => Kurā stāvā [atrodas/ir] ārsta kabinets | Kurā stāvā [atrodas/ir] kabinets | Kurā stāvā ārsta kabinets [atrodas/ir] :: *Uzziniet stāvu!* → *Kurā stāvā…?*
+«Biļete maksā … eiro.» — Uzziniet cenu! => Cik maksā biļete | Cik biļete maksā | Kāda ir biļetes cena :: *Uzziniet cenu!* → *Cik maksā…?*
+«Veikals strādā līdz …» — Uzziniet laiku! => Līdz cikiem [strādā/ir atvērts] veikals | Līdz cikiem veikals [strādā/ir atvērts] | Cikos veikalu slēdz :: *līdz* + dativo → *Līdz cikiem…?*
+«Latviešu valodas kursi notiks … ielā 5.» — Uzziniet adresi! => Kurā ielā [notiks/būs/ir] kursi | Kurā ielā kursi [notiks/būs] | Kur [notiks/būs/ir] kursi | Kur kursi [notiks/būs] :: *Uzziniet adresi!* → *Kurā ielā…?* o *Kur…?*
+```
+
+Más práctica de esta tarea en [Formular preguntas](#/oral/jautajumi).
+
+### 4. Titulares: la palabra en su forma (tarea 2 de escritura)
+
+```practica
+# Titulares
+> Escribe en la forma correcta la palabra que va entre paréntesis.
+Rīgā atklāj ___ bibliotēku. (jauns) => jaunu :: El adjetivo concuerda con *bibliotēku*: femenino, acusativo.
+Pilsēta gatavojas ___. (svētki) => svētkiem :: *gatavoties* + dativo; *svētki* es plural.
+Prezidents vakar ___ ar skolotājiem. (tikties) => tikās :: *vakar* → pasado; reflexivo, 3.ª persona: *tikās*.
+Tirgū jau pārdod ___ zemenes. (svaigs) => svaigas :: Concuerda con *zemenes*: femenino plural, acusativo.
+Nākamnedēļ skolēniem ___ brīvdienas. (sākties) => sāksies :: *nākamnedēļ* → futuro; reflexivo: *sāksies*.
+```
 
 ---
 
-## ⏱ Bloque 2 — Quiz Semanal 5
+## ⏱ Bloque 4 — Quiz 5 (15 min)
 
-Este quiz cubre **todo lo de las semanas 4 y 5**: futuro, modales, conectores, formularios, frases-modelo para escritura/oral.
+Abre el [Quiz 5](#/quiz/5): diez preguntas sobre el formato real del examen y las formas que acabas de repasar (horas, casos tras preposición, futuro, preguntas).
 
-Abre la app → **Quiz Semana 5** o `quizzes/semana-05.md`.
+- **8–10 aciertos**: sigue con tu plan.
+- **6–7**: repite mañana la batería del bloque 3 antes de la lección.
+- **5 o menos**: vuelve a las fichas del bloque 2 y repite el quiz dentro de dos días.
 
-10 preguntas, ~15 min. Corrección automática en la app.
-
-> Si fallas mucho en escritura/oral, no te alarmes — esos NO se evalúan en este quiz tipo test. Pero sí los formularios y vocabulario formal.
-
----
-
-## ⏱ Bloque 3 — Plan personalizado de los 5 últimos días
-
-Basándote en el simulacro, elige tu **PISTA** para los días 36-40:
-
-### 🛤 Pista A — "Necesito todo nivelado" *(si aprobaste todas las partes con holgura)*
-
-- Día 36: Historia de Letonia (módulo PR)
-- Día 37: Simulacro 2 (más difícil)
-- Día 38: Himno + repaso de historia
-- Día 39: Escritura intensiva (5 cartas modelo)
-- Día 40: Speaking final + simulacro oral express
-
-### 🛤 Pista B — "Mi punto débil es escritura" *(si <60% en rakstīšana)*
-
-- Día 36: Repaso intensivo de cartas modelo + historia LV (mitad)
-- Día 37: Simulacro 2
-- Día 38: Otra carta + himno + historia (mitad)
-- Día 39: **Escritura intensiva con TODOS los tipos** (10 cartas en 2 horas)
-- Día 40: Speaking final
-
-### 🛤 Pista C — "Mi punto débil es oral" *(si <60% en runāšana)*
-
-- Día 36: Repaso conversación + historia LV
-- Día 37: Simulacro 2
-- Día 38: **Speaking maratón** + himno
-- Día 39: Una carta + speaking de descripciones e imágenes
-- Día 40: Simulacro oral express + confianza
-
-### 🛤 Pista D — "Tengo varias partes flojas" *(múltiples <60%)*
-
-- Día 36: Re-hago las áreas débiles del simulacro 1
-- Día 37: Simulacro 2
-- Día 38: Re-hago áreas débiles del simulacro 2 + himno
-- Día 39: Mini-simulacro express (1 hora)
-- Día 40: Repaso global + confianza
-
-> Dime **"pista A / B / C / D"** y ajusto los días 36-40 si necesitas variantes específicas.
+Después, diez minutos del [mazo 5](#/cards/5): órdenes de las consignas (*Atzīmējiet pareizo atbildi!*, *Ievelciet tukšajā vietā!*) y palabras de anuncios.
 
 ---
 
-## ⏱ Bloque 4 — Conversación
+## ⏱ Bloque 5 — Tu plan para los últimos cinco días (5 min)
 
-Escríbeme **"Modo conversación día 35"**. Hablemos en letón sobre:
+Quedan cinco lecciones, con un segundo simulacro en el [Día 37](#/day/37). Además de la lección de cada día, reserva este tiempo fijo:
 
-- ¿Cómo te sentiste con el simulacro 1?
-- ¿Qué te sorprendió?
-- ¿Qué área te preocupa más?
-- ¿Cómo te ves el día del examen?
+| Cada día | Qué | Dónde |
+|---|---|---|
+| 15 min | **Escribir a mano** un texto de 35 palabras con cinco puntos de plan (es la parte que se hace en papel) | [Todos los tipos de texto de la tarea 3](#/grammar/32) |
+| 10 min | **Hablar en voz alta**: cinco preguntas de la entrevista y una imagen | [Práctica oral](#/oral) |
+| 10 min | Tu parte más floja del simulacro | La ruta del bloque 2 |
+| 5 min | Flashcards | [mazo 5](#/cards/5) |
 
-Todo en letón. Es una conversación de **terapia y motivación** además de práctica.
+Si en alguna parte sacaste menos de 9, esa parte pasa a ser lo primero de cada día hasta el segundo simulacro. El día antes del examen haz un [Simulacro oral](#/oral/eksamens) completo y repasa el formato en [Examen A2](#/exam).
 
 ---
 
-## 🎯 Punto de control (día 35)
+## ⏱ Bloque 6 — Conversación (opcional, 10 min)
 
-Has completado:
-- ✅ 30 días de gramática + vocabulario
-- ✅ 5 quizzes semanales
-- ✅ Drills de las 4 habilidades
-- ✅ 1 simulacro completo
+Escríbele a Claude en el chat **«Modo conversación día 35»** y habla en letón sobre el simulacro. Para arrancar:
 
-Te quedan:
-- 🛣 5 días de pulido
-- 🛣 1 simulacro más
-- 🛣 Módulo PR (historia + himno)
-- 🛣 Repaso de áreas débiles personalizado
+```practica
+# Cuéntalo en letón
+> Responde con una frase completa y compara con el modelo.
+Kā tev gāja izmēģinājuma eksāmenā? ~> Man gāja diezgan labi, bet rakstīšana bija grūta.
+Kura daļa tev bija visgrūtākā? ~> Visgrūtākā bija runāšana, jo es runāju lēni.
+Ko tu darīsi šonedēļ? ~> Šonedēļ es katru dienu rakstīšu vienu e-pastu un runāšu skaļi.
+```
 
-**Mañana — Día 36**: Áreas débiles del simulacro + Historia de Letonia básica (módulo PR).
+---
+
+## Punto de control
+
+Hasta hoy has hecho:
+
+- 30 días de gramática y vocabulario y 5 quizzes;
+- las cuatro partes del examen, tarea por tarea (días 29 a 33);
+- un simulacro completo.
+
+Mañana, [Día 36](#/day/36): empieza la última semana, con refuerzo de lo que hoy has marcado como flojo.
