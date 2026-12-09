@@ -36,9 +36,13 @@ Escribe en el chat:
 🎯 Versión modelo (cómo lo diría un nativo):
 [resumen reescrito]
 
-💡 Errores que se repitieron y van al cuaderno (progreso.md):
+💡 Errores que se repitieron (para tu cuaderno de errores):
 - ...
 ```
+
+## Modo examen oral
+
+Si lo que quieres es ensayar la **parte oral del examen** (entrevista, dos imágenes y preguntas sobre anuncios), usa la [Práctica oral](#/oral): tiene grabadora, preguntas con audio, simulacro con nota y un guion listo para que una IA haga de examinador por voz.
 
 ## Niveles de exigencia según la semana
 

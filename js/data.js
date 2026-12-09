@@ -35,24 +35,24 @@ const CURRICULUM = [
   { day: 24, week: 4, title: "Comparativos/superlativos", topic: "Clima", file: "lecciones/dia-24.md" },
   { day: 25, week: 4, title: "Conectores", topic: "Argumentar", file: "lecciones/dia-25.md" },
   { day: 26, week: 4, title: "Imperativo + frases sociales", topic: "Restaurante, hotel", file: "lecciones/dia-26.md" },
-  { day: 27, week: 4, title: "Escritura: formularios", topic: "Anketa", file: "lecciones/dia-27.md" },
+  { day: 27, week: 4, title: "Escritura: tareas 1 y 2", topic: "Describir a una persona · formas correctas", file: "lecciones/dia-27.md" },
   { day: 28, week: 4, title: "Quiz Semanal 4", topic: "Futuro + producción", file: "lecciones/dia-28.md", tag: "quiz", quizId: 4 },
 
   // Week 5 — Prep examen
-  { day: 29, week: 5, title: "Listening drill", topic: "Audios A2", file: "lecciones/dia-29.md" },
-  { day: 30, week: 5, title: "Reading drill", topic: "Anuncios, e-mails", file: "lecciones/dia-30.md" },
-  { day: 31, week: 5, title: "Writing drill", topic: "Carta corta x3", file: "lecciones/dia-31.md" },
-  { day: 32, week: 5, title: "Speaking: 10 preguntas", topic: "Sobre ti", file: "lecciones/dia-32.md" },
-  { day: 33, week: 5, title: "Speaking: imagen + situación", topic: "Describir", file: "lecciones/dia-33.md" },
-  { day: 34, week: 5, title: "SIMULACRO 1", topic: "Examen completo", file: "lecciones/dia-34.md", tag: "mock" },
+  { day: 29, week: 5, title: "Escucha: las 3 tareas", topic: "Anuncios, conversación, diálogos", file: "lecciones/dia-29.md" },
+  { day: 30, week: 5, title: "Lectura: las 3 tareas", topic: "Textos, anuncios, huecos", file: "lecciones/dia-30.md" },
+  { day: 31, week: 5, title: "Escritura: tarea 3", topic: "E-mail de 35 palabras, 5 puntos", file: "lecciones/dia-31.md" },
+  { day: 32, week: 5, title: "Oral: la entrevista", topic: "9–10 preguntas, frases completas", file: "lecciones/dia-32.md" },
+  { day: 33, week: 5, title: "Oral: imágenes y preguntas", topic: "Describir · Uzdodiet jautājumus", file: "lecciones/dia-33.md" },
+  { day: 34, week: 5, title: "SIMULACRO 1", topic: "Examen completo, formato 2026", file: "lecciones/dia-34.md", tag: "mock" },
   { day: 35, week: 5, title: "Revisión + Quiz 5", topic: "Áreas débiles", file: "lecciones/dia-35.md", tag: "quiz", quizId: 5 },
 
-  // Week 6 — Refinamiento + extras PR
-  { day: 36, week: 6, title: "Áreas débiles + Historia LV", topic: "Vēsture", file: "lecciones/dia-36.md" },
-  { day: 37, week: 6, title: "SIMULACRO 2", topic: "Examen completo", file: "lecciones/dia-37.md", tag: "mock" },
-  { day: 38, week: 6, title: "Himno + historia", topic: "Dievs, svētī Latviju!", file: "lecciones/dia-38.md" },
-  { day: 39, week: 6, title: "Escritura intensiva", topic: "Formulario + carta", file: "lecciones/dia-39.md" },
-  { day: 40, week: 6, title: "Speaking final + repaso", topic: "Confianza", file: "lecciones/dia-40.md" }
+  // Week 6 — Refinamiento
+  { day: 36, week: 6, title: "Áreas débiles + fiestas", topic: "Svētki", file: "lecciones/dia-36.md" },
+  { day: 37, week: 6, title: "SIMULACRO 2", topic: "Examen completo, formato 2026", file: "lecciones/dia-37.md", tag: "mock" },
+  { day: 38, week: 6, title: "Letonia: país y cultura", topic: "Lectura y escucha A2", file: "lecciones/dia-38.md" },
+  { day: 39, week: 6, title: "Escritura intensiva", topic: "Parte escrita completa ×2", file: "lecciones/dia-39.md" },
+  { day: 40, week: 6, title: "Oral final + repaso", topic: "Simulacro oral · día del examen", file: "lecciones/dia-40.md" }
 ];
 
 const WEEKS = [
@@ -61,15 +61,15 @@ const WEEKS = [
   { num: 3, name: "Pasado + temas A2",      color: "from-pink-500/20 to-pink-700/20" },
   { num: 4, name: "Futuro + producción",    color: "from-amber-500/20 to-amber-700/20" },
   { num: 5, name: "Prep examen",            color: "from-emerald-500/20 to-emerald-700/20" },
-  { num: 6, name: "Refinamiento + PR",      color: "from-lvred/30 to-lvred-dark/30" }
+  { num: 6, name: "Refinamiento",           color: "from-lvred/30 to-lvred-dark/30" }
 ];
 
 const DECKS = [
   { id: 1, week: 1, name: "Semana 1 — Fundamentos", file: "flashcards/semana-01.csv", topic: "Saludos, pronombres, būt, familia" },
   { id: 2, week: 2, name: "Semana 2 — Casa, cuerpo, gustos", file: "flashcards/semana-02.csv", topic: "Vivienda, muebles, cuerpo humano, verbos de gusto" },
   { id: 3, week: 3, name: "Semana 3 — Pasado, compras, salud", file: "flashcards/semana-03.csv", topic: "Pasado, posesivos, compras, direcciones, salud" },
-  { id: 4, week: 4, name: "Semana 4 — Futuro, modales, formulario", file: "flashcards/semana-04.csv", topic: "Futuro, jā-, comparativos, clima, restaurante, anketa" },
-  { id: 5, week: 5, name: "Semana 5 — Examen + historia + himno", file: "flashcards/semana-05.csv", topic: "Vocabulario PR, historia, geografía, himno, frases de oral y escritura" },
+  { id: 4, week: 4, name: "Semana 4 — Futuro, modales, escritura", file: "flashcards/semana-04.csv", topic: "Futuro, jā-, comparativos, clima, restaurante, datos personales" },
+  { id: 5, week: 5, name: "Semana 5 — Examen y cultura", file: "flashcards/semana-05.csv", topic: "Consignas del examen, anuncios, frases de oral y escritura, cultura de Letonia" },
 ];
 
 const QUIZZES = [
@@ -105,11 +105,11 @@ const GRAMMAR_TOPICS = [
   { id: 24, title: "Comparativos y superlativos", file: "gramatica/24-comparativos-superlativos.md", emoji: "📊" },
   { id: 25, title: "Conectores y conjunciones", file: "gramatica/25-conectores-conjunciones.md", emoji: "🔌" },
   { id: 26, title: "Imperativo + cortesía", file: "gramatica/26-imperativo.md", emoji: "📢" },
-  { id: 27, title: "Escritura: formularios A2", file: "gramatica/27-escritura-formularios.md", emoji: "📝" },
-  { id: 31, title: "Cartas modelo A2", file: "gramatica/31-cartas-modelo.md", emoji: "✉️" },
-  { id: 32, title: "TODOS los tipos de carta del examen", file: "gramatica/32-tipos-de-carta-examen.md", emoji: "📮" },
-  { id: 33, title: "Descripción de imágenes (oral)", file: "gramatica/33-descripcion-imagenes-examen.md", emoji: "🖼️" },
-  { id: 36, title: "Historia y geografía LV (PR)", file: "gramatica/36-historia-letonia.md", emoji: "🇱🇻" },
+  { id: 27, title: "Escritura: tareas 1 y 2", file: "gramatica/27-escritura-formularios.md", emoji: "📝" },
+  { id: 31, title: "Textos modelo de la tarea 3", file: "gramatica/31-cartas-modelo.md", emoji: "✉️" },
+  { id: 32, title: "Todos los tipos de texto (tarea 3)", file: "gramatica/32-tipos-de-carta-examen.md", emoji: "📮" },
+  { id: 33, title: "Oral: imágenes y preguntas", file: "gramatica/33-descripcion-imagenes-examen.md", emoji: "🖼️" },
+  { id: 36, title: "Cultura e historia de Letonia", file: "gramatica/36-historia-letonia.md", emoji: "🇱🇻" },
   { id: 38, title: "Himno nacional letón", file: "gramatica/38-himno-nacional.md", emoji: "🎵" },
 ];
 

@@ -56,30 +56,30 @@ Plan optimizado para 45-60 min diarios. Estructurado en **6 semanas + 5 días fi
 | 24 | Comparativos y superlativos | Clima, descripciones | Reading |
 | 25 | Conectores y conjunciones (*jo, bet, tāpēc, ja*) | Argumentar opiniones | Writing |
 | 26 | Imperativo + frases sociales útiles | Restaurantes, hoteles | Speaking |
-| 27 | **Escritura A2: rellenar formulario** | Datos personales formales | Writing |
+| 27 | **Escritura: tareas 1 y 2 del examen** (describir a una persona · palabra en la forma correcta) | Profesiones, familia, aficiones | Writing |
 | 28 | **Repaso + Quiz Semanal 4** | — | Las 4 |
 
 ## Semana 5 — Preparación exam-style (Días 29-35)
 
 | Día | Foco | Producto |
 |---|---|---|
-| 29 | Listening drill — audios A2 reales | 5 ejercicios tipo examen |
-| 30 | Reading drill — anuncios, recetas, e-mails | 5 textos con preguntas |
-| 31 | Writing drill — carta corta (3 modelos) | 3 cartas A2 evaluadas |
-| 32 | Speaking — las 10 preguntas personales | Práctica oral grabada |
-| 33 | Speaking — describir imagen + situaciones | 5 imágenes practicadas |
-| 34 | **SIMULACRO COMPLETO 1** (2 horas, las 4 partes) | Score por sección |
+| 29 | Escucha — las 3 tareas del examen (anuncios, conversación, mini-diálogos) | Práctica con audio y autoevaluación sobre 15 |
+| 30 | Lectura — las 3 tareas del examen (textos, anuncios, huecos) | Práctica completa y autoevaluación sobre 15 |
+| 31 | Escritura — tarea 3: texto de 35 palabras con 5 puntos de plan | 3 textos con modelo |
+| 32 | Oral — la entrevista (9–10 preguntas, frases completas) | Práctica oral grabada |
+| 33 | Oral — describir dos imágenes y formular preguntas sobre anuncios | Imágenes descritas y preguntas automatizadas |
+| 34 | **SIMULACRO COMPLETO 1** (las 4 partes, ~100 min) | Puntos por parte (mínimo 9 de 15 en cada una) |
 | 35 | Revisión del simulacro + Quiz Semanal 5 | Plan de áreas débiles |
 
-## Semana 6 — Refinamiento + extras PR (Días 36-40)
+## Semana 6 — Refinamiento (Días 36-40)
 
 | Día | Foco |
 |---|---|
-| 36 | Áreas débiles del simulacro 1 + Historia de Letonia básica |
+| 36 | Áreas débiles del simulacro 1 + fiestas y cultura (*svētki*) |
 | 37 | **SIMULACRO COMPLETO 2** |
-| 38 | Revisión + himno nacional (Dievs, svētī Latviju) + historia |
-| 39 | Escritura intensiva (formulario + carta) — 3 modelos cada uno |
-| 40 | Speaking final + repaso de errores recurrentes + confianza |
+| 38 | Letonia: país, cultura e historia básica, como lectura y escucha A2 |
+| 39 | Escritura intensiva: dos partes escritas completas (tareas 1, 2 y 3) |
+| 40 | Simulacro oral final + repaso general + lista para el día del examen |
 
 ---
 
@@ -87,12 +87,12 @@ Plan optimizado para 45-60 min diarios. Estructurado en **6 semanas + 5 días fi
 
 - **Si fallas un día**, no lo saltes: hazlo al día siguiente (mejor 2 días seguidos que perder un tema).
 - **Las flashcards** son acumulativas: las de la semana 1 las sigues repasando en la semana 4.
-- **Cuaderno de errores** en `progreso.md`: cada vez que metes la pata en conversación, lo anotamos.
+- **Cuaderno de errores**: cada vez que metes la pata en conversación, lo anotamos para repasarlo.
 - **Conversación real**: a partir del día 3 ya empezamos a hablar SOLO en letón en bloques cortos.
 
 ## Métricas de progreso
 
-Al final de cada semana actualizamos `progreso.md` con:
+Al final de cada semana revisamos:
 - Nota del quiz semanal
 - Palabras dominadas (de las flashcards)
 - Errores recurrentes a corregir

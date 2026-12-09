@@ -1,14 +1,19 @@
 // Service Worker — Latvisky
 // Network-first with cache fallback. Updates content when online.
 
-const CACHE = 'latvisky-v9';
+const VERSION = '10';   // súbelo junto con los ?v= de index.html
+const CACHE = 'latvisky-v' + VERSION;
 const SHELL = [
   './',
   './index.html',
-  './css/style.css',
-  './js/app.js',
-  './js/data.js',
-  './js/content.js',
+  './css/style.css?v=' + VERSION,
+  './js/blocks.js?v=' + VERSION,
+  './js/content.js?v=' + VERSION,
+  './js/data.js?v=' + VERSION,
+  './js/oral-data.js?v=' + VERSION,
+  './js/app.js?v=' + VERSION,
+  './js/interactive.js?v=' + VERSION,
+  './js/oral.js?v=' + VERSION,
   './vendor/tailwind.js',
   './vendor/marked.min.js',
   './manifest.json'

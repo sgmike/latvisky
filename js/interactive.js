@@ -538,7 +538,7 @@ function renderDeclinacion(block, fileKey) {
     stage.querySelector('.lv-stage-audio').innerHTML = audioBtn(r.full);
     wrap.querySelector('.lv-case-info').innerHTML = `<strong>${c.name}</strong> <span lang="lv">(${c.lv})</span> — responde a <em lang="lv">${c.q}</em> <span class="lv-dim">${c.es}</span>`;
     wrap.querySelector('.lv-case-ex').innerHTML = r.ex
-      ? `<div class="lv-ex-lv" lang="lv">${inlineMd(r.ex.lv)} ${audioBtn(r.ex.lv.replace(/\*+/g, ''))}</div>${r.ex.es ? `<div class="lv-ex-es">${inlineMd(r.ex.es)}</div>` : ''}`
+      ? `<div class="lv-ex-lv" lang="lv"><span>${inlineMd(r.ex.lv)}</span> ${audioBtn(r.ex.lv.replace(/\*+/g, ''))}</div>${r.ex.es ? `<div class="lv-ex-es">${inlineMd(r.ex.es)}</div>` : ''}`
       : '';
     if (animate) replay(wrap.querySelector('.lv-case-ex'), 'lv-fadein');
     casesEl.querySelectorAll('.lv-case').forEach((b, k) => b.classList.toggle('active', k === idx));
@@ -765,6 +765,51 @@ function paintLessonProgress(root, fileKey) {
     <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>`;
 }
 
+// ------------------------------------------------------------
+// Tablas de vocabulario «Letón | Español»: tocar para oír + autoexamen
+// ------------------------------------------------------------
+function enhanceVocabTable(table, box) {
+  const head = table.querySelector('thead th');
+  if (!head || !LVBlocks.RX_LV_HEADER.test(head.textContent.trim())) return;
+  const rows = [...table.querySelectorAll('tbody tr')];
+  let spoken = 0;
+  rows.forEach(tr => {
+    const cell = tr.cells[0];
+    if (!cell) return;
+    cell.setAttribute('lang', 'lv');
+    const say = LVBlocks.cellSpeech(cell.textContent);
+    if (!say || !canSpeak(say)) return;
+    spoken++;
+    cell.classList.add('lv-say-cell');
+    cell.tabIndex = 0;
+    cell.setAttribute('role', 'button');
+    cell.setAttribute('aria-label', 'Escuchar: ' + say);
+    const play = () => {
+      cell.classList.add('playing');
+      speak(say).then(() => cell.classList.remove('playing'));
+    };
+    cell.addEventListener('click', play);
+    cell.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
+  });
+  if (rows.length < 3 || !rows[0].cells[1]) return;
+  box.classList.add('lv-vocab-table');
+  const bar = el(`<div class="lv-table-bar">
+    <span>${spoken ? '🔊 Toca una palabra para oírla' : ''}</span>
+    <button type="button" class="lv-link">🙈 Ocultar español</button>
+  </div>`);
+  box.parentElement.insertBefore(bar, box);
+  const btn = bar.querySelector('button');
+  btn.addEventListener('click', () => {
+    const on = box.classList.toggle('hide-es');
+    btn.textContent = on ? '👁 Mostrar español' : '🙈 Ocultar español';
+    rows.forEach(tr => tr.classList.remove('peek'));
+  });
+  rows.forEach(tr => {
+    const es = tr.cells[1];
+    if (es) es.addEventListener('click', () => { if (box.classList.contains('hide-es')) tr.classList.toggle('peek'); });
+  });
+}
+
 function enhanceContent(root, fileKey) {
   if (!root) return;
   root._lvBlocks = [];
@@ -796,6 +841,7 @@ function enhanceContent(root, fileKey) {
     box.className = 'lv-table-wrap';
     t.replaceWith(box);
     box.appendChild(t);
+    enhanceVocabTable(t, box);
   });
   setupReveal(root);
 }

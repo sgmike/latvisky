@@ -7,9 +7,12 @@ Sistema completo y personalizado para alcanzar el nivel A2 oficial (Valsts valod
 - **40 lecciones diarias** (1 archivo `.md` por día, 45-60 min)
 - **28 archivos de referencia gramatical** organizados por tema
 - **5 mazos de flashcards** (~530 palabras con ejemplos, formato Anki)
+- **Ejercicios interactivos en cada lección**: se corrigen al instante, detectan los signos diacríticos (ā, č, ē…) y muestran la respuesta en el mismo sitio
+- **Ejemplos animados**: conjugador, casos, diálogos con audio, frases con traducción oculta
 - **5 quizzes interactivos** con corrección automática
-- **2 simulacros completos** del examen real (días 34 y 37)
-- **Módulo de historia, geografía e himno** para residencia permanente
+- **Práctica oral** con el formato oficial 2026: entrevista con audio y grabadora, imágenes para describir, preguntas sobre anuncios y simulacro con nota
+- **2 simulacros completos** del examen real (días 34 y 37), con escucha de verdad
+- **Cultura e historia de Letonia** como lectura y escucha de nivel A2
 
 Funciona en dos modos:
 
@@ -45,7 +48,8 @@ python3 -m http.server 8000
 - **Inicio**: tarjeta grande con la lección de hoy, racha, progreso global.
 - **Días (Calendario)**: los 40 días en una cuadrícula, color-coded por semana. Toca un día → su lección.
 - **Cards (Flashcards)**: estudio interactivo con flip, audio TTS letón (🔊), seguimiento de qué dominas.
-- **Quiz**: 10 preguntas por semana, corrección automática inmediata, explicaciones por pregunta.
+- **Quiz**: 10 preguntas por semana, corrección automática, teclado de letras letonas y explicaciones por pregunta.
+- **Práctica oral**: las tres tareas de la parte hablada del examen, con grabadora y modelos con audio.
 - **Yo (Progreso)**: estadísticas, calendario tipo "heatmap", historial de quizzes, herramientas.
 
 Todo se guarda en **localStorage** del navegador → tu progreso persiste entre sesiones. No hay servidor, no hay cuentas, no hay rastreo.
@@ -69,7 +73,8 @@ Cada día abres el chat y pides:
 
 - Abre tu URL desde el celular cada mañana.
 - Pulsa la tarjeta roja "Día N" en el inicio → empieza la lección.
-- Después de leer la lección, baja al fondo y pulsa "Marcar como completado".
+- Haz los ejercicios dentro de la propia lección: se corrigen al momento y puedes ver la respuesta con 👁.
+- Al terminar, baja al fondo y pulsa "Marcar como completado".
 - Pulsa "Cards" → estudia las flashcards de la semana actual.
 - Si es día de quiz, pulsa "Quiz" → 10 preguntas con corrección automática.
 
@@ -85,8 +90,16 @@ latvisky/
 ├── .nojekyll               ← GH Pages: servir tal cual
 ├── css/style.css           ← Estilos custom
 ├── js/
-│   ├── app.js              ← Lógica de la app
+│   ├── app.js              ← Lógica de la app (rutas, flashcards, quizzes, perfiles)
+│   ├── blocks.js           ← Parser de bloques interactivos + corrector de respuestas
+│   ├── interactive.js      ← Widgets: ejercicios, conjugador, casos, diálogos, redacción
+│   ├── oral.js             ← Práctica oral (entrevista, imágenes, preguntas, simulacro)
+│   ├── oral-data.js        ← Preguntas, escenas y anuncios de la práctica oral
+│   ├── content.js          ← Contenido empaquetado (generado: tools/build-content.py)
 │   └── data.js             ← Metadata del curriculum
+├── tools/                  ← build-content.py, build-audio.py, validate-content.js
+├── docs/FORMATO-CONTENIDO.md ← Sintaxis de los bloques interactivos
+├── audio/                  ← MP3 en letón pregenerados
 ├── vendor/                 ← Tailwind + marked locales (offline)
 ├── icons/                  ← Íconos PWA
 ├── plan/
@@ -107,9 +120,10 @@ latvisky/
 
 ## 🎯 Sobre el examen A2 oficial (resumen)
 
-- 4 partes: **klausīšanās** (auditiva), **lasīšana** (lectura), **rakstīšana** (escritura), **runāšana** (oral).
-- **60% en CADA parte** para aprobar — no es promedio.
-- Para residencia permanente, además te examinan de **historia de Letonia** y el **himno nacional**.
+- 4 partes de 15 puntos: **klausīšanās** (escucha, 25 min, en ordenador), **lasītprasme** (lectura, 30 min, en ordenador), **rakstītprasme** (escritura, 35 min, a mano) y **runātprasme** (oral, 10–15 min).
+- **Mínimo 9 de 15 (60 %) en CADA parte** para aprobar — no es promedio.
+- Escritura: describir a una persona (30 palabras), 5 palabras en la forma correcta y un texto de 35 palabras con 5 puntos de plan. Oral: entrevista, dos imágenes y tres preguntas sobre anuncios.
+- Para la residencia permanente se pide el A2 y un curso de cultura e historia (no un examen de historia ni el himno: eso es de la naturalización). Confírmalo en PMLP.
 
 Ver detalle completo en `examen/estructura-A2.md` o desde la web app → Inicio → "Examen A2 oficial".
 
@@ -132,7 +146,8 @@ En Anki: `Archivo → Importar`, separador `;`, codificación UTF-8.
 - HTML + Tailwind CSS (Play CDN bundleado localmente) + marked.js (markdown → HTML)
 - Vanilla JS, sin frameworks, sin build step
 - PWA: manifest + service worker (offline-first después de la primera carga)
-- TTS letón vía Web Speech API (calidad depende del SO/navegador)
+- Audio letón pregenerado en MP3 (`tools/build-audio.py`, gTTS) para flashcards, ejemplos, diálogos y práctica oral
+- Bloques interactivos dentro del Markdown (`practica`, `ejemplo`, `conjugacion`, `declinacion`, `dialogo`, `escritura`, `escena`): ver `docs/FORMATO-CONTENIDO.md`
 - Persistencia: localStorage del navegador
 
 **Veiksmi!** (Suerte 🍀)

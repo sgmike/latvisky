@@ -46,6 +46,39 @@
   // Identificador del archivo de audio de un texto letón: audio/lv/<id>.mp3
   function audioId(text) { return sha1Hex(text).slice(0, 16); }
 
+  // Texto que se pronuncia para una celda de vocabulario (tablas «Letón | Español»).
+  // Devuelve '' si la celda no es pronunciable (fórmulas, huecos, patrones…).
+  function cellSpeech(raw) {
+    const t = String(raw == null ? '' : raw)
+      .replace(/[*`_]/g, '')
+      .replace(/\([^()]*\)/g, ' ')
+      .replace(/\s*\/\s*/g, ', ')
+      .replace(/\s+/g, ' ')
+      .replace(/\s+([.,!?])/g, '$1')
+      .trim();
+    if (!t || t.length > 90) return '';
+    if (/[+=→…<>\[\]{}|]|\.\.\.|--|^-|-$|\s-\w|\w-\s/.test(t)) return '';
+    if (!/[a-zāčēģīķļņšūž]{2}/i.test(t)) return '';
+    return t;
+  }
+  const RX_LV_HEADER = /^let[oó]n\b/i;
+  // Celdas de la primera columna de las tablas cuyo encabezado empieza por «Letón»
+  function vocabCells(markdown) {
+    const out = [];
+    const lines = String(markdown).replace(/^```[\s\S]*?^```\s*$/gm, '').split('\n');
+    for (let i = 0; i < lines.length; i++) {
+      const cells = lines[i].trim().split('|');
+      if (cells.length < 3 || cells[0] !== '' || !RX_LV_HEADER.test(cells[1].replace(/[*`_]/g, '').trim())) continue;
+      if (!/^\|[\s:|-]+\|?\s*$/.test((lines[i + 1] || '').trim())) continue;
+      for (let j = i + 2; j < lines.length && lines[j].trim().startsWith('|'); j++) {
+        const c = cellSpeech(lines[j].trim().split('|')[1]);
+        if (c) out.push(c);
+        i = j;
+      }
+    }
+    return out;
+  }
+
   // ------------------------------------------------------------
   // Normalización y corrección de respuestas
   // ------------------------------------------------------------
@@ -446,7 +479,7 @@
   }
 
   return {
-    BLOCK_TYPES, CASES, sha1Hex, audioId, normalizeAnswer, stripDiacritics, levenshtein,
+    BLOCK_TYPES, CASES, sha1Hex, audioId, cellSpeech, vocabCells, RX_LV_HEADER, normalizeAnswer, stripDiacritics, levenshtein,
     expandVariants, checkAnswer, parseBlock, extractBlocks, speechTexts, solvedSentence,
     cleanPrompt, itemId, conjSpeech, countWords, RX_BLANK
   };

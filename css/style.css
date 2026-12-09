@@ -321,6 +321,7 @@ body {
 .lv-bg-night { background: linear-gradient(#1e1b4b 0 62%, #3f3f46 62% 100%); }
 .lv-bg-clinic { background: linear-gradient(#e0f2fe 0 70%, #cbd5e1 70% 100%); }
 .lv-bg-autumn { background: linear-gradient(#fed7aa 0 52%, #a16207 52% 100%); }
+.lv-bg-lake { background: linear-gradient(#7dd3fc 0 30%, #38bdf8 30% 52%, #86efac 52% 100%); }
 
 /* Tablas con desplazamiento */
 .lv-table-wrap { overflow-x: auto; margin: 1rem 0; -webkit-overflow-scrolling: touch; }
@@ -354,3 +355,66 @@ body {
   .lv-rows { grid-template-columns: 1fr; }
   .lv-widget { padding: 12px; }
 }
+
+/* ============================================================
+   PRÁCTICA ORAL (js/oral.js)
+   ============================================================ */
+.lv-instr { margin: 0 0 10px; font-size: .9rem; color: rgb(203 213 225); }
+.lv-oral-card { margin: 0; }
+.lv-oral-q { position: relative; padding: 14px; border-radius: 12px; background: rgb(0 0 0 / .25); min-height: 84px; display: flex; flex-direction: column; justify-content: center; }
+.lv-oral-qtext { font-size: 1.15rem; font-weight: 700; color: #fff; line-height: 1.35; }
+.lv-oral-qes { font-size: .84rem; color: rgb(148 163 184); margin-top: 4px; }
+.lv-oral-veil { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; text-align: center; padding: 10px; font-size: .9rem; color: rgb(203 213 225); border-radius: 12px; background: rgb(15 23 42 / .97); border: 1px dashed rgb(255 255 255 / .18); }
+.lv-oral-q.veiled .lv-oral-veil { display: flex; }
+.lv-oral-mine { margin-top: 10px; font-size: .88rem; }
+.lv-oral-mine summary { cursor: pointer; color: rgb(203 213 225); padding: 4px 0; }
+.lv-oral-mine .lv-keys { margin: 6px 0; }
+.lv-rate { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; padding-top: 10px; border-top: 1px solid rgb(255 255 255 / .07); font-size: .82rem; color: rgb(148 163 184); }
+
+.lv-rec { margin-top: 10px; }
+.lv-rec-btn.recording, .lv-dict-btn.recording { background: #dc2626; border-color: #fca5a5; color: #fff; animation: lv-recpulse 1.4s ease-out infinite; }
+@keyframes lv-recpulse { 0% { box-shadow: 0 0 0 0 rgb(220 38 38 / .6); } 100% { box-shadow: 0 0 0 12px rgb(220 38 38 / 0); } }
+@media (prefers-reduced-motion: reduce) { .lv-rec-btn.recording, .lv-dict-btn.recording { animation: none; } }
+.lv-rec-time { font-size: .82rem; color: #fca5a5; font-variant-numeric: tabular-nums; align-self: center; }
+.lv-rec-audio, .lv-rec audio { display: block; width: 100%; margin-top: 8px; height: 38px; }
+.lv-rec-audio[hidden] { display: none; }
+.lv-rec-text { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: rgb(56 189 248 / .08); border: 1px solid rgb(56 189 248 / .25); font-size: .92rem; color: #fff; }
+.lv-rec-text i { color: rgb(148 163 184); }
+.lv-rec-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: #7dd3fc; display: block; }
+.lv-rec-msg { font-size: .8rem; color: #fcd34d; margin-top: 6px; }
+.lv-rec-msg:empty { display: none; }
+
+.lv-scene-thumb { display: block; border-radius: 14px; overflow: hidden; background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .1); transition: transform .12s; }
+.lv-scene-thumb:active { transform: scale(.98); }
+.lv-scene-mini .lv-scene-fig { margin: 0; }
+.lv-scene-mini .lv-scene { border-radius: 0; border: 0; box-shadow: none; }
+.lv-scene-cap { padding: 7px 10px 9px; font-size: .86rem; font-weight: 600; }
+.lv-vocab { display: flex; flex-wrap: wrap; gap: 6px; }
+.lv-chip.static { cursor: default; font-size: .8rem; color: rgb(148 163 184); }
+.lv-chip.static b { color: #fff; font-weight: 600; margin-right: 3px; }
+
+.lv-ad { border-radius: 12px; overflow: hidden; border: 1px solid rgb(253 230 138 / .35); background: #fffbeb; color: #1c1917; }
+.lv-ad-text { padding: 14px; font-size: 1.02rem; font-weight: 600; line-height: 1.45; }
+.lv-ad-gap { display: inline-block; padding: 0 8px; border-radius: 6px; background: #fde68a; color: #9E1B1F; font-weight: 800; }
+.lv-ad-ask { padding: 8px 14px; background: #9E1B1F; color: #fff; font-weight: 700; font-size: .92rem; }
+.lv-ad-ask .lv-dim { color: rgb(255 255 255 / .75); font-weight: 400; }
+.lv-typed .lv-keys { margin-bottom: 6px; }
+
+.lv-crit { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid rgb(255 255 255 / .06); font-size: .88rem; color: rgb(226 232 240); }
+.lv-crit-btns { display: flex; gap: 4px; flex-shrink: 0; }
+.lv-key.on { background: #9E1B1F; border-color: #c63035; color: #fff; }
+.lv-sim-score { margin-top: 14px; padding: 10px 12px; border-radius: 10px; background: rgb(0 0 0 / .25); font-size: 1rem; }
+.lv-sim-score strong { font-size: 1.4rem; color: #fff; }
+.lv-point input.sim-ad:checked + span { text-decoration: none; }
+
+/* Tablas de vocabulario: tocar para oír + ocultar traducción */
+.lv-table-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: .74rem; color: rgb(148 163 184); margin: 1rem 0 -0.6rem; }
+.lv-table-bar .lv-link { font-size: .74rem; }
+.lv-say-cell { cursor: pointer; transition: background .15s; }
+.lv-say-cell::after { content: "🔊"; font-size: .62rem; margin-left: 6px; opacity: .45; }
+.lv-say-cell:hover { background: rgb(255 255 255 / .06); }
+.lv-say-cell.playing { background: rgb(198 48 53 / .28); }
+.lv-say-cell.playing::after { opacity: 1; }
+.lv-vocab-table.hide-es tbody td:nth-child(2) { cursor: pointer; }
+.lv-vocab-table.hide-es tbody tr:not(.peek) td:nth-child(2) { color: transparent; text-shadow: 0 0 9px rgb(226 232 240 / .55); user-select: none; }
+.lv-vocab-table.hide-es tbody tr:not(.peek) td:nth-child(2) * { color: transparent; }

@@ -36,8 +36,7 @@ function createProfile(name) {
   profiles.push(name);
   saveProfiles(profiles);
   setActiveProfile(name);
-  const fresh = { ...defaultState, startDate: today() };
-  localStorage.setItem(profileStateKey(name), JSON.stringify(fresh));
+  localStorage.setItem(profileStateKey(name), JSON.stringify(freshState()));
   return { ok: true };
 }
 
@@ -81,16 +80,22 @@ const defaultState = {
   lastStudyDate: null
 };
 
+// Copia profunda de los valores por defecto: cada perfil necesita sus propios
+// arrays/objetos (si se compartieran, un perfil nuevo heredaría el progreso de otro).
+function freshState() {
+  return { ...JSON.parse(JSON.stringify(defaultState)), startDate: today() };
+}
+
 function loadState() {
   const active = getActiveProfile();
   if (!active) return null;
   try {
     const raw = localStorage.getItem(profileStateKey(active));
-    if (!raw) return { ...defaultState, startDate: today() };
+    if (!raw) return freshState();
     const s = JSON.parse(raw);
-    return { ...defaultState, ...s };
+    return { ...freshState(), ...s };
   } catch (e) {
-    return { ...defaultState, startDate: today() };
+    return freshState();
   }
 }
 function saveState() {
@@ -325,6 +330,14 @@ const routes = [
   { match: /^\/grammar\/(\d+)$/,          handler: renderGrammarTopic,   tab: 'days' },
   { match: /^\/exam$/,                    handler: renderExamInfo,       tab: 'me' },
   { match: /^\/conversation$/,            handler: renderConversation,   tab: 'home' },
+  // Práctica oral (js/oral.js se carga después: se llama de forma diferida)
+  { match: /^\/oral$/,                    handler: () => renderOralHub(),            tab: 'home' },
+  { match: /^\/oral\/intervija$/,         handler: () => renderOralInterview(),      tab: 'home' },
+  { match: /^\/oral\/intervija\/([\w-]+)$/, handler: t => renderOralInterview(t),    tab: 'home' },
+  { match: /^\/oral\/atteli$/,            handler: () => renderOralImages(),         tab: 'home' },
+  { match: /^\/oral\/atteli\/([\w-]+)$/,  handler: id => renderOralImages(id),       tab: 'home' },
+  { match: /^\/oral\/jautajumi$/,         handler: () => renderOralQuestions(),      tab: 'home' },
+  { match: /^\/oral\/eksamens$/,          handler: () => renderOralExam(),           tab: 'home' },
   { match: /^\/profiles$/,                handler: renderProfilesPage,   tab: 'me' },
   { match: /^\/downloads$/,               handler: renderDownloadsPage,  tab: 'me' }
 ];
@@ -342,9 +355,13 @@ function route() {
     state = loadState();
   }
   if (!state) {
-    state = loadState() || { ...defaultState, startDate: today() };
+    state = loadState() || freshState();
   }
   renderProfilePill();
+
+  // Al cambiar de pantalla se corta cualquier audio o grabación en curso
+  stopSpeaking();
+  if (typeof oralCleanup === 'function') oralCleanup();
 
   const hash = (location.hash || '#/').slice(1);
   for (const r of routes) {
@@ -458,12 +475,22 @@ function renderHome() {
             <div class="font-semibold text-sm">Conversación</div>
             <div class="text-xs text-slate-400 mt-0.5">Modo real</div>
           </a>
+          <a href="#/oral" class="card-action col-span-2">
+            <div class="flex items-center gap-3">
+              <div class="text-2xl">🎙️</div>
+              <div class="flex-1">
+                <div class="font-semibold text-sm">Práctica oral</div>
+                <div class="text-xs text-slate-400 mt-0.5">Entrevista, imágenes y preguntas, como en el examen</div>
+              </div>
+              <div class="text-slate-500">›</div>
+            </div>
+          </a>
           <a href="#/exam" class="card-action col-span-2">
             <div class="flex items-center gap-3">
               <div class="text-2xl">🎯</div>
               <div class="flex-1">
                 <div class="font-semibold text-sm">Examen A2 oficial</div>
-                <div class="text-xs text-slate-400 mt-0.5">Estructura, criterios, qué evaluan</div>
+                <div class="text-xs text-slate-400 mt-0.5">Estructura 2026, puntuación y consejos</div>
               </div>
               <div class="text-slate-500">›</div>
             </div>
@@ -955,7 +982,8 @@ function renderQuizQuestion() {
     }).join('');
   } else if (q.type === 'fill_blank' || q.type === 'translate' || q.type === 'short_answer') {
     const val = s.answers[s.index] ?? '';
-    inputHtml = `<input type="text" id="q-input" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-base focus:outline-none focus:border-lvred" placeholder="Tu respuesta…" value="${escapeHtml(val)}" autocapitalize="off" autocorrect="off" />`;
+    inputHtml = `<div id="q-typed"><input type="text" id="q-input" class="lv-in lv-in-full" style="padding:12px 14px" placeholder="Tu respuesta…" value="${escapeHtml(val)}" ${INPUT_ATTRS} /></div>
+      <div class="text-xs text-slate-500">Los signos diacríticos cuentan: usa las teclas de arriba si tu teclado no los tiene.</div>`;
   } else if (q.type === 'true_false') {
     const a = s.answers[s.index];
     inputHtml = `
@@ -1001,7 +1029,15 @@ function renderQuizQuestion() {
     });
   });
   const input = document.getElementById('q-input');
-  if (input) input.addEventListener('input', e => s.answers[s.index] = e.target.value);
+  if (input) {
+    const typed = document.getElementById('q-typed');
+    typed.insertBefore(makeKeypad(typed), input);
+    input.addEventListener('input', e => s.answers[s.index] = e.target.value);
+    input.addEventListener('keydown', e => {
+      if (e.key !== 'Enter') return;
+      (document.getElementById('q-next') || document.getElementById('q-submit'))?.click();
+    });
+  }
 
   document.getElementById('q-prev')?.addEventListener('click', () => { s.index--; renderQuizQuestion(); });
   document.getElementById('q-next')?.addEventListener('click', () => { s.index++; renderQuizQuestion(); });
@@ -1013,15 +1049,17 @@ function submitQuiz() {
   let score = 0;
   const results = s.data.questions.map((q, i) => {
     const given = s.answers[i];
-    let correct = false;
+    let correct = false, status = null;
     if (q.type === 'multiple_choice') correct = given === q.answer;
     else if (q.type === 'true_false') correct = given === q.answer;
     else if (q.type === 'fill_blank' || q.type === 'translate' || q.type === 'short_answer') {
-      const accepted = Array.isArray(q.answer) ? q.answer : [q.answer];
-      correct = accepted.some(a => normalize(String(given || '')) === normalize(String(a)));
+      // ok · diacritics (solo fallan los signos) · close (una letra) · wrong · empty
+      const accepted = (Array.isArray(q.answer) ? q.answer : [q.answer]).map(String);
+      status = LVBlocks.checkAnswer(String(given || ''), accepted).status;
+      correct = status === 'ok';
     }
     if (correct) score++;
-    return { correct, given, expected: q.answer, q };
+    return { correct, status, given, expected: q.answer, q };
   });
 
   const attempt = {
@@ -1036,10 +1074,6 @@ function submitQuiz() {
   saveState();
 
   renderQuizResults(results, score);
-}
-
-function normalize(s) {
-  return s.toLowerCase().trim().replace(/\s+/g, ' ').replace(/[.,!?]$/g, '');
 }
 
 function renderQuizResults(results, score) {
@@ -1061,18 +1095,23 @@ function renderQuizResults(results, score) {
       expectedStr = Array.isArray(q.answer) ? q.answer.join(' / ') : q.answer;
       givenStr = givenStr || '— (sin responder)';
     }
+    const nearly = r.status === 'diacritics' || r.status === 'close';
+    const nearlyMsg = r.status === 'diacritics'
+      ? 'Las letras están bien: solo fallan los signos diacríticos (ā, č, ē, ģ, ī, ķ, ļ, ņ, š, ū, ž). En el examen cuenta como falta de ortografía.'
+      : r.status === 'close' ? 'Muy cerca: falla una letra o una terminación.' : '';
     return `
-      <div class="bg-white/5 rounded-xl p-4 border ${r.correct ? 'border-emerald-500/30' : 'border-red-500/30'}">
+      <div class="bg-white/5 rounded-xl p-4 border ${r.correct ? 'border-emerald-500/30' : nearly ? 'border-amber-500/40' : 'border-red-500/30'}">
         <div class="flex items-start gap-2 mb-2">
-          <span class="text-xl">${r.correct ? '✅' : '❌'}</span>
+          <span class="text-xl">${r.correct ? '✅' : nearly ? '🟡' : '❌'}</span>
           <div class="flex-1">
             <div class="text-xs uppercase text-slate-400 mb-1">Pregunta ${i + 1}</div>
             <div class="font-medium text-sm">${escapeHtml(q.question)}</div>
           </div>
         </div>
         <div class="text-xs space-y-1 pl-7">
-          <div><span class="text-slate-400">Tu respuesta:</span> <span class="${r.correct ? 'text-emerald-300' : 'text-red-300'}">${escapeHtml(String(givenStr))}</span></div>
+          <div><span class="text-slate-400">Tu respuesta:</span> <span class="${r.correct ? 'text-emerald-300' : nearly ? 'text-amber-300' : 'text-red-300'}">${escapeHtml(String(givenStr))}</span></div>
           ${!r.correct ? `<div><span class="text-slate-400">Correcta:</span> <span class="text-emerald-300">${escapeHtml(String(expectedStr))}</span></div>` : ''}
+          ${nearlyMsg ? `<div class="text-amber-300">${nearlyMsg}</div>` : ''}
           ${q.explanation ? `<div class="mt-1 text-slate-300 italic">💡 ${escapeHtml(q.explanation)}</div>` : ''}
         </div>
       </div>
@@ -1084,8 +1123,8 @@ function renderQuizResults(results, score) {
       <div class="text-center py-6">
         <div class="text-6xl mb-3">${passed ? '🎉' : '💪'}</div>
         <div class="text-3xl font-bold">${score}/${total}</div>
-        <div class="text-lg text-slate-300 mt-1">${pct}% · ${passed ? 'Aprobado A2' : 'Sigue practicando'}</div>
-        <div class="text-xs text-slate-500 mt-2">Necesitas ≥60% en cada parte del examen real</div>
+        <div class="text-lg text-slate-300 mt-1">${pct}% · ${passed ? '¡Superado!' : 'Sigue practicando'}</div>
+        <div class="text-xs text-slate-500 mt-2">En el examen real necesitas el 60 % (9 de 15 puntos) en cada parte</div>
       </div>
 
       <div>
@@ -1296,8 +1335,19 @@ async function renderConversation() {
           <code class="block bg-ink-900 rounded-lg p-3 text-sm text-amber-300 mt-3">"Modo conversación día N"</code>
           <p class="text-xs text-slate-400 mt-3">Yo te respondo SOLO en letón. Al terminar te paso reporte de errores.</p>
         </div>
+        <a href="#/oral" class="card-action block">
+          <div class="flex items-center gap-3">
+            <div class="text-2xl">🎙️</div>
+            <div class="flex-1">
+              <div class="font-semibold text-sm">¿Quieres ensayar el examen oral?</div>
+              <div class="text-xs text-slate-400 mt-0.5">Entrevista, imágenes y preguntas con grabadora y simulacro</div>
+            </div>
+            <div class="text-slate-500">›</div>
+          </div>
+        </a>
         <article class="prose-lesson">${marked.parse(body)}</article>
       </div>`;
+    enhanceContent(app.querySelector('.prose-lesson'), 'conversacion/instrucciones.md');
   } catch (e) { renderError(e); }
 }
 

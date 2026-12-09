@@ -1,93 +1,173 @@
-# Examen oficial A2 de letón — Valsts valodas prasmes pārbaude
+# Examen A2 de letón — guía actualizada (formato 2026)
 
-Examen administrado por **VISC** (Valsts izglītības satura centrs) bajo el marco legal de la Ley de Lengua Estatal. Aprobarlo a nivel **A2 (pamata līmenis 2. pakāpe)** es **requisito obligatorio** para solicitar el permiso de residencia permanente o el estatus de residente permanente UE.
+**Valsts valodas prasmes pārbaude, pamata līmenis (A2).** Es el examen oficial de lengua letona que se exige, entre otras cosas, para la residencia permanente. Esta guía sigue el **programa oficial de 2026** publicado por VIAA (*Valsts izglītības attīstības aģentūra*), con sus tareas de muestra y criterios de evaluación.
 
-## Las 4 partes del examen
+## El examen de un vistazo
 
-| Parte | Habilidad | Duración aprox. | Qué se evalúa |
+| Parte | Tiempo | Cómo se hace | Puntos |
 |---|---|---|---|
-| 1 | Klausīšanās (Comprensión auditiva) | ~25 min | Audios cortos cotidianos + preguntas opción múltiple |
-| 2 | Lasīšana (Lectura) | ~30 min | Textos breves (anuncios, formularios, cartas cortas) + preguntas |
-| 3 | Rakstīšana (Escritura) | ~30 min | Rellenar un formulario + carta corta sobre tema cotidiano |
-| 4 | Runāšana (Expresión oral) | ~15 min | Entrevista 1-a-1 con examinador |
+| 🎧 **Klausīšanās** — escucha | 25 min | En ordenador | 15 |
+| 📖 **Lasītprasme** — lectura | 30 min | En ordenador | 15 |
+| ✍️ **Rakstītprasme** — escritura | 35 min | A mano, en papel | 15 |
+| 🗣️ **Runātprasme** — oral | 10–15 min | Individual: presencial o por videoconferencia | 15 |
 
-**Total: ~1.5 a 2 horas.**
+- **Total: 60 puntos.** Cada parte vale lo mismo.
+- **Se aprueba con un mínimo de 9 puntos (60 %) en CADA parte.** Una parte fuerte no compensa una floja: con 8 en una sola parte, el examen está suspendido.
+- Solo te evalúan si haces **las cuatro partes**.
 
-## Criterio crítico: 60% en CADA parte
+> 💡 Por eso el curso entrena las cuatro destrezas, con más peso en **escribir** y **hablar**, que son las que más cuestan.
 
-No basta con un promedio del 60%. Si fallas una sola sección, el examen completo se considera reprobado. Esto significa:
-- No puedes "compensar" una parte débil con otras fuertes.
-- Hay que entrenar las **4 habilidades por igual**, especialmente escritura y oral (que el usuario indicó como más débiles).
+## 🎧 Parte 1 — Klausīšanās (25 min, 15 puntos)
 
-## Detalle por parte
+Todo se oye **dos veces**. Primero lees las preguntas, luego escuchas.
 
-### 1. Klausīšanās (Auditiva)
-- Diálogos cortos y monólogos sobre temas familiares.
-- Preguntas: opción múltiple, completar información, verdadero/falso.
-- Temas típicos: indicaciones, anuncios públicos, conversaciones telefónicas, pedidos en tiendas/restaurantes.
+| Tarea | Qué oyes | Qué haces | Puntos |
+|---|---|---|---|
+| 1 | **6 anuncios** (radio, tienda, estación, cine…) | Una pregunta por anuncio: marcas 1 de 3 respuestas | 6 |
+| 2 | **Una conversación** | 4 afirmaciones: *Jā* (correcta) o *Nē* (incorrecta) | 4 |
+| 3 | **5 diálogos cortos** | 5 frases a las que les falta una palabra o un número; la eliges de una lista de 9 (sobran 4) | 5 |
 
-### 2. Lasīšana (Lectura)
-- Textos: anuncios, recetas, horarios, e-mails personales, notas, formularios oficiales sencillos.
-- Preguntas: encontrar información específica, comprensión global, opción múltiple.
-- Texto más complejo: alrededor de 200-300 palabras.
+**La trampa típica:** en el audio se dicen varias fechas, horas o lugares y solo uno responde a la pregunta. Ejemplo oficial: la película se estrena el *11 de junio*, pero las entradas se venden desde el *1 de junio*.
 
-### 3. Rakstīšana (Escritura)
-- **Tarea 1**: Rellenar un formulario (anketa) con tus datos personales: nombre, apellido, fecha de nacimiento, dirección, profesión, teléfono, e-mail, estado civil, etc.
-- **Tarea 2**: Escribir una **carta o nota corta** (~50-80 palabras) sobre un tema cotidiano: invitar a alguien, pedir disculpas, agradecer, preguntar información, dejar una nota a un vecino, escribir a un amigo.
+👉 Practica con audio real en el [Día 29](#/day/29).
 
-### 4. Runāšana (Oral)
-La entrevista tiene 3 sub-tareas:
+## 📖 Parte 2 — Lasītprasme (30 min, 15 puntos)
 
-1. **Responder ~10 preguntas sobre ti mismo**: nombre, edad, familia, trabajo/estudios, dónde vives, qué te gusta, hobbies, rutina diaria.
-2. **Describir una situación cotidiana** que te muestren (o que el examinador plantee): pedir comida, comprar un boleto, ir al médico, alquilar un apartamento.
-3. **Describir una imagen** y dar tu opinión sobre ella en frases simples.
+| Tarea | Qué lees | Qué haces | Puntos |
+|---|---|---|---|
+| 1 | **4 textos cortos** (anuncio, nota de trabajo, invitación, artículo breve) | En cada uno, marcas cuál de 3 afirmaciones es la correcta | 4 |
+| 2 | **6 situaciones** de personas y varios anuncios | A cada situación le asignas el anuncio que le sirve | 6 |
+| 3 | **Un texto de unas 100 palabras con 5 huecos** | Para cada hueco eliges 1 de 3 palabras | 5 |
 
-## Temas obligatorios (vocabulario y conversación)
+**La trampa típica:** la afirmación falsa cambia un solo detalle (el día, el precio, quién hace qué) o usa las mismas palabras del texto para decir otra cosa.
 
-Según el marco oficial, debes manejarte en estos dominios:
+👉 Practica las tres tareas en el [Día 30](#/day/30).
 
-- **Yo y mi familia** (ģimene)
-- **Vivienda y vida cotidiana** (mājoklis, ikdiena)
-- **Trabajo y estudios** (darbs, mācības)
-- **Salud y cuerpo** (veselība, ķermenis)
-- **Comida y bebida** (ēdiens, dzērieni)
-- **Compras y servicios** (iepirkšanās, pakalpojumi)
-- **Tiempo libre y hobbies** (brīvais laiks, vaļasprieki)
-- **Viajes y transporte** (ceļošana, transports)
-- **Clima y naturaleza** (laikapstākļi, daba)
-- **Ciudad y orientación** (pilsēta, virzieni)
+## ✍️ Parte 3 — Rakstītprasme (35 min, 15 puntos)
 
-## Temas gramaticales obligatorios
+Se escribe **a mano**, con bolígrafo azul o negro.
 
-- Pronombres personales, posesivos y demostrativos
-- Sustantivos: **6 declinaciones** + 7 casos (uso básico: nominativo, genitivo, dativo, acusativo, locativo en contextos comunes)
-- Adjetivos: concordancia con sustantivos (género, número, caso)
-- Verbos: **3 grupos de conjugación**, presente, pasado simple (pagātne), futuro (nākotne)
-- Verbos modales: **var, drīkst, vajag, gribēt, mācēt**
-- Negación con **ne-**
-- Preguntas: **vai…?, kas?, kur?, kad?, kā?, kāpēc?, cik?, cikos?**
-- Preposiciones más comunes con caso correcto: **uz, no, ar, pa, pie, par, pēc, pirms, līdz**
-- Numerales (cardinales y ordinales)
-- Hora, fecha, días de la semana, meses
+| Tarea | Qué te dan | Qué escribes | Puntos |
+|---|---|---|---|
+| 1 | La **tarjeta de visita** de una persona y unas imágenes de su vida | Un texto seguido sobre ella: profesión, lugar de trabajo, familia, domicilio, afición y cómo contactarla. **Mínimo 30 palabras** | 4 |
+| 2 | **5 titulares** con una palabra entre paréntesis en su forma básica | Esa palabra en la forma correcta: *visai ___ (vasara)* → *vasarai* | 5 |
+| 3 | Una situación y **5 puntos de plan** | Un e-mail, carta, invitación o anuncio que cumpla los 5 puntos. **35 palabras** | 6 |
 
-## Extras requeridos para residencia permanente
+Lo que se valora (criterios oficiales): que respondas a **todo** lo que se pide, que el texto esté **conectado** y se entienda, que el vocabulario alcance, que respetes el tipo de texto (saludo y despedida en una carta) y que los errores no impidan entender.
 
-Además del A2 lingüístico, para residencia permanente se exige también:
+```ejemplo
+# Así es un modelo oficial de la tarea 1 (30 palabras)
+Sabīne Fogele ir ārste. | Sabīne Fogele es médica.
+Viņa strādā Salaspils Medicīnas centrā. | Trabaja en el Centro Médico de Salaspils.
+Sabīnei ir vīrs un divi bērni: dēls un meita. | Sabīne tiene marido y dos hijos: un hijo y una hija.
+Sabīnes ģimene dzīvo Rīgā, Alojas ielā. | La familia de Sabīne vive en Riga, en la calle Alojas.
+Brīvajā laikā Sabīnei patīk skriet kopā ar draudzeni. | En su tiempo libre a Sabīne le gusta correr con una amiga.
+```
 
-- Conocimientos básicos de **historia de Letonia** (Vēstures pamatzināšanas).
-- Conocimiento del **himno nacional letón** ("Dievs, svētī Latviju!") — saber recitarlo.
+👉 Tareas 1 y 2 en el [Día 27](#/day/27) · tarea 3 en el [Día 31](#/day/31) · parte escrita completa en el [Día 39](#/day/39) · todos los tipos de texto en [Tipos de texto de la tarea 3](#/grammar/32).
 
-> Estos dos componentes están **fuera del A2 lingüístico** pero se evalúan en una prueba paralela para PR. Los cubriremos en las semanas 5-6 con un módulo aparte.
+## 🗣️ Parte 4 — Runātprasme (10–15 min, 15 puntos)
 
-## Cómo apruebas
+Entras a solas con el examinador (o por videoconferencia).
 
-- Tasa de aprobación: **60% en cada parte**.
-- Si fallas, puedes volver a presentarte (hay tasa estatal, ~30-50 EUR según fuente y categoría).
-- El certificado es **válido indefinidamente** una vez aprobado.
+| Tarea | Qué pasa | Puntos |
+|---|---|---|
+| 1 | **Entrevista:** el examinador te hace 9–10 preguntas sobre ti, las compras, el tiempo libre, los viajes… Respondes con **frases completas** | 12 (junto con la tarea 2) |
+| 2 | **Dos imágenes:** «*Aprakstiet attēlus (personas, darbības, vietu, laiku u.c.)! Runājiet pilnos teikumos!*» — describes personas, acciones, lugar y tiempo | |
+| 3 | **Tres anuncios** a los que les falta un dato: «*Uzziniet datumu! / laiku! / stāvu!*» — formulas la pregunta con una frase completa | 3 |
+
+Lo que se valora: que entiendas las preguntas, que contestes con frases completas y precisas, que sepas describir, que des tu opinión y la justifiques brevemente, que hables sin ayuda y que los errores no impidan entenderte.
+
+```ejemplo
+# Preguntas de muestra del programa oficial
+Kāds ir jūsu vārds un uzvārds? | ¿Cuál es su nombre y apellido?
+Cik ilgi jūs jau dzīvojat šajā vietā? | ¿Cuánto tiempo lleva viviendo en este lugar?
+Kur jūs pērkat pārtikas produktus? | ¿Dónde compra usted los alimentos?
+Ko jūs darāt vakaros pēc darba? | ¿Qué hace por las tardes después del trabajo?
+Kurš sporta veids jums patīk? Kāpēc? | ¿Qué deporte le gusta? ¿Por qué?
+Uz kurieni jūs esat ceļojis? | ¿Adónde ha viajado usted? | a una mujer: *ceļojusi*
+Kas jums ceļojumā vislabāk patika? Kāpēc? | ¿Qué fue lo que más le gustó del viaje? ¿Por qué?
+```
+
+👉 Entrena con grabadora, audio y simulacro en la [Práctica oral](#/oral). Técnica en el [Día 32](#/day/32) (entrevista) y el [Día 33](#/day/33) (imágenes y preguntas).
+
+## Las órdenes que verás en el examen
+
+Las consignas están **solo en letón**. Estas ocho las destaca el propio programa oficial:
+
+```practica
+# ¿Qué te están pidiendo?
+> Elige el significado de cada orden.
+Klausieties! ?? *¡Escuchen! | ¡Lean! | ¡Respondan!
+Lasiet! ?? ¡Escriban! | *¡Lean! | ¡Elijan!
+Rakstiet! ?? *¡Escriban! | ¡Escuchen! | ¡Pregunten!
+Atbildiet! ?? ¡Marquen! | ¡Lean! | *¡Respondan!
+Ievelciet tukšajā vietā! ?? *Arrastren (la palabra) al hueco | Escriban su nombre | Marquen la casilla vacía
+Atzīmējiet pareizo atbildi! ?? Repitan la respuesta | *Marquen la respuesta correcta | Escriban la respuesta
+Uzdodiet jautājumu! ?? Respondan a la pregunta | Lean la pregunta | *Hagan una pregunta
+Izvēlieties atbilstošo! ?? *Elijan lo que corresponde | Escriban lo contrario | Escuchen otra vez
+Apgalvojums ir pareizs (Jā) vai nepareizs (Nē). ?? La pregunta es fácil o difícil | *La afirmación es correcta o incorrecta | El anuncio es nuevo o antiguo
+Četras atbildes ir liekas. ?? Hay cuatro respuestas correctas | Faltan cuatro respuestas | *Sobran cuatro respuestas
+```
+
+## El día del examen
+
+Según las normas del programa oficial:
+
+1. Al entrar enseñas un **documento de identidad válido**.
+2. Te dan un **código** para identificarte en el ordenador y hacer la escucha y la lectura.
+3. Después reparten las hojas de escritura; en cada una escribes tu código. Bolígrafo **azul o negro**.
+4. El oral es **de uno en uno**, por turno, y vuelves a enseñar el documento.
+5. El **móvil y el reloj inteligente** se quedan en la bolsa. Solo se usan los materiales que te dan.
+6. Si hay un problema técnico, se acuerda otra fecha con la comisión.
+7. Quien incumple las normas es expulsado, no se le evalúa y no puede repetir hasta pasados **6 meses**.
+
+## Temas que pueden salir
+
+El programa oficial delimita los temas de todas las tareas:
+
+| Bloque | Incluye |
+|---|---|
+| **Datos personales** | nombre, dirección, teléfono, fecha de nacimiento, nacionalidad, estado civil; familia; vivienda y alrededores |
+| **Estudios y trabajo** | escuela, cursos, idiomas; profesión, horario, lugar de trabajo, tareas, viajes de trabajo |
+| **Vida diaria** | días, meses, estaciones, el tiempo, la hora; tareas de casa, mascotas; comidas |
+| **Tiempo libre** | descanso, aficiones, cine/teatro/museo, naturaleza; fiestas familiares y del calendario, fiestas nacionales; regalos; deporte; viajes |
+| **Servicios** | compras (alimentos, ropa, tallas, colores); café y restaurante; salud, médico y farmacia; peluquería, reparaciones, correos, banco; transporte |
+
+## Inscripción, tasas y resultados
+
+> ⚠️ Estos datos administrativos cambian. Los recogí de fuentes públicas a finales de 2026: **confírmalos en la web oficial antes de inscribirte.**
+
+- **Quién lo organiza:** hasta finales de 2026, VIAA. **Desde enero de 2027** la organización pasa a la *Latviešu valodas aģentūra* (LVA); según lo anunciado, el formato del examen no cambia.
+- **Dónde:** Rīga, Daugavpils, Rēzekne, Liepāja y Ventspils.
+- **Inscripción:** con al menos 7 días laborables de antelación.
+- **Tasa:** subió en 2026 y las fuentes no coinciden (entre 52 y 72 €). Mira la cifra vigente al inscribirte.
+- **Resultados:** a partir del 7.º día laborable.
+- **Repetir:** si suspendes puedes volver a presentarte sin periodo de espera (los 6 meses solo se aplican tras una expulsión).
+
+## Residencia permanente: qué se pide
+
+> ⚠️ Confírmalo en PMLP (*Pilsonības un migrācijas lietu pārvalde*), que es quien decide.
+
+Según la nueva Ley de Inmigración, en vigor desde septiembre de 2026, para la residencia permanente se pide, en resumen: 5 años de residencia continuada, **letón A2**, medios económicos suficientes y haber completado un **curso de cultura e historia de Letonia**.
+
+**No** hay que examinarse de historia ni recitar el himno para la residencia: eso pertenece al examen de **naturalización** (ciudadanía). En este curso, la [cultura e historia](#/grammar/36) y el [himno](#/grammar/38) están como cultura general y como lectura en letón.
+
+## Qué ha cambiado en esta guía
+
+Las primeras versiones de este curso describían un formato antiguo. Esto es lo corregido:
+
+| Antes decía | El formato real de 2026 |
+|---|---|
+| Rellenar un formulario (*anketa*) | No existe esa tarea. La tarea 1 es **describir a una persona** (30 palabras) |
+| Carta de 50–80 palabras | **35 palabras** con 5 puntos de plan |
+| — | Nueva tarea 2 de escritura: **palabra entre paréntesis en la forma correcta** |
+| Oral: una imagen, hablar de tu pasado y hacer 2 preguntas al examinador | **Dos imágenes** para describir + **3 preguntas sobre anuncios** con un dato que falta |
+| Escucha y lectura genéricas | Tareas fijas y **en ordenador** (ver tablas de arriba) |
+| Examen de historia e himno para la residencia | Curso de cultura e historia; el examen es para la ciudadanía |
 
 ## Fuentes
 
-- VISC (Valsts izglītības satura centrs): https://www.visc.gov.lv/en/state-language-proficiency-testing
-- PMLP (Pilsonības un migrācijas lietu pārvalde): https://www.pmlp.gov.lv/en/examinations-determined-citizenship-law
-- Latviešu valodas aģentūra: https://valoda.lv/
-- Reglamento oficial: https://likumi.lv/ta/id/330669
+- Programa oficial del examen y materiales de práctica (VIAA): [viaa.gov.lv/lv/parbaudes-programma](https://www.viaa.gov.lv/lv/parbaudes-programma)
+- Requisitos de residencia (PMLP): [pmlp.gov.lv](https://www.pmlp.gov.lv/lv)
+- Materiales gratuitos de letón para adultos (LVA): [maciunmacies.valoda.lv](https://maciunmacies.valoda.lv/maci/pieaugusajiem)

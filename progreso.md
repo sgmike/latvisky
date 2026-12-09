@@ -34,20 +34,20 @@
 | 24 | Comparativos y superlativos | | | |
 | 25 | Conectores | | | |
 | 26 | Imperativo y frases sociales | | | |
-| 27 | Escritura: formularios | | | |
+| 27 | Escritura: tareas 1 y 2 | | | |
 | 28 | Quiz Semana 4 | | | |
-| 29 | Listening drill | | | |
-| 30 | Reading drill | | | |
-| 31 | Writing drill | | | |
-| 32 | Speaking — 10 preguntas | | | |
-| 33 | Speaking — imágenes | | | |
+| 29 | Escucha: las 3 tareas | | | |
+| 30 | Lectura: las 3 tareas | | | |
+| 31 | Escritura: tarea 3 | | | |
+| 32 | Oral: la entrevista | | | |
+| 33 | Oral: imágenes y preguntas | | | |
 | 34 | SIMULACRO 1 | | | |
 | 35 | Revisión simulacro + Quiz Semana 5 | | | |
-| 36 | Áreas débiles + Historia LV | | | |
+| 36 | Áreas débiles + fiestas | | | |
 | 37 | SIMULACRO 2 | | | |
-| 38 | Himno + historia | | | |
+| 38 | Letonia: país y cultura | | | |
 | 39 | Escritura intensiva | | | |
-| 40 | Speaking final + repaso | | | |
+| 40 | Oral final + repaso | | | |
 
 ## Notas de quizzes semanales
 
@@ -63,8 +63,8 @@
 
 | Simulacro | Klausīšanās | Lasīšana | Rakstīšana | Runāšana | ¿Aprobaría? |
 |---|---|---|---|---|---|
-| #1 (día 34) | / 100 | / 100 | / 100 | / 100 | |
-| #2 (día 37) | / 100 | / 100 | / 100 | / 100 | |
+| #1 (día 34) | / 15 | / 15 | / 15 | / 15 | |
+| #2 (día 37) | / 15 | / 15 | / 15 | / 15 | |
 
 > Recuerda: para aprobar el A2 real necesitas **≥60% en CADA parte**, no promedio.
 
