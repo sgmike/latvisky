@@ -88,6 +88,11 @@ const AUDIO_LESSONS = [
   { day: 3, title: "Día 3 · La rutina diaria", topic: "Verbos como strādāt y runāt, el lugar sin preposición, tu día y la hora", file: "audiolecciones/dia-03.mp3", minutes: 26 },
   { day: 4, title: "Día 4 · Trabajo y estudios", topic: "Verbos como lasīt y gribēt, mācīties, profesiones y lugares de trabajo", file: "audiolecciones/dia-04.mp3", minutes: 28 },
   { day: 5, title: "Día 5 · Comida y bebida", topic: "Verbos irregulares (iet, ēst, dzert, pirkt), alimentos y frases del restaurante", file: "audiolecciones/dia-05.mp3", minutes: 29 },
+  { day: 6, title: "Día 6 · Números, hora y fechas", topic: "Contar hasta mil, precios, la hora, los días, los meses y tu cumpleaños", file: "audiolecciones/dia-06.mp3", minutes: 29 },
+  { day: 7, title: "Día 7 · Repaso de la semana 1", topic: "Preguntas de los seis primeros días y tu presentación completa", file: "audiolecciones/dia-07.mp3", minutes: 24 },
+  { day: 8, title: "Día 8 · El acusativo y la casa", topic: "Sujeto y objeto, uz + acusativo, la vivienda y los muebles", file: "audiolecciones/dia-08.mp3", minutes: 24 },
+  { day: 9, title: "Día 9 · El genitivo y el cuerpo", topic: "«De», nav + genitivo, preposiciones, el cuerpo y el médico", file: "audiolecciones/dia-09.mp3", minutes: 24 },
+  { day: 10, title: "Día 10 · El dativo y tus gustos", topic: "«A quién», patīk y garšo, la edad y lo que te gusta hacer", file: "audiolecciones/dia-10.mp3", minutes: 25 },
 ];
 
 const GRAMMAR_TOPICS = [
