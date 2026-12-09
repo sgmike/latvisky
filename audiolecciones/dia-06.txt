@@ -1,0 +1,293 @@
+@titulo Latvisky · Día 6 · Números, hora y fechas
+# Guion de la audio-lección del día 6. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día seis de Latvisky.
+Hoy toca la lección más práctica de la semana: los números, la hora, los días, los meses y las fechas. Los vas a necesitar en las tiendas, en el transporte y en cualquier trámite. Y en el examen te pueden preguntar tu fecha de nacimiento o tu horario.
+Es mucha información, así que no intentes memorizarlo todo hoy. Escucha, repite en voz alta en cada pausa, y vuelve a oír esta lección otro día.
+
+== Repaso rápido
+Primero, un repaso del día cinco. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Yo voy, tú vas, nosotros vamos. | es eju, tu ej, mēs ejam
+? Yo como, tú comes, nosotros comemos. | es ēdu, tu ēd, mēs ēdam
+? Quiero un café con leche, por favor. | Es gribu kafiju ar pienu, lūdzu.
+? ¿Cuánto cuesta? | Cik tas maksā?
+? La cuenta, por favor. | Rēķinu, lūdzu!
+
+== Del uno al diez
+Empezamos a contar. Repite cada número.
+>>> Uno. | viens
+>>> Dos. | divi
+>>> Tres. | trīs
+>>> Cuatro. | četri
+>>> Cinco. | pieci
+>>> Seis. | seši
+>>> Siete. | septiņi
+>>> Ocho. | astoņi
+>>> Nueve. | deviņi
+>>> Diez. | desmit
+Ahora todos seguidos, en dos grupos.
+>> viens, divi, trīs, četri, pieci
+>> seši, septiņi, astoņi, deviņi, desmit
+Y el cero se dice:
+>> nulle
+Los números que acabas de oír son la forma masculina. Del uno al nueve, casi todos tienen también una forma femenina, y hay que usar la que corresponde a la palabra que sigue. La masculina termina en i. La femenina termina en as.
+>>> Dos hermanos. | divi brāļi
+>>> Dos hermanas. | divas māsas
+>>> Cuatro hijos y cuatro hijas. | četri dēli un četras meitas
+>>> Cinco hijas. | piecas meitas
+Hay dos que no cambian nunca: «tres» y «diez».
+
+== Del once al veinte
+Del once al diecinueve, todos se forman igual: el número, y un final que significa algo así como «sobre diez». Escucha cómo terminan.
+>>> Once. | vienpadsmit
+>>> Doce. | divpadsmit
+>>> Trece. | trīspadsmit
+>>> Catorce. | četrpadsmit
+>>> Quince. | piecpadsmit
+>>> Dieciséis. | sešpadsmit
+>>> Diecisiete. | septiņpadsmit
+>>> Dieciocho. | astoņpadsmit
+>>> Diecinueve. | deviņpadsmit
+Y veinte es, literalmente, «dos dieces».
+>>> Veinte. | divdesmit
+
+== Decenas, cientos y miles
+Las demás decenas siguen la misma idea: tres dieces, cuatro dieces.
+>>> Treinta. | trīsdesmit
+>>> Cuarenta. | četrdesmit
+>>> Cincuenta. | piecdesmit
+>>> Sesenta. | sešdesmit
+>>> Setenta. | septiņdesmit
+>>> Ochenta. | astoņdesmit
+>>> Noventa. | deviņdesmit
+Para combinar, se dicen seguidos, de mayor a menor, y sin «y».
+>>> Veintiuno. | divdesmit viens
+>>> Treinta y ocho. | trīsdesmit astoņi
+>>> Cuarenta y cinco. | četrdesmit pieci
+Ahora los cientos y los miles.
+>>> Cien. | simts
+>>> Doscientos. | divi simti
+>>> Quinientos. | pieci simti
+>>> Mil. | tūkstotis
+>>> Dos mil. | divi tūkstoši
+>>> Ciento cuarenta y cinco. | simts četrdesmit pieci
+>>> Dos mil veintiséis. | divi tūkstoši divdesmit seši
+
+== Practica los números
+Ahora te toca a ti. Yo digo el número en español, y tú lo dices en letón.
+? Siete. | septiņi
+? Doce. | divpadsmit
+? Diecisiete. | septiņpadsmit
+? Veinticinco. | divdesmit pieci
+? Sesenta. | sešdesmit
+? Cien. | simts
+Ahora al revés, que es lo que te va a pasar en una tienda. Yo digo un número en letón, y tú piensas cuál es.
+> četrpadsmit
+[3]
+Catorce.
+> trīsdesmit divi
+[3]
+Treinta y dos.
+> deviņdesmit
+[3]
+Noventa.
+> seši simti
+[3]
+Seiscientos.
+Y para los precios, la moneda no cambia: se dice {eiro}.
+>>> Cinco euros. | pieci eiro
+>>> Veinte euros. | divdesmit eiro
+>>> Dos euros con cincuenta. | divi eiro un piecdesmit centi
+
+== Qué hora es
+Ahora la hora. «Reloj» se dice:
+> pulkstenis
+Y la pregunta «¿qué hora es?» es, literalmente, «¿cuánto es el reloj?».
+>> Cik ir pulkstenis?
+Para responder, se dice «el reloj es», y el número.
+>>> Son las ocho. | Pulkstenis ir astoņi.
+>>> Es la una. | Pulkstenis ir viens.
+>>> Son las tres. | Pulkstenis ir trīs.
+Ahora, cuidado con las medias horas, porque funcionan al revés que en español. En letón no se dice «las cinco y media». Se dice «media seis»: es decir, vamos a medio camino hacia las seis.
+>>> Son las cinco y media. | Pulkstenis ir pusseši.
+>>> Son las siete y media. | Pulkstenis ir pusastoņi.
+>>> Es la una y media. | Pulkstenis ir pusdivi.
+Recuerda: siempre se nombra la hora que viene, no la que ya pasó.
+Los cuartos de hora son más largos. Por ahora basta con que los reconozcas al oírlos.
+Las siete y cuarto:
+> ceturksnis pāri septiņiem
+Y las ocho menos cuarto:
+> bez ceturkšņa astoņi
+
+== A qué hora
+Para decir a qué hora haces algo, el número cambia su final. Ya lo viste el día tres. La pregunta es:
+>> Cikos?
+Y en la respuesta, el número termina en «os».
+>>> A la una. | vienos
+>>> A las dos. | divos
+>>> A las tres. | trijos
+>>> A las cuatro. | četros
+>>> A las cinco. | piecos
+>>> A las nueve. | deviņos
+>>> A las doce. | divpadsmitos
+>>> A las cinco y media. | pussešos
+>>> A las siete y media. | pusastoņos
+Y puedes añadir el momento del día.
+>>> A las nueve de la mañana. | deviņos no rīta
+>>> A las ocho de la noche. | astoņos vakarā
+>>> De madrugada, en la noche. | naktī
+>>> ¿A qué hora vas al trabajo? | Cikos tu ej uz darbu?
+>>> Voy al trabajo a las ocho. | Es eju uz darbu astoņos.
+
+== Los días de la semana
+Vamos con los días de la semana. Hay un truco: en letón, los días van numerados. El lunes es el «primer día», el martes el «segundo día», y así hasta el sábado. Todos terminan con la palabra «día», que se dice {diena}.
+>>> Lunes. | pirmdiena
+>>> Martes. | otrdiena
+>>> Miércoles. | trešdiena
+>>> Jueves. | ceturtdiena
+>>> Viernes. | piektdiena
+>>> Sábado. | sestdiena
+>>> Domingo. | svētdiena
+El domingo es la excepción: significa «día santo».
+Dos palabras que van con los días.
+>>> Hoy. | šodien
+>>> Mañana. | rīt
+>>> Hoy es lunes. | Šodien ir pirmdiena.
+Para decir «el lunes», hablando de un día concreto, se le quita la a final.
+>>> El lunes. | pirmdien
+>>> El martes. | otrdien
+>>> No trabajo el lunes. | Es nestrādāju pirmdien.
+Y para decir «los lunes», como costumbre, el final es más largo.
+>>> Los lunes. | pirmdienās
+>>> Los lunes trabajo en casa. | Pirmdienās es strādāju mājās.
+>>> Los sábados no trabajo. | Sestdienās es nestrādāju.
+Y una expresión completa, muy útil para hablar de tu horario.
+>>> De lunes a viernes. | no pirmdienas līdz piektdienai
+
+== Los meses
+Los meses se parecen mucho al español. Repítelos de dos en dos.
+>>> Enero, febrero. | janvāris, februāris
+>>> Marzo, abril. | marts, aprīlis
+>>> Mayo, junio. | maijs, jūnijs
+>>> Julio, agosto. | jūlijs, augusts
+>>> Septiembre, octubre. | septembris, oktobris
+>>> Noviembre, diciembre. | novembris, decembris
+Para decir «en enero» o «en mayo», se hace como con los lugares: sin preposición, y con la vocal final larga.
+>>> En enero. | janvārī
+>>> En mayo. | maijā
+>>> En agosto. | augustā
+>>> En diciembre. | decembrī
+
+== Las fechas
+Ahora las fechas. Para decir que algo pasa «el tres de enero», en letón se dice «en el tercer enero». Así que necesitas saber decir «primero, segundo, tercero». Repite del uno al diez.
+>>> El día uno. | pirmajā
+>>> El día dos. | otrajā
+>>> El día tres. | trešajā
+>>> El día cuatro. | ceturtajā
+>>> El día cinco. | piektajā
+>>> El día seis. | sestajā
+>>> El día siete. | septītajā
+>>> El día ocho. | astotajā
+>>> El día nueve. | devītajā
+>>> El día diez. | desmitajā
+A partir del diez es fácil: se toma el número normal, y se le añade ese mismo final.
+>>> El día doce. | divpadsmitajā
+>>> El día dieciséis. | sešpadsmitajā
+>>> El día veinte. | divdesmitajā
+>>> El día veinticinco. | divdesmit piektajā
+Ahora, fechas completas.
+>>> El primero de mayo. | pirmajā maijā
+>>> El tres de enero. | trešajā janvārī
+>>> El dieciséis de mayo. | sešpadsmitajā maijā
+>>> El doce de noviembre. | divpadsmitajā novembrī
+«Cumpleaños» se dice, literalmente, «día de nacimiento».
+>> dzimšanas diena
+>>> Mi cumpleaños es el doce de noviembre. | Mana dzimšanas diena ir divpadsmitajā novembrī.
+Y para decir el año, se añade la palabra {gadā}, que significa «en el año».
+>>> En el año dos mil veintiséis. | divi tūkstoši divdesmit sestajā gadā
+Un último detalle. Si solo dices qué fecha es hoy, el final cambia un poco. Compara. Hoy es dieciséis de mayo:
+>> Šodien ir sešpadsmitais maijs.
+Y mi cumpleaños es el dieciséis de mayo:
+>> Mana dzimšanas diena ir sešpadsmitajā maijā.
+
+== El diálogo
+El diálogo de hoy. Ana y Pedro hablan de fechas y de horarios. Primero escúchalo entero.
+[0.4]
+A> Kāds šodien ir datums?
+B> Šodien ir sešpadsmitais maijs.
+A> Kad ir tava dzimšanas diena?
+B> Mana dzimšanas diena ir divpadsmitajā novembrī. Un tava?
+A> Mana ir trešajā janvārī. Kurās dienās tu strādā?
+B> Es strādāju no pirmdienas līdz piektdienai. Sestdienās un svētdienās es nestrādāju.
+A> Un cikos tu sāc darbu?
+B> Deviņos no rīta. Es pamostos pusastoņos.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Qué fecha es hoy? | Kāds šodien ir datums?
+B>>> Hoy es dieciséis de mayo. | Šodien ir sešpadsmitais maijs.
+A>>> ¿Cuándo es tu cumpleaños? | Kad ir tava dzimšanas diena?
+B>>> Mi cumpleaños es el doce de noviembre. ¿Y el tuyo? | Mana dzimšanas diena ir divpadsmitajā novembrī. Un tava?
+A>>> El mío es el tres de enero. | Mana ir trešajā janvārī.
+A>>> ¿Qué días trabajas? | Kurās dienās tu strādā?
+B>>> Trabajo de lunes a viernes. | Es strādāju no pirmdienas līdz piektdienai.
+B>>> Los sábados y los domingos no trabajo. | Sestdienās un svētdienās es nestrādāju.
+A>>> ¿Y a qué hora empiezas a trabajar? | Un cikos tu sāc darbu?
+B>>> A las nueve de la mañana. | Deviņos no rīta.
+B>>> Me despierto a las siete y media. | Es pamostos pusastoņos.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus datos reales. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cuándo es tu cumpleaños?
+A> Kad ir tava dzimšanas diena?
+[9]
+B> Mana dzimšanas diena ir divpadsmitajā novembrī.
+[1]
+Segunda. ¿Qué días trabajas?
+A> Kurās dienās tu strādā?
+[8]
+B> Es strādāju no pirmdienas līdz piektdienai.
+[1]
+Tercera. ¿A qué hora empiezas a trabajar?
+A> Cikos tu sāc darbu?
+[7]
+B> Es sāku darbu deviņos no rīta.
+[1]
+Cuarta. ¿A qué hora te despiertas?
+A> Cikos tu pamosties?
+[6]
+B> Es pamostos pusastoņos.
+[1]
+Y la última. ¿Qué día es hoy?
+A> Kāda šodien ir diena?
+[6]
+B> Šodien ir pirmdiena.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Dos hermanas. | divas māsas
+? Quince. | piecpadsmit
+? Cuarenta y dos. | četrdesmit divi
+? ¿Qué hora es? | Cik ir pulkstenis?
+? Son las ocho. | Pulkstenis ir astoņi.
+? A las nueve. | deviņos
+? Los sábados no trabajo. | Sestdienās es nestrādāju.
+? En mayo. | maijā
+? Mi cumpleaños es el tres de enero. | Mana dzimšanas diena ir trešajā janvārī.
+Y una pregunta con trampa. ¿Qué hora es esta?
+> pusseši
+[3.5]
+Las cinco y media. No las seis y media. Acuérdate: a medio camino hacia las seis.
+
+== Resumen
+Resumen del día seis.
+Uno. Del uno al nueve, los números tienen masculino y femenino: {divi brāļi}, {divas māsas}.
+Dos. Del once al diecinueve, terminan todos igual: {vienpadsmit}, {divpadsmit}. Y las decenas: {divdesmit}, {trīsdesmit}.
+Tres. La media hora mira hacia adelante: {pusseši} son las cinco y media.
+Cuatro. «A las ocho» termina en «os»: {astoņos}. «Los lunes» se dice {pirmdienās}.
+Cinco. Las fechas van sin preposición: {divpadsmitajā novembrī}.
+Tu tarea. Di en voz alta tres cosas: tu fecha de cumpleaños, a qué hora te despiertas, y qué días trabajas.
+La próxima lección, el día siete, es un repaso completo de la primera semana.
+Hasta la próxima.
+[1]

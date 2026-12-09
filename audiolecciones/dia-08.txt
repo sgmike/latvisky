@@ -1,0 +1,248 @@
+@titulo Latvisky · Día 8 · El acusativo y la casa
+# Guion de la audio-lección del día 8. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día ocho de Latvisky.
+Hoy empieza la segunda semana, la semana de los casos. Los casos son los cambios que sufre el final de una palabra según el papel que hace en la frase. Suena complicado, pero ya los has estado usando sin darte cuenta.
+Hoy vas a aprender el más frecuente de todos, el acusativo. Y además, el vocabulario de la casa y de los muebles, para poder describir dónde vives.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de los números y las fechas. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Quince. | piecpadsmit
+? Dos hermanas. | divas māsas
+? ¿Qué hora es? | Cik ir pulkstenis?
+? A las ocho. | astoņos
+? Los lunes trabajo en casa. | Pirmdienās es strādāju mājās.
+
+== Por qué importan los casos
+En español, el orden de las palabras nos dice quién hace qué. «El perro muerde al hombre» no es lo mismo que «el hombre muerde al perro».
+En letón, el orden es libre. Lo que manda es la terminación de la palabra. Escucha esta frase: «el perro muerde al hombre».
+>> Suns kož vīru.
+«Hombre» se dice {vīrs}. Pero aquí sonó {vīru}, terminado en u. Ese final nos dice que el hombre es quien recibe el mordisco.
+Ahora escucha la misma frase con las palabras en otro orden.
+>> Vīru kož suns.
+Significa exactamente lo mismo. El hombre sigue terminando en u, así que sigue siendo el mordido.
+Esa es la idea. La forma normal de la palabra, la del diccionario, se usa para el que hace la acción. Se llama nominativo. Y la forma que recibe la acción se llama acusativo.
+
+== Cómo se forma el acusativo
+La buena noticia es que el acusativo solo tiene dos finales posibles en singular: u, o i. Vamos por partes. Oirás la palabra normal, y luego una frase donde cambia.
+Las palabras femeninas que terminan en a pasan a terminar en u. «Hermana», y «espero a mi hermana»:
+> māsa
+>> Es gaidu māsu.
+«Libro», y «leo un libro»:
+> grāmata
+>> Es lasu grāmatu.
+Las femeninas que terminan en e pasan a terminar en i. «Madre», y «veo a mi madre»:
+> māte
+>> Es redzu māti.
+«Pan», y «compro pan»:
+> maize
+>> Es pērku maizi.
+Las masculinas que terminan en ese cambian esa ese por una u. «Hombre», y «veo a un hombre»:
+> vīrs
+>> Es redzu vīru.
+«Mesa», y «compro una mesa»:
+> galds
+>> Es pērku galdu.
+Y las masculinas que terminan en is pierden la ese, y se quedan en i. «Hermano», y «espero a mi hermano»:
+> brālis
+>> Es gaidu brāli.
+«Apartamento», y «veo el apartamento»:
+> dzīvoklis
+>> Es redzu dzīvokli.
+Hay una palabra muy común que es excepción. «Perro» termina en ese, pero se comporta como las que terminan en is.
+> suns
+>> Es redzu suni.
+En resumen. Las palabras que terminan en a, y las masculinas que terminan en ese, hacen el acusativo en u. Las que terminan en e, o en is, lo hacen en i.
+
+== El plural
+En plural es todavía más fácil.
+Las palabras femeninas no cambian nada. «Las hermanas viven en Riga», y «espero a mis hermanas»:
+> Māsas dzīvo Rīgā.
+>> Es gaidu māsas.
+>>> Leo libros. | Es lasu grāmatas.
+Las masculinas sí cambian: el plural normal termina en i, y el acusativo termina en us. «Los hombres trabajan», y «veo a los hombres»:
+> Vīri strādā.
+>> Es redzu vīrus.
+>>> Espero a mis hermanos. | Es gaidu brāļus.
+Cuidado con no confundirlos. Un hombre:
+> Es redzu vīru.
+Varios hombres:
+> Es redzu vīrus.
+
+== Cuándo se usa
+El acusativo se usa en tres situaciones.
+La primera, la que acabas de ver: lo que recibe la acción. Lo que lees, lo que comes, lo que compras, a quien ves o esperas.
+>>> Comemos pan. | Mēs ēdam maizi.
+>>> Mi hermana lee un libro. | Mana māsa lasa grāmatu.
+La segunda: la dirección. Después de la palabrita {uz}, que significa «a» o «hacia», siempre va acusativo.
+>>> Voy a la tienda. | Es eju uz veikalu.
+>>> Voy a la oficina. | Es eju uz biroju.
+Para ir en coche, en autobús o en avión, hay otro verbo: «ir en vehículo».
+>> braukt
+>>> Yo voy, en vehículo. | es braucu
+>>> Ella viaja a Letonia. | Viņa brauc uz Latviju.
+Y la tercera: la duración, cuánto tiempo dura algo. «Una hora» se dice {viena stunda}.
+>>> Estudio una hora. | Es mācos vienu stundu.
+Ahora, una diferencia importante. «Voy a la tienda» indica dirección, y lleva acusativo.
+>> Es eju uz veikalu.
+Pero «estoy en la tienda» indica lugar, y lleva la vocal larga que ya conoces.
+>> Es esmu veikalā.
+
+== Practica el acusativo
+Ahora te toca a ti. Yo te doy la palabra y una frase en español. Tú dices la frase en letón, cambiando el final.
+«Libro» se dice {grāmata}.
+? Leo un libro. | Es lasu grāmatu.
+«Pan» se dice {maize}.
+? Compro pan. | Es pērku maizi.
+«Hermano» se dice {brālis}.
+? Espero a mi hermano. | Es gaidu brāli.
+«Perro» se dice {suns}.
+? ¿Ves al perro? | Vai tu redzi suni?
+«Oficina» se dice {birojs}.
+? Voy a la oficina. | Es eju uz biroju.
+«Manzana» se dice {ābols}.
+? El niño come una manzana. | Bērns ēd ābolu.
+«Profesor» se dice {skolotājs}.
+? Ellos esperan al profesor. | Viņi gaida skolotāju.
+«Queso» se dice {siers}.
+? Compro pan y queso. | Es pērku maizi un sieru.
+
+== La vivienda
+Ahora, la casa. Empezamos por las partes de una vivienda.
+>>> Casa. | māja
+>>> Apartamento. | dzīvoklis
+>>> Habitación. | istaba
+>>> Cocina. | virtuve
+>>> Sala de estar. | viesistaba
+>>> Dormitorio. | guļamistaba
+>>> Baño. | vannas istaba
+>>> Balcón. | balkons
+>>> Jardín. | dārzs
+Un truco. La sala es, literalmente, la «habitación de las visitas». Y el dormitorio, la «habitación de dormir». Por eso las dos terminan en {istaba}.
+
+== Los muebles
+Y ahora, lo que hay dentro.
+>>> Mesa. | galds
+>>> Silla. | krēsls
+>>> Cama. | gulta
+>>> Sofá. | dīvāns
+>>> Armario. | skapis
+>>> Estantería. | plaukts
+>>> Espejo. | spogulis
+>>> Lámpara. | lampa
+>>> Alfombra. | paklājs
+>>> Ventana. | logs
+>>> Puerta. | durvis
+>>> Pared. | siena
+>>> Suelo. | grīda
+>>> Televisor. | televizors
+>>> Refrigerador. | ledusskapis
+>>> Platos, vajilla. | trauki
+La palabra «puerta» siempre va en plural en letón. Y el refrigerador es, literalmente, el «armario de hielo».
+
+== Describe tu casa
+Para describir tu casa necesitas decir «hay». Y «hay» es simplemente {ir}, la misma palabra que «es».
+Después de «hay», las cosas se quedan en su forma normal, sin cambiar. Y el lugar va con la vocal larga. «En mi apartamento» se dice:
+>> manā dzīvoklī
+>>> En mi apartamento hay tres habitaciones. | Manā dzīvoklī ir trīs istabas.
+>>> En mi dormitorio hay una cama, un armario y una ventana. | Manā guļamistabā ir gulta, skapis un logs.
+>>> En la cocina hay una mesa y cuatro sillas. | Virtuvē ir galds un četri krēsli.
+Ahora compara. Con «hay», la mesa no cambia:
+> Virtuvē ir galds.
+Pero si la compras, la mesa recibe la acción, y cambia:
+> Es gribu pirkt galdu.
+>>> A menudo leo libros en la sala. | Es bieži lasu grāmatas viesistabā.
+Cuatro palabras para describir.
+>>> Grande. | liels
+>>> Pequeño. | mazs
+>>> Nuevo. | jauns
+>>> Luminoso. | gaišs
+>>> Mi apartamento es pequeño, pero luminoso. | Mans dzīvoklis ir mazs, bet gaišs.
+Estas palabras también cambian su final junto con la cosa que describen. «Un sofá nuevo», y «quiero comprar un sofá nuevo»:
+> jauns dīvāns
+>> Es gribu pirkt jaunu dīvānu.
+
+== El diálogo
+El diálogo de hoy. Ana le pregunta a Pedro por su apartamento. Primero escúchalo entero.
+[0.4]
+A> Kur tu dzīvo, Pedro?
+B> Es dzīvoju Rīgā, mazā dzīvoklī.
+A> Cik istabu ir tavā dzīvoklī?
+B> Divas istabas: viesistaba un guļamistaba. Un, protams, virtuve.
+A> Kas ir tavā guļamistabā?
+B> Tur ir gulta, skapis un mazs galds.
+A> Vai tu gribi pirkt jaunu dīvānu?
+B> Jā! Rīt es eju uz veikalu.
+A> Vai tev patīk tavs dzīvoklis?
+B> Jā, ļoti. Tas ir mazs, bet gaišs.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Dónde vives, Pedro? | Kur tu dzīvo, Pedro?
+B>>> Vivo en Riga, en un apartamento pequeño. | Es dzīvoju Rīgā, mazā dzīvoklī.
+A>>> ¿Cuántas habitaciones hay en tu apartamento? | Cik istabu ir tavā dzīvoklī?
+B>>> Dos habitaciones: la sala y el dormitorio. | Divas istabas: viesistaba un guļamistaba.
+B>>> Y, por supuesto, la cocina. | Un, protams, virtuve.
+A>>> ¿Qué hay en tu dormitorio? | Kas ir tavā guļamistabā?
+B>>> Allí hay una cama, un armario y una mesa pequeña. | Tur ir gulta, skapis un mazs galds.
+A>>> ¿Quieres comprar un sofá nuevo? | Vai tu gribi pirkt jaunu dīvānu?
+B>>> ¡Sí! Mañana voy a la tienda. | Jā! Rīt es eju uz veikalu.
+A>>> ¿Te gusta tu apartamento? | Vai tev patīk tavs dzīvoklis?
+B>>> Sí, mucho. Es pequeño, pero luminoso. | Jā, ļoti. Tas ir mazs, bet gaišs.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, hablando de tu propia casa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Dónde vives?
+A> Kur tu dzīvo?
+[6]
+B> Es dzīvoju Rīgā, dzīvoklī.
+[1]
+Segunda. ¿Cuántas habitaciones hay en tu apartamento?
+A> Cik istabu ir tavā dzīvoklī?
+[7]
+B> Manā dzīvoklī ir divas istabas.
+[1]
+Tercera. ¿Qué hay en tu dormitorio?
+A> Kas ir tavā guļamistabā?
+[9]
+B> Manā guļamistabā ir gulta, skapis un galds.
+[1]
+Cuarta. ¿Qué hay en tu cocina?
+A> Kas ir tavā virtuvē?
+[9]
+B> Virtuvē ir galds, krēsli un ledusskapis.
+[1]
+Y la última. ¿Te gusta tu apartamento?
+A> Vai tev patīk tavs dzīvoklis?
+[7]
+B> Jā, man patīk mans dzīvoklis. Tas ir mazs, bet gaišs.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Leo un libro. | Es lasu grāmatu.
+? Compro pan. | Es pērku maizi.
+? Espero a mi hermano. | Es gaidu brāli.
+? Veo a los hombres. | Es redzu vīrus.
+? Voy a la tienda. | Es eju uz veikalu.
+? Estoy en la tienda. | Es esmu veikalā.
+? Mi hermana lee un libro. | Mana māsa lasa grāmatu.
+? En mi apartamento hay dos habitaciones. | Manā dzīvoklī ir divas istabas.
+? Quiero comprar un sofá nuevo. | Es gribu pirkt jaunu dīvānu.
+Y una pregunta para el oído. Escucha la frase, y dime quién muerde a quién.
+> Vīru kož suns.
+[4]
+El perro muerde al hombre. La palabra «hombre» termina en u, así que es el que recibe el mordisco, aunque vaya primero.
+
+== Resumen
+Resumen del día ocho.
+Uno. El acusativo es la forma de lo que recibe la acción. En singular termina en u, o en i: {grāmatu}, {vīru}, {maizi}, {brāli}.
+Dos. En plural, las femeninas no cambian: {māsas}. Las masculinas terminan en us: {vīrus}.
+Tres. Después de {uz}, para decir adónde vas, siempre va acusativo: {uz veikalu}, {uz Latviju}.
+Cuatro. «Voy a la tienda» es {uz veikalu}. «Estoy en la tienda» es {veikalā}.
+Cinco. Después de «hay», la cosa no cambia: {Manā dzīvoklī ir trīs istabas}.
+Tu tarea. Describe tu casa en voz alta con cinco frases: dónde está, cuántas habitaciones tiene, qué hay en el dormitorio, qué hay en la cocina, y algo que quieres comprar.
+En la próxima lección, el día nueve, aprenderás el genitivo, que es el caso de «de» y de «no tengo», y el vocabulario del cuerpo.
+Hasta la próxima.
+[1]

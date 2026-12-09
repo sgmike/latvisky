@@ -1,0 +1,201 @@
+@titulo Latvisky · Día 7 · Repaso de la semana 1
+# Guion de la audio-lección del día 7. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día siete de Latvisky.
+Hoy no hay nada nuevo. Hoy toca comprobar cuánto se te quedó de la primera semana. Vamos a recorrer los seis días, uno por uno, con preguntas.
+Funciona así: yo digo la frase en español, tú la dices en letón durante la pausa, y luego oyes la respuesta dos veces. Dilo siempre en voz alta. Y si fallas mucho en algún día, ya sabes qué lección volver a escuchar.
+
+== Día uno: ser y tener
+Empezamos por el día uno: el verbo «ser» y la manera de decir «tener».
+? Yo soy, tú eres, él es. | Es esmu, tu esi, viņš ir.
+? Nosotros somos, ustedes son, ellos son. | Mēs esam, jūs esat, viņi ir.
+? Me llamo Pedro. | Mani sauc Pedro.
+? ¿De dónde eres? | No kurienes tu esi?
+? Tengo un perro. | Man ir suns.
+? No tengo tiempo. | Man nav laika.
+Ahora, dos negaciones que se confunden. Para decir «yo no soy» o «yo no estoy», se pega «ne» delante: {es neesmu}. Pero para «él no es», «ella no está», y también para «no hay» y «no tengo», se usa una palabra especial: {nav}.
+? No estoy cansado. | Es neesmu noguris.
+? Ella no está en casa. | Viņa nav mājās.
+
+== Día dos: el género y el plural
+Día dos: masculino, femenino y plural.
+? Un padre, dos padres. | viens tēvs, divi tēvi
+? Una hermana, dos hermanas. | viena māsa, divas māsas
+? Una madre, dos madres. | viena māte, divas mātes
+En la siguiente, acuérdate de que la consonante se ablanda.
+? Un hermano, dos hermanos. | viens brālis, divi brāļi
+? Mis padres viven en México. | Mani vecāki dzīvo Meksikā.
+? Tengo dos hermanos y una hermana. | Man ir divi brāļi un viena māsa.
+Ahora dime si la palabra es masculina o femenina.
+Primera palabra. Significa «escuela».
+> skola
+[2.5]
+Femenina, porque termina en a.
+Segunda. Significa «oficina».
+> birojs
+[2.5]
+Masculina, porque termina en ese.
+Tercera. Significa «corazón».
+> sirds
+[3]
+Femenina. Es una de las excepciones que terminan en ese.
+
+== Día tres: verbos como trabajar
+Día tres: el primer grupo de verbos, el que añade «yu» con «yo».
+? Yo trabajo, tú trabajas, él trabaja. | es strādāju, tu strādā, viņš strādā
+? Nosotros trabajamos, ustedes trabajan, ellos trabajan. | mēs strādājam, jūs strādājat, viņi strādā
+? Vivo en Riga y hablo español. | Es dzīvoju Rīgā un runāju spāniski.
+? Por la mañana desayuno y voy al trabajo. | No rīta es brokastoju un eju uz darbu.
+? Por la noche escucho música. | Vakarā es klausos mūziku.
+? Nunca trabajo los domingos. | Es nekad nestrādāju svētdienās.
+
+== Día cuatro: verbos como leer
+Día cuatro: el segundo grupo, el de las terminaciones u, i, a.
+? Yo leo, tú lees, él lee. | es lasu, tu lasi, viņš lasa
+? Nosotros leemos, ustedes leen, ellos leen. | mēs lasām, jūs lasāt, viņi lasa
+? Estudio letón. | Es mācos latviešu valodu.
+? Queremos vivir en Letonia. | Mēs gribam dzīvot Latvijā.
+? ¿Cuál es tu profesión? | Kas tu esi pēc profesijas?
+Ahora responde tú a esa pregunta, con tu profesión real.
+[5]
+Por ejemplo. Un hombre dice:
+> Es esmu skolotājs.
+Y una mujer dice:
+> Es esmu skolotāja.
+Y una pregunta rápida. «Yo estudio letón»: ¿se usa el verbo {mācīt}, o el verbo {mācīties}?
+[3]
+El segundo. {mācīt} es enseñar. {mācīties} es estudiar.
+
+== Día cinco: los irregulares y la comida
+Día cinco: los verbos cortos e irregulares, y la comida.
+? Yo voy, tú vas, él va. | es eju, tu ej, viņš iet
+? Nosotros vamos, ustedes van, ellos van. | mēs ejam, jūs ejat, viņi iet
+? Yo como, yo bebo, yo compro. | es ēdu, es dzeru, es pērku
+? Voy a la tienda y compro pan. | Es eju uz veikalu un pērku maizi.
+? Como pan con queso y bebo café. | Es ēdu maizi ar sieru un dzeru kafiju.
+? Quiero una sopa, por favor. | Es gribu zupu, lūdzu.
+? La cuenta, por favor. | Rēķinu, lūdzu!
+
+== Los tres grupos, juntos
+Antes de seguir, pon los tres modelos de verbo uno al lado del otro. Esta es la idea más importante de la semana.
+Primer modelo, «trabajar»: con «yo», termina en «yu».
+>> es strādāju
+Segundo modelo, «leer»: con «yo», termina solo en u.
+>> es lasu
+Tercer modelo, «ir»: la palabra cambia por dentro.
+>> es eju
+Cuando aprendas un verbo nuevo, pregúntate a cuál de los tres se parece.
+
+== Día seis: números, hora y fechas
+Día seis. Cuenta en voz alta del uno al diez. Empieza ya.
+[9]
+> viens, divi, trīs, četri, pieci, seši, septiņi, astoņi, deviņi, desmit
+Ahora otra vez del uno al diez, pero en femenino. Recuerda que «tres» y «diez» no cambian.
+[10]
+> viena, divas, trīs, četras, piecas, sešas, septiņas, astoņas, deviņas, desmit
+? Veintitrés. | divdesmit trīs
+? ¿Qué hora es? | Cik ir pulkstenis?
+? Son las ocho. | Pulkstenis ir astoņi.
+? A las siete y media. | pusastoņos
+? Los lunes. | pirmdienās
+? De lunes a viernes. | no pirmdienas līdz piektdienai
+? Mi cumpleaños es en mayo. | Mana dzimšanas diena ir maijā.
+
+== Una frase de reto
+Ahora una frase difícil, que junta varias cosas. «Mi madre tiene dos hermanas y un hermano».
+Piensa: «tener» se dice «a mí hay». Entonces aquí hace falta «a mi madre hay». Y «a mi madre» se dice así:
+>> manai mātei
+Esa forma se llama dativo, y la vas a aprender el día diez. Ahora intenta la frase completa.
+[6]
+>> Manai mātei ir divas māsas un viens brālis.
+
+== Tu presentación completa
+Ahora vas a juntar toda la semana en una presentación. Primero escucha a Pedro.
+[0.4]
+B> Sveiki! Mani sauc Pedro. Es esmu no Meksikas, bet tagad dzīvoju Rīgā. Es esmu inženieris un strādāju birojā. Man ir sieva un divi bērni. No rīta es brokastoju un eju uz darbu. Vakaros es mācos latviešu valodu. Mana dzimšanas diena ir divpadsmitajā novembrī.
+[1]
+Ahora frase por frase. Repite cada una.
+B>>> ¡Hola! Me llamo Pedro. | Sveiki! Mani sauc Pedro.
+B>>> Soy de México, pero ahora vivo en Riga. | Es esmu no Meksikas, bet tagad dzīvoju Rīgā.
+B>>> Soy ingeniero y trabajo en una oficina. | Es esmu inženieris un strādāju birojā.
+B>>> Tengo esposa y dos hijos. | Man ir sieva un divi bērni.
+B>>> Por la mañana desayuno y voy al trabajo. | No rīta es brokastoju un eju uz darbu.
+B>>> Por las noches estudio letón. | Vakaros es mācos latviešu valodu.
+B>>> Mi cumpleaños es el doce de noviembre. | Mana dzimšanas diena ir divpadsmitajā novembrī.
+Ahora tú, con tus propios datos. Yo te digo qué contar, y tú lo dices en letón.
+Saluda y di tu nombre.
+[5]
+Di de dónde eres y dónde vives ahora.
+[8]
+Di tu profesión y dónde trabajas.
+[8]
+Habla de tu familia.
+[8]
+Di qué haces por la mañana.
+[8]
+Y di cuándo es tu cumpleaños.
+[9]
+Muy bien. Esa presentación es justo lo que te van a pedir al empezar la parte oral del examen. Practícala hasta que te salga sin pensar.
+
+== El diálogo
+El diálogo de hoy tiene palabras nuevas. Ana le pregunta a Pedro cómo le va con el letón. Antes de oírlo, repite estas expresiones.
+>>> ¿Cómo te va? | Kā tev iet?
+>>> Me va bien. | Man iet labi.
+>>> Difícil. | grūts
+>>> Fácil. | viegls
+>>> ¡Genial! | Lieliski!
+>>> ¡Bien hecho! | Malacis!
+>>> La semana que viene. | nākamnedēļ
+Ahora escucha el diálogo entero.
+[0.4]
+A> Sveiks, Pedro! Kā tev iet ar latviešu valodu?
+B> Sveika, Anna! Man iet labi. Es mācos katru dienu.
+A> Lieliski! Vai latviešu valoda ir grūta?
+B> Darbības vārdi ir grūti, bet skaitļi ir viegli.
+A> Ko tu jau vari pateikt latviski?
+B> Es varu pastāstīt par savu ģimeni un darbu.
+A> Malacis! Un ko tu mācies nākamnedēļ?
+B> Nākamnedēļ es mācos locījumus. Tas nav viegli!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola, Pedro! ¿Cómo te va con el letón? | Sveiks, Pedro! Kā tev iet ar latviešu valodu?
+B>>> ¡Hola, Ana! Me va bien. | Sveika, Anna! Man iet labi.
+B>>> Estudio todos los días. | Es mācos katru dienu.
+A>>> ¡Genial! ¿Es difícil el letón? | Lieliski! Vai latviešu valoda ir grūta?
+B>>> Los verbos son difíciles, pero los números son fáciles. | Darbības vārdi ir grūti, bet skaitļi ir viegli.
+A>>> ¿Qué sabes decir ya en letón? | Ko tu jau vari pateikt latviski?
+B>>> Puedo hablar de mi familia y de mi trabajo. | Es varu pastāstīt par savu ģimeni un darbu.
+A>>> ¡Bien hecho! ¿Y qué estudias la semana que viene? | Malacis! Un ko tu mācies nākamnedēļ?
+B>>> La semana que viene estudio los casos. | Nākamnedēļ es mācos locījumus.
+B>>> ¡No es fácil! | Tas nav viegli!
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cómo te va con el letón?
+A> Kā tev iet ar latviešu valodu?
+[7]
+B> Man iet labi. Es mācos katru dienu.
+[1]
+Segunda. ¿Es difícil el letón?
+A> Vai latviešu valoda ir grūta?
+[7]
+B> Jā, latviešu valoda ir grūta, bet interesanta.
+[1]
+Tercera. ¿Qué sabes decir ya en letón?
+A> Ko tu jau vari pateikt latviski?
+[8]
+B> Es varu pastāstīt par savu ģimeni un darbu.
+[1]
+
+== Resumen
+Resumen de la primera semana.
+Uno. «Ser» es {esmu}, {esi}, {ir}. Y «tengo» es «a mí hay»: {man ir}.
+Dos. El género se reconoce por la terminación, y el plural cambia según el género: {tēvi}, {māsas}.
+Tres. Hay tres modelos de verbo: {es strādāju}, {es lasu}, {es eju}.
+Cuatro. El lugar va sin preposición, con la vocal final larga: {Rīgā}, {birojā}, {mājās}.
+Cinco. Los números del uno al nueve tienen masculino y femenino, y la media hora mira hacia adelante.
+Tu tarea. En la aplicación tienes el quiz de la semana uno: son diez preguntas. Si aciertas siete o más, sigue adelante. Si no, repasa primero el día en que más fallaste.
+La próxima semana entramos en los casos, que son el corazón del letón. Cada día, un caso nuevo. Empezamos en el día ocho, con el acusativo y el vocabulario de la casa.
+Hasta la próxima.
+[1]

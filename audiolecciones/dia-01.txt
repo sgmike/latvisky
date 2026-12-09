@@ -142,7 +142,7 @@ De Argentina:
 >> no Argentīnas
 >>> Ahora vivo en Riga. | Tagad es dzīvoju Rīgā.
 >>> Tengo treinta años. | Man ir trīsdesmit gadi.
-Los números los aprenderás en el día siete. Por ahora, apréndete tu década. Veinte:
+Los números los aprenderás en el día seis. Por ahora, apréndete tu década. Veinte:
 >> divdesmit
 Treinta:
 >> trīsdesmit

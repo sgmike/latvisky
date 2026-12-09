@@ -1,0 +1,253 @@
+@titulo Latvisky · Día 10 · El dativo y tus gustos
+# Guion de la audio-lección del día 10. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día diez de Latvisky.
+Hoy vas a aprender a decir lo que te gusta y lo que no te gusta: la música, la comida, viajar, Letonia. Para eso necesitas un caso nuevo, el dativo, que responde a la pregunta «¿a quién?».
+La buena noticia es que ya lo conoces a medias. Cada vez que dices «tengo», estás usando el dativo.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del genitivo. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? El coche de mi padre. | mana tēva mašīna
+? No tengo tiempo. | Man nav laika.
+? Café sin azúcar. | kafija bez cukura
+? Después del trabajo voy a casa. | Pēc darba es eju mājās.
+? Me duele la cabeza. | Man sāp galva.
+
+== A mí, a ti, a él
+En letón, «tengo un perro» se dice «a mí hay perro».
+> Man ir suns.
+Esa palabra, {man}, significa «a mí». Es un dativo. Hoy vas a aprender el de todas las personas. Repite.
+>>> A mí. | man
+>>> A ti. | tev
+>>> A él. | viņam
+>>> A ella. | viņai
+>>> A nosotros. | mums
+>>> A ustedes, o a usted. | jums
+>>> A ellos. | viņiem
+>>> A ellas. | viņām
+
+== Cómo se forma el dativo
+Ahora, las demás palabras. Fíjate en «a él» y «a ella»: {viņam}, {viņai}. Esos dos finales son la clave.
+Las palabras masculinas terminan en eme. «Padre», y «a mi padre»:
+> tēvs
+>> tēvam
+«Niño», y «al niño»:
+> bērns
+>> bērnam
+Las que terminan en is cambian a «im». «Hermano», y «a mi hermano»:
+> brālis
+>> brālim
+Las palabras femeninas añaden una i. «Hermana», y «a mi hermana»:
+> māsa
+>> māsai
+«Madre», y «a mi madre»:
+> māte
+>> mātei
+En plural, las masculinas terminan siempre igual. «Niños», y «a los niños»:
+> bērni
+>> bērniem
+«Amigos», y «a los amigos»:
+> draugi
+>> draugiem
+Y las femeninas alargan la vocal, y añaden una eme. «Hermanas», y «a mis hermanas»:
+> māsas
+>> māsām
+La palabra «mi» también cambia, y con los mismos finales.
+>>> A mi padre. | manam tēvam
+>>> A mi hermano. | manam brālim
+>>> A mi madre. | manai mātei
+>>> A mi esposa. | manai sievai
+
+== A quién le das algo
+El primer uso del dativo: la persona que recibe algo. «Regalo» se dice {dāvana}.
+>>> Le doy un regalo a mi hermana. | Es dodu māsai dāvanu.
+>>> Le doy un libro a mi hermano. | Es dodu brālim grāmatu.
+>>> Él le escribe a su madre. | Viņš raksta mātei.
+>>> El profesor les enseña letón a los niños. | Skolotājs māca bērniem latviešu valodu.
+En esas frases hay dos casos a la vez. La persona que recibe va en dativo: {māsai}. Y la cosa que se da va en acusativo: {dāvanu}.
+
+== Quién tiene
+El segundo uso ya lo sabes: «tener». Pero ahora puedes decir que tiene otra persona.
+>>> Mi hermano tiene coche. | Manam brālim ir mašīna.
+>>> Mi madre tiene dos hermanas y un hermano. | Manai mātei ir divas māsas un viens brālis.
+>>> Ella no tiene tiempo. | Viņai nav laika.
+Y lo mismo con la edad. En letón no «tienes» años: «a ti hay» años.
+>>> Tengo cuarenta años. | Man ir četrdesmit gadi.
+>>> Mi hija tiene cinco años. | Manai meitai ir pieci gadi.
+>>> ¿Cuántos años tienes? | Cik tev gadu?
+
+== Me gusta
+Y el tercer uso, el más importante de hoy: «gustar».
+>> patikt
+Funciona igual que en español. Nosotros decimos «a mí me gusta el café». En letón: «a mí gusta café».
+>> Man patīk kafija.
+La persona va en dativo, y la cosa que gusta va en su forma normal.
+>>> Me gusta Riga. | Man patīk Rīga.
+>>> Me gusta mucho la música. | Man ļoti patīk mūzika.
+>>> ¿Te gusta Letonia? | Vai tev patīk Latvija?
+Para decir que no te gusta, se pega «ne» delante, como siempre.
+>>> No me gusta la lluvia. | Man nepatīk lietus.
+>>> A mi madre no le gusta la lluvia. | Manai mātei nepatīk lietus.
+Si lo que te gusta es hacer algo, se pone el verbo en infinitivo.
+>>> Me gusta viajar. | Man patīk ceļot.
+>>> ¿Te gusta leer libros? | Vai tev patīk lasīt grāmatas?
+Y un detalle que te facilita la vida. En español decimos «me gusta» y «me gustan». En letón el verbo no cambia.
+>>> Me gustan los perros. | Man patīk suņi.
+>>> A los niños les gustan los perros. | Bērniem patīk suņi.
+El error típico es empezar con «yo». No se dice {es patīk}. Siempre se empieza con «a mí»:
+>> man patīk
+
+== Me gusta, de comida
+Para la comida y la bebida hay un verbo especial. Significa «saber bien».
+>> garšot
+Se usa igual que el anterior.
+>>> Me gusta el café con leche. | Man garšo kafija ar pienu.
+>>> ¿Te gusta la sopa? | Vai tev garšo zupa?
+>>> No me gusta el repollo. | Man negaršo kāposti.
+>>> No me gusta el pescado. | Man negaršo zivis.
+>>> A los niños les gusta el helado. | Bērniem garšo saldējums.
+La diferencia es sencilla. {patīk} sirve para todo. {garšo} solo sirve para lo que se come o se bebe. Puedes decir que te gusta Riga, pero no que Riga te sabe bien.
+
+== Otros verbos con dativo
+Hay otros verbos donde la persona también va en dativo. Estas cuatro frases son muy útiles.
+>>> ¡Llámame! | Piezvani man!
+>>> Ayudo a mi madre. | Es palīdzu mātei.
+>>> Te creo. | Es ticu tev.
+>>> ¡Perdóname! | Piedod man!
+
+== Preposiciones en plural
+¿Recuerdas el aviso de ayer? Cuando una preposición va seguida de una palabra en plural, esa palabra toma la forma del dativo plural. Da igual qué preposición sea.
+>>> Con amigos. | ar draugiem
+>>> Sin niños. | bez bērniem
+>>> En casa de mis padres. | pie vecākiem
+>>> Después del almuerzo. | pēc pusdienām
+Y hay una preposición que pide dativo siempre: «hasta».
+>> līdz
+>>> ¡Hasta mañana! | Līdz rītam!
+
+== Mucho, poco, más
+Unas palabras para matizar tus gustos.
+>>> Mucho, o muy. | ļoti
+>>> Un poco. | mazliet
+>>> Mucho, de cantidad. | daudz
+>>> Poco. | maz
+>>> Más. | vairāk
+>>> Menos. | mazāk
+>>> En general. | vispār
+>>> Lo que más. | vislabāk
+>>> Lo que más me gusta es viajar. | Man vislabāk patīk ceļot.
+>>> Leo mucho, pero veo poco la televisión. | Es daudz lasu, bet maz skatos televizoru.
+
+== Practica
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? A mi madre. | manai mātei
+? A mi padre. | manam tēvam
+? A los niños. | bērniem
+? Me gusta la música. | Man patīk mūzika.
+? No me gusta la lluvia. | Man nepatīk lietus.
+? Me gusta viajar. | Man patīk ceļot.
+? Le doy un libro a mi hermano. | Es dodu brālim grāmatu.
+? Mi hermano tiene coche. | Manam brālim ir mašīna.
+Ahora elige el verbo. Yo digo la frase, y tú decides si va con {patīk}, o con {garšo}.
+Me gusta Letonia.
+[3.5]
+>> Man patīk Latvija.
+Me gusta el helado.
+[3.5]
+>> Man garšo saldējums.
+Me gusta leer.
+[3.5]
+>> Man patīk lasīt.
+
+== El diálogo
+En el diálogo de hoy, Ana y Pedro hablan de sus gustos. Antes de oírlo, cuatro expresiones nuevas.
+>>> En el tiempo libre. | brīvajā laikā
+>>> Pan de centeno, el pan negro típico de Letonia. | rupjmaize
+>>> Aquí. | šeit
+>>> Tengo frío. | Man ir auksti.
+Ahora escucha el diálogo entero.
+[0.4]
+A> Pedro, ko tev patīk darīt brīvajā laikā?
+B> Man patīk lasīt grāmatas un ceļot. Un tev?
+A> Man ļoti patīk mūzika. Kāda mūzika tev patīk?
+B> Man patīk roks, bet manai sievai patīk klasiskā mūzika.
+A> Vai tev garšo latviešu ēdieni?
+B> Jā, man ļoti garšo rupjmaize un pelēkie zirņi. Bet man negaršo kāposti.
+A> Un vai tev patīk Latvija?
+B> Jā, man šeit ļoti patīk! Tikai ziemā man ir auksti.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> Pedro, ¿qué te gusta hacer en tu tiempo libre? | Pedro, ko tev patīk darīt brīvajā laikā?
+B>>> Me gusta leer libros y viajar. ¿Y a ti? | Man patīk lasīt grāmatas un ceļot. Un tev?
+A>>> A mí me gusta mucho la música. | Man ļoti patīk mūzika.
+A>>> ¿Qué música te gusta? | Kāda mūzika tev patīk?
+B>>> A mí me gusta el rock. | Man patīk roks.
+B>>> Pero a mi esposa le gusta la música clásica. | Bet manai sievai patīk klasiskā mūzika.
+A>>> ¿Te gusta la comida letona? | Vai tev garšo latviešu ēdieni?
+B>>> Sí, me gustan mucho el pan de centeno y los guisantes grises. | Jā, man ļoti garšo rupjmaize un pelēkie zirņi.
+B>>> Pero no me gusta el repollo. | Bet man negaršo kāposti.
+A>>> ¿Y te gusta Letonia? | Un vai tev patīk Latvija?
+B>>> Sí, ¡me gusta mucho estar aquí! | Jā, man šeit ļoti patīk!
+B>>> Solo que en invierno tengo frío. | Tikai ziemā man ir auksti.
+Los guisantes grises son un plato tradicional de Letonia. Se sirven con tocino, sobre todo en Navidad.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus gustos reales. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué te gusta hacer en tu tiempo libre?
+A> Ko tev patīk darīt brīvajā laikā?
+[9]
+B> Man patīk lasīt grāmatas un staigāt parkā.
+[1]
+Segunda. ¿Qué música te gusta?
+A> Kāda mūzika tev patīk?
+[7]
+B> Man patīk roks un klasiskā mūzika.
+[1]
+Tercera. ¿Qué comidas te gustan?
+A> Kas tev garšo?
+[8]
+B> Man garšo zupa, zivis un rupjmaize.
+[1]
+Cuarta. ¿Y qué no te gusta?
+A> Kas tev negaršo?
+[7]
+B> Man negaršo kāposti.
+[1]
+Quinta. ¿Te gusta Letonia?
+A> Vai tev patīk Latvija?
+[7]
+B> Jā, man ļoti patīk Latvija.
+[1]
+Y la última. ¿Cuántos años tienes?
+A> Cik tev gadu?
+[7]
+B> Man ir trīsdesmit pieci gadi.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? A mi hermana. | manai māsai
+? A mi hermano. | manam brālim
+? Me gusta mucho la música. | Man ļoti patīk mūzika.
+? Me gusta el café con leche. | Man garšo kafija ar pienu.
+? Me gustan los perros. | Man patīk suņi.
+? A mi madre no le gusta la lluvia. | Manai mātei nepatīk lietus.
+? Le doy un regalo a mi hermana. | Es dodu māsai dāvanu.
+? ¿Qué te gusta hacer? | Ko tev patīk darīt?
+? Con amigos. | ar draugiem
+? ¡Hasta mañana! | Līdz rītam!
+
+== Resumen
+Resumen del día diez.
+Uno. El dativo responde a «¿a quién?». Las masculinas terminan en eme: {tēvam}, {brālim}. Las femeninas terminan en i: {māsai}, {mātei}.
+Dos. En plural: {bērniem}, {māsām}.
+Tres. «Me gusta» empieza siempre con «a mí»: {Man patīk mūzika}. Y el verbo no cambia en plural.
+Cuatro. Para comida y bebida se usa otro verbo: {Man garšo kafija}.
+Cinco. Después de cualquier preposición, el plural va en dativo: {ar draugiem}, {pēc pusdienām}.
+Tu tarea. Di en voz alta seis frases sobre tus gustos: dos cosas que te gustan, una que te gusta hacer, una que no te gusta, una comida que te gusta, y una que no.
+Y felicidades: llegaste al día diez. Ya conoces los tres grupos de verbos, los números, y cuatro de los siete casos del letón.
+En la próxima lección, el día once, aprenderás el locativo, el caso de «en», y el vocabulario de la ciudad.
+Hasta la próxima.
+[1]

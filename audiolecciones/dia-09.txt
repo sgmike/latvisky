@@ -1,0 +1,250 @@
+@titulo Latvisky · Día 9 · El genitivo y el cuerpo
+# Guion de la audio-lección del día 9. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día nueve de Latvisky.
+Hoy vas a aprender el genitivo. Es el caso que equivale a nuestra palabra «de»: el coche de mi padre, un café sin azúcar, soy de México. Y es también el caso que aparece cada vez que dices «no tengo».
+Además, aprenderás las partes del cuerpo, y las frases que necesitas si un día tienes que ir al médico.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del acusativo. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Veo un libro. | Es redzu grāmatu.
+? Espero a mi hermano. | Es gaidu brāli.
+? Vamos a la oficina. | Mēs ejam uz biroju.
+? Compro pan y queso. | Es pērku maizi un sieru.
+? En mi apartamento hay tres habitaciones. | Manā dzīvoklī ir trīs istabas.
+
+== Cómo se forma el genitivo
+El genitivo ya lo has oído. En el día uno aprendiste «no tengo tiempo»:
+> Man nav laika.
+«Tiempo» se dice {laiks}, pero ahí sonó {laika}. Eso es el genitivo. Vamos a ver cómo se forma.
+Casi todas las palabras masculinas cambian su final por una a. «Padre», y «de mi padre»:
+> tēvs
+>> tēva
+«Trabajo», y «del trabajo»:
+> darbs
+>> darba
+«Azúcar», y «de azúcar»:
+> cukurs
+>> cukura
+En las masculinas que terminan en is, además, la consonante se ablanda, igual que en el plural. «Hermano», y «de mi hermano»:
+> brālis
+>> brāļa
+Y «perro», que va con este grupo:
+> suns
+>> suņa
+Las femeninas hacen lo contrario: añaden una ese. «Hermana», y «de mi hermana»:
+> māsa
+>> māsas
+«Madre», y «de mi madre»:
+> māte
+>> mātes
+«Dinero», y «de dinero»:
+> nauda
+>> naudas
+Fíjate: en las femeninas, el genitivo suena igual que el plural. {māsas} puede ser «de la hermana», o «las hermanas». El resto de la frase te dice cuál es.
+Y el genitivo plural es el más fácil de todos: siempre termina en u. «Niños», y «de niños»:
+> bērni
+>> bērnu
+«Libros», y «de libros»:
+> grāmatas
+>> grāmatu
+
+== De quién es
+El primer uso del genitivo: decir de quién es algo. Aquí hay una diferencia grande con el español. En letón, el dueño va primero, y la cosa va después. No se dice «la casa de la madre». Se dice «de la madre, casa».
+>>> La casa de la madre. | mātes māja
+>>> El coche del padre. | tēva mašīna
+>>> El mapa de Letonia. | Latvijas karte
+La palabra «mi» también cambia. Con un dueño masculino, se dice {mana}.
+>>> El perro de mi hermano. | mana brāļa suns
+>>> El coche de mi padre. | mana tēva mašīna
+Y con un dueño femenino, se dice {manas}.
+>>> El bolso de mi hermana. | manas māsas soma
+>>> La casa de mi madre. | manas mātes māja
+
+== Después de «no hay» y «no tengo»
+El segundo uso es el más frecuente. Después de {nav}, lo que no hay, o lo que no tienes, va en genitivo.
+Compara. Si afirmas, la palabra no cambia. «Tengo dinero»:
+>> Man ir nauda.
+Si niegas, cambia. «No tengo dinero»:
+>> Man nav naudas.
+>>> No tengo tiempo. | Man nav laika.
+>>> No tengo coche. | Man nav mašīnas.
+>>> Ella no tiene hijos. | Viņai nav bērnu.
+>>> No tenemos dinero. | Mums nav naudas.
+>>> ¿No tienes hermanos? | Vai tev nav brāļu?
+>>> Aquí no hay agua. | Šeit nav ūdens.
+En esta última, la palabra «agua» no cambió. Es una de las pocas que son iguales en genitivo.
+
+== Con preposiciones
+El tercer uso. Hay varias preposiciones que piden genitivo. Hoy aprenderás cinco.
+La primera significa «de», o «desde».
+>> no
+>>> Soy de España. | Es esmu no Spānijas.
+>>> Soy de México. | Es esmu no Meksikas.
+La segunda significa «sin».
+>> bez
+>>> Sin azúcar, por favor. | Bez cukura, lūdzu.
+>>> Café sin leche. | kafija bez piena
+La tercera, «después de».
+>> pēc
+>>> Después del trabajo voy a casa. | Pēc darba es eju mājās.
+La cuarta, «antes de».
+>> pirms
+>>> Antes del trabajo bebo café. | Pirms darba es dzeru kafiju.
+Y la quinta significa «junto a», o «en casa de» alguien.
+>> pie
+>>> Estoy en casa de mi madre. | Es esmu pie mātes.
+>>> Voy al médico. | Es eju pie ārsta.
+Un aviso. Con palabras en plural, las preposiciones piden otra terminación, que aprenderás mañana. Por ahora, memoriza estas dos como frases hechas. «Después del almuerzo»:
+>> pēc pusdienām
+Y «antes de la cena»:
+>> pirms vakariņām
+
+== Con cantidades
+El cuarto uso. Después de «cuánto» y de «mucho», la palabra va en genitivo plural, el que termina en u.
+«Cuánto» se dice {cik}. Y «mucho» se dice {daudz}.
+>>> ¿Cuántos años tienes? | Cik tev gadu?
+>>> ¿Cuántas habitaciones hay en tu apartamento? | Cik istabu ir tavā dzīvoklī?
+>>> Aquí hay mucha gente. | Šeit ir daudz cilvēku.
+>>> Tengo muchos libros. | Man ir daudz grāmatu.
+
+== Practica el genitivo
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? La casa de la madre. | mātes māja
+? El coche de mi padre. | mana tēva mašīna
+? No tengo coche. | Man nav mašīnas.
+? Ella no tiene tiempo. | Viņai nav laika.
+? Soy de México. | Es esmu no Meksikas.
+? Café sin azúcar. | kafija bez cukura
+? Después del trabajo voy a casa. | Pēc darba es eju mājās.
+? ¿No tienes hermanos? | Vai tev nav brāļu?
+
+== El cuerpo
+Ahora, las partes del cuerpo. Vamos de arriba abajo. Repite cada palabra.
+>>> Cabeza. | galva
+>>> Pelo. | mati
+>>> Cara. | seja
+>>> Ojo, ojos. | acs, acis
+>>> Oreja, orejas. | auss, ausis
+>>> Nariz. | deguns
+>>> Boca. | mute
+>>> Diente, dientes. | zobs, zobi
+>>> Cuello, o garganta. | kakls
+>>> Hombro. | plecs
+>>> Mano, manos. También significa brazo. | roka, rokas
+>>> Dedo. | pirksts
+>>> Espalda. | mugura
+>>> Barriga, o estómago. | vēders
+>>> Corazón. | sirds
+>>> Pie, pies. También significa pierna. | kāja, kājas
+>>> Rodilla. | ceļgals
+Dos frases para describirte.
+>>> Mis ojos son marrones. | Manas acis ir brūnas.
+>>> Tengo el pelo oscuro. | Man ir tumši mati.
+
+== En el médico
+Para decir que algo te duele, se usa una construcción parecida a «tener»: «a mí duele». Y lo que duele va en su forma normal.
+>> Man sāp.
+>>> Me duele la cabeza. | Man sāp galva.
+>>> Me duele la espalda. | Man sāp mugura.
+>>> Me duelen la garganta y el estómago. | Man sāp kakls un vēders.
+La pregunta que te hará el médico es: «¿qué te duele?»
+>> Kas tev sāp?
+>>> Estoy enfermo. | Es esmu slims.
+>>> Estoy enferma. | Es esmu slima.
+>>> Tengo fiebre. | Man ir temperatūra.
+>>> Tengo dolor de cabeza. | Man ir galvassāpes.
+
+== El diálogo
+En el diálogo de hoy, Pedro no se encuentra bien, y Ana lo ayuda. Antes de oírlo, cuatro palabras nuevas.
+>>> No muy bien. | Ne pārāk labi.
+>>> Medicinas. | zāles
+>>> Farmacia. | aptieka
+>>> Pastillas. | tabletes
+Ahora escucha el diálogo entero.
+[0.4]
+A> Sveiks, Pedro! Kā tev iet?
+B> Ne pārāk labi. Man sāp galva un kakls.
+A> Ak vai! Vai tev ir zāles?
+B> Nē, man nav zāļu. Un man nav laika iet uz aptieku.
+A> Man ir tabletes. Tās ir manas māsas somā.
+B> Paldies! Vai tā ir tava brāļa mašīna?
+A> Jā, tā ir brāļa mašīna. Pēc darba mēs braucam pie ārsta.
+B> Labi. Bez tevis es nezinu, ko darīt!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola, Pedro! ¿Cómo te va? | Sveiks, Pedro! Kā tev iet?
+B>>> No muy bien. Me duelen la cabeza y la garganta. | Ne pārāk labi. Man sāp galva un kakls.
+A>>> ¡Vaya! ¿Tienes medicinas? | Ak vai! Vai tev ir zāles?
+B>>> No, no tengo medicinas. | Nē, man nav zāļu.
+B>>> Y no tengo tiempo de ir a la farmacia. | Un man nav laika iet uz aptieku.
+A>>> Yo tengo pastillas. | Man ir tabletes.
+A>>> Están en el bolso de mi hermana. | Tās ir manas māsas somā.
+B>>> ¡Gracias! ¿Ese es el coche de tu hermano? | Paldies! Vai tā ir tava brāļa mašīna?
+A>>> Sí, es el coche de mi hermano. | Jā, tā ir brāļa mašīna.
+A>>> Después del trabajo vamos al médico. | Pēc darba mēs braucam pie ārsta.
+B>>> Bien. ¡Sin ti no sé qué hacer! | Labi. Bez tevis es nezinu, ko darīt!
+¿Notaste los genitivos? «No tengo medicinas»: {nav zāļu}. «El bolso de mi hermana»: {manas māsas soma}. «Después del trabajo»: {pēc darba}. Y «sin ti»: {bez tevis}.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿De dónde eres?
+A> No kurienes tu esi?
+[6]
+B> Es esmu no Meksikas.
+[1]
+Segunda. Imagina que estás enfermo. ¿Qué te duele?
+A> Kas tev sāp?
+[7]
+B> Man sāp galva un mugura.
+[1]
+Tercera. ¿Tienes medicinas?
+A> Vai tev ir zāles?
+[6]
+B> Nē, man nav zāļu.
+[1]
+Cuarta. ¿Tienes coche?
+A> Vai tev ir mašīna?
+[6]
+B> Nē, man nav mašīnas.
+[1]
+Quinta. ¿Cuántos años tienes?
+A> Cik tev gadu?
+[7]
+B> Man ir trīsdesmit gadi.
+[1]
+Y la última. ¿Qué haces después del trabajo?
+A> Ko tu dari pēc darba?
+[8]
+B> Pēc darba es eju mājās un vakariņoju.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? El perro de mi hermano. | mana brāļa suns
+? El mapa de Letonia. | Latvijas karte
+? No tengo dinero. | Man nav naudas.
+? No tengo hijos. | Man nav bērnu.
+? Soy de España. | Es esmu no Spānijas.
+? Sin azúcar, por favor. | Bez cukura, lūdzu.
+? Antes del trabajo bebo café. | Pirms darba es dzeru kafiju.
+? Me duele la cabeza. | Man sāp galva.
+? Estoy enfermo. O, si eres mujer: estoy enferma. | Es esmu slims. Es esmu slima.
+Y una pregunta rápida. Para decir «la casa de la madre», ¿qué palabra va primero en letón: la casa, o la madre?
+[3]
+La madre. El dueño siempre va delante:
+>> mātes māja
+
+== Resumen
+Resumen del día nueve.
+Uno. El genitivo equivale a «de». Las masculinas terminan en a: {tēva}, {brāļa}. Las femeninas añaden una ese: {māsas}, {mātes}. Y el plural siempre termina en u: {bērnu}.
+Dos. El dueño va delante de la cosa: {mātes māja}, {mana brāļa suns}.
+Tres. Después de {nav}, siempre genitivo: {Man nav laika}, {Man nav naudas}.
+Cuatro. Cinco preposiciones con genitivo: {no}, {bez}, {pēc}, {pirms}, {pie}.
+Cinco. Para decir que algo te duele: {Man sāp galva}.
+Tu tarea. Di en voz alta tres cosas que no tienes, dos cosas que son de alguien de tu familia, y una cosa que te duele.
+En la próxima lección, el día diez, aprenderás el dativo, y con él, a decir todo lo que te gusta y lo que no te gusta.
+Hasta la próxima.
+[1]
