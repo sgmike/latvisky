@@ -218,7 +218,7 @@ La autoevaluación tiene un límite: no ves tus propios errores de terminación.
 3. Pega en el chat. Recibirás la corrección frase por frase, una nota estimada con los criterios oficiales y los dos o tres errores que más repites.
 4. Reescribe a mano el texto corregido. Es el paso que más se salta y el que más enseña.
 
-Si en los dos simulacros fallaste en lo mismo, vuelve a la ficha correspondiente: [Escritura: tareas 1 y 2](#/grammar/27), [Textos modelo de la tarea 3](#/grammar/31) o [Todos los tipos de texto de la tarea 3](#/grammar/32). Para un examen completo con las cuatro partes, ve a [Examen A2](#/exam).
+Si en los dos simulacros fallaste en lo mismo, vuelve a la ficha correspondiente: [Escritura: tareas 1 y 2](#/grammar/27), [Textos modelo de la tarea 3](#/grammar/31) o [Todos los tipos de texto de la tarea 3](#/grammar/32). Para un examen completo con las cuatro partes, repite los simulacros del [Día 34](#/day/34) y del [Día 37](#/day/37); el formato oficial está resumido en [Examen A2](#/exam).
 
 ---
 
