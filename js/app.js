@@ -330,6 +330,8 @@ const routes = [
   { match: /^\/grammar$/,                 handler: renderGrammarList,    tab: 'days' },
   { match: /^\/grammar\/(\d+)$/,          handler: renderGrammarTopic,   tab: 'days' },
   { match: /^\/exam$/,                    handler: renderExamInfo,       tab: 'me' },
+  { match: /^\/audio$/,                   handler: () => renderAudioLessons(),   tab: 'home' },
+  { match: /^\/audio\/(\d+)$/,            handler: d => renderAudioLessons(d),   tab: 'home' },
   { match: /^\/conversation$/,            handler: renderConversation,   tab: 'home' },
   // Práctica oral (js/oral.js se carga después: se llama de forma diferida)
   { match: /^\/oral$/,                    handler: () => renderOralHub(),            tab: 'home' },
@@ -365,6 +367,7 @@ function route() {
   studySession = null;
   writeSession = null;
   stopSpeaking();
+  audioLessonCleanup();
   if (typeof oralCleanup === 'function') oralCleanup();
 
   const hash = (location.hash || '#/').slice(1);
@@ -495,6 +498,16 @@ function renderHome() {
               <div class="text-slate-500">›</div>
             </div>
           </a>
+          <a href="#/audio" class="card-action col-span-2">
+            <div class="flex items-center gap-3">
+              <div class="text-2xl">🎧</div>
+              <div class="flex-1">
+                <div class="font-semibold text-sm">Audio-lecciones</div>
+                <div class="text-xs text-slate-400 mt-0.5">Para escuchar caminando o haciendo ejercicio, sin mirar la pantalla</div>
+              </div>
+              <div class="text-slate-500">›</div>
+            </div>
+          </a>
           <a href="#/exam" class="card-action col-span-2">
             <div class="flex items-center gap-3">
               <div class="text-2xl">🎯</div>
@@ -615,6 +628,7 @@ async function renderDay(dayStr) {
   app.innerHTML = `
     <div class="fade-in space-y-4">
       ${renderDayHeader(lesson)}
+      ${renderDayAudioCard(dayNum)}
       <article class="prose-lesson">${html}</article>
       ${renderDayNav(prev, next, dayNum, isCompleted)}
     </div>
@@ -1470,6 +1484,151 @@ async function renderGrammarTopic(idStr) {
 }
 
 // ============================================================
+// AUDIO-LECCIONES (MP3 largos, para escuchar sin pantalla)
+// ============================================================
+
+let audioLessonEl = null;
+
+function audioLessonCleanup() {
+  if (audioLessonEl) { try { audioLessonEl.pause(); } catch (e) {} audioLessonEl = null; }
+}
+
+// Posición guardada de cada pista (por dispositivo, no por perfil)
+function audioLessonPos(file, value) {
+  let all = {};
+  try { all = JSON.parse(localStorage.getItem('latvisky-audio-pos') || '{}') || {}; } catch (e) {}
+  if (value === undefined) return all[file] || 0;
+  if (value === null) delete all[file]; else all[file] = Math.round(value);
+  try { localStorage.setItem('latvisky-audio-pos', JSON.stringify(all)); } catch (e) {}
+}
+
+function renderDayAudioCard(dayNum) {
+  const t = AUDIO_LESSONS.find(a => a.day === dayNum);
+  if (!t) return '';
+  return `
+    <a href="#/audio/${t.day}" class="card-action card-featured block">
+      <div class="flex items-center gap-3">
+        <div class="text-2xl">🎧</div>
+        <div class="flex-1">
+          <div class="font-semibold text-sm">Audio-lección de este día · ${t.minutes} min</div>
+          <div class="text-xs text-slate-400 mt-0.5">La misma lección explicada en español, para escucharla sin mirar la pantalla</div>
+        </div>
+        <div class="text-slate-500">›</div>
+      </div>
+    </a>`;
+}
+
+function renderAudioLessons(dayStr) {
+  const tracks = AUDIO_LESSONS;
+  const wanted = tracks.findIndex(t => String(t.day) === String(dayStr));
+  let current = -1;
+
+  app.innerHTML = `
+    <div class="fade-in space-y-4">
+      <a href="#/" class="text-sm text-slate-400">← Inicio</a>
+      <div>
+        <h1 class="text-2xl font-bold">🎧 Audio-lecciones</h1>
+        <p class="text-sm text-slate-400 mt-1">Las lecciones explicadas en español para escucharlas sin mirar la pantalla: caminando, corriendo o en el gimnasio. Oirás cada frase en letón y una pausa: repítela en voz alta.</p>
+      </div>
+      <div class="lv-audio-player">
+        <div class="text-xs uppercase tracking-wider text-slate-400">Reproductor</div>
+        <div id="al-now" class="font-semibold mt-0.5"></div>
+        <audio id="al-audio" controls preload="none" class="w-full mt-3"></audio>
+        <div class="grid grid-cols-3 gap-2 mt-3 text-sm">
+          <button id="al-back" class="bg-white/10 rounded-lg py-2">⏪ 15 s</button>
+          <button id="al-fwd" class="bg-white/10 rounded-lg py-2">15 s ⏩</button>
+          <button id="al-speed" class="bg-white/10 rounded-lg py-2">Velocidad 1×</button>
+        </div>
+        <label class="flex items-center gap-2 text-xs text-slate-400 mt-3">
+          <input type="checkbox" id="al-auto" checked> Seguir con la siguiente al terminar
+        </label>
+      </div>
+      <div class="space-y-2">
+        ${tracks.map((t, i) => `
+          <div class="card-action al-item flex items-center gap-3" data-i="${i}">
+            <button class="al-play text-2xl w-10 h-10 shrink-0 rounded-full bg-white/10" aria-label="Reproducir ${escapeHtml(t.title)}">▶</button>
+            <div class="flex-1 min-w-0">
+              <div class="font-semibold text-sm">${escapeHtml(t.title)}</div>
+              <div class="text-xs text-slate-400 mt-0.5">${t.minutes} min · ${escapeHtml(t.topic)}</div>
+            </div>
+            <a href="${t.file}" download class="text-slate-400 text-lg px-2" aria-label="Descargar MP3">⬇</a>
+          </div>`).join('')}
+      </div>
+      <p class="text-xs text-slate-500 px-1">Para oírlas sin conexión, descarga el MP3 (⬇) y ábrelo con el reproductor de música de tu teléfono. El texto de cada una está en la lección del mismo día.</p>
+    </div>`;
+
+  const audio = app.querySelector('#al-audio');
+  audioLessonEl = audio;
+  const items = [...app.querySelectorAll('.al-item')];
+  const speeds = [1, 1.15, 0.85];
+  let speedIdx = 0, lastSaved = 0;
+
+  const paint = () => items.forEach((it, i) => {
+    it.classList.toggle('active', i === current);
+    it.querySelector('.al-play').textContent = i === current && !audio.paused ? '⏸' : '▶';
+  });
+
+  function load(i, autoplay) {
+    if (i < 0 || i >= tracks.length) return;
+    if (i !== current) {
+      current = i;
+      const t = tracks[i];
+      audio.src = t.file;
+      audio.playbackRate = speeds[speedIdx];
+      app.querySelector('#al-now').textContent = t.title;
+      const saved = audioLessonPos(t.file);
+      if (saved > 5) audio.addEventListener('loadedmetadata', () => {
+        if (saved < audio.duration - 15) audio.currentTime = saved;
+      }, { once: true });
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: t.title, artist: 'Latvisky', album: 'Audio-lecciones de letón A2',
+          artwork: [{ src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }]
+        });
+      }
+    }
+    if (autoplay) audio.play().catch(() => {});
+    paint();
+  }
+  const seek = d => { if (isFinite(audio.duration)) audio.currentTime = Math.min(Math.max(audio.currentTime + d, 0), audio.duration - 1); };
+
+  items.forEach((it, i) => it.querySelector('.al-play').addEventListener('click', () => {
+    if (i === current && !audio.paused) audio.pause();
+    else load(i, true);
+  }));
+  app.querySelector('#al-back').addEventListener('click', () => seek(-15));
+  app.querySelector('#al-fwd').addEventListener('click', () => seek(15));
+  app.querySelector('#al-speed').addEventListener('click', e => {
+    speedIdx = (speedIdx + 1) % speeds.length;
+    audio.playbackRate = speeds[speedIdx];
+    e.currentTarget.textContent = `Velocidad ${String(speeds[speedIdx]).replace('.', ',')}×`;
+  });
+  audio.addEventListener('play', paint);
+  audio.addEventListener('pause', () => { paint(); if (current >= 0) audioLessonPos(tracks[current].file, audio.currentTime); });
+  audio.addEventListener('timeupdate', () => {
+    if (current >= 0 && Math.abs(audio.currentTime - lastSaved) > 5) {
+      lastSaved = audio.currentTime;
+      audioLessonPos(tracks[current].file, lastSaved);
+    }
+  });
+  audio.addEventListener('ended', () => {
+    audioLessonPos(tracks[current].file, null);
+    if (app.querySelector('#al-auto').checked && current + 1 < tracks.length) load(current + 1, true);
+    else paint();
+  });
+  if ('mediaSession' in navigator) {
+    const set = (name, fn) => { try { navigator.mediaSession.setActionHandler(name, fn); } catch (e) {} };
+    set('previoustrack', () => load(Math.max(current - 1, 0), true));
+    set('nexttrack', () => load(Math.min(current + 1, tracks.length - 1), true));
+    set('seekbackward', () => seek(-15));
+    set('seekforward', () => seek(15));
+  }
+
+  // Si se llega desde una lección (#/audio/2), esa pista queda lista y se intenta reproducir
+  load(wanted >= 0 ? wanted : 0, wanted >= 0);
+}
+
+// ============================================================
 // EXAM INFO
 // ============================================================
 
@@ -1705,6 +1864,19 @@ function renderDownloadsPage() {
     </a>
   `).join('');
 
+  const audioItems = AUDIO_LESSONS.map(a => `
+    <a href="${a.file}" download class="card-action block">
+      <div class="flex items-center gap-3">
+        <div class="text-xl">🎧</div>
+        <div class="flex-1">
+          <div class="font-semibold text-sm">${escapeHtml(a.title)}</div>
+          <div class="text-xs text-slate-400 mt-0.5">MP3 · ${a.minutes} min</div>
+        </div>
+        <div class="text-slate-500">⬇</div>
+      </div>
+    </a>
+  `).join('');
+
   const grammarItems = GRAMMAR_TOPICS.map(g => `
     <button data-download="${g.file}" data-name="${g.file.split('/').pop()}" class="card-action w-full text-left">
       <div class="flex items-center gap-3">
@@ -1732,6 +1904,11 @@ function renderDownloadsPage() {
       <section>
         <h2 class="text-sm uppercase tracking-wider text-slate-300 mb-2 px-1">Lecciones (40)</h2>
         <div class="space-y-2">${lessonItems}</div>
+      </section>
+
+      <section>
+        <h2 class="text-sm uppercase tracking-wider text-slate-300 mb-2 px-1">Audio-lecciones (MP3)</h2>
+        <div class="space-y-2">${audioItems}</div>
       </section>
 
       <section>

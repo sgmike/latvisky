@@ -97,8 +97,9 @@ latvisky/
 │   ├── oral-data.js        ← Preguntas, escenas y anuncios de la práctica oral
 │   ├── content.js          ← Contenido empaquetado (generado: tools/build-content.py)
 │   └── data.js             ← Metadata del curriculum
-├── tools/                  ← build-content.py, build-audio.py, validate-content.js, build-hoja-pdf.js
+├── tools/                  ← build-content.py, build-audio.py, validate-content.js, build-hoja-pdf.js, build-audiolesson.py
 ├── descargas/              ← PDF de la hoja de referencia (generado: tools/build-hoja-pdf.js)
+├── audiolecciones/         ← Audio-lecciones: guion dia-NN.txt → dia-NN.mp3 (generado: tools/build-audiolesson.py)
 ├── docs/FORMATO-CONTENIDO.md ← Sintaxis de los bloques interactivos
 ├── audio/                  ← MP3 en letón pregenerados
 ├── vendor/                 ← Tailwind + marked locales (offline)

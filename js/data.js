@@ -80,6 +80,13 @@ const QUIZZES = [
   { id: 5, week: 5, name: "Quiz Semana 5", file: "quizzes/semana-05.json" },
 ];
 
+// Audio-lecciones: la lección explicada en español para escucharla sin pantalla.
+// Guion en audiolecciones/dia-NN.txt → MP3 con tools/build-audiolesson.py
+const AUDIO_LESSONS = [
+  { day: 1, title: "Día 1 · Preséntate en letón", topic: "Saludos, pronombres, verbo būt, «tener» y tu presentación", file: "audiolecciones/dia-01.mp3", minutes: 20 },
+  { day: 2, title: "Día 2 · El género y la familia", topic: "Masculino y femenino, el plural, la familia y el estado civil", file: "audiolecciones/dia-02.mp3", minutes: 24 },
+];
+
 const GRAMMAR_TOPICS = [
   { id: 0, title: "Hoja de referencia: declinaciones y verbos", file: "gramatica/00-hoja-declinaciones-verbos.md", emoji: "🧾",
     sheet: true, note: "Todas las tablas y reglas básicas juntas · PDF para imprimir", pdf: "descargas/hoja-declinaciones-verbos.pdf" },

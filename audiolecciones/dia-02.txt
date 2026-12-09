@@ -1,0 +1,264 @@
+@titulo Latvisky · Día 2 · El género y la familia
+# Guion de la audio-lección del día 2. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día dos de Latvisky.
+Hoy vas a aprender dos cosas. La primera: a saber si una palabra es masculina o femenina con solo oír cómo termina. La segunda: todo el vocabulario de la familia, para poder hablar de la tuya.
+Igual que en la lección anterior: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del día uno. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Yo soy, tú eres, él es. | Es esmu, tu esi, viņš ir.
+? Nosotros somos, ustedes son, ellos son. | Mēs esam, jūs esat, viņi ir.
+? Tengo un perro. | Man ir suns.
+? No tengo tiempo. | Man nav laika.
+Ahora una frase nueva con lo mismo. «Hijos», o «niños», se dice:
+>> bērni
+Y «no tenemos hijos» es:
+>> Mums nav bērnu.
+Otra vez cambió el final, porque la palabra va después de {nav}.
+
+== Masculino o femenino
+En letón, toda palabra que nombra una cosa o una persona es masculina o femenina. No hay género neutro. Y la buena noticia es que casi siempre lo sabes por cómo termina la palabra.
+Regla uno. Si termina en la letra ese, es masculina. Escucha: hombre, padre, hijo.
+>> vīrs
+>> tēvs
+>> dēls
+También son masculinas las que terminan con un sonido silbante, como cuando pides silencio. Por ejemplo, «camino»:
+>> ceļš
+Regla dos. Si termina en is, también es masculina. Por ejemplo, «hermano»:
+>> brālis
+Regla tres. Si termina en la letra a, es femenina. Escucha: hermana, hija, esposa.
+>> māsa
+>> meita
+>> sieva
+Regla cuatro. Si termina en la letra e, también es femenina. Escucha: madre, familia.
+>> māte
+>> ģimene
+Y hay un grupo pequeño de palabras masculinas que terminan en us. La más útil es «mercado»:
+>> tirgus
+En resumen. Si termina en consonante, es masculina. Si termina en a o en e, es femenina.
+
+== Las excepciones
+Ahora las trampas. Hay unas pocas palabras que terminan en ese, pero son femeninas. Hay que aprenderlas de memoria. Estas son las más comunes.
+>>> Vaca. | govs
+>>> Corazón. | sirds
+>>> Noche. | nakts
+>>> Pez. | zivs
+>>> Ojo. | acs
+Otra trampa. Esta palabra suena parecido a «mate», pero significa madre:
+>> māte
+Y una más. La palabra «niño» es masculina aunque hables de una niña:
+>> bērns
+Su plural sirve para niños y para niñas:
+>> bērni
+Las ciudades y los países que terminan en a son femeninos. Ciudad:
+>> pilsēta
+Letonia y España:
+>> Latvija
+>> Spānija
+
+== Qué es declinar
+Ahora, la idea más importante de todo el letón. Las palabras cambian su terminación según el papel que hacen en la frase. A eso se le llama declinar. Y a cada papel se le llama caso.
+No tienes que aprenderlo hoy. Solo escucha cómo cambia el final de la palabra «hermano» en estas cuatro frases.
+Mi hermano vive en Riga.
+> Mans brālis dzīvo Rīgā.
+[0.5]
+No tengo hermano.
+> Man nav brāļa.
+[0.5]
+Mi hermano tiene un perro. Literalmente: «al hermano hay perro».
+> Brālim ir suns.
+[0.5]
+Veo a mi hermano.
+> Es redzu brāli.
+[0.5]
+¿Lo notaste? Es la misma palabra con cuatro finales distintos: {brālis}, {brāļa}, {brālim}, {brāli}.
+Los casos se estudian uno por uno en la segunda semana, así que no te preocupes todavía.
+Solo quédate con esto. Las palabras se agrupan en seis familias según su terminación, y esas familias se llaman declinaciones. Tres son masculinas: las que terminan en ese, en is y en us. Y tres son femeninas: las que terminan en a, en e, y ese grupito de femeninas en ese, como «vaca» y «noche».
+
+== El plural
+Lo que sí necesitas hoy es el plural. Es fácil.
+Las palabras masculinas hacen el plural en i.
+>>> Un padre. | viens tēvs
+>>> Dos padres. | divi tēvi
+Las femeninas añaden una ese.
+>>> Una hermana. | viena māsa
+>>> Dos hermanas. | divas māsas
+>>> Una madre. | viena māte
+>>> Dos madres. | divas mātes
+>>> Una hija. | viena meita
+>>> Dos hijas. | divas meitas
+¿Te fijaste en los números? «Uno» y «dos» también tienen masculino y femenino. Para masculino: {viens}, {divi}. Para femenino: {viena}, {divas}. En cambio, «tres» es igual para los dos:
+>> trīs
+Ahora, atención. En las palabras que terminan en is, la última consonante se ablanda en el plural. Escucha «un hermano, dos hermanos».
+>>> Un hermano. | viens brālis
+>>> Dos hermanos. | divi brāļi
+La ele se volvió más suave, casi como «li». Compara: {brālis}, {brāļi}.
+Lo mismo pasa con «perro», que es una excepción.
+>>> Un perro. | viens suns
+>>> Dos perros. | divi suņi
+Ahí la ene se convierte en eñe. Compara: {suns}, {suņi}.
+Y las femeninas que terminan en ese hacen el plural en is.
+>>> Una vaca. | viena govs
+>>> Dos vacas. | divas govis
+
+== La familia
+Vamos con la familia. Repite cada palabra.
+>>> La familia. | ģimene
+>>> Los padres, los dos juntos. | vecāki
+>>> El padre. | tēvs
+>>> La madre. | māte
+>>> El hermano. | brālis
+>>> La hermana. | māsa
+>>> El hijo. | dēls
+>>> La hija. | meita
+>>> El niño, o la niña. | bērns
+>>> El esposo. Esta palabra también significa «hombre». | vīrs
+>>> La esposa. | sieva
+Ahora los abuelos. Un truco para recordarlos. En letón, «viejo» se dice:
+> vecs
+Y el abuelo es, literalmente, el «padre viejo».
+>>> El abuelo. | vectēvs
+>>> La abuela. | vecmāmiņa
+>>> Los abuelos. | vecvecāki
+Otro truco. «Pequeño» se dice:
+> mazs
+Y el nieto es el «hijo pequeño». La nieta, la «hija pequeña».
+>>> El nieto. | mazdēls
+>>> La nieta. | mazmeita
+>>> El tío. | tēvocis
+>>> Tío también se dice así. | onkulis
+>>> La tía. | tante
+>>> El primo. | brālēns
+>>> La prima. | māsīca
+>>> Los parientes. | radinieki
+
+== Mi y tu
+Para decir «mi», hay dos formas. Con palabras masculinas:
+>> mans
+Y con palabras femeninas:
+>> mana
+>>> Mi padre. | mans tēvs
+>>> Mi madre. | mana māte
+>>> Mi hermano. | mans brālis
+>>> Mi hermana. | mana māsa
+Y en plural, «mis padres»:
+>> mani vecāki
+La palabra «tu» funciona igual.
+>>> Tu padre. | tavs tēvs
+>>> Tu madre. | tava māte
+>>> Tus padres. | tavi vecāki
+
+== El estado civil
+Ahora el estado civil. Cambia según lo diga un hombre o una mujer.
+>>> Estoy casado. Lo dice un hombre. | Es esmu precējies.
+>>> Estoy casada. Lo dice una mujer. | Es esmu precējusies.
+>>> No estoy casado. | Es neesmu precējies.
+>>> No estoy casada. | Es neesmu precējusies.
+>>> Estoy divorciado. | Es esmu šķīries.
+>>> Estoy divorciada. | Es esmu šķīrusies.
+>>> Soy viudo. | Es esmu atraitnis.
+>>> Soy viuda. | Es esmu atraitne.
+En los documentos, «soltero» aparece como una sola palabra:
+>> neprecējies
+Y «soltera»:
+>> neprecējusies
+
+== Frases sobre la familia
+Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a velocidad normal.
+>>> Mi padre es ingeniero, y mi madre es médica. | Mans tēvs ir inženieris, un mana māte ir ārste.
+>>> Tengo dos hermanos y una hermana. | Man ir divi brāļi un viena māsa.
+>>> Mi abuela vive en México. | Mana vecmāmiņa dzīvo Meksikā.
+>>> Mi hermano está casado, pero mi hermana no está casada. | Mans brālis ir precējies, bet mana māsa nav precējusies.
+>>> Ellos tienen un hijo y una hija. | Viņiem ir dēls un meita.
+>>> Mi madre es profesora. | Mana māte ir skolotāja.
+>>> Mi padre trabaja en un hospital. | Mans tēvs strādā slimnīcā.
+>>> Vivimos en Riga. | Mēs dzīvojam Rīgā.
+
+== El diálogo
+El diálogo de hoy. Ana y Pedro hablan de sus familias. Primero escúchalo entero.
+[0.4]
+A> Pedro, cik liela ir tava ģimene?
+B> Mana ģimene nav liela. Man ir māte, tēvs un viena māsa.
+A> Kur dzīvo tavi vecāki?
+B> Mani vecāki dzīvo Meksikā. Vai tev ir brāļi vai māsas?
+A> Jā, man ir divi brāļi, bet man nav māsas.
+B> Vai tu esi precējusies?
+A> Jā, esmu precējusies. Mans vīrs ir ārsts. Un tu?
+B> Nē, es neesmu precējies.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> Pedro, ¿qué tan grande es tu familia? | Pedro, cik liela ir tava ģimene?
+B>>> Mi familia no es grande. Tengo madre, padre y una hermana. | Mana ģimene nav liela. Man ir māte, tēvs un viena māsa.
+A>>> ¿Dónde viven tus padres? | Kur dzīvo tavi vecāki?
+B>>> Mis padres viven en México. ¿Tú tienes hermanos o hermanas? | Mani vecāki dzīvo Meksikā. Vai tev ir brāļi vai māsas?
+A>>> Sí, tengo dos hermanos, pero no tengo ninguna hermana. | Jā, man ir divi brāļi, bet man nav māsas.
+B>>> ¿Estás casada? | Vai tu esi precējusies?
+A>>> Sí, estoy casada. Mi marido es médico. ¿Y tú? | Jā, esmu precējusies. Mans vīrs ir ārsts. Un tu?
+B>>> No, no estoy casado. | Nē, es neesmu precējies.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus datos reales. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué tan grande es tu familia?
+A> Cik liela ir tava ģimene?
+[6.5]
+B> Mana ģimene nav liela. Man ir sieva un divi bērni.
+[1]
+Segunda. ¿Tienes hermanos o hermanas?
+A> Vai tev ir brāļi vai māsas?
+[6.5]
+B> Jā, man ir viens brālis un viena māsa.
+[1]
+Tercera. ¿Dónde viven tus padres?
+A> Kur dzīvo tavi vecāki?
+[6]
+B> Mani vecāki dzīvo Meksikā.
+[1]
+Cuarta. ¿A qué se dedican? Literalmente: ¿qué hacen?
+A> Ko viņi dara?
+[7]
+B> Mans tēvs ir inženieris, un mana māte ir skolotāja.
+[1]
+Y la última. ¿Estás casado? A una mujer le preguntarían: ¿estás casada?
+A> Vai tu esi precējies?
+[5]
+B> Jā, es esmu precējies.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? La madre. | māte
+? El hermano. | brālis
+? Dos hermanos. | divi brāļi
+? Dos hermanas. | divas māsas
+? Mi padre. | mans tēvs
+? Mis padres. | mani vecāki
+? La abuela. | vecmāmiņa
+? Tengo dos hermanas y un hermano. | Man ir divas māsas un viens brālis.
+? Estoy casada. | Es esmu precējusies.
+? No tengo hermano. | Man nav brāļa.
+Y ahora, tres preguntas sobre el género. Dime si la palabra es masculina o femenina.
+Primera palabra. Significa «río».
+> upe
+[3]
+Femenina, porque termina en e.
+Segunda palabra. Significa «apartamento».
+> dzīvoklis
+[3]
+Masculina, porque termina en is.
+Tercera palabra. Significa «noche».
+> nakts
+[3]
+Femenina. Es una de las excepciones que terminan en ese.
+
+== Resumen
+Resumen del día dos.
+Uno. El género se reconoce por la terminación. Si termina en consonante, masculino. Si termina en a o en e, femenino.
+Dos. Hay unas pocas palabras femeninas que terminan en ese: {govs, nakts, sirds}.
+Tres. El plural masculino termina en i: {tēvi, brāļi}. El femenino termina en ese: {māsas, mātes}.
+Cuatro. En las palabras que terminan en is, la consonante se ablanda en plural: {brālis}, {brāļi}.
+Tu tarea. Describe a tu familia en voz alta con cinco frases: quiénes son, a qué se dedican y dónde viven.
+En la próxima lección, el día tres, aprenderás los verbos para contar lo que haces todos los días.
+Hasta la próxima.
+[1]

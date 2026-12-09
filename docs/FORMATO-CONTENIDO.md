@@ -156,3 +156,16 @@ Cualquier tabla Markdown cuya **primera cabecera sea `Letón`** se vuelve intera
 ## Audio
 
 `tools/build-audio.py` genera un MP3 por cada texto letón que la app puede reproducir: flashcards, bloques `ejemplo`, `conjugacion`, `declinacion` y `dialogo`, cada frase resuelta de `practica`, la primera columna de las tablas de vocabulario y la práctica oral (`js/oral-data.js`). La lista sale de `tools/collect-speech.js`, que usa el mismo parser que la app. El botón 🔊 solo aparece si existe audio para ese texto exacto, así que tras editar hay que volver a ejecutar el script (`--prune` borra además los MP3 que ya no se usan).
+
+## Audio-lecciones
+
+Cada audio-lección es un MP3 largo (15–25 min) que explica una lección en español, pensado para escucharse sin pantalla. Sale de un guion de texto, `audiolecciones/dia-NN.txt`:
+
+```bash
+python3 tools/build-audiolesson.py                          # regenera todos los MP3
+python3 tools/build-audiolesson.py audiolecciones/dia-01.txt
+```
+
+El formato del guion está documentado al principio de `tools/build-audiolesson.py`: narración en español con el letón entre llaves (`{…}`), `>>` para escuchar y repetir, `>>> español | letón` para frases con traducción, `? español | letón` para preguntas con pausa, `A>` / `B>` para las dos voces de un diálogo y `[2.5]` para pausas. Para que una audio-lección aparezca en la app (pantalla «Audio-lecciones», tarjeta en la lección del día y Descargas) hay que añadirla a `AUDIO_LESSONS` en `js/data.js`.
+
+Al escribir un guion: frases cortas, nada que dependa de ver el texto (ni tablas ni «fíjate en la letra…»), los números con palabras y cada palabra letona dentro de llaves o en su propia línea, porque la voz española no sabe pronunciarla.

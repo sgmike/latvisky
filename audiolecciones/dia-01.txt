@@ -1,0 +1,215 @@
+@titulo Latvisky · Día 1 · Preséntate en letón
+# Guion de la audio-lección del día 1. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Hola. Esta es la audio-lección del día uno de Latvisky, tu curso de letón.
+Está pensada para escucharla sin mirar nada: mientras caminas, corres o haces ejercicio.
+Funciona así. Yo te explico en español. Después oirás la palabra o la frase en letón, y habrá una pausa. En esa pausa, repite en voz alta. Luego la oirás otra vez, para comprobar.
+Si no puedes hablar en voz alta, repite mentalmente. Lo importante es que no te quedes solo escuchando.
+Al terminar esta lección vas a poder presentarte en letón: decir cómo te llamas, de dónde eres, dónde vives, cuántos años tienes y a qué te dedicas.
+Empezamos.
+
+== Cómo suena el letón
+Primero, tres ideas sobre cómo suena el letón.
+Idea número uno. El acento va casi siempre en la primera sílaba. Escucha el nombre del país, y después el de la capital.
+>> Latvija
+>> Rīga
+Idea número dos. Hay vocales cortas y vocales largas. La larga dura el doble, y por escrito lleva una rayita encima. Escucha la diferencia. Primero oirás «casa», y después «en casa».
+> māja
+[0.7]
+> mājā
+[0.9]
+Otra vez. Casa.
+>> māja
+En casa.
+>> mājā
+Ese pequeño alargamiento al final cambia el significado. Así que alarga las vocales sin miedo.
+Idea número tres. Hay cuatro palabras de todos los días que rompen la regla, y se acentúan en la segunda sílaba. Son los tres saludos y la palabra gracias. Te las enseño ahora mismo.
+
+== Saludos
+>>> Buenos días. | Labrīt!
+>>> Buenas tardes. Es el saludo normal durante el día. | Labdien!
+>>> Buenas noches, cuando llegas a un sitio. | Labvakar!
+>>> Gracias. | Paldies!
+>>> Por favor. También significa: de nada. | Lūdzu!
+Ahora, «hola». Cambia según a quién saludas.
+>>> Hola, a un hombre. | Sveiks!
+>>> Hola, a una mujer. | Sveika!
+>>> Hola, a varias personas. Úsalo también cuando no quieras complicarte. | Sveiki!
+>>> Sí. | Jā.
+>>> No. | Nē.
+>>> Adiós, entre amigos. | Atā!
+>>> Hasta luego, más formal. | Uz redzēšanos!
+
+== Los pronombres
+Vamos con las personas: yo, tú, él, ella.
+>>> Yo. | es
+>>> Tú. | tu
+>>> Él. | viņš
+>>> Ella. | viņa
+>>> Nosotros. | mēs
+>>> Ustedes. Y también usted, cuando hablas de manera formal. | jūs
+>>> Ellos. | viņi
+>>> Ellas. | viņas
+Fíjate en los cuatro últimos, porque se parecen mucho. Él, {viņš}. Ella, {viņa}. Ellos, {viņi}. Ellas, {viņas}.
+
+== El verbo ser y estar
+En letón, ser y estar son un solo verbo. Se dice así:
+>> būt
+En presente solo tiene cinco formas distintas. Escúchalas todas seguidas.
+> Es esmu. Tu esi. Viņš ir. Mēs esam. Jūs esat. Viņi ir.
+[0.6]
+Ahora una por una. Repite.
+>>> Yo soy, o yo estoy. | es esmu
+>>> Tú eres, o tú estás. | tu esi
+>>> Él es, o él está. | viņš ir
+>>> Ella es. | viņa ir
+>>> Nosotros somos. | mēs esam
+>>> Ustedes son. O usted es. | jūs esat
+>>> Ellos son. | viņi ir
+>>> Ellas son. | viņas ir
+Lo más fácil de todo: para él, para ella, para ellos y para ellas, la forma es siempre la misma: {ir}.
+Ahora en frases completas. Primero oirás la frase despacio, y después a velocidad normal.
+>>> Soy de México. | Es esmu no Meksikas.
+>>> ¿Eres profesor? | Tu esi skolotājs?
+>>> Él está en Riga. | Viņš ir Rīgā.
+>>> Somos amigos. | Mēs esam draugi.
+>>> Ustedes son muy amables. | Jūs esat ļoti laipni.
+>>> Ellas son estudiantes. | Viņas ir studentes.
+>>> Ana es mi hermana. | Anna ir mana māsa.
+>>> ¿Es usted de Letonia? | Vai jūs esat no Latvijas?
+Una nota sobre esa última frase. Empieza con una palabrita: {vai}. Esa palabra convierte la frase en una pregunta de sí o no. No se traduce: solo avisa de que viene una pregunta.
+
+== Decir que no
+Para negar, se pega una sílaba delante del verbo, formando una sola palabra. La sílaba es: {ne}.
+>>> No soy. | es neesmu
+>>> No eres. | tu neesi
+>>> No somos. | mēs neesam
+>>> Ustedes no son. | jūs neesat
+Pero hay una excepción muy importante. La negación de {ir} no sigue la regla. Es una palabra distinta:
+>> nav
+Él no es, ella no está, ellos no son: siempre {nav}.
+>>> No estoy cansado. | Es neesmu noguris.
+>>> Y si lo dice una mujer: no estoy cansada. | Es neesmu nogurusi.
+>>> Ella no está en casa. | Viņa nav mājās.
+>>> No somos letones. | Mēs neesam latvieši.
+
+== Cómo se dice tener
+Ahora algo curioso. En letón no existe el verbo tener. Para decir «tengo un perro», se dice, literalmente, «a mí hay perro».
+>>> Tengo un perro. | Man ir suns.
+La primera palabra, {man}, significa «a mí». La segunda, {ir}, ya la conoces. Y la tercera, {suns}, es perro.
+Así que necesitas la forma «a mí, a ti, a él» de cada persona. Repite.
+>>> A mí. | man
+>>> A ti. | tev
+>>> A él. | viņam
+>>> A ella. | viņai
+>>> A nosotros. | mums
+>>> A ustedes, o a usted. | jums
+>>> A ellos. | viņiem
+>>> A ellas. | viņām
+Ahora con frases.
+>>> Tienes un hermano. | Tev ir brālis.
+>>> Ella tiene dos hermanas. | Viņai ir divas māsas.
+>>> Ustedes tienen una casa grande. | Jums ir liela māja.
+>>> ¿Tienes hijos? | Vai tev ir bērni?
+Y para decir «no tengo», ya lo sabes: {ir} se convierte en {nav}.
+Pero pasa una cosa más. Después de {nav}, la palabra de lo que no tienes cambia un poco su final. Escucha. «Tiempo» se dice:
+> laiks
+Pero «no tengo tiempo» es:
+>> Man nav laika.
+¿Lo oíste? {laiks} pasó a ser {laika}.
+Otro ejemplo. «Coche» se dice:
+> mašīna
+Y «él no tiene coche»:
+>> Viņam nav mašīnas.
+Primero {mašīna}, y después de la negación, {mašīnas}.
+Uno más. «Perro» es {suns}, pero «no tienes perro» es:
+>> Tev nav suņa.
+Ese cambio se llama genitivo, y lo verás con calma en la segunda semana. Por hoy, quédate con cómo suenan estas frases.
+>>> No tenemos tiempo. | Mums nav laika.
+
+== Tu presentación
+Llegó el momento de presentarte. Te doy el modelo con un personaje, Pedro, que es de México y vive en Riga. Repite el modelo, y después dilo con tus propios datos.
+>>> Me llamo Pedro. | Mani sauc Pedro.
+Ahora dilo con tu nombre.
+[4]
+>>> Soy de México. | Es esmu no Meksikas.
+Si eres de otro país, el nombre cambia. De España:
+>> no Spānijas
+De Colombia:
+>> no Kolumbijas
+De Argentina:
+>> no Argentīnas
+>>> Ahora vivo en Riga. | Tagad es dzīvoju Rīgā.
+>>> Tengo treinta años. | Man ir trīsdesmit gadi.
+Los números los aprenderás en el día siete. Por ahora, apréndete tu década. Veinte:
+>> divdesmit
+Treinta:
+>> trīsdesmit
+Cuarenta:
+>> četrdesmit
+Cincuenta:
+>> piecdesmit
+>>> Soy ingeniero. | Es esmu inženieris.
+>>> Y si lo dice una mujer: soy ingeniera. | Es esmu inženiere.
+>>> Tengo esposa y dos hijos. | Man ir sieva un divi bērni.
+Ahora escucha la presentación completa, de corrido.
+> Sveiki! Mani sauc Pedro. Es esmu no Meksikas. Tagad es dzīvoju Rīgā. Man ir trīsdesmit gadi. Es esmu inženieris. Man ir sieva un divi bērni.
+[1]
+
+== El diálogo
+Ahora un diálogo. Ana y Pedro se acaban de conocer. Primero escúchalo entero, sin preocuparte por entenderlo todo.
+[0.4]
+A> Sveiki! Mani sauc Anna. Kā tevi sauc?
+B> Sveika, Anna! Mani sauc Pedro.
+A> No kurienes tu esi?
+B> Es esmu no Meksikas, bet tagad dzīvoju Rīgā.
+A> Cik tev gadu?
+B> Man ir trīsdesmit gadi. Un tev?
+A> Man ir divdesmit astoņi. Prieks iepazīties!
+B> Man arī prieks!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola! Me llamo Ana. ¿Cómo te llamas? | Sveiki! Mani sauc Anna. Kā tevi sauc?
+B>>> ¡Hola, Ana! Me llamo Pedro. | Sveika, Anna! Mani sauc Pedro.
+A>>> ¿De dónde eres? | No kurienes tu esi?
+B>>> Soy de México, pero ahora vivo en Riga. | Es esmu no Meksikas, bet tagad dzīvoju Rīgā.
+A>>> ¿Cuántos años tienes? | Cik tev gadu?
+B>>> Tengo treinta años. ¿Y tú? | Man ir trīsdesmit gadi. Un tev?
+A>>> Tengo veintiocho. ¡Encantada de conocerte! | Man ir divdesmit astoņi. Prieks iepazīties!
+B>>> ¡Igualmente! | Man arī prieks!
+Ahora te toca a ti. Ana te pregunta, y tú respondes en la pausa, con tus datos.
+A> Kā tevi sauc?
+[5]
+A> No kurienes tu esi?
+[5.5]
+A> Cik tev gadu?
+[5.5]
+A> Prieks iepazīties!
+[4]
+Muy bien.
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo digo una frase en español. Tú la dices en letón durante la pausa. Y después oirás la respuesta dos veces.
+? Buenos días. | Labrīt!
+? Gracias. | Paldies!
+? Yo soy. | es esmu
+? Nosotros somos. | mēs esam
+? Él no está. | viņš nav
+? Tengo un perro. | Man ir suns.
+? No tengo tiempo. | Man nav laika.
+? Me llamo Pedro. | Mani sauc Pedro.
+? Soy de México. | Es esmu no Meksikas.
+? ¿De dónde eres? | No kurienes tu esi?
+? Estamos en Riga. | Mēs esam Rīgā.
+? Encantado de conocerte. | Prieks iepazīties!
+
+== Resumen
+Resumen del día uno. Son cuatro cosas.
+Uno. El verbo ser y estar: {esmu, esi, ir, esam, esat, ir}.
+Dos. Para negar, se pega una sílaba delante: {neesmu, neesi, neesam, neesat}. Pero la negación de {ir} es {nav}.
+Tres. Tener se dice «a mí hay»: {man ir}. Y no tener: {man nav}.
+Cuatro. Después de {nav}, la palabra cambia su final: {Man nav laika}.
+Tu tarea antes de la siguiente lección. Di en voz alta, sin leer, tu nombre, de dónde eres, dónde vives, tu edad y tu profesión. Y añade tres cosas que tienes, y una que no tienes.
+Muy bien. Hasta aquí el día uno.
+[1]

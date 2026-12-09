@@ -138,6 +138,12 @@ body {
 .card-action:hover { transform: translateY(-2px); border-color: rgb(255 255 255 / 0.2); }
 .card-action.card-featured { border-color: rgb(198 48 53 / 0.55); background: linear-gradient(160deg, rgb(158 27 31 / 0.28), rgb(18 26 50 / 0.85)); }
 
+/* Audio-lecciones */
+.lv-audio-player { background: linear-gradient(160deg, rgb(158 27 31 / 0.28), rgb(18 26 50 / 0.9)); border: 1px solid rgb(198 48 53 / 0.45); border-radius: 16px; padding: 16px; }
+.lv-audio-player audio { display: block; width: 100%; }
+.al-item.active { border-color: rgb(198 48 53 / 0.7); }
+.al-item:hover { transform: none; }
+
 /* Hoja de referencia (gramática 0): tablas compactas, terminaciones resaltadas */
 .prose-lesson .lv-pdf-btn { display: inline-block; background: #9E1B1F; color: white; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 12px; }
 .prose-lesson .lv-pdf-btn:hover { background: #b52328; }
