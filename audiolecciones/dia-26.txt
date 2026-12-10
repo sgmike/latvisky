@@ -1,0 +1,280 @@
+@titulo Latvisky · Día 26 · El imperativo, el restaurante y el hotel
+# Guion de la audio-lección del día 26. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintiséis de Latvisky.
+Hoy vas a aprender a dar órdenes y a pedir cosas: «ven», «lea», «hable más despacio». Es el imperativo, y trae una buena noticia: una de sus dos formas ya la conoces.
+Después vienen las fórmulas de cortesía, para pedir sin sonar brusco, y el vocabulario del restaurante y del hotel. Al final, Pedro cena en un restaurante, y luego llega a un hotel.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de los conectores. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Quiero, pero no puedo. | Es gribu, bet nevaru.
+? Estudio porque quiero el pasaporte. | Es mācos, jo gribu pasi.
+? Llueve, por eso me quedo en casa. | Līst, tāpēc es palieku mājās.
+? Si mañana hace calor, iré a la playa. | Ja rīt būs silts, es iešu uz pludmali.
+? Mientras tú lees, yo preparo la cena. | Kamēr tu lasi, es gatavoju vakariņas.
+
+== La orden para «tú»
+El imperativo es la forma de las órdenes y de las peticiones. En letón solo tiene dos formas: una para «tú», y otra para «usted» y «ustedes».
+La de «tú» es la fácil. Es la misma forma del presente, pero sin la palabra «tú». «Tú lees» se dice así:
+>> tu lasi
+Y la orden, «¡lee!», es simplemente:
+>> Lasi!
+Vamos con los verbos más comunes. Repite cada orden.
+>>> ¡Habla! | Runā!
+>>> ¡Trabaja! | Strādā!
+>>> ¡Escribe! | Raksti!
+>>> ¡Ve!, del verbo ir. | Ej!
+>>> ¡Ven! | Nāc!
+>>> ¡Come! | Ēd!
+>>> ¡Da!, o ¡dame! | Dod!
+>>> ¡Bebe! | Dzer!
+>>> ¡Compra! | Pērc!
+Ahora, en frases cortas.
+>>> ¡Ve a casa! | Ej mājās!
+>>> ¡Compra pan! | Pērc maizi!
+>>> ¡Escríbeme! | Raksti man!
+>>> Dame agua, por favor. | Dod man ūdeni, lūdzu!
+
+== La orden para «usted» y «ustedes»
+La segunda forma sirve para hablarle de usted a una persona, y también para hablarle a un grupo. Es la que vas a usar con desconocidos, y la que vas a oír en el examen.
+Se forma a partir de la orden para «tú», añadiéndole un final que se escribe i, e, te. Escucha la pareja: «¡lee!», y «¡lea usted!».
+> Lasi!
+>> Lasiet!
+Otra pareja: «¡ven!», y «¡venga usted!».
+> Nāc!
+>> Nāciet!
+Repite las órdenes formales.
+>>> ¡Escriba! | Rakstiet!
+>>> ¡Vaya!, o ¡vayan! | Ejiet!
+>>> ¡Coma! | Ēdiet!
+>>> ¡Deme! | Dodiet!
+>>> ¡Beba! | Dzeriet!
+>>> ¡Compre! | Pērciet!
+Cuando la orden para «tú» termina en a larga, delante del final se oye además un sonido como el de nuestra i griega. Escucha: «¡habla!», y «¡hable usted!».
+> Runā!
+>> Runājiet!
+>>> ¡Trabaje! | Strādājiet!
+Y ahora, frases que vas a usar de verdad.
+>>> Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
+>>> Dígame, por favor, ¿cuánto cuesta? | Sakiet, lūdzu, cik tas maksā?
+>>> ¡Pase!, o ¡entre! | Ienāciet!
+>>> Vaya todo recto. | Ejiet taisni.
+
+== Las órdenes con verbos reflexivos
+Los verbos reflexivos, los del día veinte, tienen sus propios finales. Para «tú», la orden termina igual que el presente. Para «usted», el final es más largo. Escucha las parejas, y repite.
+>>> ¡Estudia! | Mācies!
+>>> ¡Estudie!, o ¡estudien! | Mācieties!
+>>> ¡Descansa! | Atpūties!
+>>> ¡Descanse! | Atpūtieties!
+>>> ¡Levántate! | Celies!
+>>> ¡Levántese! | Celieties!
+>>> ¡Escucha! | Klausies!
+>>> ¡Escuche!, o ¡escuchen! | Klausieties!
+Esta última la vas a encontrar en el examen: es la instrucción de la parte de escucha.
+
+== Órdenes negativas
+Para pedir que alguien no haga algo, se pone {ne} delante, pegado al verbo. Nada más.
+>>> ¡No digas! | Nesaki!
+>>> ¡No vayas! | Neej!
+>>> ¡No lean! | Nelasiet!
+>>> ¡No estudies! | Nemācies!
+>>> Por favor, no fume aquí. | Lūdzu, nesmēķējiet šeit!
+
+== Dos errores típicos
+El primer error es dar la orden con el infinitivo. {Lasīt} significa «leer», y no sirve como orden. La orden es:
+>> Lasi!
+El segundo error es olvidar el final formal. A un amigo le dices {Nāc}. Pero a tu jefe, a un desconocido, o a un grupo, les dices:
+>> Nāciet!
+
+== Practica las órdenes
+Ahora te toca a ti. Yo digo la orden en español, y tú la dices en letón. Fíjate si es para un amigo, o de usted.
+? ¡Lee!, a un amigo. | Lasi!
+? ¡Lea!, de usted. | Lasiet!
+? ¡Ven!, a un amigo. | Nāc!
+? ¡Venga!, de usted. | Nāciet!
+? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
+? ¡Descansa!, a un amigo. | Atpūties!
+? ¡Descanse!, de usted. | Atpūtieties!
+? ¡No vayas! | Neej!
+
+== Pedir con cortesía
+Una orden directa puede sonar brusca, igual que en español. Para suavizarla hay varias fórmulas. La primera: «¿Podría usted?».
+>> Vai jūs varētu
+>>> ¿Podría darme un café? | Vai jūs varētu dot man kafiju?
+>>> ¿Podría darme la carta? | Vai jūs varētu man iedot ēdienkarti?
+La segunda: «¿Puedo?», en el sentido de «¿me permite?».
+>> Vai es drīkstu
+>>> ¿Puedo entrar? | Vai es drīkstu ienākt?
+La tercera es la más útil de todas: «quisiera».
+>> es gribētu
+>>> Quisiera una sopa. | Es gribētu zupu.
+>>> Quisiera pedir sopa y ensalada. | Es gribētu pasūtīt zupu un salātus.
+>>> Quisiera preguntarle algo. | Es gribētu jums kaut ko jautāt.
+Compara. «Quiero» es {es gribu}. «Quisiera» es {es gribētu}. La segunda suena mucho más amable.
+La cuarta: «¿Tendría usted?».
+>>> ¿Tendría una mesa libre? | Vai jums būtu brīvs galds?
+Y para llamar la atención de alguien, «disculpe».
+>> Atvainojiet!
+
+== Saludos y despedidas formales
+Unas cuantas frases sociales para situaciones formales. Algunas ya las conoces.
+>>> ¡Saludos!, o ¡bienvenidos! | Sveicināti!
+>>> ¡Hasta luego! | Uz redzēšanos!
+>>> ¡Que le vaya bien! | Visu labu!
+>>> ¡Suerte! | Veiksmi!
+>>> Encantado de conocerle. | Priecājos jūs satikt!
+>>> Muchas gracias por su ayuda. | Liels paldies par jūsu palīdzību.
+
+== En el restaurante
+Vamos al restaurante. Varias palabras ya las aprendiste en el día cinco. Estas son las nuevas.
+>>> Camarero. | viesmīlis
+>>> Camarera. | viesmīle
+>>> Mesa. | galds
+>>> Carta de bebidas. | dzērienu karte
+>>> Pedir, en un restaurante. | pasūtīt
+>>> Propina. | dzeramnauda
+>>> Entrada, o aperitivo. | uzkoda
+>>> Plato principal. | galvenais ēdiens
+>>> Postre. | deserts
+>>> Vegetariano. Vegetariana. | veģetārietis, veģetāriete
+Y las frases para sobrevivir.
+>>> ¿Hay una mesa libre? | Vai ir brīvs galds?
+>>> ¿Puedo reservar una mesa para dos personas? | Vai es drīkstu rezervēt galdu divām personām?
+>>> ¿Cuál es el menú del día? | Kāds ir dienas piedāvājums?
+>>> ¿Tienen platos vegetarianos? | Vai jums ir veģetāri ēdieni?
+>>> ¡Muy rico, gracias! | Ļoti garšīgi, paldies!
+>>> ¿Se puede pagar con tarjeta? | Vai var maksāt ar karti?
+Y dos que ya sabías. Dilas tú.
+? La carta, por favor. | Lūdzu, ēdienkarti!
+? La cuenta, por favor. | Rēķinu, lūdzu!
+
+== En el hotel
+Ahora, el hotel.
+>>> Hotel. | viesnīca
+>>> Recepción. | reģistratūra
+>>> El recepcionista. La recepcionista. | administrators, administratore
+>>> Habitación individual. | vienvietīga istaba
+>>> Habitación doble. | divvietīga istaba
+>>> Llave. | atslēga
+>>> Ascensor. | lifts
+>>> Piso, o planta. | stāvs
+>>> Reserva. | rezervācija
+>>> Desayuno incluido. | brokastis iekļautas
+En el hotel se usa mucho una forma muy educada de decir «quiero»: «deseo».
+>> es vēlos
+>>> Deseo reservar una habitación para tres noches. | Es vēlos rezervēt istabu uz trim naktīm.
+>>> ¿A qué hora empieza el desayuno? | Cikos sākas brokastis?
+>>> ¿Hay internet en la habitación? | Vai istabā ir internets?
+>>> Deseo dejar la habitación. | Es vēlos izrakstīties.
+
+== El diálogo: en el restaurante
+Primer diálogo. Pedro llega a un restaurante por la noche, y habla con el camarero. Antes de oírlo, tres expresiones.
+>>> Aquí tiene la carta. | Lūk, ēdienkarte.
+>>> Pescado. Quisiera pescado. | zivs. Es gribētu zivi.
+>>> Tráigame pan, por favor. | Atnesiet, lūdzu, maizi.
+Ahora escúchalo entero. Empieza el camarero.
+[0.4]
+A> Labvakar! Vai jums ir rezervācija?
+B> Nē. Vai ir brīvs galds divām personām?
+A> Jā, lūdzu, nāciet! Lūk, ēdienkarte.
+B> Paldies. Es gribētu zupu un zivi, lūdzu.
+A> Un ko jūs vēlaties dzert?
+B> Ūdeni, lūdzu. Un atnesiet, lūdzu, maizi.
+A> Protams. Labu apetīti!
+B> Paldies, bija ļoti garšīgi. Rēķinu, lūdzu!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenas noches! ¿Tiene reserva? | Labvakar! Vai jums ir rezervācija?
+B>>> No. ¿Hay una mesa libre para dos personas? | Nē. Vai ir brīvs galds divām personām?
+A>>> Sí, por favor, pasen. | Jā, lūdzu, nāciet!
+A>>> Aquí tiene la carta. | Lūk, ēdienkarte.
+B>>> Gracias. Quisiera sopa y pescado, por favor. | Paldies. Es gribētu zupu un zivi, lūdzu.
+A>>> ¿Y qué desea beber? | Un ko jūs vēlaties dzert?
+B>>> Agua, por favor. | Ūdeni, lūdzu.
+B>>> Y tráigame pan, por favor. | Un atnesiet, lūdzu, maizi.
+A>>> Claro. ¡Buen provecho! | Protams. Labu apetīti!
+B>>> Gracias, estuvo muy rico. | Paldies, bija ļoti garšīgi.
+B>>> ¡La cuenta, por favor! | Rēķinu, lūdzu!
+¿Oíste las dos órdenes formales? El camarero dijo «pasen», y Pedro dijo «tráigame».
+
+== El diálogo: en el hotel
+Segundo diálogo. Pedro llega a un hotel, y habla con la recepcionista. Dos expresiones nuevas.
+>>> ¿En qué puedo ayudarle? | Kā es varu jums palīdzēt?
+>>> Muestre su pasaporte, por favor. | Lūdzu, parādiet savu pasi.
+Escúchalo entero.
+[0.4]
+A> Labdien! Kā es varu jums palīdzēt?
+B> Labdien! Man ir rezervācija uz trim naktīm.
+A> Lūdzu, parādiet savu pasi.
+B> Lūdzu. Cikos sākas brokastis?
+A> Septiņos. Lūk, jūsu atslēga. Istaba ir trešajā stāvā.
+B> Liels paldies!
+[1]
+Ahora frase por frase.
+A>>> ¡Buenas tardes! ¿En qué puedo ayudarle? | Labdien! Kā es varu jums palīdzēt?
+B>>> Tengo una reserva para tres noches. | Man ir rezervācija uz trim naktīm.
+A>>> Muestre su pasaporte, por favor. | Lūdzu, parādiet savu pasi.
+B>>> Aquí tiene. ¿A qué hora empieza el desayuno? | Lūdzu. Cikos sākas brokastis?
+A>>> A las siete. Aquí tiene su llave. | Septiņos. Lūk, jūsu atslēga.
+A>>> La habitación está en el tercer piso. | Istaba ir trešajā stāvā.
+B>>> ¡Muchas gracias! | Liels paldies!
+
+== Te toca responder
+Ahora tú eres el cliente. Primero en el restaurante. El camarero te pregunta, y tú respondes en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. Buenas noches, ¿tiene reserva?
+A> Labvakar! Vai jums ir rezervācija?
+[8]
+B> Nē. Vai ir brīvs galds divām personām?
+[1]
+Segunda. ¿Qué desea comer?
+A> Ko jūs vēlaties ēst?
+[8]
+B> Es gribētu zupu un zivi, lūdzu.
+[1]
+Tercera. ¿Y qué desea beber?
+A> Un ko jūs vēlaties dzert?
+[6]
+B> Ūdeni, lūdzu.
+[1]
+Ahora estás en el hotel. Cuarta. Buenas tardes, ¿en qué puedo ayudarle?
+A> Labdien! Kā es varu jums palīdzēt?
+[8]
+B> Labdien! Man ir rezervācija uz trim naktīm.
+[1]
+Quinta. La recepcionista te da la llave. Dale las gracias, y pregunta a qué hora empieza el desayuno.
+A> Lūk, jūsu atslēga.
+[8]
+B> Liels paldies! Cikos sākas brokastis?
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? ¡Ven!, a un amigo. | Nāc!
+? ¡Vengan!, a un grupo. | Nāciet!
+? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
+? ¡No vayas! | Neej!
+? Quisiera una sopa. | Es gribētu zupu.
+? ¿Hay una mesa libre? | Vai ir brīvs galds?
+? La cuenta, por favor. | Rēķinu, lūdzu!
+? Tengo una reserva para tres noches. | Man ir rezervācija uz trim naktīm.
+? ¿A qué hora empieza el desayuno? | Cikos sākas brokastis?
+Y una pregunta para el oído. ¿Qué significa esta orden: «¡estudia!», o «¡enseña!»?
+> Māci!
+[3.5]
+«¡Enseña!». Para «¡estudia!» hace falta el final reflexivo:
+>> Mācies!
+
+== Resumen
+Resumen del día veintiséis.
+Uno. La orden para «tú» es el presente, sin la palabra «tú»: {Lasi}. {Nāc}. {Ej}.
+Dos. Para «usted» y para un grupo, la orden lleva un final más: {Lasiet}. {Nāciet}. {Runājiet}.
+Tres. Los reflexivos tienen sus finales: {Mācies}, {Mācieties}. Y la orden negativa lleva {ne} delante: {Neej}.
+Cuatro. Para pedir con cortesía: {Es gribētu}. {Vai jūs varētu}. {Vai es drīkstu}.
+Cinco. En el restaurante: {Vai ir brīvs galds}. {Es gribētu zupu}. {Rēķinu, lūdzu}.
+Seis. En el hotel: {Man ir rezervācija}. {Cikos sākas brokastis}.
+Tu tarea. Di en voz alta cinco órdenes en sus dos formas, la de «tú» y la de «usted». Y después, pide una mesa, un plato y la cuenta, como si estuvieras en un restaurante de Riga.
+En la próxima lección, el día veintisiete, empieza la preparación directa del examen, con la parte de escritura: describir a una persona, y poner una palabra en la forma correcta.
+Hasta la próxima.
+[1]

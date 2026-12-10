@@ -1,0 +1,222 @@
+@titulo Latvisky · Día 21 · Repaso de la semana 3
+# Guion de la audio-lección del día 21. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintiuno de Latvisky.
+Hoy no hay nada nuevo. Terminaste la tercera semana: la del pasado, las preguntas, los posesivos, las preposiciones y los verbos reflexivos. Hoy toca comprobar cuánto se te quedó.
+Vamos a recorrer los seis días, uno por uno, con preguntas. Yo digo la frase en español, tú la dices en letón durante la pausa, y luego oyes la respuesta dos veces. Dilo siempre en voz alta. Si fallas mucho en algún día, ya sabes qué lección volver a escuchar.
+
+== Día quince: el pasado regular
+Empezamos por el día quince. El letón tiene un solo pasado. En los verbos como «trabajar», con «yo», el pasado suena igual que el presente. Y en los verbos como «leer», vuelve la vocal larga del infinitivo.
+? Ayer trabajé en la oficina. | Vakar es strādāju birojā.
+? Él habló. | viņš runāja
+? Ayer hablamos mucho. | Vakar mēs daudz runājām.
+? Yo leí un libro. | Es lasīju grāmatu.
+? Ella escribió una carta. | Viņa rakstīja vēstuli.
+? Ayer por la noche vi una buena película. | Vakar vakarā es redzēju labu filmu.
+? ¿Qué hiciste ayer? | Ko tu darīji vakar?
+
+== Día dieciséis: el pasado irregular
+Día dieciséis. Los verbos cortos tienen un pasado que hay que saberse de memoria. Y con ellos aprendiste a contar tu vida.
+? Ayer estuve en casa. | Vakar es biju mājās.
+? Fuimos al parque. | Mēs gājām uz parku.
+? Comí pan y bebí café. | Es ēdu maizi un dzēru kafiju.
+? Ayer compré pan y queso. | Vakar es pirku maizi un sieru.
+? Ella me dio un regalo. | Viņa deva man dāvanu.
+? Nací en la Ciudad de México. | Es piedzimu Mehiko.
+? El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
+? Trabajé como profesor. | Es strādāju par skolotāju.
+
+== Presente y pasado, juntos
+Ahora vas a oír cinco verbos en presente y en pasado, uno al lado del otro. Fíjate en lo que cambia, y repite cada frase.
+Primero, «hablar». Con «yo», no cambia nada. Solo la palabra «hoy» o «ayer» te dice el tiempo.
+>>> Hoy hablo letón. | Šodien es runāju latviski.
+>>> Ayer hablé letón. | Vakar es runāju latviski.
+Segundo, «escribir». En pasado vuelve la vocal larga.
+>>> Hoy escribo. | Šodien es rakstu.
+>>> Ayer escribí. | Vakar es rakstīju.
+Tercero, «ir». La palabra cambia por completo.
+>>> Hoy voy al trabajo. | Šodien es eju uz darbu.
+>>> Ayer fui al trabajo. | Vakar es gāju uz darbu.
+Cuarto, «estar».
+>>> Hoy estoy en casa. | Šodien es esmu mājās.
+>>> Ayer estuve en casa. | Vakar es biju mājās.
+Y quinto, un reflexivo: «estudiar».
+>>> Hoy estudio. | Šodien es mācos.
+>>> Ayer estudié. | Vakar es mācījos.
+Ahora repite de corrido los ocho pasados irregulares más usados: estuve, fui, vine, comí.
+>> es biju, es gāju, es nācu, es ēdu
+Bebí, di, tomé, compré.
+>> es dzēru, es devu, es ņēmu, es pirku
+
+== Día diecisiete: negar y preguntar
+Día diecisiete. Para negar, se pega «ne» delante del verbo, en cualquier tiempo. La excepción es {ir}, que se niega con {nav}. Y la negación es doble.
+? No trabajo. | Es nestrādāju.
+? Él no está en casa. | Viņš nav mājās.
+? No tengo dinero. | Man nav naudas.
+? Nunca voy al cine. | Es nekad neeju uz kino.
+? Aquí no hay nadie. | Šeit nav neviena.
+Ahora niega tú una frase en pasado. La frase es «ellos fueron al cine».
+> Viņi gāja uz kino.
+Di: «ellos no fueron al cine».
+[4.5]
+>> Viņi negāja uz kino.
+Y dos preguntas.
+? ¿Por qué estudias letón? | Kāpēc tu mācies latviešu valodu?
+? ¿Cómo te sientes? | Kā tu jūties?
+
+== Día dieciocho: mi, tu, su
+Día dieciocho. «Mi» y «tu» cambian de final como los adjetivos. Los demás posesivos no cambian nunca. Y cuando el dueño es quien hace la acción, se usa una palabra especial.
+? ¿Conoces a mi hermana? | Vai tu pazīsti manu māsu?
+? Amo a mi madre. | Es mīlu savu māti.
+? En nuestro jardín. | mūsu dārzā
+? Esta es mi esposa. | Šī ir mana sieva.
+? Compro este coche. | Es pērku šo mašīnu.
+? ¿Cuánto cuesta? | Cik tas maksā?
+? ¿Se puede pagar con tarjeta? | Vai var maksāt ar karti?
+Ahora una pregunta para el oído. Escucha la frase, y dime de quién es la madre.
+> Viņš mīl savu māti.
+[4]
+Es su propia madre. La palabra {savu} siempre apunta al que hace la acción. Si fuera la madre de otro hombre, se diría así:
+> Viņš mīl viņa māti.
+
+== Día diecinueve: las preposiciones
+Día diecinueve. Cada preposición pide su caso. Y en plural, todas piden dativo.
+? A la izquierda. | pa kreisi
+? Siga recto. | Ejiet taisni!
+? Al lado del banco. | blakus bankai
+? Enfrente del museo. | pretī muzejam
+? Detrás del parque. | aiz parka
+? Sin azúcar. | bez cukura
+? Sin niños. | bez bērniem
+Dos preguntas rápidas. Piensa la respuesta, y luego oirás un ejemplo.
+La palabra {bez}, que significa «sin». ¿Qué caso pide en singular?
+[3]
+Genitivo.
+>> bez cukura
+La palabra {blakus}, que significa «al lado de». ¿Qué caso pide?
+[3]
+Dativo.
+>> blakus bankai
+
+== Día veinte: los verbos reflexivos
+Día veinte. Los verbos reflexivos terminan en «os» con «yo», y en «ies» con «tú». Y en pasado, todos terminan igual.
+? Me despierto a las siete. | Es pamostos septiņos.
+? Me lavo y me visto. | Es mazgājos un ģērbjos.
+? Estudio letón. | Es mācos latviešu valodu.
+? Tú estudias. | tu mācies
+? Ayer por la noche vi una película. | Vakar vakarā es skatījos filmu.
+? Me siento mal. | Es jūtos slikti.
+? Necesito una cita con el médico. | Man vajag pierakstu pie ārsta.
+
+== Habla de ti
+Ahora vas a juntar toda la semana para contar tu vida. Yo te digo qué contar, tú lo dices en letón en la pausa, y después oyes cómo lo diría Pedro.
+Di dónde naciste, y en qué año.
+[11]
+B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Mehiko.
+[1]
+Di dónde creciste.
+[7]
+B> Es uzaugu Meksikā.
+[1]
+Di qué estudiaste.
+[8]
+B> Es studēju ekonomiku universitātē Gvadalaharā.
+[1]
+Di dónde trabajaste antes.
+[9]
+B> Piecus gadus es strādāju bankā.
+[1]
+Di cuándo te mudaste al lugar donde vives ahora.
+[9]
+B> Pagājušajā gadā es pārcēlos uz Latviju.
+[1]
+Di qué hiciste ayer.
+[10]
+B> Vakar es strādāju, un vakarā es skatījos filmu.
+[1]
+Y di cómo te sientes hoy.
+[7]
+B> Es jūtos labi, bet esmu mazliet noguris.
+[1]
+Muy bien. Esa pequeña biografía es justo lo que te pueden pedir en la parte oral del examen. Practícala con tus propios datos hasta que te salga sin pensar.
+
+== El diálogo
+El diálogo de hoy es una charla entera en pasado. Ana le pregunta a Pedro por su fin de semana y por su vida. Antes de oírlo, unas expresiones nuevas.
+>>> El fin de semana pasado. | pagājušajās brīvdienās
+>>> El verano pasado. | pagājušajā vasarā
+>>> Descansé. | es atpūtos
+>>> Juntos. | kopā
+>>> Mi primer trabajo. | mans pirmais darbs
+>>> Camarero. | viesmīlis
+Y para responder a un «¿por qué?», se empieza con «porque»:
+>> Tāpēc, ka
+Ahora escucha el diálogo entero.
+[0.4]
+A> Ko tu darīji pagājušajās brīvdienās?
+B> Sestdien es biju tirgū un pirku dārzeņus. Svētdien es atpūtos mājās.
+A> Un kur tu biji pagājušajā vasarā?
+B> Es braucu uz Meksiku pie saviem vecākiem. Mēs daudz runājām un kopā ēdām.
+A> Ko tu studēji?
+B> Es studēju ekonomiku universitātē Gvadalaharā.
+A> Un kāds bija tavs pirmais darbs?
+B> Es strādāju par viesmīli kafejnīcā. Man tas darbs nepatika!
+A> Kāpēc tu pārcēlies uz Latviju?
+B> Tāpēc, ka šeit dzīvo mana sieva.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Qué hiciste el fin de semana pasado? | Ko tu darīji pagājušajās brīvdienās?
+B>>> El sábado estuve en el mercado y compré verduras. | Sestdien es biju tirgū un pirku dārzeņus.
+B>>> El domingo descansé en casa. | Svētdien es atpūtos mājās.
+A>>> ¿Y dónde estuviste el verano pasado? | Un kur tu biji pagājušajā vasarā?
+B>>> Fui a México, a casa de mis padres. | Es braucu uz Meksiku pie saviem vecākiem.
+B>>> Hablamos mucho y comimos juntos. | Mēs daudz runājām un kopā ēdām.
+A>>> ¿Qué estudiaste? | Ko tu studēji?
+B>>> Estudié economía en la universidad, en Guadalajara. | Es studēju ekonomiku universitātē Gvadalaharā.
+A>>> ¿Y cuál fue tu primer trabajo? | Un kāds bija tavs pirmais darbs?
+B>>> Trabajé de camarero en una cafetería. | Es strādāju par viesmīli kafejnīcā.
+B>>> ¡No me gustaba ese trabajo! | Man tas darbs nepatika!
+A>>> ¿Por qué te mudaste a Letonia? | Kāpēc tu pārcēlies uz Latviju?
+B>>> Porque aquí vive mi esposa. | Tāpēc, ka šeit dzīvo mana sieva.
+¿Te fijaste? En una sola charla salió casi toda la semana. El pasado regular y el irregular. Un reflexivo: {atpūtos}. La palabra {saviem}, para decir «mis propios padres». Y dos preposiciones con su caso: {uz Meksiku}, y {pie vecākiem}.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus datos reales y en pasado. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué hiciste el fin de semana pasado?
+A> Ko tu darīji pagājušajās brīvdienās?
+[10]
+B> Sestdien es biju tirgū, un svētdien es atpūtos mājās.
+[1]
+Segunda. ¿Dónde estuviste el verano pasado?
+A> Kur tu biji pagājušajā vasarā?
+[9]
+B> Pagājušajā vasarā es biju Meksikā pie saviem vecākiem.
+[1]
+Tercera. ¿Qué estudiaste?
+A> Ko tu studēji?
+[8]
+B> Es studēju ekonomiku universitātē.
+[1]
+Cuarta. ¿Cuál fue tu primer trabajo?
+A> Kāds bija tavs pirmais darbs?
+[9]
+B> Es strādāju par viesmīli kafejnīcā.
+[1]
+Y la última. ¿Por qué te mudaste a Letonia?
+A> Kāpēc tu pārcēlies uz Latviju?
+[9]
+B> Tāpēc, ka šeit dzīvo mana ģimene.
+[1]
+
+== Resumen
+Resumen de la tercera semana.
+Uno. El pasado regular. Con «yo», en los verbos como «trabajar», es igual al presente: {es strādāju}. En los verbos como «leer», vuelve la vocal larga: {es lasīju}.
+Dos. El pasado irregular se aprende de memoria: {es biju}, {es gāju}, {es ēdu}, {es pirku}.
+Tres. Para negar, «ne» pegado al verbo. La negación es doble: {Es nekad neeju}.
+Cuatro. Cuando el dueño es quien hace la acción, se usa {savs}: {Es mīlu savu māti}.
+Cinco. Cada preposición pide su caso, y en plural, siempre dativo: {bez cukura}, {bez bērniem}.
+Seis. Los reflexivos terminan en «os» con «yo»: {es mācos}. Y en pasado: {es mācījos}.
+Tu tarea. En la aplicación tienes el quiz de la semana tres: son diez preguntas. Si aciertas siete o más, sigue adelante. Si no, repasa primero el día que más te costó.
+La próxima semana es la última de gramática nueva. Aprenderás el futuro, a decir «puedo» y «tengo que», a comparar, a unir frases con «porque» y «aunque», y a pedir las cosas con educación. Empezamos en el día veintidós, con el futuro y tus planes.
+Hasta la próxima.
+[1]

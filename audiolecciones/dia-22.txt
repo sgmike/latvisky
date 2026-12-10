@@ -1,0 +1,273 @@
+@titulo Latvisky · Día 22 · El futuro y tus planes
+# Guion de la audio-lección del día 22. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintidós de Latvisky.
+Hoy empieza la cuarta semana, y con ella, el futuro. Vas a aprender a decir lo que harás mañana, la próxima semana y en tus vacaciones.
+La buena noticia es que el futuro es el tiempo más regular de todo el letón. Casi no tiene excepciones. Si sabes el infinitivo de un verbo, ya sabes su futuro.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del pasado, porque hoy lo vas a comparar con el futuro. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Ayer trabajé. | Vakar es strādāju.
+? Yo leí un libro. | Es lasīju grāmatu.
+? Ayer estuve en casa. | Vakar es biju mājās.
+? Fuimos al cine. | Mēs gājām uz kino.
+? Ella me dio un regalo. | Viņa deva man dāvanu.
+
+== Cómo se forma el futuro
+La receta del futuro tiene dos pasos. Primero, tomas el infinitivo y le quitas la te final. Segundo, añades la terminación de la persona.
+«Trabajar» se dice {strādāt}. Sin la te, queda {strādā}. Y ahora escucha las terminaciones.
+>>> Yo trabajaré. | es strādāšu
+>>> Tú trabajarás. | tu strādāsi
+>>> Él trabajará. | viņš strādās
+>>> Ella trabajará. | viņa strādās
+>>> Nosotros trabajaremos. | mēs strādāsim
+>>> Ustedes trabajarán. | jūs strādāsiet
+>>> Ellos trabajarán. | viņi strādās
+Fíjate en los finales. Con «yo», termina en «shu», con el sonido de cuando pides silencio.
+>> strādāšu
+Con «tú», termina en «si». Con «nosotros», en «sim». Y con «ustedes», en «siet».
+>> strādāsi, strādāsim, strādāsiet
+Y «él», «ella» y «ellos» comparten la misma forma, que termina en una simple ese.
+>> strādās
+Ahora compara los tres tiempos con «él». Trabaja, trabajó, trabajará.
+>> viņš strādā, viņš strādāja, viņš strādās
+
+== Más verbos en futuro
+Todos los verbos largos siguen la misma receta. De cada uno oirás el infinitivo, y luego el futuro.
+Hablar.
+> runāt
+>>> Yo hablaré. | es runāšu
+Vivir.
+> dzīvot
+>>> Yo viviré. | es dzīvošu
+Viajar.
+> ceļot
+>>> Nosotros viajaremos. | mēs ceļosim
+Ahora los verbos como «leer». En presente pierden su vocal larga: «yo leo» es {es lasu}. Pero el futuro sale del infinitivo, así que la vocal vuelve.
+> lasīt
+>>> Yo leeré. | es lasīšu
+>>> Él leerá. | viņš lasīs
+Escribir.
+> rakstīt
+>>> Ella escribirá. | viņa rakstīs
+Ver.
+> redzēt
+>>> Yo veré. | es redzēšu
+Poder.
+> varēt
+>>> Yo podré. | es varēšu
+Y querer.
+> gribēt
+>>> Yo querré. | es gribēšu
+
+== Los verbos cortos
+Los verbos cortos e irregulares, en futuro, se portan bien. También salen del infinitivo, y no del presente.
+El más importante, «ser» o «estar».
+> būt
+>>> Yo seré, o estaré. | es būšu
+>>> Tú serás. | tu būsi
+>>> Él será. | viņš būs
+>>> Nosotros seremos. | mēs būsim
+>>> Ustedes serán. | jūs būsiet
+Ir.
+> iet
+>>> Yo iré. | es iešu
+>>> Tú irás. | tu iesi
+>>> Él irá. | viņš ies
+>>> Nosotros iremos. | mēs iesim
+Venir.
+> nākt
+>>> Yo vendré. | es nākšu
+Beber, dar y tomar.
+>>> Yo beberé. | es dzeršu
+>>> Yo daré. | es došu
+>>> Yo tomaré. | es ņemšu
+Comprar. Recuerda que en presente es {es pērku}. Pero el futuro sale del infinitivo, {pirkt}.
+>>> Yo compraré. | es pirkšu
+Solo hay un truco. En «comer», se mete una i larga en medio.
+> ēst
+>>> Yo comeré. | es ēdīšu
+>>> Él comerá. | viņš ēdīs
+
+== Los reflexivos en futuro
+Los verbos reflexivos tienen sus propias terminaciones. Con «yo», terminan en «shos».
+> mācīties
+>>> Yo estudiaré. | es mācīšos
+>>> Tú estudiarás. | tu mācīsies
+>>> Él estudiará. | viņš mācīsies
+>>> Nosotros estudiaremos. | mēs mācīsimies
+«Descansar» tiene el mismo truco que «comer»: una i larga en medio.
+> atpūsties
+>>> Yo descansaré. | es atpūtīšos
+
+== No existe «voy a»
+Un aviso importante. En español decimos todo el tiempo «voy a estudiar», «voy a comer». En letón eso no existe. Se usa siempre el futuro directo.
+>>> Voy a estudiar. | Es mācīšos.
+>>> Voy a comer. | Es ēdīšu.
+>>> Vamos a viajar a Letonia. | Mēs ceļosim uz Latviju.
+Si lo traduces palabra por palabra, con el verbo «ir», lo que dices es que estás caminando hacia el lugar donde vas a estudiar.
+
+== Practica el futuro
+Ahora te toca a ti. Yo digo una frase en presente, y tú la dices en futuro.
+«Trabajo en Riga».
+> Es strādāju Rīgā.
+[4]
+>> Es strādāšu Rīgā.
+«Leemos un libro».
+> Mēs lasām grāmatu.
+[4]
+>> Mēs lasīsim grāmatu.
+«Ella escribe una carta».
+> Viņa raksta vēstuli.
+[4]
+>> Viņa rakstīs vēstuli.
+«Vamos al cine».
+> Mēs ejam uz kino.
+[4]
+>> Mēs iesim uz kino.
+«Los niños desayunan».
+> Bērni ēd brokastis.
+[4]
+>> Bērni ēdīs brokastis.
+«Descanso en casa».
+> Es atpūšos mājās.
+[4]
+>> Es atpūtīšos mājās.
+
+== Cuándo
+Para hablar del futuro necesitas decir cuándo.
+>>> Mañana. | rīt
+>>> Pasado mañana. | parīt
+>>> Esta noche. | šovakar
+>>> La próxima semana. | nākamajā nedēļā
+>>> El próximo mes. | nākamajā mēnesī
+>>> El próximo año. | nākamajā gadā
+>>> Pronto. | drīz
+>>> Más tarde. | vēlāk
+>>> Algún día. | kādreiz
+Para decir «dentro de» un tiempo, se usa la palabra {pēc}, que ya conoces como «después de».
+>>> Dentro de un año. | pēc gada
+>>> Dentro de dos años. | pēc diviem gadiem
+Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a velocidad normal.
+>>> Mañana trabajaré ocho horas. | Rīt es strādāšu astoņas stundas.
+>>> El próximo verano viajaremos a Letonia. | Nākamajā vasarā mēs ceļosim uz Latviju.
+>>> Te llamaré esta noche. | Es tev piezvanīšu šovakar.
+>>> Mañana lloverá. | Rīt līs.
+>>> Mañana iré al médico. | Rīt es iešu pie ārsta.
+>>> Dentro de un año hablaré letón con fluidez. | Pēc gada es brīvi runāšu latviski.
+
+== Planes y vacaciones
+Ahora, el vocabulario de los viajes.
+>>> Plan. | plāns
+>>> Días libres, o fin de semana. | brīvdienas
+>>> Vacaciones del trabajo. | atvaļinājums
+>>> Viaje. | ceļojums
+>>> Equipaje. | bagāža
+>>> Pasaporte. | pase
+>>> Boleto. | biļete
+>>> Hotel. | viesnīca
+>>> Reservar. | rezervēt
+>>> Avión. | lidmašīna
+>>> Volar. | lidot
+>>> Playa. | pludmale
+>>> Mar. | jūra
+>>> Montañas. | kalni
+>>> Campo. | lauki
+>>> Mañana volaré a Riga. | Rīt es lidošu uz Rīgu.
+>>> El próximo mes reservaremos el hotel. | Nākamajā mēnesī mēs rezervēsim viesnīcu.
+>>> En verano tendré vacaciones, y descansaré junto al mar. | Vasarā man būs atvaļinājums, un es atpūtīšos pie jūras.
+>>> Algún día compraré una casa en el campo. | Kādreiz es nopirkšu māju laukos.
+
+== El diálogo
+En el diálogo de hoy, Ana le pregunta a Pedro por sus planes. Antes de oírlo, unas expresiones nuevas.
+>>> Este fin de semana. | šajās brīvdienās
+>>> ¿Cuánto tiempo? | Cik ilgi?
+>>> Allí. | tur
+>>> De vuelta. | atpakaļ
+>>> En otoño. | rudenī
+>>> Hacer un examen. | kārtot eksāmenu
+>>> Todo irá bien. | Viss būs labi.
+Ahora escucha el diálogo entero.
+[0.4]
+A> Ko tu darīsi šajās brīvdienās?
+B> Sestdien es strādāšu, bet svētdien atpūtīšos.
+A> Un kur tu brauksi vasarā?
+B> Vasarā es lidošu uz Meksiku pie ģimenes.
+A> Cik ilgi tu tur būsi?
+B> Divas nedēļas. Pēc tam es braukšu atpakaļ uz Rīgu.
+A> Vai tu rudenī kārtosi latviešu valodas eksāmenu?
+B> Jā! Es daudz mācīšos, un viss būs labi.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Qué harás este fin de semana? | Ko tu darīsi šajās brīvdienās?
+B>>> El sábado trabajaré, pero el domingo descansaré. | Sestdien es strādāšu, bet svētdien atpūtīšos.
+A>>> ¿Y adónde irás en verano? | Un kur tu brauksi vasarā?
+B>>> En verano volaré a México, a ver a mi familia. | Vasarā es lidošu uz Meksiku pie ģimenes.
+A>>> ¿Cuánto tiempo estarás allí? | Cik ilgi tu tur būsi?
+B>>> Dos semanas. | Divas nedēļas.
+B>>> Después volveré a Riga. | Pēc tam es braukšu atpakaļ uz Rīgu.
+A>>> ¿Harás el examen de letón en otoño? | Vai tu rudenī kārtosi latviešu valodas eksāmenu?
+B>>> ¡Sí! Estudiaré mucho, y todo irá bien. | Jā! Es daudz mācīšos, un viss būs labi.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tus planes reales y en futuro. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué harás mañana?
+A> Ko tu darīsi rīt?
+[9]
+B> Rīt es strādāšu līdz pieciem un pēc tam iešu uz veikalu.
+[1]
+Segunda. ¿Qué harás este fin de semana?
+A> Ko tu darīsi šajās brīvdienās?
+[9]
+B> Sestdien es strādāšu, bet svētdien atpūtīšos.
+[1]
+Tercera. ¿Adónde irás en verano?
+A> Kur tu brauksi vasarā?
+[9]
+B> Vasarā es lidošu uz Meksiku pie ģimenes.
+[1]
+Cuarta. ¿Cuánto tiempo estarás allí?
+A> Cik ilgi tu tur būsi?
+[7]
+B> Es tur būšu divas nedēļas.
+[1]
+Quinta. ¿Harás el examen de letón?
+A> Vai tu kārtosi latviešu valodas eksāmenu?
+[8]
+B> Jā, es kārtošu eksāmenu rudenī.
+[1]
+Y la última. ¿Dónde vivirás dentro de dos años?
+A> Kur tu dzīvosi pēc diviem gadiem?
+[10]
+B> Pēc diviem gadiem es dzīvošu Rīgā un labi runāšu latviski.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Yo hablaré. | es runāšu
+? Yo iré. | es iešu
+? Yo estaré. | es būšu
+? Él comerá. | viņš ēdīs
+? Mañana iré al médico. | Rīt es iešu pie ārsta.
+? El próximo verano viajaremos a Letonia. | Nākamajā vasarā mēs ceļosim uz Latviju.
+? ¿A qué hora vendrás esta noche? | Cikos tu nāksi šovakar?
+? Mañana descansaré. | Rīt es atpūtīšos.
+? Dentro de dos años viviré en Riga. | Pēc diviem gadiem es dzīvošu Rīgā.
+Y una pregunta con trampa. ¿Cómo se dice «voy a estudiar toda la noche»? Piensa bien si hace falta el verbo «ir».
+[5]
+>> Es mācīšos visu nakti.
+Sin el verbo «ir». En letón, «voy a estudiar» es simplemente «estudiaré».
+
+== Resumen
+Resumen del día veintidós.
+Uno. El futuro sale del infinitivo sin la te, más la terminación: {es strādāšu}, {tu strādāsi}, {viņš strādās}, {mēs strādāsim}, {jūs strādāsiet}.
+Dos. Los verbos cortos hacen lo mismo: {es būšu}, {es iešu}, {es pirkšu}.
+Tres. El único truco: «comer» y «descansar» meten una i larga: {es ēdīšu}, {es atpūtīšos}.
+Cuatro. Los reflexivos, con «yo», terminan en «shos»: {es mācīšos}.
+Cinco. No existe «voy a». Se usa el futuro directo: {Rīt es mācīšos}.
+Tu tarea. Di en voz alta tres planes tuyos: uno para mañana, uno para la próxima semana, y uno para el verano.
+En la próxima lección, el día veintitrés, aprenderás a decir «puedo», «quiero», «sé» y «necesito», y sobre todo, una construcción que vas a usar todos los días: «tengo que».
+Hasta la próxima.
+[1]
