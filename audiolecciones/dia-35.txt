@@ -38,7 +38,7 @@ Día treinta: las palabras de los carteles y de los anuncios.
 
 == Día treinta y uno: el mensaje corto
 Día treinta y uno: las frases comodín de la tarea tres de escritura. Saludo, invitación, opinión con motivo, y despedida.
-? ¡Hola, Janis! ¿Cómo te va? | Sveiks, Jāni! Kā Tev iet?
+? ¡Hola, Yanis! ¿Cómo te va? | Sveiks, Jāni! Kā Tev iet?
 ? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
 ? La fiesta será el sábado. | Svinības notiks sestdien.
 ? Lo celebraremos en mi casa. | Svinēsim pie manis mājās.
@@ -106,7 +106,7 @@ Ahora, lo que más puntos cuesta en la escritura. Primero, el caso después de l
 == Pasado o futuro
 La palabra de tiempo te dice qué forma toca. Con «ayer» o «la semana pasada», el pasado. Con «mañana» o «el año que viene», el futuro.
 ? Ayer fui al mercado. | Vakar es gāju uz tirgu.
-? Mañana iremos a Jurmala. | Rīt mēs brauksim uz Jūrmalu.
+? Mañana iremos a Yúrmala. | Rīt mēs brauksim uz Jūrmalu.
 ? La semana pasada, ella estuvo enferma. | Pagājušajā nedēļā viņa bija slima.
 ? El año que viene presentaré el examen de letón. | Nākamgad es kārtošu latviešu valodas eksāmenu.
 ? Anoche comimos pizza. | Vakar vakarā mēs ēdām picu.

@@ -61,7 +61,7 @@ Que des las gracias.
 
 == Saludar y abrir
 Vamos con las frases comodín. Primero, el saludo. A un hombre se le saluda con {Sveiks}, a una mujer con {Sveika}, y a varias personas con {Sveiki}. Y en el saludo, el nombre de un hombre pierde su ese final.
->>> ¡Hola, Janis! | Sveiks, Jāni!
+>>> ¡Hola, Yanis! | Sveiks, Jāni!
 >>> ¡Hola, Anna! | Sveika, Anna!
 >>> ¡Hola, amigos! | Sveiki, draugi!
 >>> El saludo formal, para una oficina o un desconocido. | Labdien!
@@ -163,7 +163,7 @@ B>>> Te espero mucho. ¡Hasta pronto! | Ļoti gaidīšu. Uz tikšanos!
 Debajo va la firma: solo tu nombre. Esa invitación tiene cuarenta y siete palabras, y cumple los cinco puntos.
 
 == El texto modelo: un correo en pasado
-El segundo modelo es un correo a un amigo. La situación: el sábado estuviste de excursión en Sigulda. Ahora el plan está en pasado. Lo escribe Ana, a su amigo Janis. Cuatro expresiones nuevas.
+El segundo modelo es un correo a un amigo. La situación: el sábado estuviste de excursión en Sigulda. Ahora el plan está en pasado. Lo escribe Ana, a su amigo Yanis. Cuatro expresiones nuevas.
 >>> Excursión. Estuve de excursión. | ekskursija. Es biju ekskursijā.
 >>> Visitamos el castillo. | Mēs apskatījām pili.
 >>> Paseamos mucho rato por el parque. | Mēs ilgi staigājām pa parku.
@@ -199,7 +199,7 @@ En el examen, esa última frase termina con tu número de teléfono, o con tu co
 
 == Te toca responder
 Ahora, como en el examen. Vas a oír un punto del plan en letón, tal como está escrito en la hoja. Tú dices tu frase en la pausa, y después oyes un modelo.
-Primer punto. Le escribes a tu amigo Janis.
+Primer punto. Le escribes a tu amigo Yanis.
 A> sasveicinieties
 [6]
 B> Sveiks, Jāni! Kā Tev iet?
@@ -237,7 +237,7 @@ B> Ceru, ka drīz tiksimies! Uz tikšanos!
 
 == Comprueba lo que sabes
 Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
-? ¡Hola, Janis! | Sveiks, Jāni!
+? ¡Hola, Yanis! | Sveiks, Jāni!
 ? ¿Cómo te va? | Kā Tev iet?
 ? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
 ? Lo celebraremos en mi casa. | Svinēsim pie manis mājās.

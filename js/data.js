@@ -118,6 +118,11 @@ const AUDIO_LESSONS = [
   { day: 33, title: "Día 33 · El examen oral: imágenes y preguntas", topic: "Describir una imagen en cinco pasos y hacer preguntas sobre un anuncio", file: "audiolecciones/dia-33.mp3", minutes: 38 },
   { day: 34, title: "Día 34 · Simulacro uno: escucha y oral", topic: "Simulacro: escucha completa (15 preguntas) y parte oral con pausas", file: "audiolecciones/dia-34.mp3", minutes: 30 },
   { day: 35, title: "Día 35 · Revisión de la semana 5", topic: "Preguntas de los días 29 a 34, casos, tiempos y práctica oral guiada", file: "audiolecciones/dia-35.mp3", minutes: 35 },
+  { day: 36, title: "Día 36 · Puntos débiles y fiestas de Letonia", topic: "Baterías de puntos débiles y las fiestas: celebrar, felicitar y regalar", file: "audiolecciones/dia-36.mp3", minutes: 28 },
+  { day: 37, title: "Día 37 · Simulacro dos: escucha y oral", topic: "Simulacro 2: escucha completa, entrevista oral y preguntas de la tarea 3", file: "audiolecciones/dia-37.mp3", minutes: 29 },
+  { day: 38, title: "Día 38 · Letonia: el país, la historia y la cultura", topic: "Letonia: mapa, símbolos, fechas clave y cultura, con escucha de examen", file: "audiolecciones/dia-38.mp3", minutes: 29 },
+  { day: 39, title: "Día 39 · Escritura intensiva", topic: "Las tres tareas de escritura de oído: tarjetas, titulares y textos", file: "audiolecciones/dia-39.mp3", minutes: 29 },
+  { day: 40, title: "Día 40 · Oral final y repaso general", topic: "Simulacro oral completo, repaso relámpago del curso y el día del examen", file: "audiolecciones/dia-40.mp3", minutes: 28 },
 ];
 
 const GRAMMAR_TOPICS = [

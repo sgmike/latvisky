@@ -55,7 +55,7 @@ Si eres mujer, cambia el final del adjetivo.
 >>> Soy más alta que tú. | Es esmu garāka par tevi.
 >>> Mi hermano es más joven que yo. | Mans brālis ir jaunāks par mani.
 >>> Letonia es más pequeña que México. | Latvija ir mazāka par Meksiku.
->>> Riga es más grande que Liepaja. | Rīga ir lielāka par Liepāju.
+>>> Riga es más grande que Liepaya. | Rīga ir lielāka par Liepāju.
 Hay otra manera, igual de correcta: la palabra {nekā}, y después la forma normal, el nominativo.
 >>> Soy más alto que tú. | Es esmu garāks nekā tu.
 Delante de palabras como «ayer», se usa siempre esta segunda manera.
@@ -84,7 +84,7 @@ Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
 ? Más pequeña, en femenino. | mazāka
 ? Mejor, en masculino. | labāks
 ? Soy más alto que tú. | Es esmu garāks par tevi.
-? Riga es más grande que Liepaja. | Rīga ir lielāka par Liepāju.
+? Riga es más grande que Liepaya. | Rīga ir lielāka par Liepāju.
 ? Mi hermano es más joven que yo. | Mans brālis ir jaunāks par mani.
 ? El mejor. | vislabākais
 ? Riga es la ciudad más grande de Letonia. | Rīga ir vislielākā pilsēta Latvijā.
