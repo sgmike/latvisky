@@ -93,6 +93,16 @@ const AUDIO_LESSONS = [
   { day: 8, title: "Día 8 · El acusativo y la casa", topic: "Sujeto y objeto, uz + acusativo, la vivienda y los muebles", file: "audiolecciones/dia-08.mp3", minutes: 24 },
   { day: 9, title: "Día 9 · El genitivo y el cuerpo", topic: "«De», nav + genitivo, preposiciones, el cuerpo y el médico", file: "audiolecciones/dia-09.mp3", minutes: 24 },
   { day: 10, title: "Día 10 · El dativo y tus gustos", topic: "«A quién», patīk y garšo, la edad y lo que te gusta hacer", file: "audiolecciones/dia-10.mp3", minutes: 25 },
+  { day: 11, title: "Día 11 · El locativo y la ciudad", topic: "«En» sin preposición, estar en / ir a, la ciudad y pedir direcciones", file: "audiolecciones/dia-11.mp3", minutes: 23 },
+  { day: 12, title: "Día 12 · «Con» y el transporte", topic: "Ar con singular y plural, iet o braukt, el transporte y comprar boletos", file: "audiolecciones/dia-12.mp3", minutes: 22 },
+  { day: 13, title: "Día 13 · Los adjetivos y los colores", topic: "Concordancia, el adjetivo delante, colores y describir personas", file: "audiolecciones/dia-13.mp3", minutes: 24 },
+  { day: 14, title: "Día 14 · Repaso de la semana 2", topic: "Preguntas de los casos de la semana 2 y una charla en la cafetería", file: "audiolecciones/dia-14.mp3", minutes: 22 },
+  { day: 15, title: "Día 15 · El pasado y tu fin de semana", topic: "Un solo pasado: strādāju, lasīju; ayer y lo que hiciste el fin de semana", file: "audiolecciones/dia-15.mp3", minutes: 25 },
+  { day: 16, title: "Día 16 · El pasado irregular y tu biografía", topic: "Pasado irregular (būt, iet, ēst…), tu biografía y el año de nacimiento", file: "audiolecciones/dia-16.mp3", minutes: 26 },
+  { day: 17, title: "Día 17 · Negar, preguntar y cómo te sientes", topic: "La negación, las palabras para preguntar y los estados de ánimo", file: "audiolecciones/dia-17.mp3", minutes: 26 },
+  { day: 18, title: "Día 18 · Mi, tu, su y las compras", topic: "Posesivos, demostrativos (šis, tas), la tienda y la ropa", file: "audiolecciones/dia-18.mp3", minutes: 26 },
+  { day: 19, title: "Día 19 · Preposiciones y direcciones", topic: "Preposiciones con su caso, uz con dos casos y cómo dar direcciones", file: "audiolecciones/dia-19.mp3", minutes: 25 },
+  { day: 20, title: "Día 20 · Los verbos reflexivos y el médico", topic: "Verbos reflexivos en presente y pasado, la salud y la consulta médica", file: "audiolecciones/dia-20.mp3", minutes: 27 },
 ];
 
 const GRAMMAR_TOPICS = [
