@@ -1,0 +1,264 @@
+@titulo Latvisky · Día 32 · El examen oral: la entrevista
+# Guion de la audio-lección del día 32. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y dos de Latvisky.
+Hoy empieza la preparación de la parte oral del examen, con su primera tarea: la entrevista. El examinador te hace nueve o diez preguntas, y tú respondes.
+Esta es la parte que mejor se entrena con un audio, porque en el examen es exactamente así: oyes una pregunta, y hablas. Hoy vas a aprender a responder con frases completas, a alargar la respuesta con un dato más, y a salir del apuro cuando no entiendes.
+En la segunda mitad, la examinadora te pregunta a ti. Responde siempre en voz alta, y con tus propios datos.
+
+== Repaso rápido
+Primero, un repaso corto de las frases de carta. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? ¡Hola, Janis! ¿Cómo te va? | Sveiks, Jāni! Kā Tev iet?
+? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+? Muchas gracias por la invitación. | Liels paldies par ielūgumu!
+? ¡Hasta pronto! | Uz tikšanos!
+
+== Cómo es la parte oral
+La parte oral se llama {Runātprasme}. Dura entre diez y quince minutos. Entras por turno, sin otros candidatos, y hablas con el examinador, en persona o por videollamada. Vale quince puntos, y necesitas nueve para aprobarla.
+Tiene tres tareas. En la tarea uno, el examinador te hace nueve o diez preguntas: es la entrevista. En la tarea dos describes dos imágenes. Y en la tarea tres haces preguntas sobre tres anuncios. Esas dos son para mañana.
+Las preguntas de muestra son de cuatro temas: presentación, compras, tiempo libre y viajes. Pero el examinador puede hacer otras. Por eso hoy preparas también la familia, el trabajo, la comida y la salud.
+¿Qué se evalúa? Que entiendas preguntas sencillas. Que respondas con frases completas. Que des tu opinión con un motivo. Y que hables sin que te tengan que sacar las palabras. No se exige hablar sin errores: un error pesa según cuánto dificulte entenderte.
+
+== La primera palabra manda
+No necesitas entender todas las palabras de la pregunta. Caza la primera: la palabra interrogativa te dice qué dato te piden. Repítelas.
+>>> ¿Dónde? | Kur?
+>>> ¿Adónde? | Uz kurieni?
+>>> ¿De qué país? | No kuras valsts?
+>>> ¿A qué hora? | Cikos?
+>>> ¿Cuánto tiempo? | Cik ilgi?
+>>> ¿Con quién? | Ar ko kopā?
+>>> ¿En qué transporte? | Ar kādu transportu?
+>>> ¿De qué trabaja usted? | Par ko jūs strādājat?
+>>> ¿Qué hace usted? | Ko jūs darāt?
+>>> ¿Por qué? | Kāpēc?
+Ahora de oído. Vas a oír tres preguntas completas. Di en español qué dato te piden.
+> Cik ilgi jūs dzīvojat Latvijā?
+[4]
+Cuánto tiempo. La respuesta lleva una duración: por ejemplo, tres años.
+> Ar ko kopā jūs ceļojāt?
+[4]
+Con quién. No en qué transporte: eso sería {Ar kādu transportu}.
+> Uz kurieni jūs braucat atvaļinājumā?
+[4]
+Adónde. Te preguntan adónde vas en vacaciones.
+
+== La regla de oro: frase completa
+La regla de oro del examen oral: responde siempre con una frase completa. Si te preguntan dónde vives, no digas solo «en Riga». Di «vivo en Riga».
+Y la pregunta te regala media respuesta, porque ya trae el verbo. Haz siempre lo mismo. Uno: quita la palabra interrogativa. Dos: cambia «usted» por «yo», y pon el verbo en la forma de «yo». Tres: añade tu dato.
+Repite cada pregunta, y después su respuesta.
+A>>> ¿Dónde vive? | Kur jūs dzīvojat?
+B>>> Vivo en Riga. | Es dzīvoju Rīgā.
+A>>> ¿Dónde compra los alimentos? | Kur jūs pērkat pārtikas produktus?
+B>>> Los compro en el supermercado. | Es tos pērku lielveikalā.
+A>>> ¿Cuál es su profesión? | Kāda ir jūsu profesija?
+B>>> Mi profesión es ingeniero. | Mana profesija ir inženieris.
+A>>> ¿Qué deporte le gusta? | Kurš sporta veids jums patīk?
+B>>> Me gusta el fútbol. | Man patīk futbols.
+A>>> ¿Cuánto tiempo estuvo de viaje? | Cik ilgi jūs bijāt ceļojumā?
+B>>> Estuve de viaje una semana. | Es biju ceļojumā vienu nedēļu.
+A>>> ¿Tiene hijos? | Vai jums ir bērni?
+B>>> Sí, tengo dos hijos. | Jā, man ir divi bērni.
+¿Lo notaste? «Su profesión» pasa a «mi profesión». Y «a usted le gusta» pasa a «a mí me gusta».
+
+== Tres detalles que dan puntos
+Primer detalle. La pregunta «¿qué hace usted?» no se responde con el verbo «hacer», sino con la actividad.
+A>>> ¿Qué hace por las noches? | Ko jūs darāt vakaros?
+B>>> Por las noches leo. | Vakaros es lasu.
+Segundo detalle. Una pregunta que empieza con {Vai} pide «sí» o «no», y además la frase entera.
+B>>> Sí, tengo un perro. | Jā, man ir suns.
+B>>> No, no tengo perro. | Nē, man nav suņa.
+Tercer detalle. En las preguntas de viajes hay una forma que cambia según quién habla. «He viajado», dicho por un hombre, y dicho por una mujer.
+B>> Es esmu ceļojis.
+A>> Es esmu ceļojusi.
+Con «he estado» pasa lo mismo.
+B>>> He estado en España. Lo dice un hombre. | Es esmu bijis Spānijā.
+A>>> He estado en España. Lo dice una mujer. | Es esmu bijusi Spānijā.
+
+== Duración, hora, piso y edad
+Cuatro datos que piden en casi todas las entrevistas. La duración va en acusativo.
+>>> Vivo aquí desde hace tres años. | Es šeit dzīvoju jau trīs gadus.
+>>> Vivo aquí desde hace un año. | Es šeit dzīvoju vienu gadu.
+La hora lleva el final de «a las».
+>>> Mi jornada de trabajo empieza a las nueve. | Mana darba diena sākas deviņos.
+>>> Normalmente me levanto a las siete. | Es parasti ceļos septiņos.
+El piso, con el número ordinal. Y la edad, con dativo.
+>>> Mi apartamento está en el tercer piso. | Mans dzīvoklis ir trešajā stāvā.
+>>> Mi hijo tiene seis años. | Manam dēlam ir seši gadi.
+
+== Alarga la respuesta
+Una frase completa aprueba. Dos frases unidas demuestran que hablas con soltura. La fórmula es: respuesta completa, un conector, y un dato más. Cuatro conectores, cuatro ejemplos.
+>>> Vivo en Riga, y me gusta mucho estar aquí. | Es dzīvoju Rīgā, un man šeit ļoti patīk.
+>>> Trabajo en una tienda, pero antes trabajaba en un hotel. | Es strādāju veikalā, bet agrāk es strādāju viesnīcā.
+>>> Me gusta el mercado, porque allí las verduras son frescas. | Man patīk tirgus, jo tur dārzeņi ir svaigi.
+>>> En verano hace calor, por eso vamos a menudo al mar. | Vasarā ir silts, tāpēc mēs bieži braucam pie jūras.
+Y cuando la pregunta termina con {Kāpēc}, «¿por qué?», el «porque» es obligatorio: te están pidiendo el motivo.
+
+== Frases de rescate
+Pedir que te repitan una pregunta es normal en este nivel, y no resta. Lo que resta es quedarse en silencio, o responder otra cosa. Estas son tus frases de rescate.
+>>> Disculpe, ¿puede repetir, por favor? | Atvainojiet, vai varat atkārtot, lūdzu?
+>>> Por favor, hable más despacio. | Lūdzu, runājiet lēnāk.
+>>> No entendí la pregunta. | Es nesapratu jautājumu.
+>>> No conozco esa palabra. | Es nezinu šo vārdu.
+>>> Un momento, por favor. | Vienu mirkli, lūdzu.
+Y una para corregirte, y seguir hablando: «perdón, quería decir».
+>> Atvainojiet, es gribēju teikt
+
+== Si la pregunta no va contigo
+Si la pregunta no encaja con tu vida, no inventes. Dilo con una frase completa, y añade algo tuyo.
+>>> Ahora no trabajo, pero antes trabajaba de conductor. | Es pašlaik nestrādāju, bet agrāk es strādāju par šoferi.
+>>> No tengo hijos. | Man nav bērnu.
+>>> No estoy casado. Lo dice un hombre. | Es neesmu precējies.
+>>> No estoy casada. Lo dice una mujer. | Es neesmu precējusies.
+>>> No hago deporte, pero me gusta ver hockey. | Es nesportoju, bet man patīk skatīties hokeju.
+
+== Palabras de la entrevista
+Antes de la entrevista, seis palabras que vas a oír en las preguntas.
+>>> Nombre y apellido. | vārds un uzvārds
+>>> Los alimentos. | pārtikas produkti
+>>> Supermercado. | lielveikals
+>>> Los días libres. En los días libres. | brīvdienas, brīvdienās
+>>> El viaje. En el viaje. | ceļojums, ceļojumā
+>>> El casco antiguo. | vecpilsēta
+
+== La entrevista modelo
+Ahora escucha una entrevista completa, con las preguntas de muestra oficiales. La examinadora pregunta, y Pedro responde. Fíjate en que Pedro repite siempre el verbo de la pregunta, y casi siempre añade algo.
+[0.4]
+A> Labdien! Sāksim sarunu. Kāds ir jūsu vārds un uzvārds?
+B> Labdien! Mans vārds ir Pedro, un mans uzvārds ir Ruiz.
+A> Kurā pilsētā jūs dzīvojat?
+B> Es dzīvoju Rīgā, centrā.
+A> Cik ilgi jūs jau dzīvojat šajā vietā?
+B> Es šeit dzīvoju jau vienu gadu. Agrāk es dzīvoju Meksikā.
+A> Kāda ir jūsu profesija?
+B> Es esmu inženieris. Es strādāju birojā Rīgas centrā.
+A> Kur jūs pērkat pārtikas produktus?
+B> Pārtikas produktus es parasti pērku lielveikalā, jo tas atrodas blakus manai mājai.
+A> Kur jums labāk patīk pirkt pārtikas produktus: veikalā vai tirgū? Kāpēc?
+B> Man labāk patīk pirkt tirgū, jo tur augļi un dārzeņi ir svaigāki.
+A> Ko jūs darāt brīvdienās?
+B> Brīvdienās es atpūšos kopā ar ģimeni. Mēs ejam uz parku vai braucam pie jūras.
+A> Kurš sporta veids jums patīk? Kāpēc?
+B> Man patīk futbols, jo tā ir ātra un interesanta spēle.
+A> Uz kurieni jūs esat ceļojis?
+B> Es esmu ceļojis uz Igauniju un Lietuvu. Pagājušajā gadā es biju Tallinā.
+A> Kas jums ceļojumā vislabāk patika? Kāpēc?
+B> Man vislabāk patika vecpilsēta, jo tur ir skaistas, vecas mājas.
+A> Paldies! Tagad otrais uzdevums.
+[1]
+Al final, la examinadora dijo: «Gracias. Ahora, la segunda tarea».
+
+== Te toca responder: la entrevista
+Ahora la examinadora te pregunta a ti. Son las mismas diez preguntas. Antes de cada una te digo qué significa, y qué va a responder Pedro. Tú respondes en la pausa con tus datos, con una frase completa, y después oyes a Pedro.
+Primera pregunta. ¿Cuál es su nombre y su apellido?
+A> Kāds ir jūsu vārds un uzvārds?
+[8]
+B> Mans vārds ir Pedro, un mans uzvārds ir Ruiz.
+[1]
+Segunda. ¿En qué ciudad vive?
+A> Kurā pilsētā jūs dzīvojat?
+[7]
+B> Es dzīvoju Rīgā, centrā.
+[1]
+Tercera. ¿Cuánto tiempo lleva viviendo en este lugar? Pedro dirá que un año, y que antes vivía en México.
+A> Cik ilgi jūs jau dzīvojat šajā vietā?
+[9]
+B> Es šeit dzīvoju jau vienu gadu. Agrāk es dzīvoju Meksikā.
+[1]
+Cuarta. ¿Cuál es su profesión? Pedro dirá que es ingeniero, y que trabaja en una oficina, en el centro de Riga.
+A> Kāda ir jūsu profesija?
+[9]
+B> Es esmu inženieris. Es strādāju birojā Rīgas centrā.
+[1]
+Quinta. ¿Dónde compra los alimentos? Pedro dirá que en el supermercado, porque está al lado de su casa.
+A> Kur jūs pērkat pārtikas produktus?
+[9]
+B> Pārtikas produktus es parasti pērku lielveikalā, jo tas atrodas blakus manai mājai.
+[1]
+Sexta. ¿Dónde prefiere comprar los alimentos: en la tienda, o en el mercado? ¿Por qué? Pedro prefiere el mercado, porque allí las frutas y las verduras son más frescas.
+A> Kur jums labāk patīk pirkt pārtikas produktus: veikalā vai tirgū? Kāpēc?
+[10]
+B> Man labāk patīk pirkt tirgū, jo tur augļi un dārzeņi ir svaigāki.
+[1]
+Séptima. ¿Qué hace en los días libres? Pedro descansa con su familia: van al parque, o al mar.
+A> Ko jūs darāt brīvdienās?
+[10]
+B> Brīvdienās es atpūšos kopā ar ģimeni. Mēs ejam uz parku vai braucam pie jūras.
+[1]
+Octava. ¿Qué deporte le gusta? ¿Por qué? A Pedro le gusta el fútbol, porque es un juego rápido e interesante.
+A> Kurš sporta veids jums patīk? Kāpēc?
+[10]
+B> Man patīk futbols, jo tā ir ātra un interesanta spēle.
+[1]
+Novena. ¿Adónde ha viajado? A una mujer se lo preguntan con {ceļojusi}, y ella responde {es esmu ceļojusi}. Pedro ha viajado a Estonia y a Lituania.
+A> Uz kurieni jūs esat ceļojis?
+[10]
+B> Es esmu ceļojis uz Igauniju un Lietuvu.
+[1]
+Y décima. ¿Qué fue lo que más le gustó del viaje? ¿Por qué? A Pedro, el casco antiguo, porque allí hay casas viejas y bonitas.
+A> Kas jums ceļojumā vislabāk patika? Kāpēc?
+[10]
+B> Man vislabāk patika vecpilsēta, jo tur ir skaistas, vecas mājas.
+[1]
+
+== Te toca responder: otras preguntas
+El examinador puede hacer otras preguntas. Aquí van seis más, de familia, de trabajo, de comida y de salud. Igual que antes: tú respondes en la pausa, y después oyes a Pedro.
+Primera. ¿Cuál es su estado civil? Pedro está casado. Una mujer casada dice {es esmu precējusies}.
+A> Kāds ir jūsu ģimenes stāvoklis?
+[9]
+B> Es esmu precējies. Man ir sieva un divi bērni.
+[1]
+Segunda. ¿De qué trabaja?
+A> Par ko jūs strādājat?
+[8]
+B> Es strādāju par inženieri.
+[1]
+Tercera. ¿A qué hora empieza su jornada de trabajo? La de Pedro empieza a las nueve, y termina a las seis.
+A> Cikos sākas jūsu darba diena?
+[9]
+B> Mana darba diena sākas deviņos un beidzas sešos.
+[1]
+Cuarta. ¿En qué transporte va al trabajo? Pedro va en autobús, porque no tiene coche.
+A> Ar kuru transportu jūs braucat uz darbu?
+[9]
+B> Uz darbu es braucu ar autobusu, jo man nav mašīnas.
+[1]
+Quinta. ¿Qué almuerza normalmente? Pedro, sopa y ensalada.
+A> Ko jūs parasti ēdat pusdienās?
+[9]
+B> Pusdienās es parasti ēdu zupu un salātus.
+[1]
+Y sexta. ¿Qué hace cuando está enfermo? A una mujer le preguntan con {slima}. Pedro se queda en casa, y toma té con miel.
+A> Ko jūs darāt, kad esat slims?
+[10]
+B> Kad esmu slims, es palieku mājās un dzeru tēju ar medu.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Vivo en Riga. | Es dzīvoju Rīgā.
+? Vivo aquí desde hace tres años. | Es šeit dzīvoju jau trīs gadus.
+? Me gusta el fútbol. | Man patīk futbols.
+? Sí, tengo dos hijos. | Jā, man ir divi bērni.
+? Por las noches leo. | Vakaros es lasu.
+? Me gusta el mercado, porque allí las verduras son frescas. | Man patīk tirgus, jo tur dārzeņi ir svaigi.
+? Disculpe, ¿puede repetir, por favor? | Atvainojiet, vai varat atkārtot, lūdzu?
+? No entendí la pregunta. | Es nesapratu jautājumu.
+? Un momento, por favor. | Vienu mirkli, lūdzu.
+Y una pregunta para el oído. ¿Qué te preguntan aquí: a qué hora te levantas, o a qué hora viajas?
+> Cikos jūs ceļaties?
+[3.5]
+A qué hora te levantas. «Me levanto» y «viajo» se parecen mucho. Escucha la respuesta correcta.
+>> Es ceļos septiņos.
+
+== Resumen
+Resumen del día treinta y dos.
+Uno. La parte oral dura de diez a quince minutos, y se aprueba con nueve puntos de quince. La tarea uno es una entrevista de nueve o diez preguntas.
+Dos. Caza la primera palabra de la pregunta: {Kur}, {Cikos}, {Cik ilgi}, {Ar ko kopā}, {Kāpēc}.
+Tres. Responde con una frase completa, con el verbo de la pregunta en la forma de «yo»: {Es dzīvoju Rīgā}.
+Cuatro. Alarga la respuesta con un conector y un dato más. Y si te preguntan {Kāpēc}, responde con {jo}.
+Cinco. Si no entiendes, pide que repitan: {Atvainojiet, vai varat atkārtot, lūdzu}.
+Tu tarea. Antes de mañana tienes que poder decir, sin leer, tu presentación completa: nombre y apellido, ciudad, cuánto tiempo llevas aquí, tu profesión y dónde trabajas. En la aplicación, en la sección de práctica oral, tienes la entrevista por temas: cada pregunta suena sin texto, tú respondes, te grabas y te escuchas.
+En la próxima lección, el día treinta y tres, vienen las otras dos tareas del oral: describir dos imágenes, y hacer preguntas.
+Hasta la próxima.
+[1]

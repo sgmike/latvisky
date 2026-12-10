@@ -1,0 +1,242 @@
+@titulo Latvisky · Día 33 · El examen oral: imágenes y preguntas
+# Guion de la audio-lección del día 33. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y tres de Latvisky.
+Hoy terminas de preparar la parte oral, con sus otras dos tareas. En la tarea dos describes dos imágenes. Y en la tarea tres haces preguntas a partir de tres anuncios a los que les falta un dato.
+Como en un audio no hay imágenes, hoy yo te cuento en español lo que se ve en cada foto, y tú la imaginas. Para las dos tareas vas a aprender un esquema fijo, de esos que funcionan aunque estés nervioso.
+Como siempre: escucha, y habla en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso corto de la entrevista. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Vivo en Riga. | Es dzīvoju Rīgā.
+? En los días libres descanso con mi familia. | Brīvdienās es atpūšos kopā ar ģimeni.
+? Me gusta el verano, porque entonces hace calor. | Man patīk vasara, jo tad ir silts.
+? Disculpe, ¿puede repetir, por favor? | Atvainojiet, vai varat atkārtot, lūdzu?
+
+== Tarea dos: qué te piden
+En la tarea dos te dan dos imágenes de escenas de la vida diaria: una familia en casa, gente en una parada, un mercado. La instrucción dice: «Describa las imágenes. Hable con frases completas». Escúchala una vez en letón, para reconocerla.
+> Aprakstiet attēlus! Runājiet pilnos teikumos!
+La instrucción completa nombra además cuatro cosas: personas, acciones, lugar y tiempo. Ese ya es tu guion. Y los criterios piden una cosa más: que des tu opinión, con un motivo.
+Con cinco, seis o siete frases cortas por imagen es suficiente. No tienes que contar tu vida, ni hacerle preguntas al examinador. Solo describir lo que se ve, con orden.
+
+== Los cinco pasos
+Usa siempre el mismo orden, y así no te quedas en blanco. Son cinco pasos. Uno: qué es, y dónde. Dos: cuándo, es decir, la estación, el clima o el momento del día. Tres: quién hay. Cuatro: qué hacen. Y cinco: tu opinión.
+Cada paso tiene su arranque. Repite.
+>>> En la imagen veo un parque. | Attēlā es redzu parku.
+>>> La acción ocurre afuera, junto a un lago. | Darbība notiek ārā, pie ezera.
+>>> Es invierno, y afuera hace frío. | Ir ziema, un ārā ir auksts.
+>>> En la imagen hay tres personas: un hombre, una mujer y un niño. | Attēlā ir trīs cilvēki: vīrietis, sieviete un bērns.
+>>> El hombre está sentado, y lee el periódico. | Vīrietis sēž un lasa avīzi.
+>>> Creo que son amigos. | Es domāju, ka viņi ir draugi.
+>>> Me gusta esta imagen, porque la gente está contenta. | Man patīk šis attēls, jo cilvēki ir priecīgi.
+
+== El modelo: en la playa
+Primer modelo. Imagina la foto: una playa en verano, con sol. Una mujer lee, sentada bajo una sombrilla. Un niño y una niña juegan a la pelota, y con ellos hay un perro. En el mar nada una persona, y se ve un bote. Tres palabras nuevas.
+>>> Playa. | pludmale
+>>> Sombrilla. Bajo la sombrilla. | saulessargs, zem saulessarga
+>>> Pelota. Juegan a la pelota. | bumba. Spēlē bumbu.
+Escucha la descripción completa. Sigue los cinco pasos.
+[0.4]
+A> Attēlā es redzu pludmali.
+A> Ir vasara, spīd saule un ir silts laiks.
+A> Attēlā ir sieviete, zēns, meitene un suns.
+A> Sieviete sēž zem saulessarga un lasa grāmatu.
+A> Zēns un meitene spēlē bumbu.
+A> Viens cilvēks peld jūrā, un tur ir arī laiva.
+A> Es domāju, ka tā ir ģimene, kura atpūšas brīvdienās.
+A> Man patīk šis attēls, jo man arī patīk atpūsties pie jūras.
+[1]
+Ahora frase por frase. Repite cada una.
+>>> Paso uno. En la imagen veo una playa. | Attēlā es redzu pludmali.
+>>> Paso dos. Es verano, brilla el sol y hace calor. | Ir vasara, spīd saule un ir silts laiks.
+>>> Paso tres. En la imagen hay una mujer, un niño, una niña y un perro. | Attēlā ir sieviete, zēns, meitene un suns.
+>>> Paso cuatro. La mujer está sentada bajo la sombrilla, y lee un libro. | Sieviete sēž zem saulessarga un lasa grāmatu.
+>>> El niño y la niña juegan a la pelota. | Zēns un meitene spēlē bumbu.
+>>> Una persona nada en el mar, y allí hay también un bote. | Viens cilvēks peld jūrā, un tur ir arī laiva.
+>>> Paso cinco. Creo que es una familia que descansa en sus días libres. | Es domāju, ka tā ir ģimene, kura atpūšas brīvdienās.
+>>> Me gusta esta imagen, porque a mí también me gusta descansar junto al mar. | Man patīk šis attēls, jo man arī patīk atpūsties pie jūras.
+Son ocho frases cortas, y ninguna es difícil. Eso es una buena descripción en el examen.
+
+== De una imagen a la otra
+Las imágenes son dos. Describe primero una, y después la otra, y marca el cambio. Si puedes, termina con una frase que las compare.
+>>> En la primera imagen veo una playa. | Pirmajā attēlā es redzu pludmali.
+>>> En la segunda imagen es invierno. | Otrajā attēlā ir ziema.
+>>> En la primera imagen hace calor, pero en la segunda hace frío. | Pirmajā attēlā ir silts, bet otrajā attēlā ir auksts.
+>>> En las dos imágenes, la gente descansa afuera. | Abos attēlos cilvēki atpūšas ārā.
+
+== Dónde está cada cosa
+Decir dónde está cada persona ordena la descripción, y te regala frases fáciles. El orden normal es: el lugar, el verbo, y quién.
+>>> A la izquierda. A la derecha. | pa kreisi, pa labi
+>>> En el centro. Al fondo. | centrā, fonā
+>>> En primer plano. | priekšplānā
+>>> A la derecha está de pie el camarero. | Pa labi stāv viesmīlis.
+>>> Al fondo hay edificios altos. | Fonā ir augstas mājas.
+>>> En primer plano corre un perro. | Priekšplānā skrien suns.
+>>> Al lado está de pie un hombre mayor. | Blakus stāv vecāks vīrietis.
+>>> En la mesa hay café y pastel. | Uz galda ir kafija un kūka.
+>>> Debajo del árbol de Navidad hay regalos. | Zem eglītes ir dāvanas.
+>>> El niño está de pie entre su padre y su madre. | Zēns stāv starp tēvu un māti.
+Y para decir que alguien tiene algo en la mano, recuerda: la persona va en dativo.
+>>> El hombre tiene un paraguas. | Vīrietim ir lietussargs.
+
+== Qué hacen
+Dos buenas noticias. En letón no existe «está leyendo»: se dice simplemente «lee». Y la forma de «él» y la de «ellos» es la misma. Repite los verbos que más se usan en una imagen.
+>>> Está sentado. Está de pie. Está acostado. | sēž, stāv, guļ
+>>> Va. Corre. Nada. | iet, skrien, peld
+>>> Lee. Juega. Espera. | lasa, spēlē, gaida
+>>> Compra. Vende. | pērk, pārdod
+>>> Conversan. Descansan. Pasean. | sarunājas, atpūšas, pastaigājas
+>>> Sonríe. Se ríe. | smaida, smejas
+Ahora tú. Yo digo la frase en español, y tú en letón.
+? La mujer lee un libro. | Sieviete lasa grāmatu.
+? Los niños juegan a la pelota. | Bērni spēlē bumbu.
+? La gente espera el autobús. | Cilvēki gaida autobusu.
+? El perro corre por el parque. | Suns skrien pa parku.
+? La familia descansa junto al mar. | Ģimene atpūšas pie jūras.
+? La vendedora vende frutas y verduras. | Pārdevēja pārdod augļus un dārzeņus.
+? El gato duerme en el sofá. | Kaķis guļ uz dīvāna.
+
+== Si no sabes una palabra
+Si no sabes una palabra, no te detengas. El examinador no espera el nombre exacto de cada objeto: espera que sigas hablando. Cinco salidas.
+>>> El hombre compra algo. | Vīrietis kaut ko pērk.
+>>> La mujer prepara algo rico. | Sieviete gatavo kaut ko garšīgu.
+>>> Quizá es su madre. | Varbūt tā ir viņa māte.
+>>> No sé cómo se llama en letón, pero es grande y rojo. | Es nezinu, kā to sauc latviski, bet tas ir liels un sarkans.
+>>> Además veo árboles y casas. | Vēl es redzu kokus un mājas.
+
+== Te toca describir: la parada
+Ahora describes tú, paso a paso. Imagina la foto: una calle de ciudad, bajo la lluvia. En la parada del autobús esperan un hombre y una mujer. El hombre tiene un paraguas. Al fondo hay edificios altos.
+>>> Parada de autobús. En la parada. | autobusa pietura, pieturā
+Yo te digo qué decir en cada paso, tú lo dices en la pausa, y luego oyes el modelo dos veces.
+? Paso uno. En la imagen hay una ciudad, y una parada de autobús. | Attēlā ir pilsēta un autobusa pietura.
+? Paso dos, el clima. Está lloviendo. | Līst lietus.
+? Pasos tres y cuatro. En la parada están un hombre y una mujer. Ellos esperan el autobús. | Pieturā stāv vīrietis un sieviete. Viņi gaida autobusu.
+? El hombre tiene un paraguas. | Vīrietim ir lietussargs.
+? Al fondo hay edificios altos. | Fonā ir augstas mājas.
+? Paso cinco, tu opinión. Creo que es de mañana, y que la gente va al trabajo. | Es domāju, ka ir rīts un cilvēki brauc uz darbu.
+
+== Te toca describir: el cumpleaños
+Segunda foto. Una familia celebra un cumpleaños en casa. En el centro está de pie un niño. A la izquierda está la abuela. En la mesa hay un pastel grande con velas, y en la habitación hay globos. Todos sonríen. Dos expresiones nuevas.
+>>> Celebran un cumpleaños. | Viņi svin dzimšanas dienu.
+>>> Un pastel con velas. | torte ar svecēm
+? Paso uno. En la imagen veo una familia. | Attēlā es redzu ģimeni.
+? Están en casa, y celebran un cumpleaños. | Viņi ir mājās un svin dzimšanas dienu.
+? En el centro está de pie un niño. | Centrā stāv zēns.
+? A la izquierda está la abuela. | Pa kreisi ir vecmāmiņa.
+? En la mesa hay un pastel grande con velas. | Uz galda ir liela torte ar svecēm.
+? Todos están contentos, y sonríen. | Visi ir priecīgi un smaida.
+? Tu opinión. Me gusta esta imagen, porque a mí también me gusta celebrar las fiestas con la familia. | Man patīk šis attēls, jo man arī patīk svinēt svētkus kopā ar ģimeni.
+Y ahora compara las dos fotos, la de la parada y la del cumpleaños.
+? En la primera imagen la gente está afuera, pero en la segunda está en casa. | Pirmajā attēlā cilvēki ir ārā, bet otrajā attēlā viņi ir mājās.
+
+== Te toca describir: el mercado
+La tercera foto, sin ayuda. Imagina un mercado, en un día cálido y soleado. A la izquierda, una vendedora vende manzanas, zanahorias, tomates y pepinos. Una mujer con una canasta compra verduras. A la derecha, un hombre mayor espera en la fila.
+>>> Con una canasta. | ar grozu
+>>> Espera en la fila. | gaida rindā
+Describe la imagen en voz alta, con los cinco pasos. Tienes treinta segundos.
+[30]
+Escucha cómo la describe Pedro, y compara.
+B> Attēlā es redzu tirgu.
+B> Ir silta, saulaina diena.
+B> Pa kreisi stāv pārdevēja. Viņa pārdod ābolus, burkānus, tomātus un gurķus.
+B> Sieviete ar grozu pērk dārzeņus.
+B> Pa labi stāv vecāks vīrietis. Viņš gaida rindā.
+B> Man patīk iepirkties tirgū, jo tur produkti ir svaigi.
+[1]
+
+== Tarea tres: del dato a la pregunta
+Pasamos a la tarea tres. Te dan tres anuncios cortos. En cada uno falta un dato, y al lado hay una orden: «averigüe la fecha», «averigüe la hora», «averigüe el piso». Tú haces una pregunta por anuncio. Vale tres puntos: uno por pregunta.
+La pregunta tiene que ser una frase completa. Decir solo «¿a qué hora?» no vale.
+La orden empieza con {uzziniet}, que significa «averigüe». La palabra que viene después te dice con qué empieza tu pregunta. Escucha cada orden, y repite la pregunta modelo.
+La fecha: {Uzziniet datumu!}
+>>> ¿En qué fecha será el concierto? | Kurā datumā notiks koncerts?
+La hora: {Uzziniet laiku!}
+>>> ¿A qué hora empezará la función? | Cikos sāksies izrāde?
+El precio: {Uzziniet cenu!}
+>>> ¿Cuánto cuesta el boleto? | Cik maksā biļete?
+El piso: {Uzziniet stāvu!}
+>>> ¿En qué piso está el consultorio? | Kurā stāvā atrodas kabinets?
+La dirección: {Uzziniet adresi!}
+>>> ¿En qué calle está la farmacia? | Kurā ielā atrodas aptieka?
+La edad: {Uzziniet vecumu!}
+>>> ¿Cuántos años tiene el gato? | Cik gadu ir kaķim?
+La talla: {Uzziniet izmēru!}
+>>> ¿Qué talla tiene la chaqueta? | Kāds izmērs ir jakai?
+La duración: {Uzziniet ilgumu!}
+>>> ¿Cuánto tarda el tren? | Cik ilgi brauc vilciens?
+Y el color: {Uzziniet krāsu!}
+>>> ¿De qué color es el coche? | Kādā krāsā ir mašīna?
+
+== La receta, y dos trampas
+La receta tiene tres pasos. Uno: mira la orden, y elige la palabra interrogativa. Dos: copia el verbo del anuncio, tal como está. Tres: añade de qué hablas, con los datos que el anuncio ya trae.
+Si el anuncio no tiene verbo, tu verbo es {ir}. Y no pongas {vai}: esa palabra es solo para preguntas de sí o no.
+Primera trampa. En la edad y en la talla, la cosa va en dativo.
+>>> ¿Cuántos años tiene el coche? | Cik gadu ir mašīnai?
+>>> ¿Qué talla tiene el abrigo? | Kāds izmērs ir mētelim?
+Segunda trampa. Después de {cik}, «cuántos», va el genitivo plural.
+>>> ¿Cuántos lugares hay en el autobús? | Cik vietu ir autobusā?
+Si el anuncio trae una preposición, en tu pregunta va delante de la palabra interrogativa.
+>>> ¿De qué andén sale el tren? | No kura perona atiet vilciens?
+>>> ¿Hasta qué hora abre la tienda? | Līdz cikiem strādā veikals?
+Y un comodín, por si te bloqueas: «¿cuál es?», y después el dato.
+>>> ¿Cuál es el precio del boleto? | Kāda ir biļetes cena?
+
+== Te toca preguntar
+Ahora, como en el examen. Yo te cuento el anuncio, y qué tienes que averiguar. Tú haces la pregunta en la pausa, y luego la oyes dos veces. Antes, una palabra.
+>>> La sección de calzado para niños. | bērnu apavu nodaļa
+? En la casa de cultura habrá un concierto para niños. Averigua la fecha. | Kurā datumā notiks bērnu koncerts?
+? El sábado empezará el entrenamiento de fútbol. Averigua la hora. | Cikos sestdien sāksies futbola treniņš?
+? Se vende una mesa. Averigua el precio. | Cik maksā galds?
+? La sección de calzado para niños está en algún piso. Averigua el piso. | Kurā stāvā atrodas bērnu apavu nodaļa?
+? La farmacia nueva está en alguna calle. Averigua la dirección. | Kurā ielā atrodas jaunā aptieka?
+? Se regala un gato. Averigua la edad. | Cik gadu ir kaķim?
+? Se venden zapatos deportivos. Averigua la talla. | Kāds izmērs ir sporta kurpēm?
+? El tren a Daugavpils sale de algún andén. Averigua el andén. | No kura perona atiet vilciens uz Daugavpili?
+? Se vende una bicicleta para niños. Averigua el color. | Kādā krāsā ir bērnu velosipēds?
+? Los sábados, la biblioteca abre desde alguna hora. Averigua desde qué hora. | No cikiem sestdienās ir atvērta bibliotēka?
+Y para terminar, tres anuncios seguidos, como en el examen. Esta vez oyes la orden en letón, y después un modelo.
+Primer anuncio. La película «El mar» empezará el viernes, a alguna hora.
+A> Uzziniet laiku!
+[7]
+B> Cikos piektdien sāksies filma Jūra?
+[1]
+Segundo anuncio. Se alquila un apartamento.
+A> Uzziniet cenu!
+[7]
+B> Cik maksā dzīvokļa īre?
+[1]
+Tercer anuncio. Una función de teatro.
+A> Uzziniet ilgumu!
+[7]
+B> Cik ilga ir teātra izrāde?
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? En la imagen veo un parque. | Attēlā es redzu parku.
+? A la izquierda. A la derecha. | pa kreisi, pa labi
+? Al fondo hay edificios altos. | Fonā ir augstas mājas.
+? El hombre está sentado, y lee el periódico. | Vīrietis sēž un lasa avīzi.
+? Creo que son amigos. | Es domāju, ka viņi ir draugi.
+? Me gusta esta imagen, porque la gente está contenta. | Man patīk šis attēls, jo cilvēki ir priecīgi.
+? ¿Cuánto cuesta el boleto? | Cik maksā biļete?
+? ¿A qué hora empezará la función? | Cikos sāksies izrāde?
+? ¿En qué piso está el consultorio? | Kurā stāvā atrodas kabinets?
+Y una pregunta para el oído. Vas a oír una orden del examen. ¿Qué tienes que averiguar: la hora, o la fecha?
+> Uzziniet laiku!
+[3.5]
+La hora. Esa palabra también significa «clima», pero en un anuncio siempre es la hora. Tu pregunta empieza así:
+>> Cikos
+
+== Resumen
+Resumen del día treinta y tres.
+Uno. Para describir una imagen, cinco pasos: qué es y dónde, cuándo, quién hay, qué hacen, y tu opinión.
+Dos. Los arranques: {Attēlā es redzu}. {Attēlā ir}. {Es domāju, ka}. {Man patīk šis attēls, jo}.
+Tres. Ordena con el lugar: {pa kreisi}, {pa labi}, {centrā}, {fonā}. Y si no sabes una palabra, sigue hablando: {kaut ko}, {varbūt}.
+Cuatro. En la tarea tres, la orden te da la palabra interrogativa: para la hora, {Cikos}. Para la fecha, {Kurā datumā}. Para el precio, {Cik maksā}. Para el piso, {Kurā stāvā}.
+Cinco. La pregunta es una frase completa: palabra interrogativa, el verbo del anuncio, y de qué hablas.
+Tu tarea. En la sección de práctica oral de la aplicación tienes imágenes de verdad para describir, y más anuncios para hacer preguntas. Elige dos imágenes, grábate un minuto con cada una, siguiendo los cinco pasos, y solo después abre la descripción modelo.
+La próxima lección, el día treinta y cuatro, es el primer simulacro: un examen completo.
+Hasta la próxima.
+[1]

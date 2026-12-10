@@ -1,0 +1,265 @@
+@titulo Latvisky · Día 31 · La escritura del examen: el mensaje corto
+# Guion de la audio-lección del día 31. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y uno de Latvisky.
+Hoy volvemos a la parte de escritura, con su tercera tarea, la que más puntos vale: un texto corto, como un correo a un amigo, una invitación o un aviso, que sigue los cinco puntos de un plan.
+La advertencia honesta de siempre: a escribir no se aprende escuchando. Escribir el texto de verdad, a mano y con reloj, se hace con papel y bolígrafo, en la lección del día treinta y uno de la aplicación.
+Este audio sirve para lo que sí se puede hacer de oído: aprender el método, y guardar en la memoria un puñado de frases comodín, que valen para casi cualquier situación. Si las puedes decir sin pensar, en el examen solo te queda escribirlas.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso corto de la lectura. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Se alquila una habitación. | Izīrē istabu.
+? Los domingos la tienda está cerrada. | Svētdienās veikals ir slēgts.
+? La entrada es gratis. | Ieeja ir bez maksas.
+? Con descuento. | ar atlaidi
+
+== Qué te piden
+La tarea tres vale seis de los quince puntos de la escritura. Te dan una situación, y cinco puntos de un plan. Tú escribes un texto de treinta y cinco palabras, del tipo que te digan. Estos son los tipos más comunes.
+>>> Correo electrónico. | e-pasts
+>>> Carta. | vēstule
+>>> Invitación. | ielūgums
+>>> Aviso, o anuncio. | sludinājums
+>>> Felicitación. | apsveikums
+Este es el ejemplo oficial. «Imagina que estuviste de viaje. Escribe un correo a un amigo o a una amiga, en el que: uno, saludas. Dos, describes el lugar donde estuviste. Tres, cuentas cuándo estuviste de viaje. Cuatro, escribes qué te gustó y qué no te gustó. Y cinco, te despides».
+El corrector mira cuatro cosas. Que estén los cinco puntos. Que el texto tenga la forma pedida: que un correo parezca un correo. Que las frases estén conectadas. Y que los errores no impidan entender.
+¿Y si te pasas de treinta y cinco palabras? No pasa nada: el modelo oficial tiene sesenta y una. Pero cada frase de más es otra ocasión de equivocarte. Apunta a cuarenta o cincuenta.
+
+== El método
+El método tiene cinco pasos.
+Uno. Lee la situación, y decide dos cosas: qué tipo de texto es, y a quién le escribes. A un amigo o a una amiga le hablas de tú. A una oficina, a tu profesora o a un vecino, de usted.
+Dos. Busca el verbo de cada punto del plan. Es la orden que tienes que cumplir: saluda, invita, describe, despídete.
+Tres. Escribe una o dos frases por cada punto, en el mismo orden. El saludo y la despedida también son puntos del plan. Si los olvidas, pierdes puntos, y además el texto deja de parecer un correo.
+Cuatro. Une las frases con conectores: «porque», «pero», «por eso». Y debajo de la despedida, firma con tu nombre.
+Cinco. Repasa dos minutos. ¿Están los cinco puntos? ¿Hay treinta y cinco palabras, o más? ¿Usaste el tiempo que pide el plan: el pasado, o el futuro?
+
+== Las órdenes del plan
+Los verbos del plan se repiten de un examen a otro. Están en la forma de «usted» del imperativo, la que aprendiste en el día veintiséis. No tienes que usarlos: solo reconocerlos. Repítelos, para que te suenen.
+>>> Salude. | sasveicinieties
+>>> Despídase. | atvadieties
+>>> Invite. | uzaiciniet
+>>> Escriba. | uzrakstiet
+>>> Cuente. | pastāstiet
+>>> Describa, de dos maneras. | raksturojiet, aprakstiet
+>>> Explique por qué. | paskaidrojiet, kāpēc
+>>> Pregunte. | pajautājiet
+>>> Pida. | palūdziet
+>>> Dé las gracias. | pateicieties
+>>> Discúlpese. | atvainojieties
+>>> Desee. | novēliet
+Ahora de oído. Vas a oír tres órdenes del plan. Di en español qué te pide cada una.
+> atvadieties
+[3.5]
+Que te despidas. Cuidado, porque se parece a la que oyes ahora.
+> atvainojieties
+[3.5]
+Que te disculpes. Y la tercera.
+> pateicieties
+[3.5]
+Que des las gracias.
+
+== Saludar y abrir
+Vamos con las frases comodín. Primero, el saludo. A un hombre se le saluda con {Sveiks}, a una mujer con {Sveika}, y a varias personas con {Sveiki}. Y en el saludo, el nombre de un hombre pierde su ese final.
+>>> ¡Hola, Janis! | Sveiks, Jāni!
+>>> ¡Hola, Anna! | Sveika, Anna!
+>>> ¡Hola, amigos! | Sveiki, draugi!
+>>> El saludo formal, para una oficina o un desconocido. | Labdien!
+Y después del saludo siempre caben tres palabras más: «¿cómo te va?».
+>>> ¿Cómo te va? | Kā Tev iet?
+Ahora tú. Saluda a estas tres personas.
+? Saluda a tu amigo Peteris. | Sveiks, Pēteri!
+? Saluda a tu amiga Ilze. | Sveika, Ilze!
+? Saluda a tu amigo Andris. | Sveiks, Andri!
+
+== Invitar: cuándo y dónde
+Las frases de la invitación. Fíjate en que la fiesta todavía no ha pasado, así que los verbos van en futuro.
+>>> Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+>>> Te invito a mi casa, de visita. | Es aicinu Tevi ciemos.
+>>> La fiesta será el sábado, catorce de junio. | Svinības notiks sestdien, četrpadsmitajā jūnijā.
+>>> Empezaremos a las seis de la tarde. | Sāksim pulksten sešos vakarā.
+>>> Lo celebraremos en mi casa, en la calle del Jardín, número cinco. | Svinēsim pie manis mājās, Dārza ielā pieci.
+>>> ¿Puedes venir? | Vai Tu vari atnākt?
+>>> Por favor, contesta antes del miércoles. | Lūdzu, atbildi līdz trešdienai!
+
+== Describir y opinar
+Para describir un lugar, y para dar tu opinión. La regla de oro: la opinión siempre lleva un motivo, con «porque».
+>>> Sigulda es una ciudad pequeña y bonita. | Sigulda ir maza, skaista pilsēta.
+>>> Allí hay un castillo, un río y muchos árboles. | Tur ir pils, upe un daudz koku.
+>>> El tiempo fue cálido y soleado. | Laiks bija silts un saulains.
+>>> Me gustó mucho la ciudad, porque es tranquila y verde. | Man ļoti patika pilsēta, jo tā ir klusa un zaļa.
+>>> No me gustó el tiempo, porque llovió todo el día. | Man nepatika laiks, jo visu dienu lija.
+>>> Creo que es una buena idea. | Es domāju, ka tā ir laba ideja.
+«Me gusta» es {man patīk}. «Me gustó», en pasado, es {man patika}.
+
+== Pedir, agradecer y disculparse
+Tres cosas que el plan pide muchas veces: pedir algo, dar las gracias y disculparse.
+>>> Por favor, escríbeme. | Lūdzu, atraksti man!
+>>> ¿Puedes ayudarme? | Vai Tu vari man palīdzēt?
+>>> Por favor, dígame cuánto cuestan los cursos. | Lūdzu, pasakiet, cik maksā kursi.
+>>> ¡Muchas gracias por la invitación! | Liels paldies par ielūgumu!
+>>> Gracias por el regalo. | Paldies par dāvanu!
+>>> ¡Gracias por ayudarme! | Paldies, ka palīdzēji!
+>>> Perdona que no fui. | Piedod, ka es neatnācu.
+>>> Por desgracia no puedo ir, porque tengo que trabajar. | Diemžēl es nevaru atnākt, jo man jāstrādā.
+>>> Lo siento mucho. | Man ļoti žēl.
+
+== Desear y despedirse
+Y las frases para felicitar, y para cerrar el texto.
+>>> ¡Muchas felicidades en tu cumpleaños! | Daudz laimes dzimšanas dienā!
+>>> Te deseo salud, felicidad y alegría. | Novēlu Tev veselību, laimi un prieku.
+>>> ¡Feliz Navidad, y feliz Año Nuevo! | Priecīgus Ziemassvētkus un laimīgu Jauno gadu!
+>>> ¡Espero que nos veamos pronto! | Ceru, ka drīz tiksimies!
+>>> Espero tu respuesta. | Gaidīšu atbildi.
+>>> ¡Hasta pronto! | Uz tikšanos!
+>>> Atentamente. Solo en un texto formal. | Ar cieņu
+Un detalle de escritura: en las cartas, las palabras «tú», «te» y «tu» se suelen escribir con mayúscula. No es obligatorio, pero queda bien.
+
+== Practica las frases
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+? La fiesta será el sábado. | Svinības notiks sestdien.
+? A las seis de la tarde. | pulksten sešos vakarā
+? En mi casa. | pie manis mājās
+? ¿Puedes venir? | Vai Tu vari atnākt?
+? Me gustó la ciudad. | Man patika pilsēta.
+? No me gustó el tiempo, porque llovió. | Man nepatika laiks, jo lija.
+? Gracias por la invitación. | Paldies par ielūgumu!
+? Tengo que trabajar. | Man jāstrādā.
+? Espero que nos veamos pronto. | Ceru, ka drīz tiksimies!
+
+== Una invitación, punto por punto
+Vamos a componer un texto entero. La situación: pronto es tu cumpleaños, y le escribes una invitación a una amiga. Hoy escribe Pedro, y su amiga es Ana. Antes, cuatro palabras de fiesta.
+>>> Fiesta. | ballīte
+>>> Pastel. Comeremos pastel. | torte. Mēs ēdīsim torti.
+>>> Escucharemos música. | klausīsimies mūziku
+>>> Bailaremos. | dejosim
+El plan tiene cinco puntos. Yo te digo cada punto, tú dices la frase en la pausa, y después la oyes dos veces.
+? Punto uno. Saluda a tu amiga Anna, y pregúntale cómo le va. | Sveika, Anna! Kā Tev iet?
+? Punto dos. Invítala a tu cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+? Punto tres, cuándo y dónde. Lo celebraremos en mi casa, a las seis de la tarde. | Svinēsim pie manis mājās, pulksten sešos vakarā.
+? Punto cuatro, qué harán en la fiesta. Comeremos pastel, escucharemos música y bailaremos. | Mēs ēdīsim torti, klausīsimies mūziku un dejosim.
+? Punto cinco. Despídete. | Uz tikšanos!
+
+== El texto modelo: la invitación
+Ahora escucha la invitación completa, como la escribiría Pedro en el examen.
+[0.4]
+B> Sveika, Anna!
+B> Kā Tev iet? Sestdien, četrpadsmitajā jūnijā, man būs dzimšanas diena.
+B> Es ielūdzu Tevi uz savu dzimšanas dienas ballīti!
+B> Svinēsim pie manis mājās, Dārza ielā pieci, pulksten sešos vakarā.
+B> Mēs ēdīsim torti, klausīsimies mūziku un dejosim.
+B> Lūdzu, atbildi, vai Tu varēsi atnākt!
+B> Ļoti gaidīšu. Uz tikšanos!
+[1]
+Ahora frase por frase. Repite cada una.
+B>>> ¡Hola, Anna! ¿Cómo te va? | Sveika, Anna! Kā Tev iet?
+B>>> El sábado, catorce de junio, es mi cumpleaños. | Sestdien, četrpadsmitajā jūnijā, man būs dzimšanas diena.
+B>>> ¡Te invito a mi fiesta de cumpleaños! | Es ielūdzu Tevi uz savu dzimšanas dienas ballīti!
+B>>> Lo celebraremos en mi casa, a las seis de la tarde. | Svinēsim pie manis mājās, pulksten sešos vakarā.
+B>>> Comeremos pastel, escucharemos música y bailaremos. | Mēs ēdīsim torti, klausīsimies mūziku un dejosim.
+B>>> Por favor, contesta si podrás venir. | Lūdzu, atbildi, vai Tu varēsi atnākt!
+B>>> Te espero mucho. ¡Hasta pronto! | Ļoti gaidīšu. Uz tikšanos!
+Debajo va la firma: solo tu nombre. Esa invitación tiene cuarenta y siete palabras, y cumple los cinco puntos.
+
+== El texto modelo: un correo en pasado
+El segundo modelo es un correo a un amigo. La situación: el sábado estuviste de excursión en Sigulda. Ahora el plan está en pasado. Lo escribe Ana, a su amigo Janis. Cuatro expresiones nuevas.
+>>> Excursión. Estuve de excursión. | ekskursija. Es biju ekskursijā.
+>>> Visitamos el castillo. | Mēs apskatījām pili.
+>>> Paseamos mucho rato por el parque. | Mēs ilgi staigājām pa parku.
+>>> La naturaleza. | daba
+Escucha el correo completo.
+[0.4]
+A> Sveiks, Jāni!
+A> Kā Tev iet? Sestdien es ar ģimeni biju ekskursijā Siguldā.
+A> Mēs apskatījām pili un ilgi staigājām pa parku.
+A> Pēc tam ēdām pusdienas mazā kafejnīcā.
+A> Man ļoti patika daba, jo rudenī koki ir ļoti skaisti.
+A> Nepatika tikai laiks, jo pēcpusdienā lija.
+A> Ceru, ka drīz tiksimies! Atā!
+[1]
+Ahora frase por frase.
+A>>> El sábado estuve con mi familia de excursión en Sigulda. | Sestdien es ar ģimeni biju ekskursijā Siguldā.
+A>>> Visitamos el castillo, y paseamos mucho rato por el parque. | Mēs apskatījām pili un ilgi staigājām pa parku.
+A>>> Después almorzamos en una cafetería pequeña. | Pēc tam ēdām pusdienas mazā kafejnīcā.
+A>>> Me gustó mucho la naturaleza, | Man ļoti patika daba,
+A>>> porque en otoño los árboles son muy bonitos. | jo rudenī koki ir ļoti skaisti.
+A>>> Lo único que no me gustó fue el tiempo, porque por la tarde llovió. | Nepatika tikai laiks, jo pēcpusdienā lija.
+A>>> ¡Espero que nos veamos pronto! ¡Chao! | Ceru, ka drīz tiksimies! Atā!
+¿Te fijaste? Las dos opiniones llevan su motivo, con {jo}. Eso es lo que convierte frases sueltas en un texto.
+
+== El aviso
+El tercer tipo de texto es el aviso: {sludinājums}. No lleva saludo ni despedida. Lleva un título de dos palabras, y termina con el contacto. Y al lector se le habla de usted. Repite el modelo.
+>>> Vendo una bicicleta. | Pārdodu velosipēdu.
+>>> Es roja, tiene dos años, y está en muy buen estado. | Tas ir sarkans, divus gadus vecs un ļoti labā stāvoklī.
+>>> La vendo porque compré un coche. | Pārdodu, jo nopirku mašīnu.
+>>> Precio: ochenta euros. | Cena: astoņdesmit eiro.
+>>> Por favor, llame por las noches. | Lūdzu, zvaniet vakaros!
+En el examen, esa última frase termina con tu número de teléfono, o con tu correo.
+
+== Te toca responder
+Ahora, como en el examen. Vas a oír un punto del plan en letón, tal como está escrito en la hoja. Tú dices tu frase en la pausa, y después oyes un modelo.
+Primer punto. Le escribes a tu amigo Janis.
+A> sasveicinieties
+[6]
+B> Sveiks, Jāni! Kā Tev iet?
+[1]
+Segundo punto.
+A> uzaiciniet draugu uz savu dzimšanas dienu
+[8]
+B> Es ielūdzu Tevi uz savu dzimšanas dienu.
+[1]
+Tercero.
+A> uzrakstiet, kad un kur būs svinības
+[9]
+B> Svinības būs sestdien, pulksten sešos vakarā, pie manis mājās.
+[1]
+Cuarto. Ahora estuviste de viaje.
+A> uzrakstiet, kas jums patika un kas nepatika
+[10]
+B> Man ļoti patika pilsēta, jo tā ir klusa un zaļa. Man nepatika laiks, jo visu dienu lija.
+[1]
+Quinto. Un amigo te invitó a su fiesta, pero no puedes ir.
+A> pateicieties par ielūgumu
+[7]
+B> Liels paldies par ielūgumu!
+[1]
+Sexto.
+A> paskaidrojiet, kāpēc jūs nevarat atnākt
+[9]
+B> Diemžēl es nevaru atnākt, jo man jāstrādā.
+[1]
+Y el último.
+A> atvadieties
+[6]
+B> Ceru, ka drīz tiksimies! Uz tikšanos!
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? ¡Hola, Janis! | Sveiks, Jāni!
+? ¿Cómo te va? | Kā Tev iet?
+? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+? Lo celebraremos en mi casa. | Svinēsim pie manis mājās.
+? Me gustó mucho la ciudad. | Man ļoti patika pilsēta.
+? Muchas gracias por la invitación. | Liels paldies par ielūgumu!
+? Por desgracia no puedo ir. | Diemžēl es nevaru atnākt.
+? ¡Muchas felicidades en tu cumpleaños! | Daudz laimes dzimšanas dienā!
+? Espero tu respuesta. | Gaidīšu atbildi.
+? ¡Hasta pronto! | Uz tikšanos!
+Y una pregunta para el oído. Vas a oír un punto del plan. Tu frase, ¿tiene que ir en pasado, o en futuro?
+> pastāstiet, kad jūs bijāt ceļojumā
+[3.5]
+En pasado. {Bijāt} significa «estuvo usted». Si el plan dijera {būs}, tu frase iría en futuro.
+
+== Resumen
+Resumen del día treinta y uno.
+Uno. La tarea tres vale seis puntos: un texto de treinta y cinco palabras, con cinco puntos de plan. Apunta a cuarenta o cincuenta.
+Dos. El método: mira qué texto es y a quién escribes, busca el verbo de cada punto, y escribe una o dos frases por punto, en orden.
+Tres. El saludo y la despedida son puntos del plan: {Sveiks, Jāni}. {Uz tikšanos}.
+Cuatro. Mira el tiempo del plan. Para invitar, el futuro: {Svinēsim pie manis mājās}. Para contar un viaje, el pasado: {Man patika pilsēta}.
+Cinco. Toda opinión lleva su motivo, con {jo}. Y un aviso no lleva saludo: lleva título y contacto.
+Tu tarea. Escribe a mano y de memoria la invitación de cumpleaños, con tus datos reales: tu día, tu calle y tu hora. Después cuenta las palabras. En la lección del día treinta y uno de la aplicación tienes tres tareas para hacer con reloj, ocho minutos cada una, con su texto modelo.
+En la próxima lección, el día treinta y dos, empieza la preparación de la parte oral, con la entrevista.
+Hasta la próxima.
+[1]
