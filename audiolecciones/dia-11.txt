@@ -1,0 +1,250 @@
+@titulo Latvisky · Día 11 · El locativo y la ciudad
+# Guion de la audio-lección del día 11. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día once de Latvisky.
+Hoy vas a aprender el locativo, que es el caso que significa «en». En realidad lo llevas usando desde el día tres, cada vez que dices que vives en Riga o que trabajas en una oficina. Hoy lo vas a ordenar y a completar.
+Además, aprenderás el vocabulario de la ciudad, y a pedir y entender direcciones en la calle.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del dativo. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? A mi madre. | manai mātei
+? Me gusta mucho la música. | Man ļoti patīk mūzika.
+? Me gusta el café con leche. | Man garšo kafija ar pienu.
+? Le doy un libro a mi hermano. | Es dodu brālim grāmatu.
+? Con amigos. | ar draugiem
+
+== Cómo se forma el locativo
+El locativo responde a la pregunta «¿dónde?», que en letón se dice {kur}. Y tiene una regla muy sencilla: en singular, la palabra termina siempre en una vocal larga. No lleva ninguna preposición. La vocal larga ya significa «en».
+Las palabras masculinas que terminan en ese, terminan en a larga. «Tienda», y «en la tienda»:
+> veikals
+>> veikalā
+«Centro», y «en el centro»:
+> centrs
+>> centrā
+Las masculinas que terminan en is, terminan en i larga. «Apartamento», y «en el apartamento»:
+> dzīvoklis
+>> dzīvoklī
+«Teatro», y «en el teatro»:
+> teātris
+>> teātrī
+Las pocas que terminan en us, terminan en u larga. «Mercado», y «en el mercado»:
+> tirgus
+>> tirgū
+Las femeninas que terminan en a, simplemente alargan esa a. «Calle», y «en la calle»:
+> iela
+>> ielā
+«Escuela», y «en la escuela»:
+> skola
+>> skolā
+Y las femeninas que terminan en e, alargan la e. «Cocina», y «en la cocina»:
+> virtuve
+>> virtuvē
+En plural, las masculinas terminan en «os». «Tiendas», y «en las tiendas»:
+> veikali
+>> veikalos
+«Parques», y «en los parques»:
+> parki
+>> parkos
+Y las femeninas terminan en una vocal larga más una ese. «Calles», y «en las calles»:
+> ielas
+>> ielās
+Por cierto, ya conoces un plural de estos. «En casa» es, literalmente, «en las casas»:
+>> mājās
+
+== Para qué sirve
+El primer uso, y el más importante, es decir dónde está algo o alguien.
+>>> Vivo en Riga. | Es dzīvoju Rīgā.
+>>> Trabajamos en una oficina. | Mēs strādājam birojā.
+>>> El niño duerme en la cama. | Bērns guļ gultā.
+>>> En las tiendas hay mucha gente. | Veikalos ir daudz cilvēku.
+El error típico de los que hablamos español es buscar una palabra para «en». No hace falta. Solo la vocal larga.
+El segundo uso es el tiempo: los meses y las partes del día. También lo conoces.
+>>> En enero hace frío. | Janvārī ir auksts.
+>>> Por la noche cenamos. | Vakarā mēs vakariņojam.
+>>> Por la tarde descanso. | Pēcpusdienā es atpūšos.
+
+== Estar en, o ir a
+Ahora, la diferencia más importante de hoy. En español decimos «estoy en la tienda» y «voy a la tienda». En letón, esas dos ideas usan casos distintos.
+Si estás en un lugar, sin moverte hacia él, va el locativo.
+>> Es esmu veikalā.
+Si vas hacia un lugar, va la palabrita {uz}, y el acusativo.
+>> Es eju uz veikalu.
+El verbo te dice cuál usar. Con «estar», «vivir», «trabajar» o «dormir», locativo. Con «ir» o «viajar», {uz} y acusativo.
+>>> Estoy en la oficina. | Es esmu birojā.
+>>> Voy a la oficina. | Es eju uz biroju.
+>>> Los niños juegan en el parque. | Bērni spēlē parkā.
+>>> Él viaja a Letonia. | Viņš brauc uz Latviju.
+>>> Vivimos en Letonia. | Mēs dzīvojam Latvijā.
+
+== Practica el locativo
+Ahora te toca a ti. Yo te doy la palabra y una frase en español. Tú dices la frase en letón.
+«Casa» se dice {māja}.
+? Estoy en la casa. | Es esmu mājā.
+«Parque» se dice {parks}.
+? Los niños juegan en el parque. | Bērni spēlē parkā.
+«Apartamento» se dice {dzīvoklis}.
+? Vivo en un apartamento. | Es dzīvoju dzīvoklī.
+«Tienda» se dice {veikals}.
+? Voy a la tienda. | Es eju uz veikalu.
+«Italia» se dice {Itālija}.
+? Viajamos a Italia. | Mēs ceļojam uz Itāliju.
+«Centro» se dice {centrs}.
+? Trabajo en el centro. | Es strādāju centrā.
+
+== La ciudad
+Ahora, los lugares de la ciudad. Repite cada palabra.
+>>> Ciudad. | pilsēta
+>>> Calle. | iela
+>>> Plaza. | laukums
+>>> Mercado. | tirgus
+>>> Cafetería. | kafejnīca
+>>> Teatro. | teātris
+>>> Museo. | muzejs
+>>> Iglesia. | baznīca
+>>> Correo. | pasts
+>>> Farmacia. | aptieka
+>>> Embajada. | vēstniecība
+>>> Hotel. | viesnīca
+>>> Estación de autobuses. | autoosta
+>>> Estación de tren. | dzelzceļa stacija
+>>> Aeropuerto. | lidosta
+Otras se parecen al español y las vas a reconocer enseguida. Supermercado: {supermārkets}. Restaurante: {restorāns}. Banco: {banka}. Y cine: {kino}.
+Un truco. Las palabras «estación de autobuses» y «aeropuerto» terminan igual, porque esa terminación significa «puerto».
+
+== Las direcciones
+Ahora, las palabras para orientarte.
+>>> A la izquierda. | pa kreisi
+>>> A la derecha. | pa labi
+>>> Recto. | taisni
+>>> Lejos. | tālu
+>>> Cerca. | tuvu
+>>> Semáforo. | luksofors
+>>> Esquina. | stūris
+Y tres palabras para decir dónde está una cosa respecto a otra. Cada una pide su propio caso, así que apréndelas con el ejemplo.
+«Al lado de» pide dativo.
+>> blakus
+>>> Al lado del banco. | blakus bankai
+«Enfrente de» también pide dativo.
+>> pretī
+>>> Enfrente del mercado. | pretī tirgum
+Y «detrás de» pide genitivo.
+>> aiz
+>>> Detrás del banco. | aiz bankas
+
+== Frases para la calle
+Estas son las frases que necesitas cuando te pierdes.
+>>> Disculpe. | Atvainojiet!
+>>> ¿Puede ayudarme? | Vai jūs varat man palīdzēt?
+>>> ¿Dónde está la farmacia? | Kur ir aptieka?
+>>> ¿Está lejos? | Vai tas ir tālu?
+>>> ¿A qué distancia está la estación? | Cik tālu ir stacija?
+>>> Estoy perdido. Lo dice un hombre. | Es esmu apmaldījies.
+>>> Estoy perdida. Lo dice una mujer. | Es esmu apmaldījusies.
+>>> Por favor, muéstremelo en el mapa. | Lūdzu, parādiet kartē!
+Y estas son las respuestas que vas a oír.
+>>> Está en la calle Brīvības. | Tas ir Brīvības ielā.
+>>> La farmacia está al lado del banco. | Aptieka ir blakus bankai.
+>>> Siga recto. | Ejiet taisni.
+>>> Gire a la izquierda. | Nogriezieties pa kreisi.
+>>> Gire a la derecha. | Nogriezieties pa labi.
+Esas dos últimas son la forma de usted. A un amigo se le dice más corto.
+>>> Sigue recto y gira a la izquierda. | Ej taisni un nogriezies pa kreisi.
+
+== El diálogo
+En el diálogo de hoy, Pedro está en una calle de Riga y le pregunta a un señor cómo llegar a la farmacia. Antes de oírlo, tres expresiones nuevas.
+>>> Sí, claro. | Jā, protams.
+>>> ¿Qué busca? | Ko jūs meklējat?
+>>> Muchas gracias. | Liels paldies!
+Ahora escucha el diálogo entero. Empieza Pedro.
+[0.4]
+B> Atvainojiet, vai jūs varat man palīdzēt?
+A> Jā, protams. Ko jūs meklējat?
+B> Kur šeit ir aptieka?
+A> Aptieka ir Brīvības ielā, blakus bankai.
+B> Vai tas ir tālu?
+A> Nē, tas ir tuvu. Ejiet taisni un pie luksofora nogriezieties pa kreisi.
+B> Taisni un tad pa kreisi. Un kur ir autoosta?
+A> Autoosta ir centrā, pretī tirgum.
+B> Liels paldies!
+A> Lūdzu! Visu labu!
+[1]
+Ahora frase por frase. Repite cada una.
+B>>> Disculpe, ¿puede ayudarme? | Atvainojiet, vai jūs varat man palīdzēt?
+A>>> Sí, claro. ¿Qué busca? | Jā, protams. Ko jūs meklējat?
+B>>> ¿Dónde hay una farmacia por aquí? | Kur šeit ir aptieka?
+A>>> La farmacia está en la calle Brīvības, al lado del banco. | Aptieka ir Brīvības ielā, blakus bankai.
+B>>> ¿Está lejos? | Vai tas ir tālu?
+A>>> No, está cerca. | Nē, tas ir tuvu.
+A>>> Siga recto, y en el semáforo gire a la izquierda. | Ejiet taisni un pie luksofora nogriezieties pa kreisi.
+B>>> Recto, y luego a la izquierda. | Taisni un tad pa kreisi.
+B>>> ¿Y dónde está la estación de autobuses? | Un kur ir autoosta?
+A>>> La estación de autobuses está en el centro, enfrente del mercado. | Autoosta ir centrā, pretī tirgum.
+B>>> ¡Muchas gracias! | Liels paldies!
+A>>> ¡De nada! ¡Que le vaya bien! | Lūdzu! Visu labu!
+
+== Te toca responder
+Ahora te toca hablar a ti. Primero preguntas tú. Yo te digo qué preguntar, tú lo dices en la pausa, y después oyes cómo lo dice Pedro.
+Para a un señor en la calle, y pídele ayuda.
+[6]
+B> Atvainojiet, vai jūs varat man palīdzēt?
+[1]
+Pregúntale dónde está la farmacia.
+[5]
+B> Kur ir aptieka?
+[1]
+Pregúntale si está lejos.
+[5]
+B> Vai tas ir tālu?
+[1]
+Ahora te pregunta Ana a ti, y tú respondes con tus datos. Primera. ¿Dónde vives?
+A> Kur tu dzīvo?
+[6]
+B> Es dzīvoju Rīgā, centrā.
+[1]
+Segunda. ¿Dónde estás ahora?
+A> Kur tu esi tagad?
+[6]
+B> Tagad es esmu parkā.
+[1]
+Tercera. ¿Adónde vas?
+A> Uz kurieni tu ej?
+[6]
+B> Es eju uz veikalu.
+[1]
+Y la última. ¿Hay un mercado en tu ciudad?
+A> Vai tavā pilsētā ir tirgus?
+[7]
+B> Jā, manā pilsētā ir liels tirgus.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? En Riga. | Rīgā
+? En el apartamento. | dzīvoklī
+? En el centro. | centrā
+? En los parques. | parkos
+? Trabajo en una escuela. | Es strādāju skolā.
+? Voy a la escuela. | Es eju uz skolu.
+? ¿Dónde está la farmacia? | Kur ir aptieka?
+? A la izquierda. | pa kreisi
+? Está al lado del banco. | Tas ir blakus bankai.
+? ¿Puede ayudarme? | Vai jūs varat man palīdzēt?
+Y una pregunta para el oído. Escucha la frase, y dime si Pedro está en la tienda, o si va hacia la tienda.
+> Es eju uz veikalu.
+[3.5]
+Va hacia la tienda. Si ya estuviera dentro, diría:
+> Es esmu veikalā.
+
+== Resumen
+Resumen del día once.
+Uno. El locativo significa «en», y no lleva preposición. En singular termina siempre en vocal larga: {veikalā}, {dzīvoklī}, {skolā}, {virtuvē}.
+Dos. En plural, las masculinas terminan en «os»: {veikalos}. Las femeninas, en vocal larga más ese: {ielās}.
+Tres. «Estoy en la tienda» es {veikalā}. «Voy a la tienda» es {uz veikalu}.
+Cuatro. Para orientarte: {pa kreisi}, {pa labi}, {taisni}.
+Cinco. «Al lado de» y «enfrente de» piden dativo: {blakus bankai}, {pretī tirgum}.
+Tu tarea. Di en voz alta dónde vives, dónde trabajas y adónde vas hoy. Después, explica cómo llegar desde tu casa hasta la tienda más cercana.
+En la próxima lección, el día doce, aprenderás a usar la palabra «con», y el vocabulario del transporte, para decir cómo llegas a los sitios.
+Hasta la próxima.
+[1]

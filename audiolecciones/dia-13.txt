@@ -1,0 +1,237 @@
+@titulo Latvisky · Día 13 · Los adjetivos y los colores
+# Guion de la audio-lección del día 13. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día trece de Latvisky.
+Hoy vas a aprender a describir: cómo es una persona, cómo es tu casa, de qué color es algo. Para eso necesitas los adjetivos, que son palabras como «grande», «nuevo» o «rojo».
+En letón, el adjetivo se comporta como en español: cambia para acompañar a la palabra que describe. Decimos «casa blanca» y no «casa blanco». Aquí pasa lo mismo, solo que además cambia con el caso.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de ayer. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Con mi madre. | ar māti
+? Con mis amigos. | ar draugiem
+? Café con leche. | kafija ar pienu
+? Voy al trabajo en autobús. | Es braucu uz darbu ar autobusu.
+? Voy a pie. | Es eju kājām.
+
+== Las cuatro formas
+Cada adjetivo tiene cuatro formas básicas: masculino, femenino, y sus dos plurales. Y terminan igual que las palabras a las que acompañan. Escucha «grande» en sus cuatro formas.
+Con una palabra masculina, termina en ese.
+>>> Un hombre grande. | liels vīrs
+Con una palabra femenina, termina en a.
+>>> Una casa grande. | liela māja
+Con un plural masculino, termina en i.
+>>> Hombres grandes. | lieli vīri
+Y con un plural femenino, termina en as.
+>>> Casas grandes. | lielas mājas
+Lo mismo con otros adjetivos.
+>>> Un niño pequeño. | mazs bērns
+>>> Una hermana joven. | jauna māsa
+>>> Perros pequeños. | mazi suņi
+>>> Habitaciones bonitas. | skaistas istabas
+Algunos adjetivos masculinos no terminan en una ese normal, sino en un sonido silbante, como cuando pides silencio. Por ejemplo, «alto» y «verde».
+>> garš
+>> zaļš
+>>> Un hermano alto. | garš brālis
+
+== Dónde va el adjetivo
+Aquí hay una diferencia con el español. El adjetivo va delante de la palabra, como en inglés. No se dice «casa blanca». Se dice «blanca casa».
+>> balta māja
+Otra cosa es cuando usas el verbo «ser». Ahí el orden es como en español. «La casa es blanca»:
+>> Māja ir balta.
+>>> El café está caliente. | Kafija ir karsta.
+>>> Mi casa es grande y blanca. | Mana māja ir liela un balta.
+>>> Esta sopa está muy rica. | Šī zupa ir ļoti garšīga.
+
+== El adjetivo también cambia de caso
+Ahora lo nuevo. Cuando la palabra cambia de caso, el adjetivo cambia con ella. Los dos van siempre de la mano.
+En acusativo es muy fácil: el adjetivo termina en u, tanto en masculino como en femenino.
+«Un sofá nuevo», y «compramos un sofá nuevo»:
+> jauns dīvāns
+>> Mēs pērkam jaunu dīvānu.
+«Un libro nuevo», y «leo un libro nuevo»:
+> jauna grāmata
+>> Es lasu jaunu grāmatu.
+«Una casa blanca», y «veo una casa blanca»:
+> balta māja
+>> Es redzu baltu māju.
+«Un hombre grande», y «veo a un hombre grande»:
+> liels vīrs
+>> Es redzu lielu vīru.
+En plural, el adjetivo copia el final de la palabra.
+>>> Busco amigos nuevos. | Es meklēju jaunus draugus.
+>>> Compro zapatos nuevos. | Es pērku jaunas kurpes.
+En locativo, el adjetivo termina en a larga, también para los dos géneros.
+>>> Vivo en un apartamento nuevo. | Es dzīvoju jaunā dzīvoklī.
+>>> Vivimos en una casa nueva. | Mēs dzīvojam jaunā mājā.
+Y después de «no tengo», va en genitivo, igual que la palabra.
+>>> No tengo un coche nuevo. | Man nav jaunas mašīnas.
+El error más común es cambiar solo una de las dos palabras. Recuerda: si la palabra cambia, el adjetivo cambia también.
+Un último detalle. A veces oirás adjetivos con un final más largo, como en «música clásica» o «tiempo libre»:
+> klasiskā mūzika
+Es una forma especial que equivale a nuestro «el» o «la». Por ahora basta con que la reconozcas.
+
+== Los colores
+Ahora los colores. Oirás la forma masculina y la femenina. Repite las dos.
+>>> Blanco, blanca. | balts, balta
+>>> Negro, negra. | melns, melna
+>>> Rojo, roja. | sarkans, sarkana
+>>> Azul. | zils, zila
+>>> Verde. | zaļš, zaļa
+>>> Amarillo, amarilla. | dzeltens, dzeltena
+>>> Marrón. | brūns, brūna
+>>> Gris. | pelēks, pelēka
+>>> Naranja. | oranžs, oranža
+>>> Morado. | violets, violeta
+Y el rosa es el único que no cambia nunca.
+>> rozā
+>>> Una manzana roja. | sarkans ābols
+>>> Ella compra un vestido rojo. | Viņa pērk sarkanu kleitu.
+
+== Cómo son las cosas
+Ahora, adjetivos para describir cosas. Te los doy en parejas de contrarios, en masculino.
+>>> Grande, pequeño. | liels, mazs
+>>> Nuevo, viejo. | jauns, vecs
+>>> Bonito, feo. | skaists, neglīts
+>>> Largo, corto. | garš, īss
+>>> Rápido, lento. | ātrs, lēns
+>>> Caliente, frío. | karsts, auksts
+>>> Bueno, malo. | labs, slikts
+>>> Interesante, aburrido. | interesants, garlaicīgs
+>>> Fácil, difícil. | viegls, grūts
+>>> Caro, barato. | dārgs, lēts
+Dos de ellos tienen doble significado. {jauns} es «nuevo», y también «joven». Y {garš} es «largo», y también «alto», hablando de una persona.
+Y recuerda que todos cambian con el género de la palabra.
+>>> Un tren rápido. | ātrs vilciens
+>>> Un libro interesante. | interesanta grāmata
+>>> Un coche caro. | dārga mašīna
+
+== Cómo son las personas
+Y ahora, adjetivos para describir a una persona.
+>>> Delgado. | tievs
+>>> Fuerte. | stiprs
+>>> Listo. | gudrs
+>>> Divertido. | jautrs
+>>> Serio. | nopietns
+>>> Amable. | laipns
+Para preguntar cómo es alguien, se usa una palabra que también cambia con el género. «¿Cómo es él?»
+>> Kāds viņš ir?
+«¿Cómo es ella?»
+>> Kāda viņa ir?
+Ahora, tu retrato. Repite cada frase. Primero como la dice un hombre, y luego como la dice una mujer.
+>>> Soy alto. | Es esmu garš.
+>>> Soy alta. | Es esmu gara.
+>>> Soy divertido y amable. | Es esmu jautrs un laipns.
+>>> Soy divertida y amable. | Es esmu jautra un laipna.
+>>> No soy serio. | Es neesmu nopietns.
+>>> Tengo el pelo corto y negro. | Man ir īsi, melni mati.
+>>> Tengo los ojos marrones. | Man ir brūnas acis.
+>>> Mi hermana es alta y delgada. | Mana māsa ir gara un tieva.
+>>> Tengo un perro pequeño y negro. | Man ir mazs un melns suns.
+
+== Practica
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón. Fíjate bien en el género.
+? Una casa grande. | liela māja
+? Una manzana roja. | sarkans ābols
+? Perros pequeños. | mazi suņi
+? Habitaciones bonitas. | skaistas istabas
+? El café está caliente. | Kafija ir karsta.
+? Veo a un hombre grande. | Es redzu lielu vīru.
+? Compramos una casa nueva. | Mēs pērkam jaunu māju.
+? Los niños pequeños duermen mucho. | Mazi bērni daudz guļ.
+
+== El diálogo
+En el diálogo de hoy, Ana y Pedro describen a sus hermanos. Antes de oírlo, tres expresiones nuevas.
+>>> Se llama Luis. | Viņu sauc Luiss.
+>>> Carácter. | raksturs
+>>> Pelo rubio, o claro. | gaiši mati
+Ahora escucha el diálogo entero.
+[0.4]
+A> Pedro, vai tev ir brālis?
+B> Jā, man ir brālis. Viņu sauc Luiss.
+A> Kāds viņš ir?
+B> Viņš ir garš un stiprs. Viņam ir melni mati un brūnas acis.
+A> Un kāds ir viņa raksturs?
+B> Viņš ir jautrs un ļoti laipns. Un kāda ir tava māsa?
+A> Mana māsa ir maza un tieva. Viņai ir gari, gaiši mati.
+B> Vai viņa arī ir jautra?
+A> Nē, viņa ir nopietna, bet ļoti gudra.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> Pedro, ¿tienes un hermano? | Pedro, vai tev ir brālis?
+B>>> Sí, tengo un hermano. Se llama Luis. | Jā, man ir brālis. Viņu sauc Luiss.
+A>>> ¿Cómo es? | Kāds viņš ir?
+B>>> Es alto y fuerte. | Viņš ir garš un stiprs.
+B>>> Tiene el pelo negro y los ojos marrones. | Viņam ir melni mati un brūnas acis.
+A>>> ¿Y cómo es su carácter? | Un kāds ir viņa raksturs?
+B>>> Es divertido y muy amable. | Viņš ir jautrs un ļoti laipns.
+B>>> ¿Y cómo es tu hermana? | Un kāda ir tava māsa?
+A>>> Mi hermana es bajita y delgada. | Mana māsa ir maza un tieva.
+A>>> Tiene el pelo largo y rubio. | Viņai ir gari, gaiši mati.
+B>>> ¿Ella también es divertida? | Vai viņa arī ir jautra?
+A>>> No, es seria, pero muy lista. | Nē, viņa ir nopietna, bet ļoti gudra.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, describiéndote de verdad. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cómo eres? A un hombre se le pregunta así:
+A> Kāds tu esi?
+Y a una mujer, así:
+A> Kāda tu esi?
+[7]
+B> Es esmu garš un jautrs.
+Una mujer diría: {Es esmu gara un jautra}.
+[1]
+Segunda. ¿Cómo es tu pelo?
+A> Kādi ir tavi mati?
+[7]
+B> Man ir īsi, melni mati.
+[1]
+Tercera. ¿Cómo son tus ojos?
+A> Kādas ir tavas acis?
+[6]
+B> Man ir brūnas acis.
+[1]
+Cuarta. ¿Cómo es tu ciudad?
+A> Kāda ir tava pilsēta?
+[7]
+B> Mana pilsēta ir liela un skaista.
+[1]
+Quinta. ¿Cómo es tu apartamento?
+A> Kāds ir tavs dzīvoklis?
+[7]
+B> Mans dzīvoklis ir mazs, bet gaišs.
+[1]
+Y la última. ¿Cómo es tu coche?
+A> Kāda ir tava mašīna?
+[7]
+B> Mana mašīna ir maza un sarkana.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Una casa blanca. | balta māja
+? Veo una casa blanca. | Es redzu baltu māju.
+? Hombres altos. | gari vīri
+? Tengo un perro pequeño y negro. | Man ir mazs un melns suns.
+? Mi casa es grande y blanca. | Mana māja ir liela un balta.
+? Leo un libro interesante. | Es lasu interesantu grāmatu.
+? Mi hermana es alta y delgada. | Mana māsa ir gara un tieva.
+? Vivo en un apartamento nuevo. | Es dzīvoju jaunā dzīvoklī.
+? ¿Cómo es él? | Kāds viņš ir?
+Y una pregunta para el oído. Escucha, y dime de qué color es el coche.
+> Man ir sarkana mašīna.
+[3.5]
+Rojo. La frase dice: «tengo un coche rojo».
+
+== Resumen
+Resumen del día trece.
+Uno. El adjetivo tiene cuatro formas básicas: {liels}, {liela}, {lieli}, {lielas}.
+Dos. Va delante de la palabra: {balta māja}. Pero con «ser» va detrás: {Māja ir balta}.
+Tres. Cambia de caso junto con la palabra. En acusativo termina en u: {jaunu dīvānu}, {baltu māju}.
+Cuatro. Para preguntar cómo es alguien: {Kāds viņš ir?}. {Kāda viņa ir?}
+Cinco. Para describirte: {Es esmu garš}. O, si eres mujer: {Es esmu gara}.
+Tu tarea. Describe en voz alta a dos personas de tu familia: cómo son por fuera, y cómo es su carácter. Usa al menos cinco adjetivos.
+La próxima lección, el día catorce, es el repaso completo de la segunda semana, con todos los casos.
+Hasta la próxima.
+[1]

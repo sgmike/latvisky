@@ -1,0 +1,219 @@
+@titulo Latvisky · Día 14 · Repaso de la semana 2
+# Guion de la audio-lección del día 14. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día catorce de Latvisky.
+Hoy no hay nada nuevo. Terminaste la semana más densa del curso, la de los casos, y hoy toca comprobar cuánto se te quedó.
+Vamos a recorrer los seis días, uno por uno, con preguntas. Yo digo la frase en español, tú la dices en letón durante la pausa, y luego oyes la respuesta dos veces. Dilo siempre en voz alta. Si fallas mucho en algún día, ya sabes qué lección volver a escuchar.
+
+== Día ocho: el acusativo
+Empezamos por el día ocho. El acusativo es la forma de lo que recibe la acción, y también la que va después de {uz} para decir adónde vas. En singular termina en u, o en i.
+? Leo un libro. | Es lasu grāmatu.
+? Compro pan y queso. | Es pērku maizi un sieru.
+? Espero a mi hermano. | Es gaidu brāli.
+? Veo a los hombres. | Es redzu vīrus.
+? Voy a la tienda. | Es eju uz veikalu.
+? En mi apartamento hay dos habitaciones. | Manā dzīvoklī ir divas istabas.
+
+== Día nueve: el genitivo
+Día nueve. El genitivo equivale a nuestro «de». Va después de {nav}, y después de palabras como «sin» o «después de». Y recuerda que el dueño va delante.
+? El coche de mi padre. | mana tēva mašīna
+? La casa de la madre. | mātes māja
+? No tengo tiempo. | Man nav laika.
+? No tengo hijos. | Man nav bērnu.
+? Soy de México. | Es esmu no Meksikas.
+? Café sin azúcar. | kafija bez cukura
+? Después del trabajo voy a casa. | Pēc darba es eju mājās.
+? Me duele la cabeza. | Man sāp galva.
+
+== Día diez: el dativo
+Día diez. El dativo responde a «¿a quién?». Las masculinas terminan en eme, y las femeninas en i. Con él se dice «tener» y «gustar».
+? A mi padre. | manam tēvam
+? A mi madre. | manai mātei
+? Me gusta mucho la música. | Man ļoti patīk mūzika.
+? Me gusta el café con leche. | Man garšo kafija ar pienu.
+? No me gusta la lluvia. | Man nepatīk lietus.
+? Le doy un libro a mi hermano. | Es dodu brālim grāmatu.
+? Mi hermano tiene coche. | Manam brālim ir mašīna.
+
+== Día once: el locativo
+Día once. El locativo significa «en». No lleva preposición, y termina en vocal larga.
+? En Riga. | Rīgā
+? En el apartamento. | dzīvoklī
+? En los parques. | parkos
+? Trabajo en una escuela. | Es strādāju skolā.
+En la siguiente, cuidado: ya no es «en», sino «a».
+? Voy a la escuela. | Es eju uz skolu.
+? ¿Dónde está la farmacia? | Kur ir aptieka?
+? Está al lado del banco. | Tas ir blakus bankai.
+
+== Día doce: la palabra «con»
+Día doce. La palabra «con». En singular, lo que sigue termina como el acusativo. En plural, como el dativo.
+? Con mi madre. | ar māti
+? Con mis hermanos. | ar brāļiem
+? Vivo con amigos. | Es dzīvoju ar draugiem.
+? Voy al trabajo en autobús. | Es braucu uz darbu ar autobusu.
+? Voy a pie. | Es eju kājām.
+? Un boleto a Riga, por favor. | Vienu biļeti uz Rīgu, lūdzu.
+
+== Día trece: los adjetivos
+Día trece. El adjetivo va delante de la palabra, y cambia con ella en género, en número y en caso.
+? Una casa nueva. | jauna māja
+? Veo una casa blanca. | Es redzu baltu māju.
+? Mi casa es grande y blanca. | Mana māja ir liela un balta.
+? Tengo un perro pequeño y negro. | Man ir mazs un melns suns.
+? El café está caliente. | Kafija ir karsta.
+? Vivo en un apartamento nuevo. | Es dzīvoju jaunā dzīvoklī.
+
+== Los casos, juntos
+Ahora vas a oír una sola palabra en los cinco casos, uno detrás de otro. La palabra es «tienda». Fíjate en cómo cambia el final, y repite cada frase.
+Primero, la forma normal, para el que hace la acción. Se llama nominativo.
+>>> La tienda está abierta. | Veikals ir atvērts.
+Segundo, el acusativo, aquí para decir adónde voy.
+>>> Voy a la tienda. | Es eju uz veikalu.
+Tercero, el genitivo, después de la palabra «de», o «desde».
+>>> Vengo de la tienda. | Es nāku no veikala.
+Cuarto, el dativo, después de «al lado de».
+>>> Al lado de la tienda hay una farmacia. | Blakus veikalam ir aptieka.
+Y quinto, el locativo, para decir dónde estoy.
+>>> Estoy en la tienda. | Es esmu veikalā.
+Otra vez, solo los cinco finales: {veikals}, {veikalu}, {veikala}, {veikalam}, {veikalā}.
+Y ahora lo mismo con una palabra femenina, «casa».
+>>> La casa es grande. | Māja ir liela.
+>>> Compro una casa. | Es pērku māju.
+>>> Junto a la casa hay un jardín. | Pie mājas ir dārzs.
+>>> Al lado de la casa hay un parque. | Blakus mājai ir parks.
+>>> Estoy en la casa. | Es esmu mājā.
+
+== Qué caso pide cada palabra
+Ahora unas preguntas rápidas. Yo te pregunto qué caso pide una palabra. Piensa la respuesta, y luego oirás un ejemplo.
+La palabra {uz}, cuando dices adónde vas. ¿Qué caso pide?
+[3]
+Acusativo.
+>> uz veikalu
+La palabra {bez}, que significa «sin».
+[3]
+Genitivo.
+>> bez cukura
+Con «me gusta», ¿en qué caso va la persona?
+[3]
+En dativo.
+>> man patīk
+Después de {nav}, ¿en qué caso va la cosa?
+[3]
+En genitivo.
+>> Man nav laika.
+La palabra {ar}, seguida de un plural.
+[3]
+Dativo.
+>> ar draugiem
+Y recuerda la regla que más ayuda. En plural, todas las preposiciones piden dativo, sin excepción.
+>>> Sin niños. | bez bērniem
+>>> En casa de mis padres. | pie vecākiem
+>>> Con amigos. | ar draugiem
+
+== Habla de ti
+Ahora vas a usar todos los casos para hablar de ti. Yo te digo qué contar, tú lo dices en letón en la pausa, y después oyes cómo lo diría Pedro.
+Di dónde vives, y cómo es tu casa.
+[9]
+B> Es dzīvoju Rīgā, mazā dzīvoklī.
+[1]
+Di qué hay en tu casa.
+[9]
+B> Manā dzīvoklī ir divas istabas un virtuve.
+[1]
+Di con quién vives.
+[7]
+B> Es dzīvoju ar sievu un bērniem.
+[1]
+Di cómo vas al trabajo.
+[8]
+B> Es braucu uz darbu ar autobusu.
+[1]
+Di algo que te gusta hacer.
+[8]
+B> Man patīk lasīt grāmatas un ceļot.
+[1]
+Di una cosa que no tienes.
+[7]
+B> Man nav mašīnas.
+[1]
+Y describe a alguien de tu familia.
+[10]
+B> Mans brālis ir garš un jautrs.
+[1]
+Muy bien. En esas siete frases usaste el locativo, la palabra «con», el dativo, el genitivo y los adjetivos.
+
+== El diálogo
+El diálogo de hoy junta toda la semana. Pedro está en una cafetería y habla con la camarera. Antes de oírlo, cuatro expresiones nuevas.
+>>> ¿Algo más? | Vai vēl kaut ko?
+>>> Pastel. | kūka
+>>> Un pastel de chocolate. | šokolādes kūka
+>>> Los fines de semana. | brīvdienās
+Ahora escucha el diálogo entero. Empieza la camarera.
+[0.4]
+A> Labdien! Ko jūs vēlaties?
+B> Labdien! Man, lūdzu, kafiju ar pienu, bet bez cukura.
+A> Vai vēl kaut ko? Mums ir garšīgas kūkas.
+B> Jā, man garšo kūkas. Vienu šokolādes kūku, lūdzu.
+A> Vai jūs dzīvojat Rīgā?
+B> Jā, es dzīvoju centrā, mazā dzīvoklī ar balkonu.
+A> Un vai jums patīk Rīga?
+B> Ļoti! Brīvdienās es eju uz parku ar draugiem.
+A> Lūdzu, jūsu kafija un kūka.
+B> Paldies!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenas tardes! ¿Qué desea? | Labdien! Ko jūs vēlaties?
+B>>> Para mí, por favor, un café con leche, pero sin azúcar. | Man, lūdzu, kafiju ar pienu, bet bez cukura.
+A>>> ¿Algo más? | Vai vēl kaut ko?
+A>>> Tenemos pasteles muy ricos. | Mums ir garšīgas kūkas.
+B>>> Sí, me gustan los pasteles. | Jā, man garšo kūkas.
+B>>> Un pastel de chocolate, por favor. | Vienu šokolādes kūku, lūdzu.
+A>>> ¿Vive usted en Riga? | Vai jūs dzīvojat Rīgā?
+B>>> Sí, vivo en el centro, en un apartamento pequeño con balcón. | Jā, es dzīvoju centrā, mazā dzīvoklī ar balkonu.
+A>>> ¿Y le gusta Riga? | Un vai jums patīk Rīga?
+B>>> ¡Mucho! Los fines de semana voy al parque con amigos. | Ļoti! Brīvdienās es eju uz parku ar draugiem.
+A>>> Aquí tiene su café y su pastel. | Lūdzu, jūsu kafija un kūka.
+¿Te fijaste en cuántos casos hay en una conversación tan corta? «Con leche, pero sin azúcar». «En el centro». «Al parque, con amigos».
+
+== Te toca responder
+Ahora tú eres el cliente. La camarera te pregunta, y tú respondes en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. Buenas tardes, ¿qué desea?
+A> Labdien! Ko jūs vēlaties?
+[8]
+B> Man, lūdzu, kafiju ar pienu, bet bez cukura.
+[1]
+Segunda. ¿Algo más?
+A> Vai vēl kaut ko?
+[7]
+B> Jā, vienu šokolādes kūku, lūdzu.
+[1]
+Tercera. ¿Vive usted en Riga?
+A> Vai jūs dzīvojat Rīgā?
+[7]
+B> Jā, es dzīvoju centrā, mazā dzīvoklī.
+[1]
+Cuarta. ¿Le gusta Riga?
+A> Vai jums patīk Rīga?
+[6]
+B> Jā, man ļoti patīk Rīga.
+[1]
+Y la última. ¿Qué hace usted los fines de semana?
+A> Ko jūs darāt brīvdienās?
+[8]
+B> Brīvdienās es eju uz parku ar draugiem.
+[1]
+
+== Resumen
+Resumen de la segunda semana.
+Uno. El acusativo es lo que recibe la acción, y la dirección: {Es lasu grāmatu}. {Es eju uz veikalu}.
+Dos. El genitivo es «de», y va después de {nav}: {mātes māja}. {Man nav laika}.
+Tres. El dativo es «a quién». Con él se dice «tener» y «gustar»: {Man ir suns}. {Man patīk mūzika}.
+Cuatro. El locativo es «en», sin preposición: {Rīgā}, {veikalā}.
+Cinco. «Con» pide acusativo en singular, y dativo en plural: {ar māti}, {ar draugiem}.
+Seis. El adjetivo va delante, y cambia junto con la palabra: {balta māja}, {baltu māju}.
+Tu tarea. En la aplicación tienes el quiz de la semana dos: son diez preguntas. Si aciertas siete o más, sigue adelante. Si no, repasa primero el caso que más te costó.
+La próxima semana aprenderás el pasado. Al terminarla, vas a poder contar tu vida, desde que naciste hasta hoy, que es justo lo que te piden en la parte oral del examen. Empezamos en el día quince, contando lo que hiciste el fin de semana.
+Hasta la próxima.
+[1]

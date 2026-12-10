@@ -1,0 +1,243 @@
+@titulo Latvisky · Día 15 · El pasado y tu fin de semana
+# Guion de la audio-lección del día 15. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día quince de Latvisky.
+Hoy empieza la tercera semana, y con ella, el pasado. Vas a aprender a contar lo que hiciste ayer, o el fin de semana.
+Hay una buena noticia. En español tenemos varios pasados: «hablé», «hablaba», «he hablado». En letón hay uno solo, y sirve para los tres.
+Hoy verás el pasado de los dos grupos de verbos regulares. Los irregulares quedan para mañana.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del presente, porque hoy lo vas a comparar con el pasado. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Yo hablo letón. | Es runāju latviski.
+? Ella habla letón. | Viņa runā latviski.
+? Nosotros hablamos letón. | Mēs runājam latviski.
+? Yo leo un libro. | Es lasu grāmatu.
+? Ustedes leen un libro. | Jūs lasāt grāmatu.
+
+== Cómo se forma el pasado
+La receta es la misma para todos los verbos de hoy. Se toma el infinitivo, se le quita la te final, se añade el sonido de la i griega, y luego la terminación.
+Empezamos con «trabajar».
+> strādāt
+>>> Yo trabajé. | es strādāju
+>>> Tú trabajaste. | tu strādāji
+>>> Él trabajó. | viņš strādāja
+>>> Ella trabajó. | viņa strādāja
+>>> Nosotros trabajamos. | mēs strādājām
+>>> Ustedes trabajaron. | jūs strādājāt
+>>> Ellos trabajaron. | viņi strādāja
+Las terminaciones te suenan: u, i, a. Son las mismas del verbo «leer» en presente.
+Ahora, tres cosas importantes.
+La primera. Con «yo», el pasado es idéntico al presente. {es strādāju} significa «yo trabajo», y también «yo trabajé». Lo que marca la diferencia es otra palabra de la frase. Por ejemplo, «hoy» y «ayer».
+>>> Hoy. | šodien
+>>> Ayer. | vakar
+>>> Hoy trabajo en casa. | Šodien es strādāju mājās.
+>>> Ayer trabajé en la oficina. | Vakar es strādāju birojā.
+La segunda. Las demás personas sí cambian. Compara el presente y el pasado. Tú trabajas, tú trabajaste:
+> tu strādā
+>> tu strādāji
+Él trabaja, él trabajó:
+> viņš strādā
+>> viņš strādāja
+Y la tercera. Con «nosotros» y «ustedes», la única diferencia es que la última a se alarga. Nosotros hablamos a menudo en letón:
+> Mēs bieži runājam latviski.
+Ayer hablamos en letón:
+>> Vakar mēs runājām latviski.
+
+== Más verbos como trabajar
+Todos los verbos de ese grupo hacen lo mismo. Oirás «yo», y luego «él».
+Hablar.
+>>> Yo hablé. | es runāju
+>>> Él habló. | viņš runāja
+Vivir.
+>>> Yo viví. | es dzīvoju
+>>> Él vivió. | viņš dzīvoja
+Viajar.
+>>> Yo viajé. | es ceļoju
+>>> Él viajó. | viņš ceļoja
+Bailar.
+>>> Nosotros bailamos, ayer. | mēs dejojām
+Y un verbo nuevo: «preparar», o «cocinar».
+>> gatavot
+>>> Yo preparé la cena. | Es gatavoju vakariņas.
+
+== El pasado de leer
+Ahora el otro grupo, el de «leer». Aquí el pasado se oye mucho más claro, porque en presente estos verbos pierden su vocal larga, y en pasado la recuperan.
+> lasīt
+>>> Yo leí. | es lasīju
+>>> Tú leíste. | tu lasīji
+>>> Él leyó. | viņš lasīja
+>>> Nosotros leímos. | mēs lasījām
+>>> Ustedes leyeron. | jūs lasījāt
+>>> Ellos leyeron. | viņi lasīja
+Compara. Yo leo:
+> es lasu
+Yo leí:
+>> es lasīju
+¿Recuerdas la advertencia del día cuatro? Esta era la forma que no debías usar en presente. Ahora ya sabes para qué sirve.
+>>> Ella lee un libro. | Viņa lasa grāmatu.
+>>> Esta mañana ella leyó un libro. | Šorīt viņa lasīja grāmatu.
+
+== Más verbos como leer
+Repite estos verbos en pasado. Todos con «yo».
+>>> Yo escribí. | es rakstīju
+>>> Yo hice. | es darīju
+>>> Yo esperé. | es gaidīju
+>>> Yo vi. | es redzēju
+>>> Yo quise, o yo quería. | es gribēju
+>>> Yo dormí. | es gulēju
+Los verbos que terminan en «os», como «estudiar» y «mirar», también tienen su pasado.
+>>> Yo estudié. | es mācījos
+>>> Yo miré, o yo vi. | es skatījos
+Y la pregunta más útil de hoy: «¿qué hiciste?»
+>> Ko tu darīji?
+>>> ¿Qué hiciste ayer? | Ko tu darīji vakar?
+
+== Un solo pasado
+Recuerda que en letón no existe la diferencia entre «trabajé» y «trabajaba». La misma frase sirve para las dos ideas.
+>> Vakar es strādāju.
+Eso puede ser «ayer trabajé», «ayer trabajaba», o «ayer estuve trabajando». Así que no busques dos formas: hay una sola.
+
+== Practica el pasado
+Ahora te toca a ti. Yo digo la forma en español, y tú la dices en letón.
+? Él trabajó. | viņš strādāja
+? Tú trabajaste. | tu strādāji
+? Yo leí. | es lasīju
+? Ella leyó. | viņa lasīja
+? Yo escribí. | es rakstīju
+? Ellos querían. | viņi gribēja
+? Yo vi. | es redzēju
+? ¿Qué hiciste? | Ko tu darīji?
+
+== Cuándo pasó
+Para hablar del pasado necesitas decir cuándo. Repite estas expresiones.
+>>> Ayer. | vakar
+>>> Anteayer. | aizvakar
+>>> Esta mañana. | šorīt
+>>> Ayer por la noche. | vakar vakarā
+>>> La semana pasada. | pagājušajā nedēļā
+>>> El año pasado. | pagājušajā gadā
+>>> Hace un año. | pirms gada
+>>> El sábado. | sestdien
+>>> El domingo. | svētdien
+>>> El fin de semana. | brīvdienas
+>>> Después, o luego. | pēc tam
+Y cuatro palabras cortas muy frecuentes.
+>>> Temprano. | agri
+>>> Tarde. | vēlu
+>>> Ya. | jau
+>>> Todavía. | vēl
+
+== Tu fin de semana
+Ahora, actividades típicas de un fin de semana, ya en pasado.
+>>> Dormí hasta tarde. | Es ilgi gulēju.
+>>> Trabajé en el jardín. | Es strādāju dārzā.
+>>> Visité a unos amigos. | Es apciemoju draugus.
+>>> Vi una serie. | Es skatījos seriālu.
+>>> Hice deporte. | Es sportoju.
+>>> Leí un libro. | Es lasīju grāmatu.
+Y ahora, frases completas.
+>>> Ayer trabajé ocho horas. | Vakar es strādāju astoņas stundas.
+>>> La semana pasada leí dos libros. | Pagājušajā nedēļā es lasīju divas grāmatas.
+>>> Ayer por la noche vi una buena película. | Vakar vakarā es redzēju labu filmu.
+>>> El domingo dormí hasta tarde y leí un libro. | Svētdien es ilgi gulēju un lasīju grāmatu.
+>>> Después del almuerzo le escribí una carta a mi hermana. | Pēc pusdienām es rakstīju vēstuli māsai.
+>>> El año pasado viajé a Letonia. | Pagājušajā gadā es ceļoju uz Latviju.
+>>> Mis padres vivieron veinte años en España. | Mani vecāki dzīvoja Spānijā divdesmit gadus.
+
+== El diálogo
+En el diálogo de hoy, Ana le pregunta a Pedro por su fin de semana. Antes de oírlo, cuatro expresiones nuevas.
+>>> ¿Qué tal el fin de semana? | Kā pagāja brīvdienas?
+>>> Juntos. | kopā
+>>> ¡Qué bien! | Cik jauki!
+>>> ¡Suena genial! | Izklausās lieliski!
+Ahora escucha el diálogo entero.
+[0.4]
+A> Sveiks, Pedro! Kā pagāja brīvdienas?
+B> Paldies, labi! Sestdien es strādāju dārzā un vakarā lasīju grāmatu.
+A> Un ko tu darīji svētdien?
+B> Svētdien es apciemoju draugus. Mēs kopā gatavojām vakariņas.
+A> Cik jauki! Vai jūs runājāt latviski?
+B> Jā, mēs runājām tikai latviski! Un ko darīji tu?
+A> Es ilgi gulēju, skatījos seriālu un mazliet sportoju.
+B> Izklausās lieliski!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola, Pedro! ¿Qué tal el fin de semana? | Sveiks, Pedro! Kā pagāja brīvdienas?
+B>>> ¡Bien, gracias! | Paldies, labi!
+B>>> El sábado trabajé en el jardín, y por la noche leí un libro. | Sestdien es strādāju dārzā un vakarā lasīju grāmatu.
+A>>> ¿Y qué hiciste el domingo? | Un ko tu darīji svētdien?
+B>>> El domingo visité a unos amigos. | Svētdien es apciemoju draugus.
+B>>> Preparamos la cena juntos. | Mēs kopā gatavojām vakariņas.
+A>>> ¡Qué bien! ¿Hablaron en letón? | Cik jauki! Vai jūs runājāt latviski?
+B>>> Sí, ¡hablamos solo en letón! | Jā, mēs runājām tikai latviski!
+B>>> ¿Y tú qué hiciste? | Un ko darīji tu?
+A>>> Dormí hasta tarde, vi una serie, e hice un poco de deporte. | Es ilgi gulēju, skatījos seriālu un mazliet sportoju.
+B>>> ¡Suena genial! | Izklausās lieliski!
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, contando lo que hiciste de verdad. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué tal el fin de semana?
+A> Kā pagāja brīvdienas?
+[5]
+B> Paldies, labi!
+[1]
+Segunda. ¿Qué hiciste el sábado?
+A> Ko tu darīji sestdien?
+[9]
+B> Sestdien es strādāju dārzā un lasīju grāmatu.
+[1]
+Tercera. ¿Qué hiciste el domingo?
+A> Ko tu darīji svētdien?
+[9]
+B> Svētdien es ilgi gulēju un apciemoju draugus.
+[1]
+Cuarta. ¿Qué hiciste ayer por la noche?
+A> Ko tu darīji vakar vakarā?
+[8]
+B> Vakar vakarā es skatījos seriālu.
+[1]
+Quinta. ¿Trabajaste ayer?
+A> Vai tu vakar strādāji?
+[7]
+B> Jā, vakar es strādāju astoņas stundas.
+[1]
+Y la última. ¿Dónde vivías el año pasado?
+A> Kur tu dzīvoji pagājušajā gadā?
+[8]
+B> Pagājušajā gadā es dzīvoju Meksikā.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Ayer trabajé en la oficina. | Vakar es strādāju birojā.
+? Él trabajó. | viņš strādāja
+? Yo leí. | es lasīju
+? Ella leyó un libro. | Viņa lasīja grāmatu.
+? Yo quería. | es gribēju
+? Yo estudié. | es mācījos
+? ¿Qué hiciste ayer? | Ko tu darīji vakar?
+? Ayer por la noche vi una buena película. | Vakar vakarā es redzēju labu filmu.
+? El año pasado viajé a Letonia. | Pagājušajā gadā es ceļoju uz Latviju.
+Y ahora, dos preguntas para el oído. Dime si la frase está en presente o en pasado.
+Primera.
+> Viņi grib kafiju.
+[3]
+Presente. Significa «ellos quieren café».
+Segunda.
+> Viņi gribēja kafiju.
+[3]
+Pasado. Significa «ellos querían café».
+
+== Resumen
+Resumen del día quince.
+Uno. El letón tiene un solo pasado. Sirve para «trabajé», «trabajaba» y «he trabajado».
+Dos. En los verbos como «trabajar», con «yo», el pasado es igual al presente: {es strādāju}. Las otras personas cambian: {tu strādāji}, {viņš strādāja}, {mēs strādājām}.
+Tres. Los verbos como «leer» recuperan su vocal larga: {es lasīju}, {es rakstīju}, {es redzēju}.
+Cuatro. Para situar la acción: {vakar}, {šorīt}, {pagājušajā nedēļā}.
+Cinco. La pregunta clave: {Ko tu darīji vakar?}
+Tu tarea. Cuenta en voz alta tu último fin de semana con seis frases en pasado. Usa por lo menos dos expresiones de tiempo, como «el sábado» o «ayer por la noche».
+En la próxima lección, el día dieciséis, aprenderás el pasado de los verbos irregulares, como «fui», «comí» y «compré». Con ellos podrás contar tu biografía: dónde naciste, qué estudiaste y dónde has vivido.
+Hasta la próxima.
+[1]

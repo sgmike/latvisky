@@ -1,0 +1,239 @@
+@titulo Latvisky · Día 12 · «Con» y el transporte
+# Guion de la audio-lección del día 12. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día doce de Latvisky.
+Hoy vas a aprender a usar bien una palabra pequeña y muy frecuente: «con». Con quién vives, con quién hablas, con qué escribes, y también en qué viajas, porque en letón se viaja «con» el autobús.
+Además, aprenderás el vocabulario del transporte y las frases para comprar un boleto.
+La buena noticia es que hoy no hay terminaciones nuevas. Solo vas a reutilizar las que ya sabes.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del locativo. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? En la tienda. | veikalā
+? En el apartamento. | dzīvoklī
+? Vivo en Riga, en el centro. | Es dzīvoju Rīgā, centrā.
+? Voy a la oficina. | Es eju uz biroju.
+? ¿Dónde está la farmacia? | Kur ir aptieka?
+
+== La palabra «con»
+«Con» se dice:
+>> ar
+Ya la has oído muchas veces. Café con leche. Pan con queso.
+> kafija ar pienu
+> maize ar sieru
+La regla tiene dos partes. Primera parte: si lo que sigue va en singular, toma la misma forma que el acusativo. Es decir, termina en u, o en i.
+«Leche», y «con leche»:
+> piens
+>> ar pienu
+«Amigo», y «con un amigo»:
+> draugs
+>> ar draugu
+«Hermana», y «con mi hermana»:
+> māsa
+>> ar māsu
+«Madre», y «con mi madre»:
+> māte
+>> ar māti
+«Gato», y «con el gato»:
+> kaķis
+>> ar kaķi
+Segunda parte: si lo que sigue va en plural, toma la forma del dativo. Es la regla que viste el día diez: en plural, todas las preposiciones piden dativo.
+«Amigos», y «con amigos»:
+> draugi
+>> ar draugiem
+«Padres», y «con mis padres»:
+> vecāki
+>> ar vecākiem
+«Niños», y «con los niños»:
+> bērni
+>> ar bērniem
+«Hermanas», y «con mis hermanas»:
+> māsas
+>> ar māsām
+En resumen. Uno solo: termina en u, o en i. Varios: termina en eme.
+Los gramáticos llaman a esto el caso instrumental. Pero no tiene formas propias, así que no hay nada más que memorizar.
+
+== Para qué sirve
+Esta palabra tiene cuatro usos.
+El primero: la compañía. Con quién haces algo.
+>>> Hablo con mi madre. | Es runāju ar māti.
+>>> Voy al cine con un amigo. | Es eju uz kino ar draugu.
+>>> Vivo con mis padres. | Es dzīvoju ar vecākiem.
+>>> Hablamos con los niños. | Mēs runājam ar bērniem.
+>>> El niño juega con el gato. | Bērns spēlējas ar kaķi.
+El segundo: el instrumento. Con qué haces algo. «Bolígrafo» se dice {pildspalva}.
+>>> Escribo con bolígrafo. | Es rakstu ar pildspalvu.
+El tercero: una característica.
+>>> Una casa con jardín. | māja ar dārzu
+>>> Un hombre con barba. | vīrs ar bārdu
+Y el cuarto: lo que acompaña a una comida o una bebida.
+>>> Té con miel. | tēja ar medu
+>>> Bebo café con leche. | Es dzeru kafiju ar pienu.
+
+== Los medios de transporte
+Dentro del segundo uso entra el transporte. En español viajamos «en» autobús. En letón se viaja «con» el autobús. Primero, los vehículos.
+>>> Coche. | mašīna
+>>> Autobús. | autobuss
+>>> Tranvía. | tramvajs
+>>> Tren. | vilciens
+>>> Avión. | lidmašīna
+>>> Barco. | kuģis
+>>> Bicicleta. | velosipēds
+>>> Taxi. | taksometrs
+Otros se parecen al español. Trolebús: {trolejbuss}. Metro: {metro}. Y moto: {motocikls}.
+Un truco. El avión es, literalmente, la «máquina de volar».
+Ahora, los mismos vehículos con la palabra «con».
+>>> En coche. | ar mašīnu
+>>> En autobús. | ar autobusu
+>>> En tranvía. | ar tramvaju
+>>> En tren. | ar vilcienu
+>>> En avión. | ar lidmašīnu
+>>> En bicicleta. | ar velosipēdu
+>>> En taxi. | ar taksometru
+
+== Ir a pie, o ir en vehículo
+El letón tiene dos verbos para «ir». Ya conoces los dos.
+Si vas a pie, se usa este:
+> iet
+Si vas en cualquier vehículo, se usa este otro:
+>> braukt
+Repite sus formas.
+>>> Yo voy, en vehículo. | es braucu
+>>> Tú vas. | tu brauc
+>>> Él va. | viņš brauc
+>>> Nosotros vamos. | mēs braucam
+>>> Ustedes van. | jūs braucat
+>>> Voy al trabajo en autobús. | Es braucu uz darbu ar autobusu.
+>>> Viajamos en coche. | Mēs ceļojam ar mašīnu.
+>>> Vamos a Liepāja en tren. | Mēs braucam uz Liepāju ar vilcienu.
+«A pie» es un caso especial. Es una sola palabra, y no lleva «con».
+>> kājām
+>>> Voy a pie. | Es eju kājām.
+>>> Voy a la tienda a pie. | Es eju uz veikalu kājām.
+Otro verbo de movimiento es «volar».
+>> lidot
+>>> El avión vuela sobre Letonia. | Lidmašīna lido virs Latvijas.
+
+== Practica
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Con mi madre. | ar māti
+? Con mis amigos. | ar draugiem
+? Voy al cine con mi hermana. | Es eju uz kino ar māsu.
+? Hablo con mis hermanas. | Es runāju ar māsām.
+? Vamos en tren. | Mēs braucam ar vilcienu.
+? Voy al trabajo en coche. | Es braucu uz darbu ar mašīnu.
+? Voy a pie. | Es eju kājām.
+? Té con miel. | tēja ar medu
+
+== En la estación
+Ahora, las frases para viajar. «Boleto» se dice:
+>> biļete
+>>> Un boleto a Riga, por favor. | Vienu biļeti uz Rīgu, lūdzu.
+>>> ¿Cuánto cuesta el boleto? | Cik maksā biļete?
+>>> ¿A qué hora sale el autobús? | Cikos atiet autobuss?
+>>> ¿A qué hora sale el tren a Riga? | Cikos atiet vilciens uz Rīgu?
+>>> ¿Este tren va a Liepāja? | Vai šis vilciens iet uz Liepāju?
+>>> Llego tarde. | Es kavējos.
+>>> ¡Buen viaje! | Laimīgu ceļu!
+Y dos maneras de pagar.
+>>> Con tarjeta. | ar karti
+>>> En efectivo. | skaidrā naudā
+
+== El diálogo
+En el diálogo de hoy, Pedro compra boletos de tren en la taquilla de la estación. Habla con la cajera. Antes de oírlo, una palabra nueva: «andén».
+>> perons
+Ahora escucha el diálogo entero. Empieza Pedro.
+[0.4]
+B> Labdien! Trīs biļetes uz Liepāju, lūdzu.
+A> Labdien! Vai jūs braucat ar bērniem?
+B> Nē, es braucu ar draugiem. Cikos atiet vilciens?
+A> Vilciens atiet sešos vakarā no trešā perona.
+B> Cik maksā viena biļete?
+A> Astoņus eiro. Vai jūs maksājat ar karti vai skaidrā naudā?
+B> Ar karti, lūdzu.
+A> Lūdzu, jūsu biļetes. Laimīgu ceļu!
+B> Liels paldies! Uz redzēšanos!
+[1]
+Ahora frase por frase. Repite cada una.
+B>>> ¡Buenas tardes! Tres boletos a Liepāja, por favor. | Labdien! Trīs biļetes uz Liepāju, lūdzu.
+A>>> ¡Buenas tardes! ¿Viaja con niños? | Labdien! Vai jūs braucat ar bērniem?
+B>>> No, viajo con amigos. | Nē, es braucu ar draugiem.
+B>>> ¿A qué hora sale el tren? | Cikos atiet vilciens?
+A>>> El tren sale a las seis de la tarde, del andén tres. | Vilciens atiet sešos vakarā no trešā perona.
+B>>> ¿Cuánto cuesta un boleto? | Cik maksā viena biļete?
+A>>> Ocho euros. | Astoņus eiro.
+A>>> ¿Paga con tarjeta, o en efectivo? | Vai jūs maksājat ar karti vai skaidrā naudā?
+B>>> Con tarjeta, por favor. | Ar karti, lūdzu.
+A>>> Aquí tiene sus boletos. ¡Buen viaje! | Lūdzu, jūsu biļetes. Laimīgu ceļu!
+B>>> ¡Muchas gracias! ¡Hasta luego! | Liels paldies! Uz redzēšanos!
+
+== Te toca responder
+Ahora te toca hablar a ti. Primero estás en la taquilla. Yo te digo qué pedir, tú lo dices en la pausa, y después oyes cómo lo dice Pedro.
+Pide un boleto a Riga.
+[6]
+B> Vienu biļeti uz Rīgu, lūdzu.
+[1]
+Pregunta a qué hora sale el tren.
+[5]
+B> Cikos atiet vilciens?
+[1]
+Pregunta cuánto cuesta el boleto.
+[5]
+B> Cik maksā biļete?
+[1]
+Ahora te pregunta la cajera. ¿Paga con tarjeta, o en efectivo?
+A> Vai jūs maksājat ar karti vai skaidrā naudā?
+[6]
+B> Ar karti, lūdzu.
+[1]
+Y ahora te pregunta Ana, y tú respondes con tus datos. Primera. ¿Cómo vas al trabajo?
+A> Kā tu brauc uz darbu?
+[8]
+B> Es braucu uz darbu ar autobusu.
+Y si vas a pie: {Es eju uz darbu kājām}.
+[1]
+Segunda. ¿Con quién vives?
+A> Ar ko tu dzīvo?
+[7]
+B> Es dzīvoju ar ģimeni.
+[1]
+Tercera. ¿Con quién hablas en letón?
+A> Ar ko tu runā latviski?
+[8]
+B> Es runāju latviski ar draugiem.
+[1]
+Y la última. ¿Bebes el café con azúcar?
+A> Vai tu dzer kafiju ar cukuru?
+[7]
+B> Nē, es dzeru kafiju bez cukura.
+[1]
+Fíjate en esa respuesta. «Con azúcar» es {ar cukuru}. Pero «sin azúcar» pide genitivo: {bez cukura}.
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Con mi madre. | ar māti
+? Con mis padres. | ar vecākiem
+? Café con leche. | kafija ar pienu
+? Hablo con mi madre. | Es runāju ar māti.
+? Vivo con amigos. | Es dzīvoju ar draugiem.
+? Voy al trabajo en autobús. | Es braucu uz darbu ar autobusu.
+? Voy a pie. | Es eju kājām.
+? Un boleto a Riga, por favor. | Vienu biļeti uz Rīgu, lūdzu.
+? ¿A qué hora sale el autobús? | Cikos atiet autobuss?
+Y una pregunta rápida. Para decir que vas en bicicleta, ¿se usa el verbo de ir a pie, o el verbo de ir en vehículo?
+[3.5]
+El de ir en vehículo. La bicicleta también es un vehículo.
+>> Es braucu ar velosipēdu.
+
+== Resumen
+Resumen del día doce.
+Uno. «Con» se dice {ar}. En singular, lo que sigue termina como el acusativo: {ar māti}, {ar draugu}, {ar pienu}.
+Dos. En plural, termina como el dativo: {ar draugiem}, {ar vecākiem}, {ar māsām}.
+Tres. El transporte también va con esta palabra: {ar autobusu}, {ar vilcienu}, {ar mašīnu}.
+Cuatro. A pie se usa un verbo, y en vehículo, otro: {Es eju kājām}. {Es braucu ar autobusu}.
+Cinco. Para comprar un boleto: {Vienu biļeti uz Rīgu, lūdzu}.
+Tu tarea. Di en voz alta con quién vives, con quién hablas todos los días, y cómo vas al trabajo, a la tienda y al centro de tu ciudad.
+En la próxima lección, el día trece, aprenderás los adjetivos y los colores, para describir personas, lugares y cosas.
+Hasta la próxima.
+[1]
