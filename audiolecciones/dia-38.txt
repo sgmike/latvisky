@@ -1,0 +1,224 @@
+@titulo Latvisky · Día 38 · Letonia: el país, la historia y la cultura
+# Guion de la audio-lección del día 38. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y ocho de Latvisky.
+Hoy descansamos de los simulacros, y hablamos de Letonia: dónde está, cuáles son sus símbolos, cuatro fechas de su historia, y un poco de su cultura.
+Vas a aprender las palabras y las frases para decir todo eso en letón. Y al final, la examinadora te hará preguntas sencillas sobre Letonia.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, cuatro frases del simulacro de ayer. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Por las noches preparo la cena y veo películas. | Vakaros es gatavoju vakariņas un skatos filmas.
+? Leo las noticias en internet. | Es lasu ziņas internetā.
+? Estuvimos de viaje cuatro días. | Mēs bijām ceļojumā četras dienas.
+? ¿Cuánto cuesta el menú del almuerzo? | Cik maksā pusdienu piedāvājums?
+
+== ¿Esto entra en el examen?
+Antes de empezar, una pregunta lógica: ¿esto entra en algún examen?
+El examen de letón no pregunta historia. Pero sus textos y sus audios hablan de ciudades, de excursiones y de fiestas de Letonia. Por eso este vocabulario te ayuda a leer y a escuchar mejor.
+Para la residencia permanente se pide el nivel de letón que estás preparando. Y además, según la nueva ley de inmigración, en vigor desde septiembre de dos mil veintiséis, haber completado un curso de cultura e historia de Letonia. Es un curso: no hay examen de historia, ni hay que cantar el himno. Eso pertenece a la ciudadanía, que es otro trámite.
+Las normas cambian, así que confirma siempre los requisitos vigentes en la Oficina de Ciudadanía y Migración antes de presentar tu solicitud.
+
+== El país: las palabras
+Empezamos por las palabras del mapa.
+>>> País, o Estado. | valsts
+>>> Capital. | galvaspilsēta
+>>> Habitante. | iedzīvotājs
+>>> País vecino. | kaimiņvalsts
+>>> Frontera. | robeža
+>>> Río, lago, mar, bosque. | upe, ezers, jūra, mežs
+Los puntos cardinales se usan casi siempre en locativo plural: «en el norte», «en el sur».
+>>> En el norte. En el sur. | ziemeļos, dienvidos
+>>> En el este. En el oeste. | austrumos, rietumos
+
+== Letonia en el mapa
+Ahora, Letonia en el mapa.
+>>> Letonia está en el norte de Europa, junto al mar Báltico. | Latvija atrodas Eiropas ziemeļos, pie Baltijas jūras.
+>>> La capital de Letonia es Riga. | Latvijas galvaspilsēta ir Rīga.
+El verbo «limitar» es reflexivo, y pide {ar} con acusativo.
+>>> Al norte, Letonia limita con Estonia. | Ziemeļos Latvija robežojas ar Igauniju.
+>>> Al sur, limita con Lituania. | Dienvidos Latvija robežojas ar Lietuvu.
+>>> Al este está Rusia, y al sureste, Bielorrusia. | Austrumos ir Krievija, bet dienvidaustrumos Baltkrievija.
+Tres datos más. En Letonia viven casi dos millones de personas, y aproximadamente un tercio vive en Riga. Y cerca de la mitad del territorio son bosques.
+>>> En Letonia viven casi dos millones de personas. | Latvijā dzīvo gandrīz divi miljoni cilvēku.
+
+== Las regiones
+Letonia tiene cinco regiones históricas. Escucha sus nombres.
+> Kurzeme, Vidzeme, Latgale, Zemgale un Sēlija.
+{Kurzeme} está en el oeste, junto al mar. {Vidzeme}, en el norte. {Latgale}, en el este: la llaman la tierra de los lagos azules. Y {Zemgale} y {Sēlija}, en el sur.
+>>> En Letonia hay cinco regiones históricas. | Latvijā ir piecas vēsturiskās zemes.
+>>> El río más grande de Letonia es el Daugava. | Lielākā Latvijas upe ir Daugava.
+>>> Atraviesa Riga. | Tā tek cauri Rīgai.
+
+== El diálogo: ante el mapa
+El diálogo de hoy. Pedro y Ana miran un mapa de Letonia, y Pedro pregunta. Antes de oírlo, cuatro expresiones.
+>>> Muéstrame en el mapa. | parādi kartē
+>>> ¿Dónde naciste? Dicho a una mujer. | Kur tu esi dzimusi?
+>>> Correcto. | Pareizi.
+>>> Castillo, o palacio. | pils
+Ahora escucha el diálogo entero. Empieza Pedro.
+[0.4]
+B> Anna, parādi, lūdzu, kartē, kur tu esi dzimusi!
+A> Es esmu dzimusi Liepājā. Tā ir Kurzemē, Latvijas rietumos, pie jūras.
+B> Un kur ir Vidzeme?
+A> Vidzeme ir ziemeļos. Tur ir Sigulda, Cēsis un Valmiera.
+B> Es jau biju Siguldā! Tur tek Gauja, vai ne?
+A> Pareizi. Bet lielākā Latvijas upe ir Daugava. Tā tek cauri Rīgai.
+B> Un kas ir austrumos?
+A> Austrumos ir Latgale. To sauc par zilo ezeru zemi, jo tur ir ļoti daudz ezeru.
+B> Tad vēl ir Zemgale un Sēlija?
+A> Jā, tās ir dienvidos. Zemgalē ir Jelgava un skaistā Rundāles pils.
+[1]
+Lo que oíste. Ana nació en el oeste, junto al mar. En el norte está {Vidzeme}, y por allí pasa el río {Gauja}. Pero el río más grande es el Daugava. En el este está {Latgale}, la tierra de los lagos azules. Y en el sur, las otras dos regiones, con un bonito palacio.
+Ahora repite las frases clave.
+A>>> Nací en Liepaya. | Es esmu dzimusi Liepājā.
+A>>> Está en el oeste de Letonia, junto al mar. | Tā ir Kurzemē, Latvijas rietumos, pie jūras.
+A>>> Vidzeme está en el norte. | Vidzeme ir ziemeļos.
+A>>> En el este está Latgale. | Austrumos ir Latgale.
+A>>> Allí hay muchísimos lagos. | Tur ir ļoti daudz ezeru.
+Un detalle. Un hombre dice «nací» de otra manera:
+>> Es esmu dzimis Meksikā.
+
+== Los símbolos
+Los símbolos de Letonia.
+>>> Bandera. Himno. Monumento. | karogs, himna, piemineklis
+La bandera tiene dos franjas de color rojo oscuro, y en medio una franja blanca, más estrecha. En letón, eso se dice con una sola palabra larga: «rojo, blanco y rojo».
+>>> La bandera de Letonia es roja, blanca y roja. | Latvijas karogs ir sarkanbaltsarkans.
+El himno nacional se titula «Dios, bendice a Letonia». La letra y la música las escribió una sola persona, en mil ochocientos setenta y tres.
+>>> El himno nacional es «Dios, bendice a Letonia». | Valsts himna ir Dievs, svētī Latviju!
+En el centro de Riga está el Monumento a la Libertad. Se inauguró el dieciocho de noviembre de mil novecientos treinta y cinco, y el dinero lo dieron los propios habitantes de Letonia.
+>>> En el centro de Riga está el Monumento a la Libertad. | Rīgas centrā stāv Brīvības piemineklis.
+>>> En las fiestas nacionales, la gente deja flores junto al monumento. | Valsts svētkos cilvēki pie pieminekļa noliek ziedus.
+
+== La historia: las fechas clave
+La historia, en cuatro fechas. Primero, tres palabras.
+>>> Libertad. Independencia. | brīvība, neatkarība
+>>> Proclamar. | proklamēt
+>>> El restablecimiento de la independencia. | neatkarības atjaunošana
+Primera fecha. El dieciocho de noviembre de mil novecientos dieciocho se proclamó en Riga la República de Letonia. Por eso ese día es la fiesta nacional. Escucha cómo se dice la fecha completa, y repite.
+>> Latvijas Republiku proklamēja tūkstoš deviņsimt astoņpadsmitā gada astoņpadsmitajā novembrī.
+En mil novecientos cuarenta, la Unión Soviética ocupó Letonia, y el país perdió su independencia durante cincuenta años.
+En mil novecientos ochenta y nueve, el veintitrés de agosto, unos dos millones de personas se tomaron de las manos en Estonia, Letonia y Lituania. Esa cadena humana se llama el Camino Báltico.
+>> Baltijas ceļš
+Segunda fecha. El cuatro de mayo de mil novecientos noventa, el parlamento aprobó la declaración sobre el restablecimiento de la independencia.
+>> Tūkstoš deviņsimt deviņdesmitā gada ceturtajā maijā pieņēma deklarāciju par neatkarības atjaunošanu.
+Tercera fecha: dos mil cuatro. Letonia entra en la Unión Europea, y en la alianza militar del Atlántico Norte.
+>>> Desde dos mil cuatro, Letonia está en la Unión Europea. | Kopš divi tūkstoši ceturtā gada Latvija ir Eiropas Savienībā.
+Y cuarta fecha: dos mil catorce, la llegada del euro.
+>>> Desde dos mil catorce, en Letonia se paga con euros. | Kopš divi tūkstoši četrpadsmitā gada Latvijā maksā ar eiro.
+
+== Escucha: ¿por qué mañana es día libre?
+Ahora, una conversación con el formato de la escucha del examen. Pedro le pregunta a Ana por qué mañana no se trabaja. La oyes dos veces, a velocidad normal, y hoy no repites.
+Primero, las cuatro afirmaciones. Uno: mañana, Pedro tiene que ir a trabajar. Dos: el Estado letón se proclamó en mil novecientos dieciocho. Tres: Ana dejará las flores por la noche. Cuatro: Ana y Pedro se encontrarán a las ocho.
+B> Anna, kāpēc rīt mums ir brīvdiena?
+A> Rīt ir astoņpadsmitais novembris, Latvijas Republikas proklamēšanas diena. Tie ir valsts svētki.
+B> Kas notika šajā dienā?
+A> Tūkstoš deviņsimt astoņpadsmitajā gadā Rīgā proklamēja Latvijas valsti. Tā ir Latvijas dzimšanas diena.
+B> Skaidrs! Un ko tu rīt darīsi?
+A> No rīta es ar ģimeni iešu pie Brīvības pieminekļa un nolikšu ziedus. Vakarā iesim skatīties salūtu.
+B> Kur būs salūts?
+A> Pie Daugavas, pulksten deviņos vakarā. Nāc kopā ar mums!
+B> Labprāt! Kur mēs satiksimies?
+A> Astoņos pie Brīvības pieminekļa. Un saģērbies silti: novembrī vakaros ir auksts!
+[2]
+Segunda vez.
+B> Anna, kāpēc rīt mums ir brīvdiena?
+A> Rīt ir astoņpadsmitais novembris, Latvijas Republikas proklamēšanas diena. Tie ir valsts svētki.
+B> Kas notika šajā dienā?
+A> Tūkstoš deviņsimt astoņpadsmitajā gadā Rīgā proklamēja Latvijas valsti. Tā ir Latvijas dzimšanas diena.
+B> Skaidrs! Un ko tu rīt darīsi?
+A> No rīta es ar ģimeni iešu pie Brīvības pieminekļa un nolikšu ziedus. Vakarā iesim skatīties salūtu.
+B> Kur būs salūts?
+A> Pie Daugavas, pulksten deviņos vakarā. Nāc kopā ar mums!
+B> Labprāt! Kur mēs satiksimies?
+A> Astoņos pie Brīvības pieminekļa. Un saģērbies silti: novembrī vakaros ir auksts!
+[1]
+Primera afirmación. Mañana, Pedro tiene que ir a trabajar. ¿Sí, o no?
+[4]
+No. Mañana es día libre: {brīvdiena}.
+Segunda. El Estado letón se proclamó en mil novecientos dieciocho. ¿Sí, o no?
+[4]
+Sí. Ana lo llamó «el cumpleaños de Letonia»: {Latvijas dzimšanas diena}.
+Tercera. Ana dejará las flores por la noche. ¿Sí, o no?
+[4]
+No. Las dejará por la mañana: {no rīta}. Por la noche irán a ver los fuegos artificiales.
+Cuarta. Ana y Pedro se encontrarán a las ocho. ¿Sí, o no?
+[4]
+Sí: {astoņos pie Brīvības pieminekļa}. Las nueve es la hora de los fuegos artificiales.
+
+== La cultura
+Y un poco de cultura. Empezamos por lo que más une a los letones: cantar.
+>>> Canción popular. Coro. | tautasdziesma, koris
+>>> A los letones les encanta cantar. | Latvieši ļoti mīl dziedāt.
+Casi cada ciudad y cada escuela tiene su coro. Y una vez cada cinco años se celebra en Riga la Fiesta de la Canción y la Danza. La primera fue en mil ochocientos setenta y tres. Llegan decenas de miles de cantantes y bailarines de todo el país, con sus trajes tradicionales.
+>>> Una vez cada cinco años se celebra en Riga la Fiesta de la Canción y la Danza. | Reizi piecos gados Rīgā notiek Dziesmu un deju svētki.
+Los letones tienen más de un millón de canciones populares, casi todas de solo cuatro versos.
+>>> Los letones tienen más de un millón de canciones populares. | Latviešiem ir vairāk nekā miljons tautasdziesmu.
+Y en la mesa letona nunca falta el pan negro de centeno. En Navidad se comen chícharos grises con tocino.
+>>> Pan negro de centeno. | rupjmaize
+>>> Chícharos grises con tocino. | pelēkie zirņi ar speķi
+
+== Te toca responder
+Ahora la examinadora te pregunta a ti. Las primeras preguntas son sobre ti, y encajan en la entrevista del examen. Responde en la pausa, con una frase completa. Después oirás lo que respondería Pedro.
+Primera pregunta. ¿En qué ciudad de Letonia vive?
+A> Kurā Latvijas pilsētā jūs dzīvojat?
+[8]
+B> Es dzīvoju Rīgā, Latvijas galvaspilsētā.
+[1]
+Segunda. ¿En qué lugares de Letonia ha estado? Una mujer responde con {esmu bijusi}.
+A> Kur Latvijā jūs esat bijis?
+[9]
+B> Es esmu bijis Siguldā un Liepājā.
+[1]
+Tercera. ¿Qué es lo que más le gusta de Letonia?
+A> Kas jums Latvijā patīk vislabāk?
+[9]
+B> Man vislabāk patīk daba: meži, ezeri un jūra.
+[1]
+Cuarta. ¿Qué platos letones le gustan?
+A> Kādi latviešu ēdieni jums garšo?
+[9]
+B> Man garšo rupjmaize un pelēkie zirņi ar speķi.
+[1]
+Y ahora, tres preguntas sobre el país. Quinta. ¿Qué río atraviesa Riga?
+A> Kura upe tek cauri Rīgai?
+[7]
+B> Cauri Rīgai tek Daugava.
+[1]
+Sexta. ¿De qué color es la bandera de Letonia?
+A> Kādā krāsā ir Latvijas karogs?
+[7]
+B> Latvijas karogs ir sarkanbaltsarkans.
+[1]
+Y la última. ¿Cada cuánto se celebra la Fiesta de la Canción y la Danza?
+A> Cik bieži notiek Dziesmu un deju svētki?
+[8]
+B> Dziesmu un deju svētki notiek reizi piecos gados.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? La capital de Letonia es Riga. | Latvijas galvaspilsēta ir Rīga.
+? Al norte, Letonia limita con Estonia. | Ziemeļos Latvija robežojas ar Igauniju.
+? Al sur, limita con Lituania. | Dienvidos Latvija robežojas ar Lietuvu.
+? El río más grande de Letonia es el Daugava. | Lielākā Latvijas upe ir Daugava.
+? Latgale está en el este. | Latgale ir austrumos.
+? La bandera de Letonia es roja, blanca y roja. | Latvijas karogs ir sarkanbaltsarkans.
+? A los letones les encanta cantar. | Latvieši ļoti mīl dziedāt.
+Y una pregunta para el oído. Vas a oír una fecha. ¿Qué pasó ese día: se proclamó la República, o se aprobó la declaración para restablecer la independencia?
+> Tūkstoš deviņsimt deviņdesmitā gada ceturtajā maijā.
+[4]
+La declaración: es el cuatro de mayo de mil novecientos noventa. Noventa es {deviņdesmit}. El año de la proclamación termina en dieciocho: {astoņpadsmit}.
+
+== Resumen
+Resumen del día treinta y ocho.
+Uno. Letonia está en el norte de Europa, junto al mar Báltico: {Latvija atrodas Eiropas ziemeļos}. Su capital es Riga.
+Dos. Los puntos cardinales van en locativo plural: {ziemeļos}, {dienvidos}, {austrumos}, {rietumos}.
+Tres. La bandera es {sarkanbaltsarkans}, y la fiesta nacional es el dieciocho de noviembre.
+Cuatro. Cuatro fechas: mil novecientos dieciocho, la proclamación. Mil novecientos noventa, el restablecimiento de la independencia. Dos mil cuatro, la Unión Europea. Y dos mil catorce, el euro.
+Cinco. Para la residencia no hay examen de historia. Pero confirma siempre los requisitos vigentes en la Oficina de Ciudadanía y Migración.
+Tu tarea. Di en voz alta cinco frases sobre Letonia, sin leer. Después responde otra vez, tú solo, a las preguntas de la examinadora. Y en la lección del día treinta y ocho de la aplicación tienes los textos y los anuncios sobre Letonia, con el formato de la lectura del examen.
+La próxima lección, el día treinta y nueve, es la escritura intensiva: las tres tareas, de oído, hasta que las fórmulas te salgan solas.
+Hasta la próxima.
+[1]

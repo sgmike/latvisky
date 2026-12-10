@@ -1,0 +1,178 @@
+@titulo Latvisky · Día 39 · Escritura intensiva
+# Guion de la audio-lección del día 39. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y nueve de Latvisky.
+Hoy toca escritura intensiva. En la aplicación te esperan dos partes escritas completas, cada una con sus tres tareas, para hacer con reloj: treinta y cinco minutos, a mano, con papel y bolígrafo.
+Y otra vez, la advertencia honesta: a escribir no se aprende escuchando. Escribir de verdad se hace en la aplicación, o en papel.
+Este audio es el entrenamiento previo. Vas a componer de oído, frase por frase, los mismos textos que después vas a escribir. Si las frases te salen solas al hablar, al escribir solo tendrás que cuidar las letras.
+Hoy casi no repites: respondes. Di cada frase en voz alta durante la pausa, y después compara con el modelo.
+
+== Repaso rápido
+Primero, un repaso corto del día treinta y ocho. Yo digo la frase en español, y tú la dices en letón.
+? La capital de Letonia es Riga. | Latvijas galvaspilsēta ir Rīga.
+? Letonia está junto al mar Báltico. | Latvija atrodas pie Baltijas jūras.
+? La bandera de Letonia es roja, blanca y roja. | Latvijas karogs ir sarkanbaltsarkans.
+? A los letones les encanta cantar. | Latvieši ļoti mīl dziedāt.
+
+== Los treinta y cinco minutos
+La parte escrita dura treinta y cinco minutos, y conviene repartirlos antes de empezar.
+Diez minutos para la tarea uno: seis frases sobre la persona de la tarjeta, treinta palabras o más. Cinco minutos para la tarea dos: los cinco titulares. Quince minutos para la tarea tres: saludo, tres puntos de contenido, despedida y firma, treinta y cinco palabras o más.
+Y los últimos cinco minutos, para repasar cuatro cosas: los puntos del plan, el número de palabras, las terminaciones, y los signos de las letras letonas.
+
+== Tarea uno: la primera tarjeta
+Empezamos por la tarea uno. Yo te cuento lo que dice la tarjeta, y tú dices cada frase en letón durante la pausa. Después oyes el modelo.
+La primera persona se llama {Andris Vītols}. Es conductor de autobús, y trabaja en una empresa que se llama {Jūras līnijas}: «líneas del mar». Dos palabras que vas a necesitar.
+>>> Conductor de autobús. | autobusa vadītājs
+>>> En una empresa. | uzņēmumā
+? Primera frase: quién es, y su profesión. | Andris Vītols ir autobusa vadītājs.
+? Segunda: dónde trabaja. | Viņš strādā uzņēmumā Jūras līnijas.
+En las imágenes está Andris con su esposa y con tres hijos: dos varones y una hija. Ojo con el nombre. {Andris}, en dativo, es {Andrim}.
+? Tercera: Andris tiene esposa y tres hijos: dos hijos y una hija. | Andrim ir sieva un trīs bērni: divi dēli un meita.
+La dirección de la tarjeta es esta: {Liepāja, Kalna iela septiņi}. Y otra forma del nombre: «de Andris» es {Andra}.
+? Cuarta: dónde vive la familia de Andris. | Andra ģimene dzīvo Liepājā, Kalna ielā septiņi.
+En la otra imagen, Andris toca la guitarra. «Tocar la guitarra» se dice {spēlēt ģitāru}.
+? Quinta: su afición. | Brīvajā laikā Andrim patīk spēlēt ģitāru.
+Y en la tarjeta hay un número de teléfono.
+? Sexta: cómo contactar con él. | Viņam var zvanīt pa tālruni.
+En la imagen de la familia se ve un jardín. Eso te regala una frase más.
+>>> A él le gusta trabajar en el jardín con su familia. | Viņam patīk kopā ar ģimeni strādāt dārzā.
+
+== Tarea uno: la segunda tarjeta
+Segunda tarjeta, y esta vez sin ayuda. Escucha todos los datos.
+Se llama {Dace Liepiņa}, y es contadora: {grāmatvede}. Trabaja en una empresa que se llama {Baltijas būve}. Tiene esposo y una hija. La dirección es esta: {Sigulda, Skolas iela trīs}. En las imágenes, la familia está en las montañas, en invierno, y Dace esquía: {slēpo}. En la tarjeta hay un correo electrónico. Y recuerda: {Dace}, en dativo, es {Dacei}.
+Ahora di las seis frases seguidas. Tienes veinticinco segundos.
+[25]
+Escucha el modelo, y compara.
+> Dace Liepiņa ir grāmatvede.
+> Viņa strādā uzņēmumā Baltijas būve.
+> Dacei ir vīrs un viena meita.
+> Viņi dzīvo Siguldā, Skolas ielā trīs.
+> Brīvajā laikā Dacei patīk sportot. Ziemā viņa kopā ar ģimeni brauc uz kalniem un slēpo.
+> Dacei var rakstīt uz e-pastu.
+[1]
+Tres avisos para esta tarea. Uno: una lista no es un texto. Cada dato necesita su frase, con su verbo. Dos: no copies la tarjeta tal cual. En la tarjeta dice {Sigulda}, y tú escribes {Siguldā}. Dice {iela}, y tú escribes {ielā}. Y tres: no cuentes con el teléfono ni con el correo para llegar a las treinta palabras.
+
+== Tarea dos: los titulares
+Tarea dos, de oído. Yo te digo el titular en español, y la palabra en su forma de diccionario. Tú dices la forma correcta en la pausa.
+Primer titular. «Recetas ricas para la mesa de fiesta». La palabra es {galds}, y responde a «¿para qué?».
+[5]
+>> svētku galdam
+Dativo.
+Segundo. «La semana pasada, un conocido director de cine polaco estuvo de visita en una ciudad». El verbo es {viesoties}, «estar de visita», y la pista es {pagājušajā nedēļā}.
+[5]
+>> Pagājušajā nedēļā Daugavpilī viesojās pazīstams poļu režisors.
+Pasado, y reflexivo: termina en una a larga y una ese.
+Tercero. «Una cantante habla de su infancia en el campo». La palabra es {savs}. Va después de {par}, y al lado está {bērnību}.
+[5]
+>> par savu bērnību
+Acusativo, por la preposición. Y copia a «infancia», que es femenina.
+Cuarto. «En una ciudad abrieron una cafetería nueva». El adjetivo es {jauns}, y al lado está {kafejnīcu}.
+[5]
+>> Cēsīs atvēra jaunu kafejnīcu.
+El adjetivo copia a «cafetería», que aquí está en acusativo.
+Quinto. «¿Dónde y cuándo será este año la fiesta de la ciudad?». El verbo es {notikt}, y la fiesta todavía no ha sido.
+[5]
+>> Kur un kad šogad notiks pilsētas svētki?
+Futuro.
+Sexto. «Descuentos de invierno para calzado y ropa». La palabra es {apģērbi}, «ropa», y va en pareja con {apaviem}.
+[5]
+>> apaviem un apģērbiem
+Dativo plural, igual que su pareja.
+Séptimo. «El domingo pasado, miles de personas participaron en el maratón de Riga». El verbo es {piedalīties}, y la pista es «el domingo pasado».
+[5]
+>> Pagājušajā svētdienā tūkstošiem cilvēku piedalījās Rīgas maratonā.
+Pasado y reflexivo, otra vez.
+Octavo. Un cocinero dice: «Lo que más me gusta es la sopa de mi mamá». La palabra entre paréntesis es {es}, «yo», y después viene {garšo}.
+[5]
+>> Man vislabāk garšo mammas zupa.
+Dativo. Con {garšo}, igual que con {patīk}, la persona va en dativo.
+Y noveno. «La semana que viene empezará en Riga un festival internacional de cine». El verbo es {sākties}, y la pista es {nākamnedēļ}.
+[5]
+>> Nākamnedēļ Rīgā sāksies starptautisks kino festivāls.
+Futuro y reflexivo. Los tres tiempos de ese verbo suenan así: {sākas}, {sākās}, {sāksies}.
+Y la regla de siempre: nunca dejes un hueco vacío. Un hueco vacío es un cero seguro.
+
+== Tarea tres: el plan
+La tarea tres es la que más vale: seis puntos. Te dan una situación y un plan de cinco puntos. Casi siempre, el primero es saludar, y el último, despedirte. Esos dos también cuentan.
+Un truco: numera el plan, y tacha cada punto cuando lo escribas.
+Y fíjate en la forma del texto. Un correo lleva saludo, despedida y firma. Un anuncio lleva título y datos de contacto. Y una invitación lleva día, hora y lugar.
+
+== Primer texto: el apartamento nuevo
+Primera situación. Hace poco te mudaste a un apartamento nuevo. Escríbele un correo a un amigo: salúdalo, describe tu apartamento, di qué te gusta y por qué, invítalo a visitarte, y despídete. Antes, tres expresiones.
+>>> Hace poco me mudé. | Es nesen pārcēlos.
+>>> Luminoso. Cálido. | gaišs, silts
+>>> Moderna y cómoda. | moderna un ērta
+Ahora compón el correo, punto por punto.
+? Punto uno. Saluda a tu amigo Karlis. | Sveiks, Kārli!
+? Punto dos, describe. Hace poco me mudé a un apartamento nuevo, en el centro de Riga. | Es nesen pārcēlos uz jaunu dzīvokli Rīgas centrā.
+? El apartamento no es grande, pero es luminoso y cálido. | Dzīvoklis nav liels, bet tas ir gaišs un silts.
+? Tiene dos habitaciones, cocina y balcón. | Tajā ir divas istabas, virtuve un balkons.
+? Punto tres, qué te gusta y por qué. Me gusta mucho la cocina, porque es moderna y cómoda. | Man ļoti patīk virtuve, jo tā ir moderna un ērta.
+? Punto cuatro, invita. Te invito a visitarme el sábado a las cinco. | Es aicinu tevi ciemos sestdien pulksten piecos.
+? Y pregunta: ¿puedes venir? | Vai tu vari atnākt?
+? Punto cinco, despídete. Espero tu respuesta. ¡Hasta pronto! | Gaidīšu atbildi! Uz tikšanos!
+Ahora escucha el correo entero, de corrido.
+> Sveiks, Kārli! Es nesen pārcēlos uz jaunu dzīvokli Rīgas centrā. Dzīvoklis nav liels, bet tas ir gaišs un silts. Tajā ir divas istabas, virtuve un balkons. Man ļoti patīk virtuve, jo tā ir moderna un ērta. Es aicinu tevi ciemos sestdien pulksten piecos. Vai tu vari atnākt? Gaidīšu atbildi! Uz tikšanos!
+[1]
+Son unas cincuenta palabras, con los cinco puntos del plan, un «pero» y un «porque». Debajo solo falta tu nombre.
+
+== Segundo texto: la invitación
+Segunda situación. Pronto será tu cumpleaños, y quieres celebrarlo con tus colegas del trabajo. Escribe una invitación: saluda, invítalos, di cuándo y dónde será, pídeles que respondan si podrán ir, y despídete.
+Una invitación habla de algo que todavía no ha pasado. Por eso los verbos van en futuro.
+? Punto uno. Saluda: ¡hola, colegas! | Sveiki, kolēģi!
+? Punto dos, invita. El próximo viernes será mi cumpleaños. | Nākamajā piektdienā man būs dzimšanas diena.
+? Y quiero celebrarlo con ustedes. | Un es gribu to svinēt kopā ar jums.
+? Punto tres, dónde y cuándo. Los invito a la cafetería El Sol, en la calle de la Libertad. | Aicinu jūs uz kafejnīcu Saule Brīvības ielā.
+? Empezaremos a las siete de la noche. | Sāksim pulksten septiņos vakarā.
+? Punto cuatro, pide una respuesta. Por favor, respóndanme antes del miércoles si podrán venir. | Lūdzu, atbildiet man līdz trešdienai, vai varēsiet atnākt!
+? Punto cinco. ¡Hasta pronto! | Uz tikšanos!
+¿Oíste los verbos? {būs}, {sāksim}, {varēsiet}. Todo en futuro.
+
+== Tú o usted
+Un error que cuesta puntos es mezclar el «tú» y el «usted» en el mismo texto.
+A un amigo le escribes con {Sveiks}, con {tu}, y te despides con {Uz tikšanos}. A una oficina, al dueño de tu apartamento o a tu profesora, les escribes con {Labdien}, con {jūs}, y te despides con {Ar cieņu}, «atentamente».
+>>> Por favor, respóndeme. A un amigo. | Lūdzu, atbildi man!
+>>> Por favor, respóndame. De usted. | Lūdzu, atbildiet man!
+
+== Los errores que más puntos cuestan
+Estos son los errores que más puntos cuestan en la parte escrita. Escúchalos como una lista para revisar tu texto.
+Uno: saltarte un punto del plan. Dos: quedarte corto de palabras. Escribe entre treinta y cinco y cuarenta y cinco palabras de verdad. Tres: hacer una lista, en vez de un texto con verbos.
+Cuatro: copiar la tarjeta sin cambiar las terminaciones. Cinco: usar «tener» y «gustar» sin dativo. Seis: equivocarte de tipo de texto, por ejemplo un correo sin saludo ni firma.
+Siete: el tiempo del verbo. Si el plan pregunta dónde estuviste, todo va en pasado. Y una invitación va en futuro. Ocho: mezclar «tú» y «usted». Nueve: dejar un hueco vacío en los titulares.
+Y diez: los signos de las letras, y la letra. La palabra {Rīga} sin su raya larga es una falta. Y si quien corrige no puede leer tu letra, no puede darte el punto. Escribe despacio, y claro.
+
+== Comprueba lo que sabes
+Ahora, esos errores, convertidos en frases. Yo lo digo en español, y tú en letón, con cuidado en las terminaciones.
+? Ella trabaja en el hospital de Riga. | Viņa strādā Rīgas slimnīcā.
+? Yanis tiene esposa y dos hijos. | Jānim ir sieva un divi bērni.
+? Él vive en Riga, en la calle del Mar. | Viņš dzīvo Rīgā, Jūras ielā.
+? En su tiempo libre, a ella le gusta nadar. | Brīvajā laikā viņai patīk peldēt.
+? Te invito a mi cumpleaños. | Es ielūdzu tevi uz dzimšanas dienu.
+? La fiesta será a las seis. | Svinības būs pulksten sešos.
+? ¡Gracias por la invitación! | Paldies par ielūgumu!
+? Me gustó la ciudad. | Man patika pilsēta.
+? Saluda a tu amigo Yanis. | Sveiks, Jāni!
+? Por favor, respóndame. Atentamente. | Lūdzu, atbildiet man. Ar cieņu.
+Y una pregunta para el oído. Vas a oír dos frases. ¿Cuál sirve para una invitación: la primera, o la segunda?
+> Svinības notika sestdien.
+> Svinības notiks sestdien.
+[3.5]
+La segunda: «la fiesta será el sábado». La primera dice que la fiesta ya fue.
+
+== Cómo corregirte
+Cuando escribas los textos en la aplicación, ponte nota. La tarea uno vale cuatro puntos, la tarea dos vale cinco, y la tarea tres vale seis. Son quince, y apruebas con nueve.
+Pregúntate: ¿están los seis datos de la tarjeta? ¿Son frases completas? ¿Están los cinco puntos del plan? ¿Hay saludo, despedida y firma? ¿Usé conectores? ¿Se entiende todo, a pesar de los errores?
+En la aplicación hay un botón que copia tu texto para pedir la corrección. Y cuando te lo corrijan, vuelve a escribir a mano el texto corregido. Es el paso que más se salta, y el que más enseña.
+
+== Resumen
+Resumen del día treinta y nueve.
+Uno. Reparte el tiempo: diez minutos, cinco, quince, y cinco para repasar.
+Dos. Tarea uno: seis datos, seis frases con verbo. El lugar en locativo, y «tener» y «gustar» con dativo: {Andrim ir sieva}. {Dacei patīk sportot}.
+Tres. Tarea dos: busca la pista, y nunca dejes un hueco vacío.
+Cuatro. Tarea tres: los cinco puntos del plan, empezando por el saludo y terminando por la despedida. Una invitación va en futuro: {būs}, {sāksim}.
+Cinco. No mezcles «tú» y «usted»: {atbildi}, para un amigo, y {atbildiet}, de usted.
+Tu tarea, y es la más importante de la semana. Abre la lección del día treinta y nueve en la aplicación, pon un reloj de treinta y cinco minutos, y escribe a mano la primera variante completa. Descansa diez minutos, y haz la segunda. Si hoy solo tienes una hora, deja la segunda para mañana temprano.
+La próxima lección, el día cuarenta, es la última: el oral final, el repaso general, y los consejos para el día del examen.
+Hasta la próxima.
+[1]

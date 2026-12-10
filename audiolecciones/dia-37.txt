@@ -9,8 +9,7 @@ La lectura y la escritura no se pueden hacer con audífonos. Esas dos partes las
 Hoy no repites: escuchas cada audio dos veces, a velocidad normal, y respondes en la pausa. Ten a mano un papel, y ve contando tus aciertos.
 
 == Repaso rápido
-Antes de empezar, cuatro frases del día treinta y seis, para calentar.
-? ¡Feliz Navidad! | Priecīgus Ziemassvētkus!
+Antes de empezar, tres frases del día treinta y seis, para calentar.
 ? ¡Muchas felicidades en tu cumpleaños! | Daudz laimes dzimšanas dienā!
 ? Celebramos el cumpleaños en casa. | Mēs svinam dzimšanas dienu mājās.
 ? En las fiestas voy a casa de mis padres. | Svētkos es braucu pie vecākiem.
@@ -22,13 +21,9 @@ Qué cambia hoy. En varias preguntas, la respuesta no se dice con las mismas pal
 == Palabras antes de escuchar
 En el examen nadie te da las palabras antes. Pero estas son nuevas, así que las oyes una vez.
 >>> Cerrado por obras. | slēgts remonta dēļ
->>> Sucursal. Cajero automático. | filiāle, bankomāts
 >>> Barquito. El paseo dura. | kuģītis. Brauciens ilgst.
->>> El patio de la escuela. | skolas pagalms
 >>> Enviar un paquete al extranjero. | nosūtīt paku uz ārzemēm
 >>> Oyente. Recibirá. | klausītājs, saņems
->>> Las veinticuatro horas. | visu diennakti
->>> Viaje de trabajo. | komandējums
 >>> Feria, o exposición. | izstāde
 >>> Reunión. | sapulce
 >>> Cortar el pelo. Teñir el pelo. | nogriezt matus, nokrāsot matus
@@ -205,53 +200,50 @@ Con doce o más, vas con margen. Con nueve, diez u once, aprobarías justo. Con 
 == Lectura y escritura: en la aplicación
 Ahora vendrían la lectura y la escritura. Esas dos partes hazlas en la aplicación, con reloj, y la escritura a mano. Para la lectura tienes treinta minutos. Lee primero las afirmaciones, y después busca en el texto la frase que las confirma. En la tarea de los anuncios, sobra un anuncio en cada grupo.
 Para la escritura tienes treinta y cinco minutos: diez para la tarea uno, cinco para los titulares, quince para la tarea tres, y cinco para repasar.
-Y hoy la tarea tres es un correo formal, al dueño del apartamento que alquilas. Se saluda con {Labdien}, se trata de usted, y se termina con «atentamente». Tres frases de ese correo.
->>> Ayer por la noche se descompuso la lavadora. | Vakar vakarā salūza veļas mašīna.
->>> Por favor, envíe a un técnico. | Lūdzu, atsūtiet meistaru!
->>> Atentamente. | Ar cieņu
+Y hoy la tarea tres es un correo formal, al dueño del apartamento que alquilas. Se saluda con {Labdien}, se trata de usted, y se termina con {Ar cieņu}, «atentamente».
 
 == Oral, tarea uno: la entrevista
 Pasamos al oral. Tarea uno: la entrevista. Hoy va como en el examen: oyes la pregunta en letón, sin traducción, y respondes en la pausa con una frase completa. Después oyes lo que respondería Pedro, y entonces te digo qué se preguntó.
 Si no entiendes una pregunta, usa la frase de rescate: {Atvainojiet, vai varat atkārtot, lūdzu?}
 A> Kāda ir jūsu nodarbošanās?
-[8]
+[7]
 B> Es esmu inženieris un strādāju birojā.
 Te preguntó a qué te dedicas.
 A> Kurā vietā atrodas jūsu darbavieta?
-[8]
+[7]
 B> Mana darbavieta atrodas Rīgas centrā, netālu no stacijas.
 Dónde está tu lugar de trabajo.
 A> Kur jums labāk patīk pirkt pārtikas produktus: veikalā vai tirgū? Kāpēc?
-[10]
+[9]
 B> Man labāk patīk pirkt produktus tirgū, jo tur augļi un dārzeņi ir svaigāki.
 Dónde prefieres comprar los alimentos, en la tienda o en el mercado, y por qué. Elige uno, y da la razón con {jo}.
 A> Ko jūs darāt vakaros pēc darba?
-[9]
+[8]
 B> Vakaros es gatavoju vakariņas un skatos filmas. Dažreiz es mācos latviešu valodu.
 Qué haces por las noches, después del trabajo.
 A> Kā jūs parasti atpūšaties atvaļinājuma laikā?
-[10]
+[9]
 B> Atvaļinājuma laikā es parasti braucu uz Meksiku pie vecākiem vai atpūšos pie jūras.
 Cómo descansas normalmente durante las vacaciones.
 A> Kā visbiežāk atpūšas jūsu ģimenes locekļi vai draugi?
-[10]
+[9]
 B> Mani draugi visbiežāk atpūšas dabā: viņi iet uz mežu vai brauc pie ezera.
 Cómo descansan más a menudo tus familiares o tus amigos. Aquí se responde con «ellos».
 A> Kur jūs iegūstat informāciju par aktuālo Latvijā un pasaulē?
-[10]
+[9]
 B> Es lasu ziņas internetā un dažreiz klausos radio.
 Esta es la más difícil de entender: dónde te informas de la actualidad de Letonia y del mundo.
 A> Kur jūs esat bijis ārpus Latvijas?
-[9]
+[8]
 B> Es esmu bijis Spānijā, Itālijā un Zviedrijā.
 Dónde has estado fuera de Letonia. A una mujer le preguntan con {bijusi}, y una mujer responde así:
 >> Es esmu bijusi Spānijā.
 A> Ar ko kopā jūs ceļojāt, un ar kādu transportu jūs braucāt?
-[10]
+[9]
 B> Uz Zviedriju es braucu kopā ar draugiem. Mēs braucām ar prāmi.
 Con quién viajaste, y en qué transporte. Pedro fue a Suecia con amigos, en ferri.
 A> Cik ilgi jūs bijāt ceļojumā?
-[9]
+[8]
 B> Mēs bijām ceļojumā četras dienas, no ceturtdienas līdz svētdienai.
 Y la última: cuánto tiempo estuviste de viaje.
 

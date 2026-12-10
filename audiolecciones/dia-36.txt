@@ -13,56 +13,43 @@ Primero, un repaso corto del día treinta y cinco. Yo digo la frase en español,
 ? Ayer fui al mercado. | Vakar es gāju uz tirgu.
 ? Mañana te daré el libro. | Rīt es tev došu grāmatu.
 ? ¿Hasta qué hora abre la farmacia? | Līdz cikiem strādā aptieka?
-? ¿En qué piso está el consultorio del médico? | Kurā stāvā atrodas ārsta kabinets?
 ? La farmacia está al lado de la estación. | Aptieka atrodas blakus stacijai.
 
 == Batería uno: el caso después de la preposición
 Batería uno. La regla de oro tiene dos partes. En singular, cada preposición pide su caso. En plural, todas piden dativo.
-Empezamos en singular. Las preposiciones {pie}, {bez} y {pēc} piden genitivo.
+Empezamos en singular. Las preposiciones {pie} y {bez} piden genitivo. La preposición {ar} pide acusativo. Y {blakus}, «al lado de», pide dativo.
 ? El sábado vamos a casa de la abuela. | Sestdien mēs braucam pie vecmāmiņas.
 ? Tomo el café sin azúcar. | Es dzeru kafiju bez cukura.
-? Después del trabajo vamos al cine. | Pēc darba mēs ejam uz kino.
-Las preposiciones {ar} y {par} piden acusativo.
 ? Ella habla con el vecino. | Viņa runā ar kaimiņu.
-? ¡Gracias por el regalo! | Paldies par dāvanu!
-Y la palabra {blakus}, «al lado de», pide dativo.
 ? La cafetería está al lado del mercado. | Kafejnīca atrodas blakus tirgum.
 Ahora en plural: siempre dativo. Las horas también van en plural.
 ? En las fiestas voy a casa de mis padres. | Svētkos es braucu pie vecākiem.
-? Viajo junto con mis amigos. | Es ceļoju kopā ar draugiem.
 ? La tienda abre de nueve a seis. | Veikals strādā no deviņiem līdz sešiem.
-Y cuidado con {uz}, que tiene dos sentidos. «Encima de» pide genitivo. «Hacia» pide acusativo.
+Y cuidado con {uz}. Cuando significa «encima de», pide genitivo.
 ? El libro está sobre la mesa. | Grāmata ir uz galda.
-? Voy a la tienda. | Es eju uz veikalu.
 
 == Batería dos: pasado y futuro
-Batería dos. La palabra de tiempo te dice qué forma toca. Fíjate en «ayer», «la semana pasada», «mañana» y «la próxima semana».
+Batería dos. La palabra de tiempo te dice qué forma toca: «ayer» y «la semana pasada» piden pasado. «La próxima semana» pide futuro.
 ? Ayer trabajé hasta las seis. | Vakar es strādāju līdz sešiem.
 ? La semana pasada estuvimos en Sigulda. | Pagājušajā nedēļā mēs bijām Siguldā.
-? Ayer ella fue al mercado. | Vakar viņa gāja uz tirgu.
 ? Anteayer le compré un regalo a mi hermana. | Aizvakar es nopirku māsai dāvanu.
 ? Anoche comimos sopa y bebimos té. | Vakar vakarā mēs ēdām zupu un dzērām tēju.
-? Mañana iré al médico. | Rīt es iešu pie ārsta.
 ? La próxima semana iremos a Tallin. | Nākamnedēļ mēs brauksim uz Tallinu.
-? El sábado tendremos invitados en casa. | Sestdien pie mums būs ciemiņi.
+? El próximo sábado habrá un concierto en el parque. | Nākamajā sestdienā parkā notiks koncerts.
 
 == Batería tres: tener, gustar y tener que
 Batería tres. Tres construcciones en las que la persona no es «yo», sino «a mí». Es decir, va en dativo.
-? Tengo dos hijos. | Man ir divi bērni.
 ? No tengo tiempo. | Man nav laika.
-? Me gusta el verano. | Man patīk vasara.
 ? A mi esposa le gusta la música. | Manai sievai patīk mūzika.
 ? Me gustó la ciudad. | Man patika pilsēta.
-? Tengo que trabajar. | Man jāstrādā.
 ? Mañana tengo que levantarme temprano. | Rīt man jāceļas agri.
 ? Tengo que comprar un regalo. | Man jāpērk dāvana.
 En la última, recuerda: lo que hay que comprar va en nominativo. Por eso es {dāvana}, y no {dāvanu}.
 
 == Batería cuatro: formula la pregunta
-Batería cuatro. Es la tarea tres del oral. Te dan un anuncio al que le falta un dato, y tú haces la pregunta con una frase completa. Yo te digo qué dato falta.
-? Falta la fecha del concierto. Pregunta en qué fecha será el concierto. | Kurā datumā notiks koncerts?
+Batería cuatro. Es la tarea tres del oral. Te dan un anuncio al que le falta un dato, y tú haces la pregunta con una frase completa.
+? Falta la fecha. Pregunta en qué fecha será el concierto. | Kurā datumā notiks koncerts?
 ? Falta la hora. Pregunta a qué hora empezará el concierto. | Cikos sāksies koncerts?
-? Falta el precio. Pregunta cuánto cuesta el boleto. | Cik maksā biļete?
 ? Falta el piso. Pregunta en qué piso son los cursos de letón. | Kurā stāvā notiek latviešu valodas kursi?
 ? Falta la calle. Pregunta en qué calle está la tienda de flores. | Kurā ielā atrodas ziedu veikals?
 Si fallaste más de dos frases en alguna batería, esa es la que repites mañana, antes del segundo simulacro.
@@ -77,15 +64,11 @@ Esta palabra solo existe en plural. Por eso «fiesta nacional» se dice así:
 >>> Desear. | novēlēt
 >>> Regalar. Regalo. | dāvināt, dāvana
 >>> Invitar. Invitación. | ielūgt, ielūgums
->>> Invitado. | ciemiņš
->>> Ir de visita. | iet ciemos
 >>> Flores. | ziedi
->>> Vela. | svece
+>>> Vela. Velitas. | svece, svecītes
 >>> Árbol de Navidad. | eglīte
 >>> Hoguera. | ugunskurs
->>> Corona de flores, o de hojas. | vainags
 >>> Fuegos artificiales. | salūts
->>> Bandera. | karogs
 
 == Las fiestas del año
 Ahora, los nombres de las fiestas.
@@ -110,18 +93,14 @@ Y para decir «en» una fiesta, se usa el locativo, sin preposición.
 >>> En Navidad. En Pascua. En el cumpleaños. | Ziemassvētkos, Lieldienās, dzimšanas dienā
 >>> En Navidad adornamos el árbol y damos regalos. | Ziemassvētkos mēs pušķojam eglīti un dāvinām dāvanas.
 >>> En Pascua pintamos huevos. | Lieldienās mēs krāsojam olas.
->>> La noche de Año Nuevo hay grandes fuegos artificiales. | Jaungada naktī ir liels salūts.
 La siguiente frase es larga. Dice: la noche de San Juan, la gente canta, salta sobre la hoguera, y come queso con alcaravea, que es una especia parecida al comino.
 >> Līgo vakarā cilvēki dzied, lec pāri ugunskuram un ēd sieru ar ķimenēm.
->>> El dieciocho de noviembre hay banderas en las casas. | Astoņpadsmitajā novembrī pie mājām ir karogi.
 >>> El once de noviembre, la gente enciende velitas. | Vienpadsmitajā novembrī cilvēki aizdedz svecītes.
 
 == Regalar e invitar
 Con «regalar», la persona que recibe va en dativo, y el regalo en acusativo.
 >>> Le regalo flores a mi mamá. | Es dāvinu mammai ziedus.
->>> En su cumpleaños, le regalo un libro a mi amigo. | Dzimšanas dienā es dāvinu draugam grāmatu.
 >>> Te invito a mi cumpleaños. | Es ielūdzu tevi uz savu dzimšanas dienu.
->>> ¡Vengan a visitarnos el sábado! | Nāciet sestdien pie mums ciemos!
 
 == Cómo se felicita
 Y lo más útil del día: las felicitaciones. Apréndelas de memoria.
@@ -137,31 +116,18 @@ Y lo más útil del día: las felicitaciones. Apréndelas de memoria.
 Y la respuesta que sirve para cualquier felicitación: «gracias, igualmente».
 >> Paldies, tev arī!
 
-== Practica las fiestas
-Ahora tú. Yo lo digo en español, y tú en letón.
-? ¡Feliz Navidad! | Priecīgus Ziemassvētkus!
-? ¡Felices Pascuas! | Priecīgas Lieldienas!
-? ¡Feliz Año Nuevo! | Laimīgu Jauno gadu!
-? ¡Muchas felicidades en tu cumpleaños! | Daudz laimes dzimšanas dienā!
-? Celebramos el cumpleaños en casa. | Mēs svinam dzimšanas dienu mājās.
-? Le regalo flores a mi mamá. | Es dāvinu mammai ziedus.
-? Ayer celebramos el cumpleaños de mi hermana. | Vakar mēs svinējām māsas dzimšanas dienu.
-
 == El diálogo
-El diálogo de hoy. Faltan pocos días para la noche de San Juan, y Ana le pregunta a Pedro qué va a hacer. Antes de oírlo, cinco expresiones.
+El diálogo de hoy. Faltan pocos días para la noche de San Juan, y Ana le pregunta a Pedro qué va a hacer. Antes de oírlo, cuatro expresiones.
 >>> Al campo. | uz laukiem
 >>> ¡Qué bien! | Cik jauki!
 >>> Encenderemos una hoguera. | iekursim ugunskuru
 >>> Cantaremos canciones. | dziedāsim dziesmas
->>> Ella misma lo prepara. | viņa pati gatavo
 Ahora escucha el diálogo entero. Empieza Ana.
 [0.4]
 A> Sveiks, Pedro! Ko tu darīsi Jāņos?
 B> Sveika, Anna! Mēs ar ģimeni brauksim uz laukiem pie sievas vecākiem.
 A> Cik jauki! Ko jūs tur darīsiet?
-B> Vakarā iekursim ugunskuru un dziedāsim Līgo dziesmas.
-A> Un ko jūs ēdīsiet?
-B> Sievas mamma pati gatavo Jāņu sieru. Un ko darīsi tu?
+B> Vakarā iekursim ugunskuru un dziedāsim Līgo dziesmas. Un ko darīsi tu?
 A> Es palikšu Rīgā. Līgo vakarā es iešu uz koncertu kopā ar draudzeni.
 B> Tad priecīgus Līgo svētkus!
 A> Paldies, tev arī!
@@ -173,8 +139,6 @@ B>>> a casa de los padres de mi esposa. | pie sievas vecākiem.
 A>>> ¡Qué bien! ¿Qué harán allí? | Cik jauki! Ko jūs tur darīsiet?
 B>>> Por la noche encenderemos una hoguera, | Vakarā iekursim ugunskuru
 B>>> y cantaremos canciones de San Juan. | un dziedāsim Līgo dziesmas.
-A>>> ¿Y qué comerán? | Un ko jūs ēdīsiet?
-B>>> La mamá de mi esposa prepara ella misma el queso de San Juan. | Sievas mamma pati gatavo Jāņu sieru.
 B>>> ¿Y tú qué harás? | Un ko darīsi tu?
 A>>> Yo me quedaré en Riga. | Es palikšu Rīgā.
 A>>> La noche de San Juan iré a un concierto con una amiga. | Līgo vakarā es iešu uz koncertu kopā ar draudzeni.
@@ -185,7 +149,7 @@ A>>> Gracias, igualmente. | Paldies, tev arī!
 Ahora la examinadora te pregunta a ti, como en la entrevista del examen. Responde en la pausa, con una frase completa. Después oirás lo que respondería Pedro.
 Primera pregunta. ¿Qué fiestas celebran en su familia?
 A> Kādus svētkus jūs svinat savā ģimenē?
-[9]
+[8]
 B> Mēs svinam dzimšanas dienas, Ziemassvētkus un Jauno gadu.
 [1]
 Segunda. ¿Qué fiesta le gusta más? ¿Por qué?
@@ -198,46 +162,26 @@ A> Kad ir jūsu dzimšanas diena?
 [8]
 B> Mana dzimšanas diena ir divpadsmitajā novembrī.
 [1]
-Cuarta. ¿Cómo celebra su cumpleaños?
-A> Kā jūs svinat savu dzimšanas dienu?
-[10]
-B> Parasti es svinu mājās kopā ar draugiem. Mēs ēdam torti un klausāmies mūziku.
-[1]
-Quinta. ¿Qué suele regalar a sus amigos?
+Cuarta. ¿Qué suele regalar a sus amigos?
 A> Ko jūs parasti dāvināt draugiem?
-[9]
+[8]
 B> Draugiem es parasti dāvinu grāmatas, ziedus vai saldumus.
 [1]
-Sexta. ¿Cómo celebra la gente en Letonia la fiesta de San Juan?
+Y la última. ¿Cómo celebra la gente en Letonia la fiesta de San Juan?
 A> Kā cilvēki Latvijā svin Jāņus?
-[10]
+[9]
 B> Līgo vakarā cilvēki brauc uz laukiem, dzied un lec pāri ugunskuram.
 [1]
-Y la última. ¿Cuándo es la fiesta nacional de Letonia?
-A> Kad ir Latvijas valsts svētki?
-[8]
-B> Latvijas valsts svētki ir astoņpadsmitajā novembrī.
-[1]
-
-== Una felicitación por escrito
-En la tarea tres de escritura te puede tocar una felicitación. Escucha este modelo, y repite cada frase. Tu amiga Ilze cumple años, pero tú no puedes ir a la fiesta.
->>> ¡Hola, Ilze! Te felicito de corazón en tu cumpleaños. | Sveika, Ilze! Sirsnīgi sveicu tevi dzimšanas dienā!
->>> Te deseo salud, felicidad y mucha alegría. | Novēlu tev veselību, laimi un daudz prieka.
->>> Por desgracia, el sábado no podré ir, porque tendré que trabajar. | Diemžēl sestdien es nevarēšu atnākt, jo man būs jāstrādā.
->>> ¿Quizá nos vemos el domingo en una cafetería? | Varbūt satiksimies svētdien kafejnīcā?
->>> ¡Hasta la vista! | Uz redzēšanos!
-Fíjate: hay saludo y despedida, una felicitación y un deseo, un «porque», y un día concreto. Eso es lo que se puntúa.
 
 == Comprueba lo que sabes
 Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
 ? En Pascua pintamos huevos. | Lieldienās mēs krāsojam olas.
 ? Te deseo salud y felicidad. | Novēlu tev veselību un laimi.
 ? Te invito a mi cumpleaños. | Es ielūdzu tevi uz savu dzimšanas dienu.
-? ¡Gracias por el regalo! | Paldies par dāvanu!
+? ¡Feliz Navidad! | Priecīgus Ziemassvētkus!
+? Celebramos el cumpleaños en casa. | Mēs svinam dzimšanas dienu mājās.
 ? ¿A qué hora empezarán los fuegos artificiales? | Cikos sāksies salūts?
-? En las fiestas voy a casa de mis padres. | Svētkos es braucu pie vecākiem.
-? Mañana iré al médico. | Rīt es iešu pie ārsta.
-? Tengo que comprar un regalo. | Man jāpērk dāvana.
+? Después del trabajo vamos al cine. | Pēc darba mēs ejam uz kino.
 ? Gracias, igualmente. | Paldies, tev arī!
 Y una pregunta para el oído. Vas a oír una frase. ¿De qué día habla: del once, o del dieciocho de noviembre?
 > Vienpadsmitajā novembrī cilvēki aizdedz svecītes.
@@ -246,12 +190,12 @@ Del día once: {vienpadsmitajā}. Es el día de recuerdo, el de las velitas. El 
 
 == Resumen
 Resumen del día treinta y seis.
-Uno. En singular, cada preposición pide su caso: {pie vecmāmiņas}, {ar kaimiņu}. En plural, siempre dativo: {pie vecākiem}, {ar draugiem}.
-Dos. «Tener», «gustar» y «tener que» llevan la persona en dativo: {Man ir}. {Man patīk}. {Man jāstrādā}.
+Uno. En singular, cada preposición pide su caso: {pie vecmāmiņas}, {ar kaimiņu}. En plural, siempre dativo: {pie vecākiem}.
+Dos. «Tener», «gustar» y «tener que» llevan la persona en dativo: {Man nav laika}. {Man patīk}. {Man jāceļas}.
 Tres. «Celebrar» pide acusativo: {svinam Ziemassvētkus}. Y «en la fiesta» va en locativo: {Ziemassvētkos}, {Lieldienās}.
 Cuatro. Las felicitaciones: {Daudz laimes dzimšanas dienā}. {Priecīgus Ziemassvētkus}. {Laimīgu Jauno gadu}. {Priecīgas Lieldienas}.
 Cinco. La respuesta para todo: {Paldies, tev arī}.
-Tu tarea. Di en voz alta, sin leer, cuándo es tu cumpleaños y cómo lo celebras, en tres frases. Después, dos frases sobre la noche de San Juan y dos sobre la Navidad en Letonia. Y cinco felicitaciones de memoria. La felicitación por escrito la tienes en la lección del día treinta y seis de la aplicación: escríbela a mano.
+Tu tarea. Di en voz alta, sin leer, cuándo es tu cumpleaños y cómo lo celebras, en tres frases. Después, dos frases sobre la noche de San Juan, y cinco felicitaciones de memoria. Y en la lección del día treinta y seis de la aplicación te espera una felicitación por escrito, con cinco puntos y treinta y cinco palabras: escríbela a mano.
 La próxima lección, el día treinta y siete, es el segundo simulacro: el examen completo, con material nuevo.
 Hasta la próxima.
 [1]

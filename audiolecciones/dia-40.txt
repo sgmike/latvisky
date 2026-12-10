@@ -1,0 +1,235 @@
+@titulo Latvisky · Día 40 · Oral final y repaso general
+# Guion de la audio-lección del día 40. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día cuarenta de Latvisky. La última del curso.
+Hoy hacemos tres cosas. Primero, el oral del examen de principio a fin: la entrevista, una imagen y las preguntas. Después, un repaso relámpago de todo el curso, por bloques. Y al final, lo que necesitas saber para el día del examen.
+Hoy no hay palabras nuevas. Todo lo que vas a oír ya lo sabes: solo tiene que salir sin pensar.
+Si puedes, ponte de pie y habla en voz alta, como si la examinadora estuviera delante.
+
+== Repaso rápido
+Empezamos con tres frases del día treinta y nueve, el de la escritura. Yo digo la frase en español, y tú la dices en letón.
+? Andris tiene esposa y tres hijos. | Andrim ir sieva un trīs bērni.
+? En su tiempo libre, a Dace le gusta hacer deporte. | Brīvajā laikā Dacei patīk sportot.
+? Te invito a mi casa el sábado. | Es aicinu tevi ciemos sestdien.
+
+== Calentamiento
+Antes del simulacro, calienta la voz con las frases que tienen que salir solas. Escucha y repite.
+>>> Vivo en Riga desde hace tres años. | Es dzīvoju Rīgā jau trīs gadus.
+>>> Me gusta el verano, porque entonces hace calor. | Man patīk vasara, jo tad ir silts.
+>>> En la imagen veo una familia. | Attēlā es redzu ģimeni.
+>>> Creo que están contentos. | Es domāju, ka viņi ir priecīgi.
+>>> ¿A qué hora empezará el concierto? | Cikos sāksies koncerts?
+Y la frase que te salva si no entiendes una pregunta. Pedir que te repitan es normal, y no quita puntos.
+>>> Disculpe, ¿puede repetir, por favor? | Atvainojiet, vai varat atkārtot, lūdzu?
+
+== Simulacro oral, tarea uno: la entrevista
+Empieza el simulacro. El oral dura entre diez y quince minutos, y tiene tres tareas.
+Tarea uno: la entrevista. Va como en el examen: oyes la pregunta en letón, sin traducción, y respondes en la pausa con una frase completa, repitiendo el verbo de la pregunta. Después oyes la respuesta de Pedro, y entonces te digo qué se preguntó.
+No detengas el audio, y no repitas tu respuesta. En el examen tampoco hay segunda toma.
+A> Labdien! Sāksim sarunu. Kāds ir jūsu vārds un uzvārds?
+[7]
+B> Labdien! Mans vārds ir Pedro, un mans uzvārds ir Ruiz.
+Tu nombre y tu apellido. Así empieza siempre.
+A> Kurā pilsētā jūs dzīvojat?
+[7]
+B> Es dzīvoju Rīgā, bet esmu no Meksikas.
+En qué ciudad vives.
+A> Kur jūs dzīvojat: dzīvoklī vai privātmājā?
+[8]
+B> Es dzīvoju dzīvoklī. Tas ir neliels, bet gaišs un silts.
+Si vives en un apartamento o en una casa. Elige uno, y añade un detalle.
+A> Cik liela ir jūsu ģimene?
+[8]
+B> Mana ģimene nav liela. Man ir sieva un divi bērni.
+Cómo es de grande tu familia.
+A> Kas jūsu ģimenē gatavo ēst?
+[8]
+B> Parasti gatavo mana sieva, bet brīvdienās gatavoju es.
+Quién cocina en tu familia.
+A> Kas jums patīk un kas nepatīk jūsu darbā?
+[9]
+B> Man patīk mani kolēģi, bet man nepatīk celties agri.
+Qué te gusta y qué no te gusta de tu trabajo. Son dos preguntas en una: responde a las dos.
+A> Ko jūs darāt sestdienās un svētdienās?
+[9]
+B> Sestdienās es eju iepirkties, bet svētdienās es atpūšos kopā ar ģimeni.
+Qué haces los sábados y los domingos.
+A> Kur jūs bijāt vasarā?
+[8]
+B> Vasarā es biju Meksikā pie vecākiem. Tur bija ļoti karsts.
+Dónde estuviste en verano. La pregunta va en pasado, y la respuesta también: {es biju}.
+A> Kuras valodas jūs protat?
+[8]
+B> Es protu spāņu un angļu valodu, un es mazliet runāju latviski.
+Qué idiomas sabes.
+A> Kur jūs mācāties latviešu valodu?
+[8]
+B> Es mācos latviešu valodu mājās, katru dienu. Un es runāju latviski ar sievu.
+Y la última: dónde estudias letón.
+A> Paldies! Tagad otrais uzdevums.
+La examinadora da las gracias, y pasa a la tarea dos.
+
+== Simulacro oral, tarea dos: la imagen
+Tarea dos. En el examen te dan dos imágenes, y cuentas lo que ves. Aquí no hay imagen, así que yo te la cuento, y tú la describes en letón.
+Recuerda los cinco pasos: qué es y dónde, cuándo, quién hay, qué hacen, y tu opinión con un motivo.
+La imagen es una cafetería. Es de día, y detrás de la ventana brilla el sol. En una mesa están sentados un hombre y una mujer, que toman café y conversan. Sobre la mesa hay un pastel grande. A la derecha, de pie, hay un camarero.
+Descríbela en voz alta. Tienes treinta segundos.
+[30]
+Así la describiría Pedro.
+B> Attēlā es redzu kafejnīcu.
+B> Ir diena, un aiz loga spīd saule.
+B> Pie galda sēž vīrietis un sieviete. Viņi dzer kafiju un runā.
+B> Uz galda ir liela torte.
+B> Pa labi stāv viesmīlis.
+B> Es domāju, ka viņi ir draugi un svin dzimšanas dienu.
+B> Man patīk šis attēls, jo man arī patīk sēdēt kafejnīcā ar draugiem.
+¿Dijiste el lugar, las personas, lo que hacen, y tu opinión? Si te faltó la opinión, cierra siempre con una de estas dos fórmulas: {Es domāju, ka}, o {Man patīk, jo}.
+
+== Simulacro oral, tarea tres: las preguntas
+Tarea tres. Lees un anuncio al que le falta un dato, y haces la pregunta completa para averiguarlo. La receta: la palabra interrogativa, el verbo del anuncio, y de qué hablas.
+Primer anuncio. {Pārdod dīvānu}: se vende un sofá, y falta el precio. La orden dice: {Uzziniet cenu!}
+? Pregunta cuánto cuesta el sofá. | Cik maksā dīvāns?
+Segundo anuncio. {Jaunais sporta klubs atrodas}, y falta la calle. La orden: {Uzziniet adresi!}
+? Pregunta en qué calle está el nuevo club deportivo. | Kurā ielā atrodas jaunais sporta klubs?
+Tercer anuncio. {Vasaras nometne bērniem sāksies}, y falta el día. La orden: {Uzziniet datumu!}
+? Pregunta en qué fecha empezará el campamento de verano para niños. | Kurā datumā sāksies vasaras nometne bērniem?
+Fin del simulacro. Ahora, la nota. Para aprobar el oral necesitas nueve puntos de quince. Pregúntate con sinceridad: ¿entendí las preguntas a la primera? ¿Respondí con frases completas? ¿Di mi opinión sobre la imagen? ¿Hice tres preguntas enteras, y no palabras sueltas?
+En la aplicación, el simulacro oral completo te deja grabarte y compararte con los modelos, criterio por criterio. Con doce puntos o más, vas con margen. Entre nueve y once, aprobado justo: repítelo mañana. Con menos de nueve, vuelve a la tarea donde perdiste más, y repite el simulacro en dos días.
+
+== Repaso relámpago: la vida diaria
+Ahora, el repaso relámpago de todo el curso, en tres bloques. Yo digo la frase en español, y tú la dices en letón, rápido y en voz alta.
+Bloque uno: frases de la vida diaria, desde el primer día del curso.
+? Soy de México. | Es esmu no Meksikas.
+? ¿Cuánto cuesta? | Cik tas maksā?
+? La cuenta, por favor. | Rēķinu, lūdzu!
+? Quisiera una sopa. | Es gribētu zupu.
+? ¿Dónde está la farmacia? | Kur ir aptieka?
+? Siga recto. | Ejiet taisni.
+? Un boleto a Riga, por favor. | Vienu biļeti uz Rīgu, lūdzu.
+? Me duele la cabeza. | Man sāp galva.
+? Necesito una cita con el médico. | Man vajag pierakstu pie ārsta.
+? Hoy llueve. | Šodien līst.
+
+== Repaso relámpago: los casos
+Bloque dos: los casos. Seis frases, y cada una lleva una regla.
+? No tengo tiempo. | Man nav laika.
+Después de {nav}, genitivo.
+? Me gusta mucho el idioma letón. | Man ļoti patīk latviešu valoda.
+Con {man patīk}, lo que te gusta no cambia: va en nominativo.
+? Vivo en Riga. | Es dzīvoju Rīgā.
+«En» es el locativo, sin preposición.
+? Mañana iré a Sigulda. | Rīt es braukšu uz Siguldu.
+{Uz}, de dirección, con acusativo.
+? Después del trabajo voy a casa. | Pēc darba es eju mājās.
+{Pēc}, con genitivo.
+? Viajo junto con mis amigos. | Es ceļoju kopā ar draugiem.
+En plural, todas las preposiciones llevan dativo.
+
+== Repaso relámpago: los verbos
+Bloque tres: los verbos y el tiempo.
+? Mañana tengo que levantarme temprano. | Rīt man jāceļas agri.
+El deber: {jā}, pegado al verbo, y la persona en dativo.
+? La película empieza a las siete. | Filma sākas septiņos.
+«A las siete» es locativo plural.
+? Ayer fuimos al mercado. | Vakar mēs gājām uz tirgu.
+El pasado de «ir» es irregular: {es gāju}, {mēs gājām}.
+? La próxima semana iré al médico. | Nākamnedēļ es iešu pie ārsta.
+El futuro: {es iešu}. Con {rīt} o {nākamnedēļ}, futuro. Con {vakar}, pasado.
+? Ella está muy contenta. | Viņa ir ļoti priecīga.
+El adjetivo concuerda: {priecīgs} para él, {priecīga} para ella.
+? Vivo aquí desde hace cuatro años. | Es dzīvoju šeit jau četrus gadus.
+La duración va en acusativo: {četrus gadus}.
+
+== Repaso: la escucha
+Las otras tres partes, en pocos minutos. Recuerda la estructura: cuatro partes de quince puntos, y necesitas nueve en cada una. No se compensan entre sí.
+La escucha dura veinticinco minutos, y todo suena dos veces. Lee las preguntas antes de que empiece el audio. En la primera vuelta, marca. En la segunda, comprueba. Las trampas casi siempre son números, horas, días, y una corrección a mitad de la frase.
+Un anuncio, dos veces. La pregunta: ¿de qué andén sale el tren a Yelgava, y a qué hora?
+> Uzmanību! Vilciens uz Jelgavu šodien aties no otrā perona, nevis no ceturtā. Vilciens aties pulksten trijos pēcpusdienā.
+[1.5]
+> Uzmanību! Vilciens uz Jelgavu šodien aties no otrā perona, nevis no ceturtā. Vilciens aties pulksten trijos pēcpusdienā.
+[4]
+Del andén dos, a las tres de la tarde. La trampa: se nombran dos andenes, y {nevis} significa «y no». Del dos, y no del cuatro.
+Ahora un diálogo corto, dos veces. Ana invita a Pedro a la piscina. La pregunta: ¿qué día van, y a qué hora se ven?
+A> Sveiks, Pedro! Vai rīt nāksi uz baseinu?
+B> Rīt nevaru, man jāstrādā. Varbūt sestdien?
+A> Labi, sestdien. Tiekamies desmitos pie ieejas.
+B> Sarunāts! Es paņemšu līdzi arī dēlu.
+[1.5]
+A> Sveiks, Pedro! Vai rīt nāksi uz baseinu?
+B> Rīt nevaru, man jāstrādā. Varbūt sestdien?
+A> Labi, sestdien. Tiekamies desmitos pie ieejas.
+B> Sarunāts! Es paņemšu līdzi arī dēlu.
+[4]
+Van el sábado, y se ven a las diez, en la entrada. Mañana no, porque Pedro tiene que trabajar. Y además, Pedro va a llevar a su hijo.
+
+== Repaso: la lectura y la escritura
+La lectura dura treinta minutos, y se hace en computadora. No hace falta entender cada palabra. Lee primero las afirmaciones, y después busca en el texto la frase que las confirma o las desmiente. Y descarta primero las opciones que el texto contradice.
+La escritura dura treinta y cinco minutos, y se hace a mano. Tarea uno: describir a una persona, con treinta palabras como mínimo. Tarea dos: cinco titulares, con una palabra que pones en la forma correcta. Tarea tres: un texto de treinta y cinco palabras, con los cinco puntos del plan, del saludo a la despedida.
+Cuatro fórmulas que no pueden fallar.
+? Saluda a tu amigo Yanis. | Sveiks, Jāni!
+? Te invito a mi cumpleaños. | Es aicinu tevi uz savu dzimšanas dienu.
+? Espero tu respuesta. | Gaidīšu atbildi!
+? ¡Hasta la vista! | Uz redzēšanos!
+
+== El día del examen
+Así transcurre el día del examen, según el programa oficial.
+Qué llevar: un documento de identidad válido, y un bolígrafo azul o negro. Nada más. El documento lo enseñas al entrar en la sala, y otra vez antes del oral.
+Al llegar te dan un código personal. Con ese código entras en la computadora, para hacer la escucha y la lectura. Después te entregan las hojas de la escritura, que se hace a mano, y en cada hoja escribes tu código. El oral es individual y por turnos, en persona o por videollamada.
+Las normas. Durante toda la prueba, el celular y el reloj inteligente van dentro de la bolsa. Trabajas sin ayuda, y sin materiales propios. A quien incumple las normas lo sacan de la sala, no le evalúan la prueba, y no puede volver a presentarse hasta seis meses después. Y solo te evalúan si haces las cuatro partes.
+Las fechas, las tarifas y la inscripción cambian: míralas en la sección del examen de la aplicación.
+Las órdenes que vas a leer en la pantalla y en el papel son siempre las mismas. Escucha cada una, y di en español qué tienes que hacer.
+> Atzīmējiet pareizo atbildi!
+[3]
+Marca la respuesta correcta.
+> Ievelciet tukšajā vietā!
+[3]
+Arrastra la palabra al espacio vacío.
+> Izvēlieties atbilstošo!
+[3]
+Elige lo que corresponde.
+> Uzdodiet jautājumu!
+[3]
+Haz una pregunta.
+> Aprakstiet attēlus!
+[3]
+Describe las imágenes.
+> Runājiet pilnos teikumos!
+[3]
+Habla con frases completas.
+
+== Si te bloqueas
+Bloquearse es normal. Lo importante es tener decidido de antemano qué vas a hacer.
+En la escucha, si pierdes una pregunta, marca la opción más probable y pasa a la siguiente: el audio no espera. En la lectura, si no entiendes una palabra, sigue leyendo. En la escritura, empieza por lo seguro, el saludo y la despedida, y después una frase corta por cada punto del plan. Frases simples y correctas valen más que una frase larga con errores.
+Y en el oral, respira, y usa una frase de rescate. Dilas ahora.
+? Por favor, hable más despacio. | Lūdzu, runājiet lēnāk.
+? No entendí la pregunta. | Es nesapratu jautājumu.
+? Un momento, por favor. | Vienu mirkli, lūdzu.
+? No sé cómo se llama eso en letón. | Es nezinu, kā to sauc latviski.
+Si te equivocas, corrige una sola vez con {es gribēju teikt}, «quería decir», y sigue adelante. Si te falta una palabra, di otra más general: {kaut kas}, «algo». Y si no sabes qué más decir de una imagen, vuelve a los cinco pasos.
+
+== Resumen
+Resumen del día cuarenta, y de todo el curso.
+Uno. En la entrevista, frase completa, repitiendo el verbo de la pregunta. Y si te preguntan por qué, {jo}.
+Dos. En la imagen, cinco pasos, y siempre tu opinión al final.
+Tres. En las preguntas: palabra interrogativa, verbo, y de qué hablas.
+Cuatro. Cuatro partes, quince puntos cada una, y nueve para aprobar en cada una.
+Cinco. El día del examen: documento, bolígrafo azul o negro, y calma.
+Tu tarea de aquí al examen. No hace falta estudiar cosas nuevas. Un poco cada día basta: una entrevista de diez preguntas en la práctica oral de la aplicación, un texto de treinta y cinco palabras a mano, y el repaso de tarjetas. Y hoy mismo, haz el simulacro oral completo de la aplicación, con las dos imágenes. La víspera del examen, prepara el documento y el bolígrafo, y descansa.
+
+== Despedida
+Y aquí termina el curso. Cuarenta días. Felicidades, de verdad.
+Piensa en el primer día: aprendiste a decir «hola». Hoy puedes presentarte, contar tu rutina, describir una imagen, hacer preguntas, y escribir un mensaje corto en letón. Eso es exactamente lo que mide el examen.
+Un último aviso práctico. Para la residencia permanente te piden el certificado de este examen y, según la nueva ley de inmigración, un curso de cultura e historia de Letonia. No es un examen de historia. Confírmalo en la Oficina de Ciudadanía y Migración antes de presentar tus papeles.
+Ana y Pedro quieren despedirse de ti.
+A> Tu daudz mācījies, un tagad tu vari runāt latviski.
+Estudiaste mucho, y ahora puedes hablar letón.
+B> Eksāmenā atbildi mierīgi un pilnos teikumos.
+En el examen, responde con calma y con frases completas.
+A> Lai veicas eksāmenā!
+B> Veiksmi eksāmenā!
+Las dos frases desean lo mismo: mucha suerte en el examen. Repite la última, para decírsela a quien se examine contigo.
+>> Veiksmi eksāmenā!
+Gracias por estos cuarenta días con Latvisky. Sigue hablando letón, un poco cada día.
+> Uz redzēšanos!
+[1]
