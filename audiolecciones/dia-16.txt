@@ -111,15 +111,15 @@ Para contar tu vida necesitas unos pocos verbos más. Te los doy ya en pasado, c
 >>> Estudié, en la universidad. | es studēju
 >>> Me mudé. | es pārcēlos
 Ahora, en frases. Cambia después los lugares por los tuyos.
->>> Nací en Madrid. | Es piedzimu Madridē.
->>> Crecí en España. | Es uzaugu Spānijā.
->>> Estudié economía en Barcelona. | Es studēju ekonomiku Barselonā.
+>>> Nací en la Ciudad de México. | Es piedzimu Mehiko.
+>>> Crecí en México. | Es uzaugu Meksikā.
+>>> Estudié economía en Guadalajara. | Es studēju ekonomiku Gvadalaharā.
 >>> El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
 >>> Ahora vivo en Riga. | Tagad es dzīvoju Rīgā.
 Para decir de qué trabajaste, se usa la palabrita {par}, y la profesión va en acusativo.
 >>> Trabajé como profesor. | Es strādāju par skolotāju.
 Y para decir cuánto tiempo, los años también van en acusativo.
->>> Viví cinco años en México. | Piecus gadus es dzīvoju Meksikā.
+>>> Viví cinco años en España. | Piecus gadus es dzīvoju Spānijā.
 >>> Trabajé cinco años en un banco. | Piecus gadus es strādāju bankā.
 Tres expresiones de tiempo.
 >>> Antes. | agrāk
@@ -137,7 +137,7 @@ Y después va la decena, con el mismo final que usaste para los días del mes.
 >>> En mil novecientos ochenta y cinco. | tūkstoš deviņsimt astoņdesmit piektajā gadā
 >>> En mil novecientos setenta y ocho. | tūkstoš deviņsimt septiņdesmit astotajā gadā
 >>> En dos mil ocho. | divi tūkstoši astotajā gadā
->>> Nací en mil novecientos noventa, en Madrid. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+>>> Nací en mil novecientos noventa, en la Ciudad de México. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Mehiko.
 >>> Terminé la escuela en dos mil ocho. | Es pabeidzu skolu divi tūkstoši astotajā gadā.
 Ahora di en voz alta en qué año naciste tú. Tómate tu tiempo.
 [9]
@@ -146,11 +146,11 @@ Ahora di en voz alta en qué año naciste tú. Tómate tu tiempo.
 El diálogo de hoy es un ensayo del examen. La examinadora le pide a Pedro que hable de sí mismo, y lo trata de usted. Por eso sus preguntas terminan en «at», con la a larga: {jūs piedzimāt}, {jūs studējāt}. Primero escúchalo entero.
 [0.4]
 A> Labdien! Kad un kur jūs piedzimāt?
-B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Mehiko.
 A> Kur jūs uzaugāt?
-B> Es uzaugu Spānijā. Kad es biju bērns, mēs dzīvojām pie jūras.
+B> Es uzaugu Meksikā. Kad es biju bērns, mēs dzīvojām pie jūras.
 A> Ko jūs studējāt?
-B> Es studēju ekonomiku universitātē Barselonā.
+B> Es studēju ekonomiku universitātē Gvadalaharā.
 A> Un kur jūs strādājāt pēc studijām?
 B> Piecus gadus es strādāju bankā. Pagājušajā gadā es pārcēlos uz Latviju.
 A> Vai jūs agrāk bijāt Latvijā?
@@ -158,12 +158,12 @@ B> Jā, pirms trim gadiem es biju Rīgā kā tūrists.
 [1]
 Ahora frase por frase. Repite cada una.
 A>>> ¡Buenas tardes! ¿Cuándo y dónde nació usted? | Labdien! Kad un kur jūs piedzimāt?
-B>>> Nací en mil novecientos noventa, en Madrid. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+B>>> Nací en mil novecientos noventa, en la Ciudad de México. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Mehiko.
 A>>> ¿Dónde creció? | Kur jūs uzaugāt?
-B>>> Crecí en España. | Es uzaugu Spānijā.
+B>>> Crecí en México. | Es uzaugu Meksikā.
 B>>> Cuando era niño, vivíamos junto al mar. | Kad es biju bērns, mēs dzīvojām pie jūras.
 A>>> ¿Qué estudió? | Ko jūs studējāt?
-B>>> Estudié economía en la universidad, en Barcelona. | Es studēju ekonomiku universitātē Barselonā.
+B>>> Estudié economía en la universidad, en Guadalajara. | Es studēju ekonomiku universitātē Gvadalaharā.
 A>>> ¿Y dónde trabajó después de los estudios? | Un kur jūs strādājāt pēc studijām?
 B>>> Trabajé cinco años en un banco. | Piecus gadus es strādāju bankā.
 B>>> El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
@@ -177,12 +177,12 @@ Ahora la examinadora te pregunta a ti. Responde en la pausa, con los datos de tu
 Primera pregunta. ¿Cuándo y dónde nació usted?
 A> Kad un kur jūs piedzimāt?
 [11]
-B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Mehiko.
 [1]
 Segunda. ¿Dónde creció?
 A> Kur jūs uzaugāt?
 [7]
-B> Es uzaugu Spānijā.
+B> Es uzaugu Meksikā.
 [1]
 Tercera. ¿Qué estudió?
 A> Ko jūs studējāt?
@@ -212,11 +212,11 @@ Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón dura
 ? Ella me dio un regalo. | Viņa deva man dāvanu.
 ? ¿Desayunaste? | Vai tu ēdi brokastis?
 ? Los niños bebieron agua. | Bērni dzēra ūdeni.
-? Nací en Madrid. | Es piedzimu Madridē.
-? Crecí en España. | Es uzaugu Spānijā.
+? Nací en la Ciudad de México. | Es piedzimu Mehiko.
+? Crecí en México. | Es uzaugu Meksikā.
 ? El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
 ? Trabajé como profesor. | Es strādāju par skolotāju.
-? Viví cinco años en México. | Piecus gadus es dzīvoju Meksikā.
+? Viví cinco años en España. | Piecus gadus es dzīvoju Spānijā.
 Y una pregunta para el oído. ¿Esta frase está en presente, o en pasado?
 > Viņš ēda maizi.
 [3.5]

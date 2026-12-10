@@ -26,6 +26,7 @@ Ese final equivale a nuestro «se». Y estos verbos tienen sus propias terminaci
 >>> Veo, o miro. | es skatos
 >>> Escucho. | es klausos
 >>> Descanso. | es atpūšos
+>>> Vuelvo, o regreso. | es atgriežos
 ¿Lo notas? Con «yo», todos terminan en «os». Esa es la primera clave.
 
 == El modelo

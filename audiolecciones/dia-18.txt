@@ -151,7 +151,7 @@ Ahora escucha el diálogo entero.
 A> Labdien! Kā es varu jums palīdzēt?
 B> Labdien! Es meklēju kreklu. Vai jums ir šis krekls zilā krāsā?
 A> Jā, ir. Kāds ir jūsu izmērs?
-B> Mans izmērs ir M. Vai es varu šo pielaikot?
+B> Mans izmērs ir piecdesmit. Vai es varu šo pielaikot?
 A> Protams! Pielaikošanas kabīne ir tur, pa labi.
 B> Šis krekls man der. Cik tas maksā?
 A> Tas maksā divdesmit piecus eiro. Šodien ir atlaide.
@@ -164,7 +164,7 @@ A>>> ¡Buenas tardes! ¿En qué puedo ayudarle? | Labdien! Kā es varu jums pal�
 B>>> ¡Buenas tardes! Busco una camisa. | Labdien! Es meklēju kreklu.
 B>>> ¿Tienen esta camisa en azul? | Vai jums ir šis krekls zilā krāsā?
 A>>> Sí, la tenemos. ¿Cuál es su talla? | Jā, ir. Kāds ir jūsu izmērs?
-B>>> Mi talla es la eme. | Mans izmērs ir M.
+B>>> Mi talla es la cincuenta. | Mans izmērs ir piecdesmit.
 B>>> ¿Puedo probármela? | Vai es varu šo pielaikot?
 A>>> ¡Claro! El probador está allí, a la derecha. | Protams! Pielaikošanas kabīne ir tur, pa labi.
 B>>> Esta camisa me queda bien. ¿Cuánto cuesta? | Šis krekls man der. Cik tas maksā?
@@ -186,7 +186,7 @@ B> Labdien! Es meklēju mēteli.
 Segunda. ¿Cuál es su talla?
 A> Kāds ir jūsu izmērs?
 [6]
-B> Mans izmērs ir M.
+B> Mans izmērs ir piecdesmit.
 [1]
 Tercera. La vendedora te dice que el abrigo cuesta noventa euros. Dile que es demasiado caro.
 A> Šis mētelis maksā deviņdesmit eiro.
