@@ -51,7 +51,6 @@ Repite las órdenes formales.
 >>> ¡Coma! | Ēdiet!
 >>> ¡Deme! | Dodiet!
 >>> ¡Beba! | Dzeriet!
->>> ¡Compre! | Pērciet!
 Cuando la orden para «tú» termina en a larga, delante del final se oye además un sonido como el de nuestra i griega. Escucha: «¡habla!», y «¡hable usted!».
 > Runā!
 >> Runājiet!
@@ -96,7 +95,6 @@ Ahora te toca a ti. Yo digo la orden en español, y tú la dices en letón. Fíj
 ? ¡Venga!, de usted. | Nāciet!
 ? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
 ? ¡Descansa!, a un amigo. | Atpūties!
-? ¡Descanse!, de usted. | Atpūtieties!
 ? ¡No vayas! | Neej!
 
 == Pedir con cortesía
@@ -121,7 +119,6 @@ Y para llamar la atención de alguien, «disculpe».
 == Saludos y despedidas formales
 Unas cuantas frases sociales para situaciones formales. Algunas ya las conoces.
 >>> ¡Saludos!, o ¡bienvenidos! | Sveicināti!
->>> ¡Hasta luego! | Uz redzēšanos!
 >>> ¡Que le vaya bien! | Visu labu!
 >>> ¡Suerte! | Veiksmi!
 >>> Encantado de conocerle. | Priecājos jūs satikt!
@@ -132,10 +129,8 @@ Vamos al restaurante. Varias palabras ya las aprendiste en el día cinco. Estas 
 >>> Camarero. | viesmīlis
 >>> Camarera. | viesmīle
 >>> Mesa. | galds
->>> Carta de bebidas. | dzērienu karte
 >>> Pedir, en un restaurante. | pasūtīt
 >>> Propina. | dzeramnauda
->>> Entrada, o aperitivo. | uzkoda
 >>> Plato principal. | galvenais ēdiens
 >>> Postre. | deserts
 >>> Vegetariano. Vegetariana. | veģetārietis, veģetāriete
@@ -158,7 +153,6 @@ Ahora, el hotel.
 >>> Habitación individual. | vienvietīga istaba
 >>> Habitación doble. | divvietīga istaba
 >>> Llave. | atslēga
->>> Ascensor. | lifts
 >>> Piso, o planta. | stāvs
 >>> Reserva. | rezervācija
 >>> Desayuno incluido. | brokastis iekļautas
@@ -252,7 +246,6 @@ B> Liels paldies! Cikos sākas brokastis?
 == Comprueba lo que sabes
 Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
 ? ¡Ven!, a un amigo. | Nāc!
-? ¡Vengan!, a un grupo. | Nāciet!
 ? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
 ? ¡No vayas! | Neej!
 ? Quisiera una sopa. | Es gribētu zupu.

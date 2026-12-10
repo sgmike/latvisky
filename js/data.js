@@ -103,6 +103,16 @@ const AUDIO_LESSONS = [
   { day: 18, title: "Día 18 · Mi, tu, su y las compras", topic: "Posesivos, demostrativos (šis, tas), la tienda y la ropa", file: "audiolecciones/dia-18.mp3", minutes: 26 },
   { day: 19, title: "Día 19 · Preposiciones y direcciones", topic: "Preposiciones con su caso, uz con dos casos y cómo dar direcciones", file: "audiolecciones/dia-19.mp3", minutes: 25 },
   { day: 20, title: "Día 20 · Los verbos reflexivos y el médico", topic: "Verbos reflexivos en presente y pasado, la salud y la consulta médica", file: "audiolecciones/dia-20.mp3", minutes: 27 },
+  { day: 21, title: "Día 21 · Repaso de la semana 3", topic: "Repaso semana 3: pasado, negación, posesivos, preposiciones y reflexivos", file: "audiolecciones/dia-21.mp3", minutes: 25 },
+  { day: 22, title: "Día 22 · El futuro y tus planes", topic: "El futuro (strādāšu, būšu, iešu), cuándo, y tus planes y vacaciones", file: "audiolecciones/dia-22.mp3", minutes: 25 },
+  { day: 23, title: "Día 23 · Puedo, quiero, tengo que", topic: "Modales (varu, drīkstu, gribu, māku, vajag) y «tengo que»: Man jāstrādā", file: "audiolecciones/dia-23.mp3", minutes: 25 },
+  { day: 24, title: "Día 24 · Comparar, y hablar del clima", topic: "Comparativos (lielāks par), superlativos (vislielākais) y el clima", file: "audiolecciones/dia-24.mp3", minutes: 26 },
+  { day: 25, title: "Día 25 · Conectores: porque, pero, si, cuando", topic: "Conectores (un, bet, jo, tāpēc, ja, kad) y cómo dar razones", file: "audiolecciones/dia-25.mp3", minutes: 27 },
+  { day: 26, title: "Día 26 · El imperativo, el restaurante y el hotel", topic: "Órdenes para «tú» y «usted», pedir con cortesía, el restaurante y el hotel", file: "audiolecciones/dia-26.mp3", minutes: 30 },
+  { day: 27, title: "Día 27 · La escritura del examen: describir a una persona", topic: "Tarea 1 con seis frases fijas y tarea 2 de oído: titulares y sus pistas", file: "audiolecciones/dia-27.mp3", minutes: 33 },
+  { day: 28, title: "Día 28 · Repaso de la semana 4", topic: "Preguntas de la semana 4, habla de tus planes y diálogo del próximo año", file: "audiolecciones/dia-28.mp3", minutes: 29 },
+  { day: 29, title: "Día 29 · Examen: la parte de escucha", topic: "Formato, trampas, números de oído y una serie completa de examen", file: "audiolecciones/dia-29.mp3", minutes: 30 },
+  { day: 30, title: "Día 30 · Examen: la parte de lectura", topic: "Formato, estrategia, sinónimos y vocabulario de anuncios, de oído", file: "audiolecciones/dia-30.mp3", minutes: 34 },
 ];
 
 const GRAMMAR_TOPICS = [

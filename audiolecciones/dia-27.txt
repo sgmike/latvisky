@@ -1,0 +1,245 @@
+@titulo Latvisky · Día 27 · La escritura del examen: describir a una persona
+# Guion de la audio-lección del día 27. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintisiete de Latvisky.
+Hoy empieza la preparación directa del examen, con la parte de escritura. Vas a conocer sus dos primeras tareas: describir a una persona a partir de una tarjeta de presentación, y poner una palabra en su forma correcta.
+Una advertencia honesta: a escribir no se aprende escuchando. La práctica de verdad tienes que hacerla con papel y bolígrafo, o con el teclado, en la lección del día veintisiete de la aplicación.
+Este audio sirve para otra cosa: para que las frases y las formas te salgan solas, de memoria. Si las puedes decir sin pensar, después escribirlas es mucho más fácil.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso corto del día veintiséis. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? ¡Venga!, de usted. | Nāciet!
+? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
+? Quisiera una sopa. | Es gribētu zupu.
+? La cuenta, por favor. | Rēķinu, lūdzu!
+
+== Cómo es la parte de escritura
+La parte de escritura se llama {Rakstītprasme}. Dura treinta y cinco minutos, y se hace a mano, en papel, con bolígrafo azul o negro. Vale quince puntos, y necesitas nueve para aprobarla.
+Tiene tres tareas. En la tarea uno describes a una persona: vale cuatro puntos. En la tarea dos pones cinco palabras en su forma correcta: vale cinco puntos. Y en la tarea tres escribes un texto corto, como un correo, una invitación o un aviso: vale seis puntos, y la vas a preparar en el día treinta y uno.
+Fíjate en la cuenta. La tarea uno y la tarea dos suman nueve puntos: justo lo que necesitas para aprobar esta parte. Por eso lo de hoy es tan importante.
+Y un aviso. En los exámenes antiguos había un formulario para rellenar. Ese formulario ya no es una tarea del examen.
+
+== Tarea uno: qué te piden
+En la tarea uno te dan una tarjeta de presentación, {vizītkarte}, y unas imágenes. Con eso escribes un texto seguido, de treinta palabras como mínimo.
+El texto debe tener seis datos. Así los nombra el examen.
+>>> Profesión. | profesija
+>>> Lugar de trabajo. | darbavieta
+>>> Familia. | ģimene
+>>> Lugar donde vive. | dzīvesvieta
+>>> Afición. | vaļasprieks
+>>> Formas de contacto. | saziņas iespējas
+La tarjeta te da la profesión, el lugar de trabajo, la dirección y el contacto. Las imágenes te dan la familia y la afición.
+La solución es sencilla: seis datos, seis frases fijas. Si te las sabes de memoria, en el examen solo cambias los nombres.
+
+== Las seis frases
+El modelo oficial describe a una médica que se llama {Sabīne Fogele}. Repite sus seis frases.
+>>> Uno, la profesión. Sabine Fogele es médica. | Sabīne Fogele ir ārste.
+>>> Dos, el trabajo. Ella trabaja en el Centro Médico de Salaspils. | Viņa strādā Salaspils Medicīnas centrā.
+>>> Tres, la familia. Sabine tiene marido y dos hijos: un hijo y una hija. | Sabīnei ir vīrs un divi bērni: dēls un meita.
+>>> Cuatro, dónde vive. La familia de Sabine vive en Riga, en la calle Alojas. | Sabīnes ģimene dzīvo Rīgā, Alojas ielā.
+>>> Cinco, la afición. En su tiempo libre, a Sabine le gusta correr con una amiga. | Brīvajā laikā Sabīnei patīk skriet kopā ar draudzeni.
+>>> Seis, el contacto. A Sabine se le puede escribir por correo electrónico. | Sabīnei var rakstīt uz e-pastu.
+En el examen, la última frase termina con la dirección de correo, o con el número de teléfono, copiados de la tarjeta tal como están.
+Con esas seis frases, el modelo oficial tiene treinta y ocho palabras. Ya pasa el mínimo.
+
+== Las tres claves
+En esas frases hay tres claves de gramática, y las tres las conoces.
+La primera. «Tener» y «gustar» piden el dativo. No dices «él» o «ella» en su forma normal, sino «a él» y «a ella».
+>>> Él tiene esposa. | Viņam ir sieva.
+>>> A ella le gusta correr. | Viņai patīk skriet.
+Con los nombres pasa lo mismo: cambian el final.
+>>> Sabine tiene marido. | Sabīnei ir vīrs.
+>>> Peteris tiene esposa. | Pēterim ir sieva.
+La segunda clave. El lugar va en locativo: sin preposición, y con vocal larga al final.
+>>> En el centro. | centrā
+>>> En un restaurante. | restorānā
+>>> En una escuela secundaria. | vidusskolā
+>>> En Riga, en la calle Alojas. | Rīgā, Alojas ielā
+La tercera. Para decir «la familia de Sabine», el nombre va delante, y en genitivo.
+>>> La familia de Sabine. | Sabīnes ģimene
+>>> La familia de Peteris. | Pētera ģimene
+Si no estás seguro de cómo cambia un nombre, usa el pronombre. Es igual de correcto.
+>>> La familia de él. | viņa ģimene
+>>> La familia de ella. | viņas ģimene
+
+== El modelo de un hombre
+Ahora las mismas seis frases con un hombre: {Pēteris Lapiņš}, que es electricista. Repite.
+>>> Peteris es electricista. | Pēteris Lapiņš ir elektriķis.
+>>> Él trabaja en una empresa, en Valmiera. | Viņš strādā uzņēmumā Valmierā.
+>>> Peteris tiene esposa y un hijo. | Pēterim ir sieva un viens dēls.
+>>> La familia de Peteris vive en Valmiera, en la calle del Bosque, número cuatro. | Pētera ģimene dzīvo Valmierā, Meža ielā četri.
+>>> En su tiempo libre, a Peteris le gusta jugar hockey. | Brīvajā laikā Pēterim patīk spēlēt hokeju.
+>>> A él se le puede llamar por teléfono. | Viņam var zvanīt pa tālruni.
+
+== Palabras de más
+Si te faltan palabras para llegar a treinta, añade alguna de estas frases, que son seguras.
+Puedes decir la profesión de otra manera: «trabaja de».
+>>> Él trabaja de electricista. | Viņš strādā par elektriķi.
+>>> Ella trabaja de vendedora. | Viņa strādā par pārdevēju.
+>>> También tienen un perro. | Viņiem ir arī suns.
+>>> Junto con su familia. | kopā ar ģimeni
+>>> En verano. Los fines de semana. | vasarā, brīvdienās
+Y estas son las aficiones más comunes. Todas van después de «le gusta».
+>>> Correr. | skriet
+>>> Nadar. | peldēt
+>>> Pescar. | makšķerēt
+>>> Leer libros. | lasīt grāmatas
+>>> Cantar en un coro. | dziedāt korī
+>>> Andar en bicicleta. | braukt ar velosipēdu
+
+== Qué mira el corrector
+La tarea vale cuatro puntos, y el corrector mira cuatro cosas. Que estén los datos pedidos, y que coincidan con la tarjeta y con las imágenes. Que sea un texto seguido, con frases completas, y no una lista. Que tengas vocabulario para lo que se ve en las imágenes. Y que los errores de gramática no impidan entender.
+
+== Entrena las piezas
+Antes de las tarjetas, entrena las piezas sueltas. Yo digo la frase en español, y tú la dices en letón.
+? En un restaurante. | restorānā
+? En una escuela secundaria. | vidusskolā
+? Anna tiene una hija. | Annai ir viena meita.
+? Martins tiene esposa. | Mārtiņam ir sieva.
+? A él le gusta pescar. | Viņam patīk makšķerēt.
+? A ella le gusta cantar en un coro. | Viņai patīk dziedāt korī.
+? Ella trabaja de vendedora. | Viņa strādā par pārdevēju.
+
+== Practica: primera tarjeta
+Ahora hazlo tú. Yo te cuento lo que dice la tarjeta, y tú dices cada frase en letón durante la pausa. Después oyes el modelo.
+La primera persona se llama {Ilze Kalniņa}, y es dentista. Trabaja en una clínica dental que se llama {Smaids}. Dos palabras que vas a necesitar.
+>>> La dentista. | zobārste
+>>> En una clínica dental. | zobārstniecības klīnikā
+? Primera frase: quién es, y su profesión. | Ilze Kalniņa ir zobārste.
+? Segunda: dónde trabaja. | Viņa strādā zobārstniecības klīnikā Smaids.
+En las imágenes se ve a Ilze con su marido y con dos hijos varones.
+? Tercera: Ilze tiene marido y dos hijos. | Ilzei ir vīrs un divi dēli.
+La dirección de la tarjeta es esta: {Jelgava, Dārza iela astoņi}.
+? Cuarta: dónde vive su familia. | Viņas ģimene dzīvo Jelgavā, Dārza ielā astoņi.
+En otra imagen, Ilze va en bicicleta.
+? Quinta: su afición. | Brīvajā laikā Ilzei patīk braukt ar velosipēdu.
+Y en la tarjeta hay un número de teléfono.
+? Sexta: cómo contactar con ella. | Ilzei var zvanīt pa tālruni.
+En la imagen de la familia se ve el mar. Eso te regala una frase más.
+>>> En verano, ella descansa con su familia junto al mar. | Vasarā viņa kopā ar ģimeni atpūšas pie jūras.
+
+== Practica: segunda tarjeta
+Segunda tarjeta. Se llama {Mārtiņš Ozols}, y es cocinero. Trabaja en un restaurante que se llama {Pie upes}: «junto al río».
+>>> El cocinero. | pavārs
+? Primera frase: quién es, y su profesión. | Mārtiņš Ozols ir pavārs.
+? Segunda: dónde trabaja. | Viņš strādā restorānā Pie upes.
+En las imágenes están su esposa, una hija y un perro.
+? Tercera: Martins tiene esposa y una hija. | Mārtiņam ir sieva un viena meita.
+? Y añade: también tienen un perro. | Viņiem ir arī suns.
+La dirección es esta: {Kuldīga, Liepu iela piecpadsmit}.
+? Cuarta: dónde vive la familia de Martins. | Mārtiņa ģimene dzīvo Kuldīgā, Liepu ielā piecpadsmit.
+En otra imagen, pesca junto a un lago. «Junto al lago» se dice {pie ezera}.
+? Quinta: su afición. | Brīvajā laikā Mārtiņam patīk makšķerēt pie ezera.
+Y en la tarjeta hay un correo electrónico.
+? Sexta: cómo contactar con él. | Viņam var rakstīt uz e-pastu.
+
+== Practica: tercera tarjeta
+Tercera tarjeta, y esta vez sin ayuda. Escucha todos los datos.
+Se llama {Anna Liepa}, y es vendedora: {pārdevēja}. Trabaja en una librería, {grāmatnīca}, que se llama {Lasītava}. Tiene una hija y un gato. Vive con su hija en esta dirección: {Ogre, Rīgas iela četrdesmit}. Le gusta cantar, y canta en un coro. En la tarjeta hay teléfono y correo.
+Ahora di las seis frases seguidas. Tienes veinticinco segundos.
+[25]
+Escucha el modelo, y compara.
+> Anna Liepa ir pārdevēja.
+> Viņa strādā grāmatnīcā Lasītava.
+> Annai ir viena meita un kaķis.
+> Anna ar meitu dzīvo Ogrē, Rīgas ielā četrdesmit.
+> Brīvajā laikā Annai patīk dziedāt, un viņa dzied korī.
+> Annai var zvanīt pa tālruni vai rakstīt uz e-pastu.
+[1]
+
+== Tarea dos: la palabra entre paréntesis
+Pasamos a la tarea dos. Te dan cinco titulares de noticias. En cada uno hay una palabra entre paréntesis, en su forma de diccionario, y tú la escribes en la forma correcta. Cada acierto vale un punto.
+La palabra puede ser un sustantivo, un verbo, un adjetivo o un pronombre. Y el titular siempre trae una pista. Vamos a aprender las pistas de oído.
+Pista uno. Delante está {uz}, {par}, {ar} o {pa}: toca acusativo.
+>>> Invita a una exposición. | aicina uz izstādi
+Pista dos. Delante está {no}, {pie}, {pēc}, {pirms} o {bez}: toca genitivo.
+>>> Después del concierto. | pēc koncerta
+Pista tres. Cualquier preposición, con una palabra en plural: toca dativo plural.
+>>> A los conciertos. | uz koncertiem
+>>> Después de los días libres. | pēc brīvdienām
+Pista cuatro. La palabra responde a «¿para quién?»: dativo.
+>>> Para toda la familia. | visai ģimenei
+Pista cinco. Responde a «¿dónde?», o a «¿cuándo?»: locativo.
+>>> En Riga. En verano. | Rīgā, vasarā
+Con los verbos, la pista es la palabra de tiempo. Con «ayer», {vakar}, o con «la semana pasada», {pagājušajā nedēļā}, el verbo va en pasado.
+>>> Tuvo lugar. | notika
+Con «mañana», {rīt}, con «la semana que viene», {nākamnedēļ}, o con «el año que viene», {nākamgad}, va en futuro.
+>>> Tendrá lugar. | notiks
+Y con «cada año», {katru gadu}, o con «a menudo», {bieži}, va en presente.
+>>> Tiene lugar. | notiek
+La última pista. Si la palabra es un adjetivo, copia el género, el número y el caso de la palabra que tiene al lado.
+>>> Abrirán una piscina nueva. | atklās jaunu peldbaseinu
+El método tiene tres pasos. Uno: piensa qué clase de palabra es. Dos: busca la pista. Tres: escribe la forma, y vuelve a leer el titular entero. Y nunca dejes un hueco en blanco.
+
+== Practica los titulares
+Ahora de oído. Yo te digo el titular en español, y la palabra en su forma de diccionario. Tú dices la forma correcta en la pausa.
+Primer titular. «El zoológico de Riga invita a una exposición». La palabra es {izstāde}, y va después de {uz}.
+[5]
+>> uz izstādi
+Acusativo, por la preposición.
+Segundo. «Una cafetería nueva ofrece desayunos para toda la familia». La palabra es {ģimene}, y va después de {visai}.
+[5]
+>> visai ģimenei
+Dativo, porque responde a «¿para quién?».
+Tercero. «Después de los días libres, en Letonia volverá el frío». La palabra es {brīvdienas}, y va después de {pēc}.
+[5]
+>> pēc brīvdienām
+Dativo plural: preposición más plural.
+Cuarto. «Este verano, en una ciudad, abrirán una piscina nueva». La palabra es el nombre de la ciudad: {Jelgava}.
+[5]
+>> Jelgavā
+Locativo, porque responde a «¿dónde?».
+Quinto. «Ayer en Riga empezó un festival de música». El verbo es {sākties}, y la pista es {vakar}.
+[5]
+>> Vakar Rīgā sākās mūzikas festivāls.
+Pasado, por la palabra «ayer».
+Sexto. «La semana que viene abrirán una biblioteca nueva». El verbo es {atvērt}, y la pista es {nākamnedēļ}.
+[5]
+>> Nākamnedēļ atvērs jaunu bibliotēku.
+Futuro, por «la semana que viene».
+Séptimo. «Cada año van a la playa miles de turistas». El verbo es {braukt}, y la pista es {katru gadu}.
+[5]
+>> Katru gadu uz Jūrmalu brauc tūkstošiem tūristu.
+Presente. Y recuerda que la forma de «él» y la de «ellos» es la misma.
+Octavo. «Abrieron un hotel moderno con piscina». El adjetivo es {moderns}, y al lado está {viesnīcu}.
+[5]
+>> modernu viesnīcu
+El adjetivo copia a «hotel», que aquí está en acusativo.
+Noveno. «Una sala de conciertos invita a los conciertos de verano». La palabra es {koncerti}, en plural, y va después de {uz}.
+[5]
+>> uz vasaras koncertiem
+Dativo plural. Con una palabra en plural, cualquier preposición pide dativo.
+Y décimo. Un cantante dice: «Me gusta mucho vivir en el campo». La palabra entre paréntesis es {es}, «yo», y después viene {patīk}.
+[5]
+>> Man ļoti patīk dzīvot laukos.
+Dativo, porque con «gustar» la persona va en dativo.
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Él tiene esposa y un hijo. | Viņam ir sieva un viens dēls.
+? Ella trabaja en un restaurante. | Viņa strādā restorānā.
+? La familia de ella vive en Riga. | Viņas ģimene dzīvo Rīgā.
+? En su tiempo libre, a él le gusta nadar. | Brīvajā laikā viņam patīk peldēt.
+? A ella se le puede llamar por teléfono. | Viņai var zvanīt pa tālruni.
+? Él trabaja de cocinero. | Viņš strādā par pavāru.
+? Después del concierto. | pēc koncerta
+? A los conciertos. | uz koncertiem
+Y una pregunta para el oído. Vas a oír dos frases. ¿Cuál significa «ella tiene marido»: la primera, o la segunda?
+> Viņa ir sieva.
+> Viņai ir vīrs.
+[3.5]
+La segunda. La primera significa «ella es esposa». Una sola letra al final cambia todo, y en la tarea uno ese es el error más caro.
+
+== Resumen
+Resumen del día veintisiete.
+Uno. La escritura dura treinta y cinco minutos, se hace a mano, y se aprueba con nueve puntos de quince. Las tareas uno y dos suman justo nueve.
+Dos. Tarea uno: seis datos, seis frases. Profesión, trabajo, familia, casa, afición y contacto. Treinta palabras como mínimo.
+Tres. «Tener» y «gustar» van con dativo: {Viņam ir sieva}. {Viņai patīk skriet}.
+Cuatro. El lugar va en locativo: {restorānā}, {Rīgā}, {Dārza ielā}.
+Cinco. Tarea dos: busca la pista. La preposición decide el caso, y la palabra de tiempo decide el verbo: {notika}, {notiek}, {notiks}.
+Tu tarea, y hoy es más importante que nunca. Abre la lección del día veintisiete en la aplicación, toma papel y bolígrafo, y escribe a mano las tres descripciones y los titulares. Después cuenta las palabras. Decir las frases de memoria es la mitad del trabajo. La otra mitad es escribirlas sin faltas, y eso solo se entrena escribiendo.
+La próxima lección, el día veintiocho, es el repaso de la cuarta semana, con su quiz.
+Hasta la próxima.
+[1]

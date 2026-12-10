@@ -1,0 +1,243 @@
+@titulo Latvisky · Día 28 · Repaso de la semana 4
+# Guion de la audio-lección del día 28. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintiocho de Latvisky.
+Hoy no hay nada nuevo. Terminaste la cuarta semana, la última con gramática nueva: el futuro, los verbos como «poder» y «tener que», las comparaciones, los conectores y las órdenes. Y además, la primera parte del examen.
+Vamos a recorrer la semana día por día, con preguntas. Yo digo la frase en español, tú la dices en letón durante la pausa, y luego oyes la respuesta dos veces. Dilo siempre en voz alta. Si fallas mucho en algún día, ya sabes qué lección volver a escuchar.
+
+== Día veintidós: el futuro
+Empezamos por el día veintidós. El futuro se forma con el infinitivo: le quitas la te final, y añades los finales del futuro. Escúchalos una vez, con el verbo «trabajar».
+>>> Yo trabajaré, tú trabajarás, él trabajará. | es strādāšu, tu strādāsi, viņš strādās
+>>> Nosotros trabajaremos, ustedes trabajarán. | mēs strādāsim, jūs strādāsiet
+Y recuerda: en letón no existe «voy a estudiar». Se dice directamente «estudiaré». Ahora tú.
+? Mañana trabajaré ocho horas. | Rīt es strādāšu astoņas stundas.
+? Mañana iré a la playa. | Rīt es iešu uz pludmali.
+? Estudiaré letón. | Es mācīšos latviešu valodu.
+? Te llamaré esta noche. | Es tev piezvanīšu šovakar.
+? El próximo verano viajaremos a Letonia. | Nākamajā vasarā mēs ceļosim uz Latviju.
+? Mañana lloverá. | Rīt līs.
+? Compraré pan. | Es pirkšu maizi.
+? Descansaré. | Es atpūtīšos.
+? ¿Qué harás mañana? | Ko tu darīsi rīt?
+Y las palabras que anuncian el futuro.
+? Mañana. Pasado mañana. | rīt, parīt
+? La próxima semana. | nākamajā nedēļā
+? El próximo año. | nākamajā gadā
+
+== Ayer, hoy y mañana
+Ya tienes los tres tiempos. Vamos a decir la misma idea en presente, en pasado y en futuro. Primero con el verbo «ir».
+? Hoy voy al trabajo. | Šodien es eju uz darbu.
+? Ayer fui al trabajo. | Vakar es gāju uz darbu.
+? Mañana iré al trabajo. | Rīt es iešu uz darbu.
+Y ahora con el verbo «estar».
+? Hoy estoy en casa. | Šodien es esmu mājās.
+? Ayer estuve en casa. | Vakar es biju mājās.
+? Mañana estaré en casa. | Rīt es būšu mājās.
+
+== Día veintitrés: poder, saber y tener que
+Día veintitrés. Hay un verbo para «poder» de ser capaz, otro para «poder» de tener permiso, y otro para «saber hacer algo».
+? No puedo ir. | Es nevaru iet.
+? ¿Puedo entrar? | Vai es drīkstu ienākt?
+? Aquí no se puede fumar. | Šeit nedrīkst smēķēt.
+? Sé nadar. | Es māku peldēt.
+? Ella no sabe cocinar. | Viņa nemāk gatavot.
+? Necesito trabajar. | Man vajag strādāt.
+La obligación, «tener que», se forma de otra manera. La persona va en dativo, y al verbo se le pega delante {jā}.
+? Tengo que trabajar. | Man jāstrādā.
+? Tienes que estudiar más. | Tev jāmācās vairāk.
+? Él tiene que ir al médico. | Viņam jāiet pie ārsta.
+? El niño tiene que comer sopa. | Bērnam jāēd zupa.
+Y cuidado con la siguiente. Lo que hay que comprar, leer o comer va en su forma de diccionario, en nominativo.
+? Tengo que comprar pan. | Man jāpērk maize.
+? Tenemos que comprar pan. | Mums jāpērk maize.
+? Tienes que leer el libro. | Tev jālasa grāmata.
+Para el pasado y el futuro, solo añades «fue» o «será».
+? Tuve que trabajar. | Man bija jāstrādā.
+? Mañana tendré que trabajar. | Rīt man būs jāstrādā.
+
+== Día veinticuatro: comparar
+Día veinticuatro. Para decir «más», el adjetivo recibe un final nuevo. Para decir «el más», además se le pega {vis} delante. Escucha: grande, más grande, el más grande.
+> liels
+> lielāks
+> vislielākais
+El «que» de la comparación se dice de dos maneras: con {par} y acusativo, o con {nekā}.
+? Letonia es más pequeña que México. | Latvija ir mazāka par Meksiku.
+? El verano es más cálido que el invierno. | Vasara ir siltāka par ziemu.
+? Riga es más grande que Daugavpils. | Rīga ir lielāka nekā Daugavpils.
+? Riga es la ciudad más grande de Letonia. | Rīga ir vislielākā pilsēta Latvijā.
+? Es el mejor restaurante de la ciudad. | Tas ir vislabākais restorāns pilsētā.
+? Mejor. Aún mejor. | labāk, vēl labāk
+? Más frío. Más cálido. | aukstāks, siltāks
+
+== Día veinticuatro: el clima
+Del mismo día, el clima.
+? ¿Qué tiempo hace hoy? | Kāds laiks šodien?
+? Hoy hace calor y sol. | Šodien ir silts un saulains.
+? Hoy llueve. | Šodien līst.
+? Ayer nevó. | Vakar sniga.
+? Sopla el viento. | Pūš vējš.
+? En invierno, en Letonia hace mucho frío. | Ziemā Latvijā ir ļoti auksts.
+? La temperatura es de veintidós grados. | Temperatūra ir divdesmit divi grādi.
+
+== Día veinticinco: los conectores
+Día veinticinco. Los conectores unen dos ideas: «pero», «porque», «por eso», «si», «mientras».
+? Quiero, pero no puedo. | Es gribu, bet nevaru.
+? Estudio porque quiero el pasaporte. | Es mācos, jo gribu pasi.
+? Llovía, por eso nos quedamos en casa. | Bija lietus, tāpēc palikām mājās.
+? Si llueve, me quedaré en casa. | Ja būs lietus, palikšu mājās.
+? Mientras tú lees, yo preparo la cena. | Kamēr tu lasi, es gatavoju vakariņas.
+Dos frases más largas, del día veinticinco. Solo repítelas.
+>>> Pero si llueve, me quedaré en casa y leeré un libro. | Bet, ja līs, es palikšu mājās un lasīšu grāmatu.
+>>> Sin embargo, espero que haga calor. | Tomēr es ceru, ka būs silts!
+Y tres palabras para ordenar lo que cuentas.
+>>> Primero. Luego. Al final. | vispirms, tad, beidzot
+Y no confundas tres palabras cortas que suenan parecido. Repítelas.
+>>> Porque. | jo
+>>> Si, de condición. | ja
+>>> Sí, de afirmación. | jā
+
+== Día veintiséis: las órdenes y la cortesía
+Día veintiséis. La orden para «tú» es igual al presente. Para «usted», o para un grupo, lleva un final más.
+? ¡Lee!, a un amigo. | Lasi!
+? ¡Lea!, de usted. | Lasiet!
+? ¡Vaya!, de usted. | Ejiet!
+? Hable más despacio, por favor. | Lūdzu, runājiet lēnāk!
+? ¡Descansa!, a un amigo. | Atpūties!
+? Quisiera una sopa. | Es gribētu zupu.
+? ¿Hay una mesa libre? | Vai ir brīvs galds?
+? La cuenta, por favor. | Rēķinu, lūdzu!
+
+== Día veintisiete: la escritura del examen
+Y el día veintisiete: las frases fijas para describir a una persona. «Tener» y «gustar», con dativo. El lugar, en locativo.
+? Ella tiene marido y dos hijos. | Viņai ir vīrs un divi bērni.
+? Él trabaja en un restaurante. | Viņš strādā restorānā.
+? En su tiempo libre, a ella le gusta correr. | Brīvajā laikā viņai patīk skriet.
+? A él se le puede llamar por teléfono. | Viņam var zvanīt pa tālruni.
+
+== La semana, junta
+Ahora, frases que mezclan varios días. Son más largas: tómate tu tiempo.
+? Mañana tendré que trabajar. | Rīt man būs jāstrādā.
+? Si hace buen tiempo, iremos a la playa. | Ja būs labs laiks, mēs iesim uz pludmali.
+? No puedo ir, porque tengo que estudiar. | Es nevaru iet, jo man jāmācās.
+? El verano es más cálido que el invierno. | Vasara ir siltāka par ziemu.
+
+== Habla de ti
+Ahora vas a usar toda la semana para hablar de ti. Yo te digo qué contar, tú lo dices en letón en la pausa, y después oyes cómo lo diría Pedro.
+Di qué vas a hacer el próximo fin de semana: el sábado, y el domingo.
+[10]
+B> Sestdien es iešu uz tirgu, un svētdien es atpūtīšos.
+[1]
+Di qué harás si hace buen tiempo.
+[9]
+B> Ja būs labs laiks, es iešu uz parku ar draugiem.
+[1]
+Di dos cosas que tienes que hacer mañana.
+[9]
+B> Rīt man jāstrādā un jāpērk maize.
+[1]
+Di algo que tendrás que hacer la próxima semana.
+[9]
+B> Nākamajā nedēļā man būs jāiet pie ārsta.
+[1]
+Di algo que hoy no puedes hacer, y por qué.
+[10]
+B> Šodien es nevaru iet uz kino, jo man jāstrādā.
+[1]
+Di algo que sabes hacer bien.
+[8]
+B> Es māku labi gatavot.
+[1]
+Compara Riga con tu ciudad: cuál es más grande, o más pequeña.
+[9]
+B> Rīga ir mazāka par Mehiko.
+[1]
+Compara el clima de Letonia con el de tu país.
+[10]
+B> Latvijā klimats ir aukstāks nekā Meksikā.
+[1]
+Di cuál es, para ti, la ciudad más bonita.
+[8]
+B> Rīga ir visskaistākā pilsēta.
+[1]
+Y dale un consejo a un amigo que estudia letón. Usa una orden.
+[8]
+B> Mācies katru dienu un runā latviski!
+[1]
+Muy bien. En esas frases usaste el futuro, la condición, la obligación, la comparación y el imperativo.
+
+== El diálogo
+El diálogo de hoy junta toda la semana. Ana le pregunta a Pedro por sus planes para el próximo año. Antes de oírlo, cuatro expresiones nuevas.
+>>> Planes. | plāni
+>>> Presentaré el examen. | es kārtošu eksāmenu
+>>> Fácil. No es fácil. | viegls. Nav viegls.
+>>> Espero que sí. | Es ceru, ka jā.
+Ahora escucha el diálogo entero. Empieza Ana.
+[0.4]
+A> Kādi ir tavi plāni nākamajam gadam?
+B> Nākamajā gadā es kārtošu latviešu valodas eksāmenu.
+A> Kas tev būs jādara?
+B> Man būs daudz jāmācās, jo eksāmens nav viegls.
+A> Vai tu arī ceļosi?
+B> Jā. Ja man būs laiks, vasarā es braukšu uz Meksiku.
+A> Vai nākamais gads būs labāks nekā šis?
+B> Es ceru, ka būs vēl labāks!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Cuáles son tus planes para el próximo año? | Kādi ir tavi plāni nākamajam gadam?
+B>>> El próximo año presentaré el examen de letón. | Nākamajā gadā es kārtošu latviešu valodas eksāmenu.
+A>>> ¿Qué tendrás que hacer? | Kas tev būs jādara?
+B>>> Tendré que estudiar mucho, | Man būs daudz jāmācās,
+B>>> porque el examen no es fácil. | jo eksāmens nav viegls.
+A>>> ¿También viajarás? | Vai tu arī ceļosi?
+B>>> Sí. Si tengo tiempo, | Jā. Ja man būs laiks,
+B>>> en verano iré a México. | vasarā es braukšu uz Meksiku.
+A>>> ¿El próximo año será mejor que este? | Vai nākamais gads būs labāks nekā šis?
+B>>> ¡Espero que sea aún mejor! | Es ceru, ka būs vēl labāks!
+¿Te fijaste? En ocho frases hay futuro, obligación, un «porque», un «si» y dos comparaciones. Toda la semana en un minuto.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cuáles son tus planes para el próximo año?
+A> Kādi ir tavi plāni nākamajam gadam?
+[10]
+B> Nākamajā gadā es kārtošu latviešu valodas eksāmenu.
+[1]
+Segunda. ¿Qué tendrás que hacer?
+A> Kas tev būs jādara?
+[8]
+B> Man būs daudz jāmācās.
+[1]
+Tercera. ¿Viajarás en verano?
+A> Vai tu ceļosi vasarā?
+[8]
+B> Jā, vasarā es braukšu uz Meksiku.
+[1]
+Cuarta. ¿Qué harás mañana?
+A> Ko tu darīsi rīt?
+[9]
+B> Rīt es strādāšu, un vakarā es mācīšos latviešu valodu.
+[1]
+Quinta. ¿Tienes que trabajar mañana?
+A> Vai tev rīt jāstrādā?
+[8]
+B> Jā, rīt man jāstrādā.
+[1]
+Y la última. ¿Qué tiempo hará mañana?
+A> Kāds laiks būs rīt?
+[8]
+B> Rīt būs silts un saulains.
+[1]
+
+== Resumen
+Resumen de la cuarta semana.
+Uno. El futuro se forma sobre el infinitivo: {es strādāšu}, {es iešu}, {es būšu}.
+Dos. La obligación lleva la persona en dativo, y {jā} pegado al verbo: {Man jāstrādā}. Lo que hay que hacer va en nominativo: {Man jāpērk maize}.
+Tres. Para comparar: {lielāks}, {vislielākais}. Y «que» se dice {par}, o {nekā}.
+Cuatro. Los conectores: {jo} es «porque», {ja} es «si», y {tāpēc} es «por eso».
+Cinco. Las órdenes: {Lasi}, para un amigo, y {Lasiet}, de usted. Y para pedir con cortesía, {Es gribētu}.
+Seis. En la escritura del examen, seis frases fijas describen a una persona: {Viņai ir vīrs}. {Viņa strādā restorānā}.
+Tu tarea. En la aplicación tienes el quiz de la semana cuatro: son diez preguntas. Si aciertas siete o más, sigue adelante. Si no, repasa primero el día que más te costó.
+Y con esto se acabó la gramática nueva. Desde el día veintinueve entrenas las cuatro partes del examen, con su formato oficial. La próxima lección es la parte de escucha: anuncios, una conversación y diálogos cortos, con sus trampas.
+Hasta la próxima.
+[1]

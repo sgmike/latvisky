@@ -1,0 +1,244 @@
+@titulo Latvisky · Día 30 · Examen: la parte de lectura
+# Guion de la audio-lección del día 30. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta de Latvisky.
+Hoy toca la parte de lectura del examen. Y te lo digo con honestidad desde el principio: leer no se puede practicar de oído. La práctica de verdad está en la lección del día treinta de la aplicación, con dos series completas para hacer con los ojos, y con reloj.
+Entonces, ¿para qué sirve este audio? Para tres cosas. Para que conozcas el formato de memoria. Para que aprendas la estrategia. Y sobre todo, para que te suenen las palabras de los carteles, los horarios y los anuncios, que son las que deciden casi todas las respuestas.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso corto de la escucha. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? A las ocho y media. | pusdeviņos
+? A las doce. | divpadsmitos
+? No el sábado, sino el domingo. | nevis sestdien, bet svētdien
+? La entrada es gratis. | Ieeja ir bez maksas.
+
+== Cómo es la parte de lectura
+La parte de lectura se llama {Lasītprasme}. Dura treinta minutos, y se hace en computadora. Vale quince puntos, y necesitas nueve para aprobarla.
+Tiene tres tareas.
+En la tarea uno lees cuatro textos cortos: un anuncio, una nota, una invitación, un artículo breve. Cada texto tiene tres afirmaciones, y marcas la única correcta. Son cuatro puntos.
+En la tarea dos hay seis situaciones de personas, y ocho anuncios, que en letón se llaman {sludinājumi}. Eliges el anuncio que le sirve a cada persona. Son seis puntos.
+En la tarea tres hay un texto de unas cien palabras, con cinco huecos. Para cada hueco eliges la palabra correcta entre tres opciones. Son cinco puntos.
+
+== La estrategia
+La estrategia tiene cuatro pasos.
+Uno. Lee primero las afirmaciones, o la situación, y quédate con la palabra clave: un día, un precio, una persona, un lugar.
+Dos. Busca esa palabra, o su sinónimo, en el texto. No necesitas entender todas las palabras.
+Tres. Desconfía de la afirmación que copia el texto casi entero. Suele tener un detalle cambiado: el día, el precio, quién hace qué. La correcta suele decir lo mismo con otras palabras.
+Cuatro. Reparte el tiempo. Unos ocho minutos para la tarea uno, doce para la tarea dos, y ocho para la tarea tres. Te quedan dos para repasar.
+
+== Los sinónimos
+Como la respuesta correcta dice lo mismo con otras palabras, hay que conocer los sinónimos que más se repiten. En cada pareja, la primera forma suele estar en el texto, y la otra, en la afirmación.
+>>> Colega, de dos maneras. | kolēģis, darbabiedrs
+>>> Cerrado. No trabaja. | slēgts, nestrādā
+>>> Gratis, de tres maneras. | bez maksas, par brīvu, nav jāmaksā
+>>> Con descuento. Más barato. | ar atlaidi, lētāk
+>>> En los días laborables. De lunes a viernes. | darba dienās, no pirmdienas līdz piektdienai
+>>> Los sábados y los domingos. En fin de semana. | sestdienās un svētdienās, brīvdienās
+>>> Cada día. Sin días libres. | katru dienu, bez brīvdienām
+>>> Comprar, de dos maneras. | nopirkt, iegādāties
+>>> Al lado. No lejos de. | blakus, netālu no
+Ahora pruébalo. Un cartel dice esto:
+> Sestdienās un svētdienās slēgts.
+¿Cuál de estas dos afirmaciones dice lo mismo: la primera, o la segunda?
+> Veikals strādā bez brīvdienām.
+> Brīvdienās veikals nestrādā.
+[4]
+La segunda: «en fin de semana, la tienda no trabaja». La primera dice lo contrario: que trabaja sin días libres.
+Otro cartel:
+> Ieeja bez maksas.
+¿Cuál dice lo mismo: la primera, o la segunda?
+> Biļete maksā lētāk.
+> Par ieeju nav jāmaksā.
+[4]
+La segunda: «por la entrada no hay que pagar». La primera dice que el boleto cuesta más barato, y eso sería un descuento.
+
+== Las palabras que abren un anuncio
+La primera palabra de un anuncio te dice casi todo. Repite.
+>>> Se alquila una habitación en el centro de Riga. | Izīrē istabu Rīgas centrā.
+Ese anuncio lo escribe el dueño. Si lo escribe la persona que busca casa, la palabra cambia.
+>>> Busco un apartamento para alquilar. | Īrēšu dzīvokli.
+>>> Se vende una bicicleta usada. | Pārdod lietotu velosipēdu.
+>>> Se compran libros viejos y estampillas. | Pērk vecas grāmatas un pastmarkas.
+>>> Un estudiante busca trabajo por las tardes. | Students meklē darbu vakaros.
+>>> La tienda busca un vendedor. | Veikals aicina darbā pārdevēju.
+>>> La escuela ofrece cursos de letón. | Skola piedāvā latviešu valodas kursus.
+Y las frases de los horarios y de los precios.
+>>> El calzado de invierno tiene veinte por ciento de descuento. | Ziemas apaviem ir divdesmit procentu atlaide.
+>>> La entrada al museo es gratis. | Ieeja muzejā ir bez maksas.
+>>> Horario: de nueve a seis. | Darba laiks: no deviņiem līdz sešiem.
+>>> Los domingos la tienda está cerrada. | Svētdienās veikals ir slēgts.
+>>> Uno se puede inscribir hasta el viernes. | Pieteikties var līdz piektdienai.
+Ahora tú. Seis palabras que abren un anuncio.
+? Se alquila. | izīrē
+? Se vende. | pārdod
+? Se compra. | pērk
+? Busca. | meklē
+? Ofrece. | piedāvā
+? Ofrece empleo. | aicina darbā
+
+== Más palabras de los anuncios
+Estas palabras aparecen en los anuncios de la lección, y en muchos anuncios reales.
+>>> Usado. | lietots
+>>> En buen estado. | labā stāvoklī
+>>> El precio. Incluido en el precio. | cena. Iekļauts cenā.
+>>> Alquiler de bicicletas. | velosipēdu noma
+>>> Se regala. | atdod bez maksas
+>>> Taller de calzado. | apavu darbnīca
+>>> Reparamos zapatos y botas. | Labojam kurpes un zābakus.
+>>> Peluquería. | frizētava
+>>> Niñera. | aukle
+>>> Jardín de niños. | bērnudārzs
+>>> Trabajo por turnos. | darbs maiņās
+>>> La experiencia no es obligatoria. | Darba pieredze nav obligāta.
+>>> Sueldo. | alga
+>>> Hay lugares libres. | Ir brīvas vietas.
+
+== Tarea uno, de oído: un anuncio
+Vamos a hacer la tarea uno de oído, con tres textos de la lección, un poco recortados. Oyes cada frase despacio, y luego a velocidad normal. Después te digo las afirmaciones, y tú decides si son verdaderas o falsas. Recuerda que en el examen solo una de las tres es correcta.
+El primer texto es el anuncio de una cafetería. Tres expresiones que necesitas.
+>>> El almuerzo del día. | dienas pusdienas
+>>> El segundo plato. | otrais ēdiens
+>>> Música en vivo. | dzīvā mūzika
+Escucha el anuncio.
+>> Darba dienās piedāvājam dienas pusdienas: zupa, otrais ēdiens un dzēriens.
+>> Piektdienās un sestdienās pie mums skan dzīvā mūzika.
+>> Darba laiks: no pirmdienas līdz sestdienai, no deviņiem līdz desmitiem vakarā.
+>> Svētdienās slēgts.
+Primera afirmación. El almuerzo del día también se puede comer los sábados. ¿Verdadero, o falso?
+[4]
+Falso. El almuerzo del día es solo en los días laborables: {darba dienās}.
+Segunda. Los domingos la cafetería no trabaja. ¿Verdadero, o falso?
+[4]
+Verdadero. El anuncio dice {slēgts}, y la afirmación diría {nestrādā}. Es el mismo dato, con otra palabra.
+Tercera. La música en vivo se puede escuchar todas las noches. ¿Verdadero, o falso?
+[4]
+Falso. Solo los viernes y los sábados.
+
+== Tarea uno, de oído: una nota
+El segundo texto es una nota de trabajo. Inga le escribe a su compañera Marta. Dos palabras nuevas.
+>>> Viaje de trabajo. Estaré en un viaje de trabajo. | komandējums. Es būšu komandējumā.
+>>> Reunión, o cita. | tikšanās
+Escucha la nota.
+>> Rīt, otrdien, es būšu komandējumā Liepājā un birojā nebūšu.
+>> Lūdzu, piezvani mūsu klientam un pasaki, ka tikšanās būs nevis trešdien, bet ceturtdien pulksten desmitos.
+>> Ja būs jautājumi, uzraksti man e-pastu. Zvanīt es nevarēšu.
+Primera afirmación. Inga le pide a Marta que viaje a otra ciudad. ¿Verdadero, o falso?
+[4]
+Falso. La que viaja es Inga.
+Segunda. Marta puede llamar a Inga si tiene preguntas. ¿Verdadero, o falso?
+[4]
+Falso. Tiene que escribirle un correo: {uzraksti man e-pastu}. Inga no podrá contestar llamadas.
+Tercera. La reunión con el cliente será el jueves. ¿Verdadero, o falso?
+[4]
+Verdadero. Es la señal que ya conoces: no el miércoles, sino el jueves. {Nevis trešdien, bet ceturtdien}.
+
+== Tarea uno, de oído: un mensaje
+El tercer texto es un mensaje entre amigos. Karlis le escribe a Edgars, que juega con él en un equipo. Cuatro palabras nuevas.
+>>> Por desgracia. | diemžēl
+>>> Vestidor. En el vestidor. | ģērbtuve, ģērbtuvē
+>>> Partido, o juego. | spēle
+>>> Seguro, sin falta. | noteikti
+Escucha el mensaje.
+>> Diemžēl šovakar es nevarēšu atnākt uz treniņu, jo man jāpaliek darbā līdz astoņiem.
+>> Mana sporta soma palika zālē, ģērbtuvē. Paņem to, lūdzu, līdzi!
+>> Sestdien uz spēli es noteikti atnākšu!
+Primera afirmación. Karlis no va al entrenamiento porque está enfermo. ¿Verdadero, o falso?
+[4]
+Falso. No va porque tiene que quedarse en el trabajo hasta las ocho: {man jāpaliek darbā}.
+Segunda. Karlis le pide a Edgars que se lleve su bolsa. ¿Verdadero, o falso?
+[4]
+Verdadero. Dijo: {Paņem to, lūdzu, līdzi}. «Llévatela, por favor».
+Tercera. El sábado, Karlis no podrá jugar. ¿Verdadero, o falso?
+[4]
+Falso. Al partido del sábado irá sin falta.
+
+== Tarea dos, de oído: casas
+Ahora la tarea dos: qué anuncio le sirve a cada persona. En la situación, busca dos cosas: qué necesita la persona, y con qué condición. El anuncio trampa cumple lo primero, pero no lo segundo.
+Escucha tres anuncios de casas.
+Anuncio uno.
+>> Izīrē istabu studentam vai studentei Rīgas centrā, netālu no universitātes. Simt astoņdesmit eiro mēnesī.
+Anuncio dos.
+>> Izīrē divistabu dzīvokli Jūrmalā, piecas minūtes no jūras. Tikai vasaras sezonā.
+Anuncio tres.
+>> Pārdod trīsistabu dzīvokli Rīgā, Purvciemā. Ir lifts un balkons.
+Primera situación. Mairis va a estudiar en Riga desde septiembre, y busca un lugar barato para vivir. ¿Qué anuncio le sirve: el uno, el dos, o el tres?
+[5]
+El uno. Estudiante, barato y en Riga: una habitación para alquilar, {izīrē istabu studentam}.
+Segunda situación. Una familia con tres hijos vive de alquiler, pero quiere comprar su propio apartamento en la capital. ¿Qué anuncio le sirve?
+[5]
+El tres. Ellos quieren comprar, así que buscan un anuncio que empiece con «se vende»: {pārdod}.
+Tercera situación. Ingrida y su marido quieren descansar junto al mar en julio, y buscan un apartamento por un mes. ¿Qué anuncio les sirve?
+[5]
+El dos. A cinco minutos del mar, y solo en la temporada de verano: {vasaras sezonā}.
+
+== Tarea dos, de oído: servicios
+Otros tres anuncios, ahora de servicios.
+Anuncio uno.
+>> Apavu darbnīca tirgus laukumā. Ātri un lēti labojam kurpes, zābakus un somas.
+Anuncio dos.
+>> Apavu veikals Solis. Ziemas zābakiem četrdesmit procentu atlaide līdz mēneša beigām!
+Anuncio tres.
+>> Frizētava Stils. Matu griešana un krāsošana sievietēm, vīriešiem un bērniem. Strādājam arī svētdienās.
+Primera situación. A Valdis se le rompieron las botas de invierno. No quiere comprar otras, porque estas son casi nuevas y muy cómodas. ¿Qué anuncio le sirve: el uno, el dos, o el tres?
+[5]
+El uno, el taller de calzado. No quiere comprar, quiere reparar: {labojam zābakus}.
+Segunda situación. Aigars busca botas calientes para el invierno, pero no quiere pagar el precio completo. ¿Qué anuncio le sirve?
+[5]
+El dos, la tienda de calzado. No pagar el precio completo significa descuento: {atlaide}.
+Tercera situación. Sandra va el sábado a la boda de una amiga. Quiere un peinado bonito, y también teñirse el pelo. ¿Qué anuncio le sirve?
+[5]
+El tres, la peluquería. Corte y tinte de pelo: {matu griešana un krāsošana}.
+
+== Tarea tres, de oído: los huecos
+En la tarea tres no se comprueba si entiendes el texto, sino la gramática y el vocabulario: la preposición, el caso, la forma del verbo. Antes de mirar las opciones, lee la frase entera, y fíjate en qué hay justo antes y justo después del hueco.
+Vamos a hacer cinco huecos de oído. Yo te digo la frase en español y las tres opciones, y tú eliges en la pausa.
+Primer hueco. «Cada mañana va al trabajo en tren». Delante de {vilcienu}, ¿qué va: {uz}, {ar}, o {no}?
+[4]
+>> ar vilcienu
+El medio de transporte lleva {ar}, con acusativo.
+Segundo. «En el camino lee las noticias, o escucha música». Para ese «o», ¿qué va: {jo}, {bet}, o {vai}?
+[4]
+>> lasa ziņas vai klausās mūziku
+La primera opción significa «porque», y la segunda, «pero».
+Tercero. «A Karlis le gusta su trabajo». La frase empieza con el nombre en dativo: {Kārlim}. ¿Qué verbo va: {patīk}, {garšo}, o {grib}?
+[4]
+>> Kārlim patīk viņa darbs.
+El segundo verbo solo se usa con la comida. Y el tercero, «quiere», pediría el nombre en su forma normal.
+Cuarto. «Los lunes, ellos descansan en casa». Después de {viņi}, ¿qué forma va: {atpūšos}, {atpūsties}, o {atpūšas}?
+[4]
+>> viņi atpūšas mājās
+La primera forma es «yo descanso», y la segunda es el infinitivo.
+Quinto. «Van al campo, a casa de los padres de Linda». Después de {pie Lindas}, ¿qué forma va: {vecāki}, {vecākiem}, o {vecākus}?
+[4]
+>> pie Lindas vecākiem
+En plural, todas las preposiciones piden dativo.
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Se alquila una habitación. | Izīrē istabu.
+? Se vende una bicicleta usada. | Pārdod lietotu velosipēdu.
+? Los domingos la tienda está cerrada. | Svētdienās veikals ir slēgts.
+? La entrada es gratis. | Ieeja ir bez maksas.
+? En los días laborables. | darba dienās
+? En fin de semana. | brīvdienās
+? Con descuento. | ar atlaidi
+? Horario: de nueve a seis. | Darba laiks: no deviņiem līdz sešiem.
+Y una pregunta para el oído. ¿Quién escribió este anuncio: el dueño de un apartamento, o una persona que busca apartamento?
+> Īrēšu dzīvokli.
+[3.5]
+Una persona que busca. El dueño escribiría:
+>> Izīrē dzīvokli.
+
+== Resumen
+Resumen del día treinta.
+Uno. La lectura dura treinta minutos, tiene tres tareas, y se aprueba con nueve puntos de quince.
+Dos. Lee primero las afirmaciones, y busca en el texto la palabra clave, o su sinónimo.
+Tres. Los sinónimos que más se repiten: {slēgts} y {nestrādā}. {Bez maksas} y {par brīvu}. {Ar atlaidi} y {lētāk}.
+Cuatro. La primera palabra del anuncio lo dice casi todo: {izīrē}, {pārdod}, {pērk}, {meklē}, {piedāvā}.
+Cinco. En el texto con huecos, mira lo que hay justo antes y justo después. Casi siempre es una preposición, un caso, o la forma de un verbo.
+Tu tarea. Lo de hoy fue solo la preparación. Abre la lección del día treinta en la aplicación, y haz las dos series completas leyendo, con reloj: treinta minutos por serie como máximo. Apunta tus aciertos sobre quince. Con nueve apruebas, y con doce vas con margen.
+En la próxima lección, el día treinta y uno, volvemos a la escritura, con la tarea tres: un texto corto, como un correo a un amigo o una invitación, siguiendo cinco puntos.
+Hasta la próxima.
+[1]

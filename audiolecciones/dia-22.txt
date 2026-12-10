@@ -55,12 +55,9 @@ Escribir.
 Ver.
 > redzēt
 >>> Yo veré. | es redzēšu
-Poder.
+Y poder.
 > varēt
 >>> Yo podré. | es varēšu
-Y querer.
-> gribēt
->>> Yo querré. | es gribēšu
 
 == Los verbos cortos
 Los verbos cortos e irregulares, en futuro, se portan bien. También salen del infinitivo, y no del presente.
@@ -160,11 +157,9 @@ Ahora, frases completas. Oirás el español, luego el letón despacio, y luego a
 
 == Planes y vacaciones
 Ahora, el vocabulario de los viajes.
->>> Plan. | plāns
 >>> Días libres, o fin de semana. | brīvdienas
 >>> Vacaciones del trabajo. | atvaļinājums
 >>> Viaje. | ceļojums
->>> Equipaje. | bagāža
 >>> Pasaporte. | pase
 >>> Boleto. | biļete
 >>> Hotel. | viesnīca
@@ -173,7 +168,6 @@ Ahora, el vocabulario de los viajes.
 >>> Volar. | lidot
 >>> Playa. | pludmale
 >>> Mar. | jūra
->>> Montañas. | kalni
 >>> Campo. | lauki
 >>> Mañana volaré a Riga. | Rīt es lidošu uz Rīgu.
 >>> El próximo mes reservaremos el hotel. | Nākamajā mēnesī mēs rezervēsim viesnīcu.

@@ -88,14 +88,12 @@ En pasado y en futuro, solo cambia esa palabra.
 >>> Necesité trabajar. | Man vajadzēja strādāt.
 >>> Necesitarás medicinas. | Tev vajadzēs zāles.
 
-== Practica los cinco verbos
+== Practica los verbos
 Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
 ? Puedo hablar letón. | Es varu runāt latviski.
 ? ¿Puedes ayudarme? | Vai tu vari man palīdzēt?
-? No puedo. | Es nevaru.
 ? Pides permiso: ¿puedo entrar? | Vai es drīkstu ienākt?
 ? Aquí no se permite fumar. | Šeit nedrīkst smēķēt.
-? Quiero comer. | Es gribu ēst.
 ? Sé nadar. | Es māku peldēt.
 ? Necesito trabajar. | Man vajag strādāt.
 
@@ -119,9 +117,6 @@ Lo mejor es que el verbo no cambia nunca. Solo cambia la persona, en dativo. Esc
 
 == Más verbos con «tengo que»
 De cada verbo oirás primero la forma de «él», y luego una frase con «tener que».
-Leer.
-> lasa
->>> Tienes que leer. | Tev jālasa.
 Ir.
 > iet
 >>> Él tiene que ir al médico. | Viņam jāiet pie ārsta.
@@ -174,10 +169,6 @@ Fíjate: «todos los días» no cambia, porque dice cuándo. No es la cosa.
 > Tu mācies vairāk.
 [5]
 >> Tev jāmācās vairāk.
-«Vamos a casa».
-> Mēs ejam mājās.
-[5]
->> Mums jāiet mājās.
 «Ellos compran pan».
 > Viņi pērk maizi.
 [5]
@@ -228,22 +219,17 @@ A> Kas tev šodien jādara?
 [10]
 B> Man jāstrādā līdz sešiem, un pēc tam man jāpērk maize un piens.
 [1]
-Segunda. ¿Qué tienes que hacer mañana?
-A> Kas tev jādara rīt?
-[9]
-B> Rīt man jāiet pie ārsta.
-[1]
-Tercera. ¿Puedes ir al cine esta noche?
+Segunda. ¿Puedes ir al cine esta noche?
 A> Vai tu vari šovakar iet uz kino?
 [8]
 B> Diemžēl nevaru. Man jāmācās latviešu valoda.
 [1]
-Cuarta. ¿Sabes nadar?
+Tercera. ¿Sabes nadar?
 A> Vai tu māki peldēt?
 [6]
 B> Jā, es māku peldēt.
 [1]
-Quinta. ¿Qué quieres hacer el fin de semana?
+Cuarta. ¿Qué quieres hacer el fin de semana?
 A> Ko tu gribi darīt brīvdienās?
 [8]
 B> Brīvdienās es gribu atpūsties.
@@ -258,7 +244,6 @@ B> Nē, rīt man nav jāstrādā.
 Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
 ? Puedo hablar letón. | Es varu runāt latviski.
 ? Pides permiso: ¿puedo entrar? | Vai es drīkstu ienākt?
-? Sé nadar. | Es māku peldēt.
 ? Necesito trabajar. | Man vajag strādāt.
 ? Tengo que trabajar mañana. | Man jāstrādā rīt.
 ? Tienes que estudiar más. | Tev jāmācās vairāk.

@@ -159,7 +159,7 @@ Cualquier tabla Markdown cuya **primera cabecera sea `Letón`** se vuelve intera
 
 ## Audio-lecciones
 
-Cada audio-lección es un MP3 largo (20–30 min) que explica una lección en español, pensado para escucharse sin pantalla. Sale de un guion de texto, `audiolecciones/dia-NN.txt`:
+Cada audio-lección es un MP3 largo (20–35 min) que explica una lección en español, pensado para escucharse sin pantalla. Sale de un guion de texto, `audiolecciones/dia-NN.txt`:
 
 ```bash
 python3 tools/build-audiolesson.py                          # regenera todos los MP3

@@ -1,0 +1,236 @@
+@titulo Latvisky · Día 25 · Conectores: porque, pero, si, cuando
+# Guion de la audio-lección del día 25. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veinticinco de Latvisky.
+Hasta ahora has hablado en frases sueltas. Hoy vas a aprender las palabras pequeñas que las unen: y, pero, porque, por eso, si, cuando.
+Son pocas y cortas, pero lo cambian todo. Con ellas, tus respuestas en el examen van a sonar completas, porque podrás dar razones y poner condiciones.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de ayer. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Mejor, en masculino. | labāks
+? El mejor. | vislabākais
+? Peor, en masculino. | sliktāks
+? Soy más alto que tú. | Es esmu garāks par tevi.
+? Hoy hace más frío que ayer. | Šodien ir aukstāks nekā vakar.
+
+== Sumar y contrastar
+Empezamos con los más fáciles. Funcionan igual que en español: no cambian nada en la frase.
+«Y».
+> un
+>>> Leo y escribo. | Es lasu un rakstu.
+«Pero».
+> bet
+>>> Quiero, pero no puedo. | Es gribu, bet nevaru.
+«O».
+> vai
+>>> ¿Té o café? | Tēja vai kafija?
+Esta palabra ya la conoces: es la misma que abre las preguntas de sí o no.
+«También».
+> arī
+>>> Yo también trabajo. | Es arī strādāju.
+«Sin embargo».
+> tomēr
+>>> Estoy cansado; sin embargo, trabajo. | Es esmu noguris, tomēr strādāju.
+Si eres mujer, cambia la palabra «cansada».
+>>> Estoy cansada; sin embargo, trabajo. | Es esmu nogurusi, tomēr strādāju.
+Un aviso. «Y» solo suma. Para contraponer dos ideas, usa «pero».
+
+== Porque y por eso
+Ahora, los dos más importantes para el examen: los que explican las razones.
+«Porque». Da la causa.
+> jo
+>>> Estudio porque quiero el pasaporte. | Es mācos, jo gribu pasi.
+>>> No trabajo porque estoy enfermo. | Es nestrādāju, jo esmu slims.
+«Por eso». Da la consecuencia.
+> tāpēc
+>>> Llovió, por eso nos quedamos en casa. | Bija lietus, tāpēc palikām mājās.
+Compara los dos con la misma idea. «Estoy cansado porque trabajo mucho».
+>> Es esmu noguris, jo daudz strādāju.
+«Trabajo mucho, por eso estoy cansado».
+>> Es daudz strādāju, tāpēc esmu noguris.
+Hay otra forma de decir «porque», un poco más formal. Ya la oíste como respuesta a la pregunta «¿por qué?».
+> tāpēc ka
+>>> Estoy cansado porque trabajo mucho. | Es esmu noguris, tāpēc ka daudz strādāju.
+Y una palabra más, solo para reconocerla: «para», o «para que».
+> lai
+>>> Estudio para hablar letón. | Es mācos, lai runātu latviski.
+
+== Si y cuando
+«Si», para poner una condición.
+> ja
+>>> Si hace calor, iremos a la playa. | Ja būs silts, iesim uz pludmali.
+Atención. En español decimos «si hace calor», en presente. En letón, las dos partes van en futuro: «si hará calor, iremos».
+>>> Si llueve, me quedaré en casa. | Ja līs, es palikšu mājās.
+>>> Si tengo tiempo, llamaré a mi mamá. | Ja man būs laiks, es piezvanīšu mammai.
+«Cuando».
+> kad
+>>> Cuando era pequeño, vivía en México. | Kad biju mazs, dzīvoju Meksikā.
+Si eres mujer:
+>>> Cuando era pequeña, vivía en México. | Kad biju maza, dzīvoju Meksikā.
+>>> Cuando hace sol, todo es bonito. | Kad ir saulains, viss ir skaisti.
+«Mientras».
+> kamēr
+>>> Mientras tú lees, yo preparo la cena. | Kamēr tu lasi, es gatavoju vakariņas.
+
+== Tres palabras que se parecen
+Cuidado con tres palabras muy cortas, que suenan parecido.
+«Porque», con o.
+>> jo
+«Si», de condición, con una a corta.
+>> ja
+Y «sí», para afirmar, con una a larga.
+>> jā
+Ahora, dos frases casi iguales. La primera: «me quedaré en casa si llueve».
+>> Es palikšu mājās, ja līs.
+La segunda: «me quedaré en casa porque llueve».
+>> Es palikšu mājās, jo līst.
+Y un consejo para cuando escribas. Delante de «porque», «si», «cuando» y «mientras», en letón siempre va una coma.
+
+== Ordenar las ideas
+Unas palabras más, para ordenar lo que cuentas.
+>>> Primero. | vispirms
+>>> Entonces, o luego. | tad
+>>> Después. | pēc tam
+>>> Finalmente. | beidzot
+>>> Por ejemplo. | piemēram
+>>> Aunque. | kaut gan
+>>> Primero desayuno, luego voy al trabajo. | Vispirms es brokastoju, tad eju uz darbu.
+
+== Une las frases
+Ahora te toca a ti. Vas a oír dos frases cortas, y tú las unes con el conector que yo te diga.
+Une estas dos con «porque».
+> Es esmu noguris. Es daudz strādāju.
+[6]
+>> Es esmu noguris, jo daudz strādāju.
+Ahora, con «por eso».
+> Bija lietus. Mēs palikām mājās.
+[6]
+>> Bija lietus, tāpēc mēs palikām mājās.
+Con «pero».
+> Es gribu kafiju. Man nav laika.
+[6]
+>> Es gribu kafiju, bet man nav laika.
+Con «si». Empieza la frase con el conector.
+> Rīt būs silts. Iesim uz pludmali.
+[6]
+>> Ja rīt būs silts, iesim uz pludmali.
+Y con «mientras», en medio de las dos.
+> Es lasu grāmatu. Tu skaties televizoru.
+[6]
+>> Es lasu grāmatu, kamēr tu skaties televizoru.
+
+== Practica los conectores
+Ahora, del español al letón.
+? Quiero, pero no puedo. | Es gribu, bet nevaru.
+? ¿Té o café? | Tēja vai kafija?
+? Yo también trabajo. | Es arī strādāju.
+? Estudio porque quiero el pasaporte. | Es mācos, jo gribu pasi.
+? Si llueve, me quedaré en casa. | Ja līs, es palikšu mājās.
+? Cuando era pequeño, vivía en México. | Kad biju mazs, dzīvoju Meksikā.
+
+== Dar razones
+En el examen, una respuesta de una sola frase vale poco. Lo que cuenta es enlazar ideas. Escucha dos modelos, parte por parte, y repite.
+Primero, Ana cuenta su día.
+A>>> Hoy estoy muy cansada, | Šodien esmu ļoti nogurusi,
+A>>> porque ayer trabajé diez horas. | jo vakar strādāju desmit stundas.
+A>>> Por eso, esta noche me iré a dormir temprano. | Tāpēc šovakar es agri iešu gulēt.
+A>>> Pero mañana tengo que levantarme a las siete, | Bet rīt man jāceļas septiņos,
+A>>> porque tengo una conversación con el jefe. | jo man ir saruna ar šefu.
+Ahora, Pedro explica por qué estudia letón.
+B>>> Estudio letón, | Es mācos latviešu valodu,
+B>>> porque vivo en Letonia y quiero hablar con la gente. | jo dzīvoju Latvijā un gribu runāt ar cilvēkiem.
+B>>> Mi esposa es letona, | Mana sieva ir latviete,
+B>>> por eso en casa hablamos letón a menudo. | tāpēc mājās mēs bieži runājam latviski.
+B>>> El letón es difícil, pero muy bonito. | Latviešu valoda ir grūta, bet ļoti skaista.
+B>>> Si apruebo el examen, estaré muy contento. | Ja es nokārtošu eksāmenu, es būšu ļoti priecīgs.
+B>>> Por eso estudio todos los días. | Tāpēc es mācos katru dienu.
+
+== El diálogo
+En el diálogo de hoy, Ana le hace preguntas a Pedro, y él nunca responde con una frase suelta: siempre enlaza dos ideas. Antes de oírlo, unas expresiones nuevas.
+>>> Entender a la gente. | saprast cilvēkus
+>>> La gramática es difícil. | Gramatika ir grūta.
+>>> Me quedaré en casa. | Es palikšu mājās.
+>>> Me gusta más. | Man labāk patīk.
+Ahora escucha el diálogo entero.
+[0.4]
+A> Kāpēc tu mācies latviešu valodu?
+B> Es mācos, jo dzīvoju Rīgā un gribu saprast cilvēkus.
+A> Vai latviešu valoda ir grūta?
+B> Jā, gramatika ir grūta, bet valoda man ļoti patīk.
+A> Ko tu darīsi, ja rīt līs?
+B> Ja līs, es palikšu mājās un mācīšos. Ja būs saulains, iešu uz parku.
+A> Kas tev patīk labāk, vasara vai ziema?
+B> Man labāk patīk vasara, jo ir silts. Tomēr ziema arī ir skaista.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Por qué estudias letón? | Kāpēc tu mācies latviešu valodu?
+B>>> Estudio porque vivo en Riga, | Es mācos, jo dzīvoju Rīgā
+B>>> y quiero entender a la gente. | un gribu saprast cilvēkus.
+A>>> ¿Es difícil el letón? | Vai latviešu valoda ir grūta?
+B>>> Sí, la gramática es difícil, | Jā, gramatika ir grūta,
+B>>> pero el idioma me gusta mucho. | bet valoda man ļoti patīk.
+A>>> ¿Qué harás si mañana llueve? | Ko tu darīsi, ja rīt līs?
+B>>> Si llueve, me quedaré en casa y estudiaré. | Ja līs, es palikšu mājās un mācīšos.
+B>>> Si hace sol, iré al parque. | Ja būs saulains, iešu uz parku.
+A>>> ¿Qué te gusta más, el verano o el invierno? | Kas tev patīk labāk, vasara vai ziema?
+B>>> Me gusta más el verano, porque hace calor. | Man labāk patīk vasara, jo ir silts.
+B>>> Sin embargo, el invierno también es bonito. | Tomēr ziema arī ir skaista.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, y enlaza siempre dos ideas. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Por qué estudias letón?
+A> Kāpēc tu mācies latviešu valodu?
+[11]
+B> Es mācos, jo dzīvoju Rīgā un gribu saprast cilvēkus.
+[1]
+Segunda. ¿Es difícil el letón?
+A> Vai latviešu valoda ir grūta?
+[9]
+B> Jā, gramatika ir grūta, bet valoda man ļoti patīk.
+[1]
+Tercera. ¿Qué harás si mañana llueve?
+A> Ko tu darīsi, ja rīt līs?
+[9]
+B> Ja līs, es palikšu mājās un skatīšos filmu.
+[1]
+Cuarta. ¿Qué harás si hace buen tiempo?
+A> Ko tu darīsi, ja būs labs laiks?
+[9]
+B> Ja būs labs laiks, es braukšu uz jūru.
+[1]
+Y la última. ¿Qué te gusta más, el verano o el invierno?
+A> Kas tev patīk labāk, vasara vai ziema?
+[10]
+B> Man labāk patīk vasara, jo ir silts.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Quiero café, pero no tengo tiempo. | Es gribu kafiju, bet man nav laika.
+? Estudio porque quiero el pasaporte. | Es mācos, jo gribu pasi.
+? Llovió, por eso nos quedamos en casa. | Bija lietus, tāpēc palikām mājās.
+? Estoy cansado; sin embargo, trabajo. | Es esmu noguris, tomēr strādāju.
+? Si mañana hace frío, me quedaré en casa. | Ja rīt būs auksts, palikšu mājās.
+? Si hace calor, iremos a la playa. | Ja būs silts, iesim uz pludmali.
+? Cuando era pequeño, vivía en México. | Kad biju mazs, dzīvoju Meksikā.
+? Mientras tú lees, yo preparo la cena. | Kamēr tu lasi, es gatavoju vakariņas.
+? Primero desayuno, luego voy al trabajo. | Vispirms es brokastoju, tad eju uz darbu.
+Y una pregunta de oído. Escucha la frase, y decide si la persona da una razón, o pone una condición.
+> Es nestrādāju, jo esmu slims.
+[5]
+Da una razón. Dice: «no trabajo porque estoy enfermo».
+
+== Resumen
+Resumen del día veinticinco.
+Uno. Para sumar y contrastar: {un}, {bet}, {vai}, {arī}, {tomēr}.
+Dos. «Porque» da la causa: {Es mācos, jo gribu pasi}. «Por eso» da la consecuencia: {Bija lietus, tāpēc palikām mājās}.
+Tres. «Si» pone una condición, y las dos partes van en futuro: {Ja līs, es palikšu mājās}.
+Cuatro. «Cuando» y «mientras»: {kad}, {kamēr}.
+Cinco. No confundas «porque», «si» y «sí»: {jo}, {ja}, {jā}.
+Seis. Al escribir, pon siempre una coma delante de estos conectores.
+Tu tarea. Explica en voz alta por qué estudias letón, en tres frases: una con «porque», una con «por eso» y una con «pero». Y después, di dos planes para el fin de semana que empiecen con «si».
+En la próxima lección, el día veintiséis, aprenderás a dar órdenes y a pedir las cosas con cortesía. Y vas a practicar dos situaciones muy útiles: el restaurante y el hotel.
+Hasta la próxima.
+[1]

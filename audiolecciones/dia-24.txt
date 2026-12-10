@@ -1,0 +1,240 @@
+@titulo Latvisky · Día 24 · Comparar, y hablar del clima
+# Guion de la audio-lección del día 24. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veinticuatro de Latvisky.
+Hoy vas a aprender a comparar: más grande, más barato, mejor, el mejor de todos. Y después, a hablar del clima y de las estaciones, un tema que a los letones les encanta.
+Una buena noticia para empezar: en letón, comparar es muy regular. Ni siquiera «mejor» y «peor» son irregulares.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de ayer. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Puedo hablar letón. | Es varu runāt latviski.
+? Sé nadar. | Es māku peldēt.
+? Tengo que trabajar. | Man jāstrādā.
+? Tengo que leer el libro. | Man jālasa grāmata.
+? Tenemos que comprar pan. | Mums jāpērk maize.
+
+== Más grande, más pequeño
+Para decir «más grande», el letón no usa una palabra aparte, como el español. Cambia el final del adjetivo. En masculino, termina en «aks», con la a larga. En femenino, en «aka».
+«Grande» y «más grande», en masculino.
+>> liels, lielāks
+Y en femenino.
+>> liela, lielāka
+Ahora, más adjetivos. Oirás primero el normal, y luego el comparativo.
+>>> Pequeño, más pequeño. | mazs, mazāks
+>>> Alto o largo, más alto. | garš, garāks
+>>> Viejo, más viejo. | vecs, vecāks
+>>> Joven, más joven. | jauns, jaunāks
+>>> Bonito, más bonito. | skaists, skaistāks
+>>> Rápido, más rápido. | ātrs, ātrāks
+>>> Caro, más caro. | dārgs, dārgāks
+>>> Barato, más barato. | lēts, lētāks
+>>> Frío, más frío. | auksts, aukstāks
+>>> Cálido, más cálido. | silts, siltāks
+Y ahora, tres en femenino.
+>>> Más pequeña. | mazāka
+>>> Más bonita. | skaistāka
+>>> Más cara. | dārgāka
+
+== Mejor, peor, más, menos
+En español, «bueno» se convierte en «mejor», y «malo» en «peor». En letón, los dos son completamente regulares.
+>>> Bueno, mejor. | labs, labāks
+>>> Malo, peor. | slikts, sliktāks
+Cuando «mejor» acompaña a un verbo, como en «hablo mejor», se usa una forma más corta, sin la ese final.
+>>> Bien, mejor. | labi, labāk
+>>> Aún mejor. | vēl labāk
+>>> Poco, menos. | maz, mazāk
+Y el único irregular de verdad: «mucho» y «más».
+>>> Mucho, más. | daudz, vairāk
+
+== Más que
+Para decir «más grande que», se usa la palabrita {par}, y después el acusativo.
+>>> Soy más alto que tú. | Es esmu garāks par tevi.
+Si eres mujer, cambia el final del adjetivo.
+>>> Soy más alta que tú. | Es esmu garāka par tevi.
+>>> Mi hermano es más joven que yo. | Mans brālis ir jaunāks par mani.
+>>> Letonia es más pequeña que México. | Latvija ir mazāka par Meksiku.
+>>> Riga es más grande que Liepaja. | Rīga ir lielāka par Liepāju.
+Hay otra manera, igual de correcta: la palabra {nekā}, y después la forma normal, el nominativo.
+>>> Soy más alto que tú. | Es esmu garāks nekā tu.
+Delante de palabras como «ayer», se usa siempre esta segunda manera.
+>>> Hoy hace más frío que ayer. | Šodien ir aukstāks nekā vakar.
+Y con un verbo, recuerda la forma corta de «mejor».
+>>> Mi madre cocina mejor que mi padre. | Mana māte gatavo labāk nekā mans tēvs.
+
+== El más grande
+Para decir «el más grande», partes del comparativo. Delante le pones la sílaba «vis». Y el final cambia: en masculino termina en «ais», y en femenino, en una a larga.
+>> vislielākais
+>> vislielākā
+>>> El mejor. | vislabākais
+>>> La mejor. | vislabākā
+>>> El más frío. | visaukstākais
+>>> La más bonita. | visskaistākā
+Para decir «de la ciudad» o «de Letonia», se usa el locativo. Literalmente: «en la ciudad», «en Letonia».
+>>> Riga es la ciudad más grande de Letonia. | Rīga ir vislielākā pilsēta Latvijā.
+>>> Es el mejor restaurante de la ciudad. | Tas ir vislabākais restorāns pilsētā.
+>>> Él es el mejor alumno de la clase. | Viņš ir vislabākais students klasē.
+Y con «me gusta», para decir lo que más te gusta:
+>>> Lo que más me gusta es el verano. | Man vislabāk patīk vasara.
+
+== Practica las comparaciones
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Más grande, en masculino. | lielāks
+? Más pequeña, en femenino. | mazāka
+? Mejor, en masculino. | labāks
+? Soy más alto que tú. | Es esmu garāks par tevi.
+? Riga es más grande que Liepaja. | Rīga ir lielāka par Liepāju.
+? Mi hermano es más joven que yo. | Mans brālis ir jaunāks par mani.
+? El mejor. | vislabākais
+? Riga es la ciudad más grande de Letonia. | Rīga ir vislielākā pilsēta Latvijā.
+
+== Las estaciones
+Ahora, el clima. Primero, las cuatro estaciones. De cada una oirás el nombre, y luego cómo se dice «en» esa estación.
+>>> Estación del año. | gadalaiks
+>>> Primavera. | pavasaris
+>>> En primavera. | pavasarī
+>>> Verano. | vasara
+>>> En verano. | vasarā
+>>> Otoño. | rudens
+>>> En otoño. | rudenī
+>>> Invierno. | ziema
+>>> En invierno. | ziemā
+
+== Palabras del clima
+>>> El tiempo, o el clima. | laiks
+>>> Cálido. | silts
+>>> Muy caluroso. | karsts
+>>> Frío. | auksts
+>>> Fresco. | vēss
+>>> Soleado. | saulains
+>>> Nublado. | mākoņains
+>>> Lluvioso. | lietains
+>>> Con viento. | vējains
+>>> Sol. | saule
+>>> Lluvia. | lietus
+>>> Nieve. | sniegs
+>>> Viento. | vējš
+>>> Niebla. | migla
+>>> Tormenta. | negaiss
+>>> Grados. | grādi
+
+== Qué tiempo hace
+Ahora, las frases. Primero, la pregunta clave.
+>>> ¿Qué tiempo hace hoy? | Kāds šodien laiks?
+>>> Hoy hace calor y sol. | Šodien ir silts un saulains.
+>>> La temperatura es de veintidós grados. | Temperatūra ir divdesmit divi grādi.
+Llover y nevar son verbos, y solo se usan en la forma de «él». Escucha «llueve», «llovió» y «lloverá».
+>> līst, lija, līs
+>>> Hoy llueve. | Šodien līst.
+>>> Mañana lloverá. | Rīt līs.
+Ahora «nieva», «nevó» y «nevará».
+>> snieg, sniga, snigs
+>>> Ayer nevó. | Vakar sniga.
+>>> Sopla el viento. | Pūš vējš.
+>>> Brilla el sol. | Spīd saule.
+Y ahora, frases para comparar climas.
+>>> En invierno, en Letonia hace mucho frío. | Ziemā Latvijā ir ļoti auksts.
+>>> En verano, en México hace mucho calor. | Vasarā Meksikā ir ļoti karsts.
+>>> En Letonia hace más frío que en México. | Latvijā ir aukstāks nekā Meksikā.
+>>> Enero es el mes más frío. | Janvāris ir visaukstākais mēnesis.
+>>> Mi estación favorita es el verano. | Mans mīļākais gadalaiks ir vasara.
+
+== El diálogo
+En el diálogo de hoy, Ana le pregunta a Pedro por el clima de Riga. Antes de oírlo, unas expresiones nuevas.
+>>> A menudo. | bieži
+>>> Mucho más frío. | daudz aukstāks
+>>> ¿Qué estación? | Kurš gadalaiks?
+>>> Porque. | jo
+>>> Los días son más largos. | Dienas ir garākas.
+Ahora escucha el diálogo entero.
+[0.4]
+A> Kāds šodien laiks Rīgā?
+B> Šodien ir auksts un līst. Vakar bija siltāks.
+A> Vai Latvijā ir aukstāks nekā Meksikā?
+B> Jā, daudz aukstāks! Ziemā bieži snieg.
+A> Kurš gadalaiks tev patīk vislabāk?
+B> Man vislabāk patīk vasara, jo dienas ir garākas un siltākas.
+A> Un kurš ir visaukstākais mēnesis?
+B> Janvāris. Bet ziemā Rīga ir visskaistākā!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Qué tiempo hace hoy en Riga? | Kāds šodien laiks Rīgā?
+B>>> Hoy hace frío y llueve. | Šodien ir auksts un līst.
+B>>> Ayer hacía más calor. | Vakar bija siltāks.
+A>>> ¿En Letonia hace más frío que en México? | Vai Latvijā ir aukstāks nekā Meksikā?
+B>>> ¡Sí, mucho más frío! | Jā, daudz aukstāks!
+B>>> En invierno nieva a menudo. | Ziemā bieži snieg.
+A>>> ¿Qué estación te gusta más? | Kurš gadalaiks tev patīk vislabāk?
+B>>> La que más me gusta es el verano, | Man vislabāk patīk vasara,
+B>>> porque los días son más largos y más cálidos. | jo dienas ir garākas un siltākas.
+A>>> ¿Y cuál es el mes más frío? | Un kurš ir visaukstākais mēnesis?
+B>>> Enero. | Janvāris.
+B>>> ¡Pero en invierno, Riga es la más bonita! | Bet ziemā Rīga ir visskaistākā!
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué tiempo hace hoy?
+A> Kāds šodien laiks?
+[8]
+B> Šodien ir silts un saulains.
+[1]
+Segunda. ¿Qué tiempo hizo ayer?
+A> Kāds laiks bija vakar?
+[8]
+B> Vakar bija auksts un lija.
+[1]
+Tercera. ¿En Letonia hace más frío que en tu país?
+A> Vai Latvijā ir aukstāks nekā tavā valstī?
+[9]
+B> Jā, Latvijā ir daudz aukstāks nekā Meksikā.
+[1]
+Cuarta. ¿Qué estación te gusta más?
+A> Kurš gadalaiks tev patīk vislabāk?
+[10]
+B> Man vislabāk patīk vasara, jo vasarā ir silts un spīd saule.
+[1]
+Quinta. ¿Cuál es el mes más frío?
+A> Kurš ir visaukstākais mēnesis?
+[7]
+B> Janvāris ir visaukstākais mēnesis.
+[1]
+Y la última. ¿Cuál es la ciudad más grande de Letonia?
+A> Kura ir vislielākā pilsēta Latvijā?
+[8]
+B> Rīga ir vislielākā pilsēta Latvijā.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Más pequeño. | mazāks
+? Peor, en masculino. | sliktāks
+? Mucho, y más. | daudz, vairāk
+? Letonia es más pequeña que México. | Latvija ir mazāka par Meksiku.
+? Hoy hace más frío que ayer. | Šodien ir aukstāks nekā vakar.
+? El invierno es la estación más fría. | Ziema ir visaukstākais gadalaiks.
+? En otoño. | rudenī
+? Hoy llueve. | Šodien līst.
+? Brilla el sol. | Spīd saule.
+? La temperatura es de veintidós grados. | Temperatūra ir divdesmit divi grādi.
+Ahora, una pregunta con trampa. Di «mi casa es más grande». Piensa bien en el género de «casa».
+[5]
+>> Mana māja ir lielāka.
+En femenino, porque «casa» es femenino.
+Y una pregunta de oído. Escucha la frase, y decide si habla del pasado, del presente o del futuro.
+> Rīgā sniga.
+[4]
+Habla del pasado. Significa «en Riga nevó».
+
+== Resumen
+Resumen del día veinticuatro.
+Uno. El comparativo termina en «aks» o en «aka», con la a larga: {lielāks}, {lielāka}.
+Dos. «Mejor» y «peor» son regulares: {labāks}, {sliktāks}. Solo «más» es irregular: {vairāk}.
+Tres. «Más que» se dice con {par} y acusativo, o con {nekā} y la forma normal: {Es esmu garāks par tevi}.
+Cuatro. El superlativo lleva «vis» delante: {vislielākais}, {vislielākā}. Por ejemplo, {Rīga ir vislielākā pilsēta Latvijā}.
+Cinco. Las estaciones: {pavasarī}, {vasarā}, {rudenī}, {ziemā}.
+Seis. El clima: {Šodien līst}, {Vakar sniga}, {Spīd saule}.
+Tu tarea. Di en voz alta qué tiempo hace hoy, y qué tiempo hizo ayer. Después, haz dos comparaciones entre tu país y Letonia, y di cuál es tu estación favorita.
+En la próxima lección, el día veinticinco, aprenderás las palabras que unen frases: porque, pero, por eso, si, cuando. Con ellas vas a poder hablar y escribir en frases largas.
+Hasta la próxima.
+[1]

@@ -1,0 +1,281 @@
+@titulo Latvisky · Día 29 · Examen: la parte de escucha
+# Guion de la audio-lección del día 29. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintinueve de Latvisky.
+Desde hoy ya no hay gramática nueva. Lo que queda del curso es entrenar las cuatro partes del examen, con su formato oficial. Y empezamos por la que mejor se entrena con audífonos: la parte de escucha.
+Primero te explico cómo es, y cómo no caer en sus trampas. Después calentamos el oído con horas, fechas y precios. Y al final haces una serie completa, igual que en el examen: seis anuncios, una conversación y cinco diálogos cortos.
+Hoy cambia una cosa. En la práctica de examen no repites: escuchas cada audio dos veces, a velocidad normal, y respondes a mi pregunta en la pausa. Ve contando tus aciertos.
+
+== Cómo es la parte de escucha
+La parte de escucha se llama {Klausīšanās}. Dura veinticinco minutos, se hace en computadora, y cada audio suena dos veces. Vale quince puntos, y necesitas nueve para aprobarla.
+Tiene tres tareas.
+En la tarea uno oyes seis anuncios: de la radio, de una tienda, de una estación, de un cine. Hay una pregunta por anuncio, y marcas una de tres respuestas. Son seis puntos.
+En la tarea dos oyes una conversación entre dos personas. Tienes cuatro afirmaciones, y marcas si cada una es correcta o falsa. En la pantalla dice {Jā}, o {Nē}. Son cuatro puntos.
+En la tarea tres oyes cinco diálogos cortos. Tienes cinco frases con un hueco, y eliges la palabra o el número de una lista de nueve. Es decir, sobran cuatro. Son cinco puntos.
+
+== La estrategia
+La estrategia tiene cuatro pasos.
+Uno. Lee antes de oír. Siempre te dan tiempo para leer la pregunta y las opciones. Decide qué buscas: ¿una hora?, ¿una fecha?, ¿un lugar?, ¿un precio?
+Dos. Espera la trampa. En casi todos los audios se dicen dos o tres datos del mismo tipo: dos fechas, dos horas, dos lugares. Y solo uno responde a la pregunta. Las tres opciones suelen ser datos que sí se oyen.
+Tres. En la primera escucha, decide. En la segunda, comprueba. No cambies la respuesta sin un motivo claro.
+Cuatro. No dejes nada en blanco. Por fallar no se resta.
+
+== Las señales de trampa
+Hay palabras que avisan de que viene una trampa. La más importante significa «no esto, sino aquello». Lo que vale es lo segundo.
+>>> No el sábado, sino el domingo. | nevis sestdien, bet svētdien
+>>> El concierto no será el sábado, sino el domingo. | Koncerts notiks nevis sestdien, bet svētdien.
+La segunda señal: «antes», y «ahora». Lo que vale es lo de ahora.
+>>> Antes. Ahora. | agrāk, tagad
+>>> Antes la tienda abría hasta las ocho; ahora, hasta las diez. | Agrāk veikals strādāja līdz astoņiem, tagad līdz desmitiem.
+La tercera: «quería, pero».
+>>> Quería ir en junio, pero iré en julio. | Gribēju braukt jūnijā, bet braukšu jūlijā.
+Y la cuarta no es una palabra: son dos horas en la misma frase. Tú tienes que saber cuál te preguntan.
+>>> La taquilla abre desde las diez, pero la función empieza a las siete. | Kase strādā no desmitiem, bet izrāde sākas septiņos.
+
+== Calentamiento: horas, fechas y precios
+En el audio, las horas, las fechas y los precios se dicen con palabras. Pero en la pantalla, las respuestas están en cifras. Ese salto es lo que más puntos cuesta. Repite estas frases, fijándote en cómo suena cada número.
+>>> El programa empieza a las doce. | Raidījums sākas pulksten divpadsmitos.
+Cuidado con tres horas que se parecen: a las dos, a las doce, y a las veinte.
+> divos
+> divpadsmitos
+> divdesmitos
+>>> Termino de trabajar a las cinco y media. | Es beidzu darbu pussešos.
+>>> El autobús sale a las ocho menos cuarto. | Autobuss atiet bez piecpadsmit astoņos.
+>>> La clase empieza a las seis y diez. | Nodarbība sākas desmit pāri sešiem.
+>>> El tren llega a las dieciséis cuarenta. | Vilciens pienāk pulksten sešpadsmitos četrdesmit.
+>>> La farmacia abre de ocho a nueve de la noche. | Aptieka strādā no astoņiem līdz deviņiem vakarā.
+>>> La función será el veintidós de marzo. | Izrāde notiks divdesmit otrajā martā.
+>>> Los boletos se venden del primero al diez de mayo. | Biļetes pārdod no pirmā līdz desmitajam maijam.
+>>> El café cuesta dos euros con cuarenta. | Kafija maksā divus eiro četrdesmit centus.
+>>> Todos los libros tienen cincuenta por ciento de descuento. | Visām grāmatām ir piecdesmit procentu atlaide.
+Ahora, cuatro frases a velocidad normal. Después de cada una, di en español la hora, la fecha o el precio que oíste.
+> Filma sākas pusdeviņos.
+[4]
+La película empieza a las ocho y media. Literalmente, «media hacia las nueve».
+> Vilciens atiet bez desmit sešos.
+[4]
+El tren sale a las seis menos diez.
+> Koncerts notiks trīspadsmitajā maijā.
+[4]
+El concierto es el trece de mayo. No el tres, ni el treinta.
+> Maize maksā vienu eiro divdesmit centus.
+[4]
+El pan cuesta un euro con veinte. Veinte es {divdesmit}. Doce es {divpadsmit}.
+
+== Palabras de los anuncios
+Antes de la práctica, las palabras que más se repiten en los anuncios.
+>>> Anuncio, o aviso. | paziņojums
+>>> ¡Estimados clientes! | Cienījamie pircēji!
+>>> ¡Estimados pasajeros! | Cienījamie pasažieri!
+>>> ¡Atención! | Uzmanību!
+>>> Abierto. Cerrado. | atvērts, slēgts
+>>> El tren sale. | vilciens atiet
+>>> El autobús se retrasa. | autobuss kavējas
+>>> La entrada es gratis. | Ieeja ir bez maksas.
+>>> Horario de atención. | darba laiks
+>>> En los días laborables. | darba dienās
+>>> Como siempre. | kā parasti
+
+== Tarea uno: seis anuncios
+Empieza la práctica de examen. Tarea uno: seis anuncios. Antes de cada uno te digo la pregunta, como si la leyeras en la pantalla. Oyes el anuncio dos veces, y respondes en la pausa.
+Anuncio uno, de una radio. La pregunta: ¿a qué hora empieza el sábado el programa nuevo? Fíjate solo en las horas.
+> Klausieties mūsu radio arī brīvdienās! Sestdien, astotajā martā, pulksten desmitos no rīta sāksies jauns raidījums Dārza padomi. Raidījumu vadīs Ilze Kalniņa. Atkārtojumu varēsiet klausīties svētdien pulksten sešos vakarā.
+[1.5]
+> Klausieties mūsu radio arī brīvdienās! Sestdien, astotajā martā, pulksten desmitos no rīta sāksies jauns raidījums Dārza padomi. Raidījumu vadīs Ilze Kalniņa. Atkārtojumu varēsiet klausīties svētdien pulksten sešos vakarā.
+¿A qué hora empieza el programa?
+[5]
+A las diez de la mañana: {pulksten desmitos no rīta}. El ocho es la fecha, el ocho de marzo. Y las seis de la tarde es la repetición del domingo.
+Anuncio dos, de una tienda. La pregunta: ¿qué productos tienen treinta por ciento de descuento? Ojo, porque vas a oír dos descuentos.
+> Cienījamie pircēji! Šonedēļ mūsu veikalā ir atlaides. Visiem ziemas apaviem ir trīsdesmit procentu atlaide. Bērnu jakām un cepurēm ir divdesmit procentu atlaide. Piedāvājums ir spēkā līdz svētdienai.
+[1.5]
+> Cienījamie pircēji! Šonedēļ mūsu veikalā ir atlaides. Visiem ziemas apaviem ir trīsdesmit procentu atlaide. Bērnu jakām un cepurēm ir divdesmit procentu atlaide. Piedāvājums ir spēkā līdz svētdienai.
+¿Qué tiene treinta por ciento: el calzado de invierno, las chaquetas de niño, o todos los productos?
+[5]
+El calzado de invierno: {ziemas apavi}. Las chaquetas y los gorros de niño tienen veinte por ciento. Treinta es {trīsdesmit}, y veinte es {divdesmit}.
+Anuncio tres. Estás en la estación de tren. La pregunta: ¿de qué andén sale el tren a Sigulda? Recuerda la señal de trampa.
+> Cienījamie pasažieri! Vilciens uz Siguldu šodien atiet nevis no otrā, bet no ceturtā perona. Vilciens atiet pulksten piecpadsmitos divdesmit. Nākamais vilciens uz Siguldu būs pēc stundas.
+[1.5]
+> Cienījamie pasažieri! Vilciens uz Siguldu šodien atiet nevis no otrā, bet no ceturtā perona. Vilciens atiet pulksten piecpadsmitos divdesmit. Nākamais vilciens uz Siguldu būs pēc stundas.
+¿De qué andén sale?
+[5]
+Del andén cuatro: {no ceturtā perona}. No del segundo, sino del cuarto. El quince que oíste es la hora: las quince veinte.
+Anuncio cuatro, de un cine. La pregunta: ¿cuánto cuesta el boleto para un estudiante?
+> Kinoteātris Zvaigzne aicina uz jauno latviešu komēdiju Kaimiņi. Filmu rādīs no piektdienas, sešpadsmitā maija. Biļetes var nopirkt kinoteātra kasē vai internetā. Biļete maksā septiņus eiro, bet studentiem un senioriem piecus eiro.
+[1.5]
+> Kinoteātris Zvaigzne aicina uz jauno latviešu komēdiju Kaimiņi. Filmu rādīs no piektdienas, sešpadsmitā maija. Biļetes var nopirkt kinoteātra kasē vai internetā. Biļete maksā septiņus eiro, bet studentiem un senioriem piecus eiro.
+¿Cuánto paga un estudiante?
+[5]
+Cinco euros: {piecus eiro}. Siete euros es el precio normal. Y el dieciséis es la fecha: el dieciséis de mayo.
+Anuncio cinco, de una biblioteca. La pregunta: en verano, ¿hasta qué hora abre los sábados?
+> Cienījamie lasītāji! No pirmā jūnija mūsu bibliotēkai būs vasaras darba laiks. Darba dienās bibliotēka būs atvērta no desmitiem līdz sešiem vakarā, bet sestdienās no desmitiem līdz trijiem. Svētdienās bibliotēka būs slēgta.
+[1.5]
+> Cienījamie lasītāji! No pirmā jūnija mūsu bibliotēkai būs vasaras darba laiks. Darba dienās bibliotēka būs atvērta no desmitiem līdz sešiem vakarā, bet sestdienās no desmitiem līdz trijiem. Svētdienās bibliotēka būs slēgta.
+¿Hasta qué hora abre los sábados?
+[5]
+Hasta las tres: {līdz trijiem}. Hasta las seis de la tarde es en los días laborables. Y los domingos está cerrada.
+Anuncio seis, de un centro de salud. La pregunta: ¿dónde atiende esta semana la médica de familia?
+> Cienījamie pacienti! Ģimenes ārste Ozola šonedēļ pieņem pacientus nevis otrajā, bet pirmajā stāvā, divpadsmitajā kabinetā. Reģistratūra strādā katru darba dienu no astoņiem līdz pieciem. Pie ārsta var pierakstīties arī pa tālruni.
+[1.5]
+> Cienījamie pacienti! Ģimenes ārste Ozola šonedēļ pieņem pacientus nevis otrajā, bet pirmajā stāvā, divpadsmitajā kabinetā. Reģistratūra strādā katru darba dienu no astoņiem līdz pieciem. Pie ārsta var pierakstīties arī pa tālruni.
+¿Dónde atiende?
+[5]
+En el primer piso, en el consultorio doce: {pirmajā stāvā, divpadsmitajā kabinetā}. Otra vez la misma señal: no en el segundo piso, sino en el primero.
+
+== Tarea dos: una conversación
+Tarea dos. Vas a oír una conversación entre dos amigos, Laura y Martins. Laura se mudó de casa. Las afirmaciones siguen el orden de la conversación, y una afirmación falsa casi siempre repite lo que oyes, pero con un detalle cambiado.
+Primero, como en el examen, conoce las cuatro afirmaciones. Uno: Laura se mudó al apartamento nuevo el mes pasado. Dos: en el apartamento nuevo hay balcón. Tres: ahora Laura va al trabajo a pie. Cuatro: el sábado, Martins ayudará a Laura.
+Escucha la conversación.
+B> Sveika, Laura! Sen neesam tikušies. Kā tev iet?
+A> Sveiks, Mārtiņ! Paldies, labi. Es pagājušajā nedēļā pārcēlos uz jaunu dzīvokli.
+B> Tiešām? Kur tu tagad dzīvo?
+A> Purvciemā. Agrāk es dzīvoju centrā, bet tur dzīvoklis bija pārāk dārgs.
+B> Vai jaunais dzīvoklis ir liels?
+A> Nē, tikai divas istabas, bet ir liela virtuve un balkons. Man ļoti patīk.
+B> Un kā tu tagad brauc uz darbu?
+A> Ar trolejbusu. Ceļā pavadu apmēram četrdesmit minūtes. Agrāk uz darbu es gāju kājām.
+B> Tas ir diezgan tālu. Vai tev vēl vajag kādas mēbeles?
+A> Jā, man vēl nav galda. Sestdien braukšu uz mēbeļu veikalu.
+B> Es sestdien esmu brīvs. Varu tev palīdzēt, man ir mašīna.
+A> Liels paldies! Tad tiekamies sestdien desmitos pie manis. Pēc tam es tevi uzcienāšu ar kafiju un kūku.
+B> Sarunāts! Līdz sestdienai!
+[2]
+Segunda vez.
+B> Sveika, Laura! Sen neesam tikušies. Kā tev iet?
+A> Sveiks, Mārtiņ! Paldies, labi. Es pagājušajā nedēļā pārcēlos uz jaunu dzīvokli.
+B> Tiešām? Kur tu tagad dzīvo?
+A> Purvciemā. Agrāk es dzīvoju centrā, bet tur dzīvoklis bija pārāk dārgs.
+B> Vai jaunais dzīvoklis ir liels?
+A> Nē, tikai divas istabas, bet ir liela virtuve un balkons. Man ļoti patīk.
+B> Un kā tu tagad brauc uz darbu?
+A> Ar trolejbusu. Ceļā pavadu apmēram četrdesmit minūtes. Agrāk uz darbu es gāju kājām.
+B> Tas ir diezgan tālu. Vai tev vēl vajag kādas mēbeles?
+A> Jā, man vēl nav galda. Sestdien braukšu uz mēbeļu veikalu.
+B> Es sestdien esmu brīvs. Varu tev palīdzēt, man ir mašīna.
+A> Liels paldies! Tad tiekamies sestdien desmitos pie manis. Pēc tam es tevi uzcienāšu ar kafiju un kūku.
+B> Sarunāts! Līdz sestdienai!
+[1]
+Primera afirmación. Laura se mudó al apartamento nuevo el mes pasado. ¿Sí, o no?
+[4]
+No. Dijo {pagājušajā nedēļā}: la semana pasada.
+Segunda. En el apartamento nuevo hay balcón. ¿Sí, o no?
+[4]
+Sí. Tiene una cocina grande y balcón: {liela virtuve un balkons}.
+Tercera. Ahora Laura va al trabajo a pie. ¿Sí, o no?
+[4]
+No. Eso era antes: {agrāk}. Ahora va en trolebús, y tarda unos cuarenta minutos.
+Cuarta. El sábado, Martins ayudará a Laura. ¿Sí, o no?
+[4]
+Sí. Él dijo: {Varu tev palīdzēt, man ir mašīna}. «Puedo ayudarte, tengo coche».
+
+== Tarea tres: cinco diálogos cortos
+Tarea tres. Cinco diálogos cortos, y en cada uno una frase con un hueco. Te digo la frase antes de escuchar. Ojo: las palabras que sobran en la lista también se oyen en los diálogos. Son las trampas.
+Diálogo uno, en un mercado. La frase dice que la mujer compra un kilo de algo. ¿De qué?
+A> Labdien! Cik maksā āboli?
+B> Divi eiro kilogramā. Bumbieri arī ir ļoti garšīgi, tie maksā trīs eiro.
+A> Bumbieri man negaršo. Iedodiet, lūdzu, vienu kilogramu ābolu!
+B> Lūdzu! Vēl kaut ko?
+A> Nē, paldies, tas ir viss.
+[1.5]
+A> Labdien! Cik maksā āboli?
+B> Divi eiro kilogramā. Bumbieri arī ir ļoti garšīgi, tie maksā trīs eiro.
+A> Bumbieri man negaršo. Iedodiet, lūdzu, vienu kilogramu ābolu!
+B> Lūdzu! Vēl kaut ko?
+A> Nē, paldies, tas ir viss.
+¿Un kilo de qué?
+[4]
+De manzanas: {kilogramu ābolu}. Las peras, {bumbieri}, no le gustan.
+Diálogo dos, en la calle. La frase dice: «El autobús al aeropuerto pasa cada tantos minutos». ¿Cada cuántos?
+B> Atvainojiet, kā es varu nokļūt līdz lidostai?
+A> Jums vajag braukt ar divdesmit otro autobusu.
+B> Kur ir pietura?
+A> Tepat, pie stacijas. Autobuss kursē ik pēc piecpadsmit minūtēm.
+B> Cik ilgi jābrauc?
+A> Apmēram pusstundu.
+B> Liels paldies!
+[1.5]
+B> Atvainojiet, kā es varu nokļūt līdz lidostai?
+A> Jums vajag braukt ar divdesmit otro autobusu.
+B> Kur ir pietura?
+A> Tepat, pie stacijas. Autobuss kursē ik pēc piecpadsmit minūtēm.
+B> Cik ilgi jābrauc?
+A> Apmēram pusstundu.
+B> Liels paldies!
+¿Cada cuántos minutos pasa?
+[4]
+Cada quince minutos: {ik pēc piecpadsmit minūtēm}. El veintidós es el número del autobús. Y media hora es lo que dura el viaje.
+Diálogo tres, entre dos amigos, Toms y Dace. La frase dice que mañana por la noche, Dace irá a algún lugar. ¿Adónde?
+B> Sveika, Dace! Vai rīt vakarā iesim uz kino?
+A> Sveiks, Tom! Rīt es nevaru, man ir treniņš baseinā.
+B> Žēl. Un parīt?
+A> Parīt esmu brīva. Kādu filmu rāda?
+B> Jaunu komēdiju. Seanss sākas septiņos.
+A> Labi, tad tiekamies parīt septiņos pie kinoteātra!
+[1.5]
+B> Sveika, Dace! Vai rīt vakarā iesim uz kino?
+A> Sveiks, Tom! Rīt es nevaru, man ir treniņš baseinā.
+B> Žēl. Un parīt?
+A> Parīt esmu brīva. Kādu filmu rāda?
+B> Jaunu komēdiju. Seanss sākas septiņos.
+A> Labi, tad tiekamies parīt septiņos pie kinoteātra!
+¿Adónde irá Dace mañana por la noche?
+[4]
+A la piscina: tiene entrenamiento, {treniņš baseinā}. Al cine irán pasado mañana: {parīt}.
+Diálogo cuatro, por teléfono, con un centro de salud. La frase dice que al hombre le duele algo. ¿Qué le duele?
+A> Labdien, poliklīnika. Kā varu palīdzēt?
+B> Labdien! Es gribu pierakstīties pie ārsta. Man jau trīs dienas sāp mugura.
+A> Vai jums ir arī temperatūra?
+B> Nē, temperatūras nav. Galva arī nesāp.
+A> Ārsts jūs var pieņemt rīt pusdesmitos.
+B> Ļoti labi, paldies! Līdz rītam!
+[1.5]
+A> Labdien, poliklīnika. Kā varu palīdzēt?
+B> Labdien! Es gribu pierakstīties pie ārsta. Man jau trīs dienas sāp mugura.
+A> Vai jums ir arī temperatūra?
+B> Nē, temperatūras nav. Galva arī nesāp.
+A> Ārsts jūs var pieņemt rīt pusdesmitos.
+B> Ļoti labi, paldies! Līdz rītam!
+¿Qué le duele al hombre?
+[4]
+La espalda: {mugura}. La cabeza, {galva}, también se oye, pero dice que no le duele.
+Diálogo cinco, en una tienda de ropa. La frase dice: «Con descuento, la chaqueta cuesta tantos euros». ¿Cuántos?
+B> Sakiet, lūdzu, cik maksā šī zilā jaka?
+A> Sešdesmit eiro. Bet šodien visām jakām ir atlaide.
+B> Cik tad man jāmaksā?
+A> Ar atlaidi jaka maksā četrdesmit piecus eiro.
+B> Labi, es to ņemšu. Vai varu maksāt ar karti?
+A> Jā, protams.
+[1.5]
+B> Sakiet, lūdzu, cik maksā šī zilā jaka?
+A> Sešdesmit eiro. Bet šodien visām jakām ir atlaide.
+B> Cik tad man jāmaksā?
+A> Ar atlaidi jaka maksā četrdesmit piecus eiro.
+B> Labi, es to ņemšu. Vai varu maksāt ar karti?
+A> Jā, protams.
+¿Cuánto cuesta con descuento?
+[4]
+Cuarenta y cinco euros: {četrdesmit piecus eiro}. Sesenta es el precio sin descuento.
+
+== Cuenta tus puntos
+Fueron quince preguntas, las mismas que en el examen: seis anuncios, cuatro afirmaciones y cinco diálogos.
+Con doce aciertos o más, vas con margen. Con nueve, diez u once, aprobarías justo: repite el calentamiento de los números. Con menos de nueve, vuelve a escuchar esta práctica mañana, y en la aplicación sigue cada audio con la transcripción abierta, repitiendo en voz alta.
+
+== Seis horas para terminar
+Para terminar, seis horas. Yo digo la hora en español, y tú la dices en letón, en la forma que responde a «¿a qué hora?».
+? A las siete y media. | pusastoņos
+? A las ocho y cuarto. | piecpadsmit pāri astoņiem
+? A las nueve menos cuarto. | bez piecpadsmit deviņos
+? A las doce. | divpadsmitos
+? A las catorce treinta. | četrpadsmitos trīsdesmit
+? A las nueve de la noche. | deviņos vakarā
+
+== Resumen
+Resumen del día veintinueve.
+Uno. La escucha dura veinticinco minutos, cada audio suena dos veces, y se aprueba con nueve puntos de quince.
+Dos. Lee la pregunta antes de oír, y decide qué dato buscas.
+Tres. Espera la trampa. Las señales: {nevis}, y después {bet}. Y también {agrāk}, y después {tagad}.
+Cuatro. Los números son el punto débil. {Divpadsmit} es doce, y {divdesmit} es veinte. {Pusdeviņos} es a las ocho y media.
+Tu tarea. En la lección del día veintinueve de la aplicación tienes dos series completas, con las preguntas y las opciones en la pantalla, como en el examen. La primera es la que acabas de oír: hazla otra vez, leyendo. La segunda es nueva. Y mañana, repite sin ayuda las seis horas del final.
+La próxima lección, el día treinta, es la parte de lectura.
+Hasta la próxima.
+[1]
