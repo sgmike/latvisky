@@ -113,6 +113,11 @@ const AUDIO_LESSONS = [
   { day: 28, title: "Día 28 · Repaso de la semana 4", topic: "Preguntas de la semana 4, habla de tus planes y diálogo del próximo año", file: "audiolecciones/dia-28.mp3", minutes: 29 },
   { day: 29, title: "Día 29 · Examen: la parte de escucha", topic: "Formato, trampas, números de oído y una serie completa de examen", file: "audiolecciones/dia-29.mp3", minutes: 30 },
   { day: 30, title: "Día 30 · Examen: la parte de lectura", topic: "Formato, estrategia, sinónimos y vocabulario de anuncios, de oído", file: "audiolecciones/dia-30.mp3", minutes: 34 },
+  { day: 31, title: "Día 31 · La escritura del examen: el mensaje corto", topic: "Tarea 3 de escritura: método, frases comodín y dos textos modelo", file: "audiolecciones/dia-31.mp3", minutes: 35 },
+  { day: 32, title: "Día 32 · El examen oral: la entrevista", topic: "La entrevista del oral: frases completas, rescates y 16 preguntas", file: "audiolecciones/dia-32.mp3", minutes: 31 },
+  { day: 33, title: "Día 33 · El examen oral: imágenes y preguntas", topic: "Describir una imagen en cinco pasos y hacer preguntas sobre un anuncio", file: "audiolecciones/dia-33.mp3", minutes: 38 },
+  { day: 34, title: "Día 34 · Simulacro uno: escucha y oral", topic: "Simulacro: escucha completa (15 preguntas) y parte oral con pausas", file: "audiolecciones/dia-34.mp3", minutes: 30 },
+  { day: 35, title: "Día 35 · Revisión de la semana 5", topic: "Preguntas de los días 29 a 34, casos, tiempos y práctica oral guiada", file: "audiolecciones/dia-35.mp3", minutes: 35 },
 ];
 
 const GRAMMAR_TOPICS = [

@@ -1,0 +1,263 @@
+@titulo Latvisky · Día 34 · Simulacro uno: escucha y oral
+# Guion de la audio-lección del día 34. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y cuatro de Latvisky.
+Hoy toca el primer simulacro: un examen completo, con sus cuatro partes. En este audio vas a hacer las dos que se pueden hacer de oído. La escucha, entera, con sus quince preguntas. Y la parte oral, con la entrevista, dos imágenes y tres preguntas.
+La lectura y la escritura no se pueden hacer con audífonos: están en la lección del día treinta y cuatro de la aplicación, y te toca hacerlas hoy mismo, con reloj.
+Hoy no repites nada. Escuchas cada audio dos veces, a velocidad normal, y respondes en la pausa. Ten a mano papel y lápiz, o cuenta con los dedos, y apunta tus aciertos.
+
+== Las reglas del examen
+El examen tiene cuatro partes, de quince puntos cada una. Y se aprueba con nueve puntos, como mínimo, en cada parte. Un quince en lectura no compensa un ocho en escritura.
+Las instrucciones del examen están en letón. Las órdenes que se repiten son pocas. Repítelas, para reconocerlas.
+>>> ¡Escuche! | Klausieties!
+>>> ¡Lea! | Lasiet!
+>>> ¡Escriba! | Rakstiet!
+>>> ¡Responda! | Atbildiet!
+>>> ¡Marque la respuesta correcta! | Atzīmējiet pareizo atbildi!
+>>> ¡Haga una pregunta! | Uzdodiet jautājumu!
+
+== Escucha, tarea uno: seis anuncios
+Empieza la escucha. Tarea uno: seis anuncios, y una pregunta por anuncio. Antes de cada uno oyes la pregunta en letón, tal como estaría escrita en la pantalla, y te la traduzco. Después oyes el anuncio dos veces, y respondes en la pausa.
+Anuncio uno, de un zoológico. La pregunta: {Cikos baros žirafes?} ¿A qué hora les darán de comer a las jirafas?
+> Zooloģiskais dārzs aicina ģimenes! Sestdien pulksten divpadsmitos varēsiet redzēt, kā baro lāčus, bet pulksten divos, kā baro žirafes. Bērniem līdz sešu gadu vecumam ieeja ir bez maksas.
+[1.5]
+> Zooloģiskais dārzs aicina ģimenes! Sestdien pulksten divpadsmitos varēsiet redzēt, kā baro lāčus, bet pulksten divos, kā baro žirafes. Bērniem līdz sešu gadu vecumam ieeja ir bez maksas.
+¿A qué hora comen las jirafas?
+[5]
+A las dos: {pulksten divos}. A las doce comen los osos. Y el seis es la edad de los niños que entran gratis.
+Anuncio dos, de un centro comercial. La pregunta: {Kur var saņemt atrasto somu?} ¿Dónde se puede recoger el bolso que encontraron?
+> Uzmanību! Tirdzniecības centra otrajā stāvā pie bērnu veikala atrasta melna soma ar dokumentiem. Somas īpašnieku lūdzam nākt uz informācijas centru pirmajā stāvā pie galvenās ieejas.
+[1.5]
+> Uzmanību! Tirdzniecības centra otrajā stāvā pie bērnu veikala atrasta melna soma ar dokumentiem. Somas īpašnieku lūdzam nākt uz informācijas centru pirmajā stāvā pie galvenās ieejas.
+¿Dónde se recoge el bolso?
+[5]
+En el centro de información, en el primer piso: {pirmajā stāvā}. El segundo piso, junto a la tienda para niños, es donde lo encontraron.
+Anuncio tres, de una pista de hielo. La pregunta: {Cik maksā slidu noma?} ¿Cuánto cuesta el alquiler de patines?
+> Slidotava pilsētas parkā aicina visu ģimeni! Ieejas biļete pieaugušajiem maksā trīs eiro, bērniem divus eiro. Slidu noma maksā četrus eiro stundā. Strādājam katru dienu no pulksten desmitiem līdz deviņiem vakarā.
+[1.5]
+> Slidotava pilsētas parkā aicina visu ģimeni! Ieejas biļete pieaugušajiem maksā trīs eiro, bērniem divus eiro. Slidu noma maksā četrus eiro stundā. Strādājam katru dienu no pulksten desmitiem līdz deviņiem vakarā.
+¿Cuánto cuesta alquilar los patines?
+[5]
+Cuatro euros la hora: {četrus eiro stundā}. Tres euros y dos euros son los precios de la entrada.
+Anuncio cuatro, de un teatro. La pregunta: {Kurā datumā notiks izrāde?} ¿En qué fecha será la función?
+> Cienījamie skatītāji! Izrāde Vecā māja, kas bija plānota piektdien, deviņpadsmitajā martā, nenotiks, jo aktieris ir saslimis. Izrāde notiks sestdien, divdesmit septītajā martā, pulksten septiņos vakarā. Jūsu biļetes ir derīgas.
+[1.5]
+> Cienījamie skatītāji! Izrāde Vecā māja, kas bija plānota piektdien, deviņpadsmitajā martā, nenotiks, jo aktieris ir saslimis. Izrāde notiks sestdien, divdesmit septītajā martā, pulksten septiņos vakarā. Jūsu biļetes ir derīgas.
+¿En qué fecha será la función?
+[5]
+El veintisiete de marzo: {divdesmit septītajā martā}. El diecinueve era la fecha planeada, pero ese día no habrá función: {nenotiks}. Y el siete que oíste es la hora.
+Anuncio cinco, en un aeropuerto. La pregunta: {Uz kuru izeju jāiet pasažieriem?} ¿A qué puerta tienen que ir los pasajeros?
+> Pasažieru ievērībai! Reiss uz Barselonu kavējas vienu stundu. Lidmašīna izlidos pulksten sešpadsmitos piecdesmit. Pasažierus lūdzam doties uz septīto izeju.
+[1.5]
+> Pasažieru ievērībai! Reiss uz Barselonu kavējas vienu stundu. Lidmašīna izlidos pulksten sešpadsmitos piecdesmit. Pasažierus lūdzam doties uz septīto izeju.
+¿A qué puerta?
+[5]
+A la puerta siete: {uz septīto izeju}. El dieciséis y el cincuenta son la nueva hora de salida: las dieciséis cincuenta.
+Anuncio seis, el pronóstico del tiempo. La pregunta: {Kāda gaisa temperatūra būs šonakt?} ¿Qué temperatura habrá esta noche?
+> Laika ziņas. Šonakt Latvijā snigs, un gaisa temperatūra būs mīnus pieci grādi. Rīt dienā spīdēs saule, bet būs aukstāk, līdz mīnus desmit grādiem. Ceļi būs slideni, brauciet uzmanīgi!
+[1.5]
+> Laika ziņas. Šonakt Latvijā snigs, un gaisa temperatūra būs mīnus pieci grādi. Rīt dienā spīdēs saule, bet būs aukstāk, līdz mīnus desmit grādiem. Ceļi būs slideni, brauciet uzmanīgi!
+¿Qué temperatura habrá esta noche?
+[5]
+Cinco grados bajo cero: {mīnus pieci grādi}. Los diez bajo cero llegan mañana, durante el día.
+
+== Escucha, tarea dos: una conversación
+Tarea dos. Vas a oír una conversación entre dos amigos, Raivis y Agnese, que hacen planes para el fin de semana. Una palabra que necesitas: {sēņot}, que significa ir al bosque a buscar hongos.
+Primero, como en el examen, conoce las cuatro afirmaciones. Uno: Raivis irá al bosque con su hermano. Dos: los amigos irán a buscar hongos el domingo. Tres: Agnese tiene su propia canasta para los hongos. Cuatro: Agnese promete hornear un pastel.
+Escucha la conversación.
+B> Sveika, Agnese! Vai tev ir plāni brīvdienām?
+A> Sveiks, Raivi! Vēl nav. Kāpēc tu jautā?
+B> Mēs ar brāli sestdien brauksim uz mežu sēņot. Vai gribi braukt kopā ar mums?
+A> Ar prieku, bet sestdien es strādāju līdz diviem. Vai nevar braukt svētdien?
+B> Svētdien būs lietus. Labāk brauksim sestdien, bet pēc pusdienām, pulksten trijos.
+A> Labi, trijos es varu. Uz kurieni brauksim?
+B> Uz mežu pie Ogres. Tur vienmēr ir daudz sēņu. Ar mašīnu jābrauc tikai četrdesmit minūtes.
+A> Lieliski! Kas man jāņem līdzi?
+B> Paņem grozu un nazi. Un uzvelc gumijas zābakus, jo mežā ir slapjš.
+A> Groza man nav. Vai var ņemt maisiņu?
+B> Maisiņā sēnes salūzīs. Es paņemšu vienu grozu arī tev.
+A> Paldies! Tad es uzcepšu ābolu pīrāgu, un pēc meža dzersim tēju.
+B> Sarunāts! Tad sestdien pulksten trijos pie tavas mājas.
+[2]
+Segunda vez.
+B> Sveika, Agnese! Vai tev ir plāni brīvdienām?
+A> Sveiks, Raivi! Vēl nav. Kāpēc tu jautā?
+B> Mēs ar brāli sestdien brauksim uz mežu sēņot. Vai gribi braukt kopā ar mums?
+A> Ar prieku, bet sestdien es strādāju līdz diviem. Vai nevar braukt svētdien?
+B> Svētdien būs lietus. Labāk brauksim sestdien, bet pēc pusdienām, pulksten trijos.
+A> Labi, trijos es varu. Uz kurieni brauksim?
+B> Uz mežu pie Ogres. Tur vienmēr ir daudz sēņu. Ar mašīnu jābrauc tikai četrdesmit minūtes.
+A> Lieliski! Kas man jāņem līdzi?
+B> Paņem grozu un nazi. Un uzvelc gumijas zābakus, jo mežā ir slapjš.
+A> Groza man nav. Vai var ņemt maisiņu?
+B> Maisiņā sēnes salūzīs. Es paņemšu vienu grozu arī tev.
+A> Paldies! Tad es uzcepšu ābolu pīrāgu, un pēc meža dzersim tēju.
+B> Sarunāts! Tad sestdien pulksten trijos pie tavas mājas.
+[1]
+Primera afirmación. Raivis irá al bosque con su hermano. ¿Sí, o no?
+[4]
+Sí. Dijo {mēs ar brāli}: «mi hermano y yo».
+Segunda. Los amigos irán a buscar hongos el domingo. ¿Sí, o no?
+[4]
+No. El domingo lo propone Agnese, pero va a llover. Quedan el sábado a las tres: {sestdien pulksten trijos}.
+Tercera. Agnese tiene su propia canasta para los hongos. ¿Sí, o no?
+[4]
+No. Ella dice {Groza man nav}: «no tengo canasta». Raivis le va a llevar una.
+Cuarta. Agnese promete hornear un pastel. ¿Sí, o no?
+[4]
+Sí. Dijo {Es uzcepšu ābolu pīrāgu}: «hornearé un pastel de manzana».
+
+== Escucha, tarea tres: cinco diálogos cortos
+Tarea tres. Cinco diálogos cortos, y en cada uno una frase con un hueco. En la lista hay nueve respuestas: las seis, las siete, el miércoles, el jueves, el viernes, una camisa, una bufanda, básquetbol y voleibol. Sobran cuatro, y también se oyen en los diálogos.
+Diálogo uno, por teléfono, con un servicio de taxis. La frase dice: «El taxi llegará a tal hora». ¿A qué hora?
+A> Taksometru dienests, labdien!
+B> Labdien! Man rīt no rīta vajag taksometru uz staciju. Mans vilciens atiet pulksten septiņos.
+A> Labi. Mašīna būs pie jūsu mājas pulksten sešos.
+B> Paldies! Tad es gaidīšu sešos.
+[1.5]
+A> Taksometru dienests, labdien!
+B> Labdien! Man rīt no rīta vajag taksometru uz staciju. Mans vilciens atiet pulksten septiņos.
+A> Labi. Mašīna būs pie jūsu mājas pulksten sešos.
+B> Paldies! Tad es gaidīšu sešos.
+¿A qué hora llegará el taxi?
+[4]
+A las seis: {pulksten sešos}. A las siete sale el tren.
+Diálogo dos, en un taller de calzado. La frase dice que la mujer recibirá sus botas tal día. ¿Qué día?
+A> Labdien! Vai varat salabot šos zābakus? Vienam nolūza papēdis.
+B> Labdien! Jā, varu. Zābaki būs gatavi ceturtdien.
+A> Ceturtdien? Man tos vajag jau trešdien, jo es braucu ciemos.
+B> Nu labi. Tad nāciet trešdien pēc pieciem. Tas maksās divpadsmit eiro.
+A> Liels paldies!
+[1.5]
+A> Labdien! Vai varat salabot šos zābakus? Vienam nolūza papēdis.
+B> Labdien! Jā, varu. Zābaki būs gatavi ceturtdien.
+A> Ceturtdien? Man tos vajag jau trešdien, jo es braucu ciemos.
+B> Nu labi. Tad nāciet trešdien pēc pieciem. Tas maksās divpadsmit eiro.
+A> Liels paldies!
+¿Qué día recibirá las botas?
+[4]
+El miércoles: {trešdien}. El zapatero propuso el jueves, pero ella las necesita antes.
+Diálogo tres, en una tienda de ropa. La frase dice que la mujer le comprará algo a su marido. ¿Qué le comprará?
+B> Labdien! Kā es varu jums palīdzēt?
+A> Labdien! Es meklēju dāvanu vīram. Viņam drīz būs dzimšanas diena.
+B> Mums ir skaisti krekli un siltas šalles.
+A> Kreklu es viņam dāvināju pagājušajā gadā. Šogad es ņemšu šalli, to zilo.
+B> Laba izvēle! Šalle maksā divdesmit eiro.
+[1.5]
+B> Labdien! Kā es varu jums palīdzēt?
+A> Labdien! Es meklēju dāvanu vīram. Viņam drīz būs dzimšanas diena.
+B> Mums ir skaisti krekli un siltas šalles.
+A> Kreklu es viņam dāvināju pagājušajā gadā. Šogad es ņemšu šalli, to zilo.
+B> Laba izvēle! Šalle maksā divdesmit eiro.
+¿Qué le comprará a su marido?
+[4]
+Una bufanda: {šalli}. La camisa, {kreklu}, se la regaló el año pasado.
+Diálogo cuatro, por teléfono, con un plomero. La frase dice que el plomero irá a casa de la mujer tal día. ¿Qué día?
+A> Labdien! Man virtuvē tek krāns. Vai jūs varat atnākt šodien?
+B> Labdien! Šodien un rīt es diemžēl esmu aizņemts. Varu atnākt piektdien no rīta.
+A> Piektdien no rīta es strādāju. Vai varat pēc trijiem?
+B> Jā, varu. Tad piektdien pulksten četros.
+A> Labi, gaidīšu.
+[1.5]
+A> Labdien! Man virtuvē tek krāns. Vai jūs varat atnākt šodien?
+B> Labdien! Šodien un rīt es diemžēl esmu aizņemts. Varu atnākt piektdien no rīta.
+A> Piektdien no rīta es strādāju. Vai varat pēc trijiem?
+B> Jā, varu. Tad piektdien pulksten četros.
+A> Labi, gaidīšu.
+¿Qué día irá el plomero?
+[4]
+El viernes: {piektdien}, a las cuatro. Hoy y mañana está ocupado.
+Diálogo cinco, entre dos amigos, Lelde y Emils. La frase dice: «Ahora Emils juega tal deporte». ¿Cuál?
+A> Sveiks, Emīl! Vai tu vēl spēlē basketbolu?
+B> Sveika, Lelde! Nē, basketbolu es spēlēju agrāk, kad mācījos skolā. Tagad es spēlēju volejbolu.
+A> Tiešām? Cik bieži tev ir treniņi?
+B> Trīs reizes nedēļā. Volejbols man patīk daudz labāk.
+[1.5]
+A> Sveiks, Emīl! Vai tu vēl spēlē basketbolu?
+B> Sveika, Lelde! Nē, basketbolu es spēlēju agrāk, kad mācījos skolā. Tagad es spēlēju volejbolu.
+A> Tiešām? Cik bieži tev ir treniņi?
+B> Trīs reizes nedēļā. Volejbols man patīk daudz labāk.
+¿Qué deporte juega ahora?
+[4]
+Voleibol: {volejbolu}. Al básquetbol jugaba antes, {agrāk}, cuando iba a la escuela.
+
+== Tus puntos de escucha
+Fueron quince preguntas: seis anuncios, cuatro afirmaciones y cinco diálogos. Apunta cuántas acertaste a la primera. Con nueve, esta parte está aprobada. Con doce o más, tienes margen.
+
+== Lectura y escritura: en la aplicación
+La lectura y la escritura de este simulacro están en la lección del día treinta y cuatro de la aplicación. Hazlas hoy, sin diccionario y con reloj.
+Para la lectura tienes treinta minutos: unos ocho para la tarea uno, doce para la tarea dos y ocho para la tarea tres. Si se te va el tiempo, empieza por la tarea dos, que es la que más puntos da.
+Para la escritura tienes treinta y cinco minutos, a mano, con papel y bolígrafo: diez para la tarea uno, cinco para la tarea dos y quince para la tarea tres. Te quedan cinco para repasar.
+
+== Oral, tarea uno: la entrevista
+Ahora, la parte oral. Tarea uno: la entrevista. La examinadora te hace diez preguntas seguidas, y hoy nadie te las traduce. Ocho ya las conoces. Estas dos son nuevas: repítelas.
+>>> ¿Qué compra más a menudo en la tienda? | Ko jūs biežāk pērkat veikalā?
+>>> ¿Qué hace los sábados y los domingos? | Ko jūs darāt sestdienās un svētdienās?
+Responde a cada pregunta en la pausa, con frases completas. Y si no entiendes alguna, usa tu frase de rescate.
+A> Labdien! Sāksim sarunu. Kāds ir jūsu vārds un uzvārds?
+[8]
+A> Kurā pilsētā jūs dzīvojat?
+[8]
+A> Cik ilgi jūs jau dzīvojat šajā vietā?
+[9]
+A> Kāda ir jūsu profesija?
+[9]
+A> Kur jūs pērkat pārtikas produktus?
+[10]
+A> Ko jūs biežāk pērkat veikalā?
+[10]
+A> Ko jūs darāt sestdienās un svētdienās?
+[11]
+A> Kurš sporta veids jums patīk? Kāpēc?
+[11]
+A> Uz kurieni jūs esat ceļojis?
+[10]
+A> Kas jums ceļojumā vislabāk patika? Kāpēc?
+[11]
+A> Paldies! Tagad otrais uzdevums.
+[1]
+Las respuestas modelo de las ocho preguntas conocidas están en el audio del día treinta y dos. Estas son las de las dos nuevas, como las diría Pedro. Repite.
+B>>> Lo que más compro es pan, leche, queso, frutas y verduras. | Visbiežāk es pērku maizi, pienu, sieru, augļus un dārzeņus.
+B>>> Los sábados limpio el apartamento, y voy de compras. | Sestdienās es tīru dzīvokli un eju iepirkties.
+B>>> Los domingos descanso, y veo a mis amigos. | Svētdienās es atpūšos un satieku draugus.
+
+== Oral, tarea dos: dos imágenes
+Tarea dos: describe dos imágenes. Yo te cuento lo que se ve, y tú describes cada una durante treinta segundos, con los cinco pasos.
+Primera imagen. Una cafetería. En una mesa están sentados una mujer y un hombre: toman café, comen pastel y conversan. A la derecha está de pie el camarero. En la pared hay un cuadro, y a la izquierda, una planta verde. Empieza.
+[30]
+Segunda imagen. Una cocina. A la izquierda está de pie el padre, que cocina: fríe huevos. A la derecha está la hija, que pone los platos en la mesa. En la mesa ya está la ensalada. Y en el piso está sentado un gato. Empieza.
+[30]
+Ahora escucha cómo las describe Pedro. La primera imagen.
+B> Pirmajā attēlā es redzu kafejnīcu. Pie galda sēž sieviete un vīrietis.
+B> Viņi dzer kafiju, ēd kūku un sarunājas. Pa labi stāv viesmīlis.
+B> Pie sienas ir glezna, un pa kreisi ir zaļš augs.
+B> Es domāju, ka ir brīvdiena, jo cilvēki nesteidzas.
+[1]
+Pedro terminó con su opinión: «creo que es un día libre, porque la gente no tiene prisa». Y la segunda imagen.
+B> Otrajā attēlā ir virtuve. Pa kreisi stāv tēvs. Viņš gatavo ēst, cep olas.
+B> Pa labi ir meita. Viņa klāj galdu un liek uz galda šķīvjus.
+B> Uz galda jau ir salāti. Uz grīdas sēž kaķis. Es domāju, ka viņš arī grib ēst.
+B> Varbūt ir svētdienas rīts, jo tēvs cep olas brokastīm.
+[1]
+Su opinión fue: «quizá es domingo por la mañana, porque el padre fríe huevos para el desayuno».
+
+== Oral, tarea tres: tres preguntas
+Tarea tres: tres anuncios, y una pregunta completa por cada uno. Tú preguntas en la pausa, y después oyes la pregunta modelo dos veces.
+? En el parque de la ciudad habrá una fiesta de las fresas. Averigua la fecha. | Kurā datumā notiks zemeņu svētki?
+? El sábado empezará una excursión por el casco antiguo de Riga. Averigua la hora. | Cikos sestdien sāksies ekskursija pa Vecrīgu?
+? En la biblioteca de la ciudad hay una exposición de fotos, en algún piso. Averigua el piso. | Kurā stāvā atrodas fotoizstāde?
+
+== Tu resultado
+Ponte la nota del oral con honestidad. ¿Entendiste las preguntas? ¿Respondiste con frases completas? ¿Dijiste el lugar, las personas y las acciones de las dos imágenes? ¿Diste tu opinión con un motivo? ¿Hablaste sin quedarte en blanco? Y suma un punto por cada una de las tres preguntas que te salió completa.
+Cuando hagas la lectura y la escritura, apunta los puntos de las cuatro partes en un papel, y guárdalo. Y no mires el total: mira la parte más baja. Esa es tu prioridad de esta semana.
+
+== Resumen
+Resumen del día treinta y cuatro.
+Uno. El examen se aprueba con nueve puntos de quince en cada una de las cuatro partes. Una parte no compensa a otra.
+Dos. En la escucha, casi todos los audios nombran dos datos del mismo tipo, y solo uno responde a la pregunta.
+Tres. En el oral, frases completas, y una opinión con {jo}. Y en las preguntas, la palabra interrogativa, el verbo del anuncio, y de qué hablas.
+Tu tarea. Hoy mismo, la lectura y la escritura del simulacro, en la aplicación, con reloj. Si la escucha fue tu parte más baja, repite el audio del día veintinueve. Si fue el oral, vuelve a los días treinta y dos y treinta y tres, y practica diez minutos diarios con grabadora.
+La próxima lección, el día treinta y cinco, es de revisión: repasas las cuatro partes, con el quiz de la semana.
+Hasta la próxima.
+[1]

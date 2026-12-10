@@ -1,0 +1,228 @@
+@titulo Latvisky · Día 35 · Revisión de la semana 5
+# Guion de la audio-lección del día 35. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día treinta y cinco de Latvisky.
+Hoy no hay nada nuevo. En esta semana recorriste las cuatro partes del examen, tarea por tarea, y ayer hiciste tu primer simulacro. Hoy conviertes ese simulacro en un plan.
+Vamos a repasar la semana día por día, con preguntas. Yo digo la frase en español, tú la dices en letón durante la pausa, y luego oyes la respuesta dos veces. Dilo siempre en voz alta. Donde más falles, ahí está tu trabajo de los próximos días.
+
+== Tu simulacro, en números
+Recuerda la regla: cada parte vale quince puntos, y necesitas nueve en cada una. Un catorce en lectura no compensa un ocho en escritura. Así que no mires el total: mira tu parte más baja.
+Si fue la escucha, lo más común es no captar las horas, las fechas y los precios: vuelve al audio del día veintinueve. Si fue la lectura, lo más común es marcar la afirmación que copia el texto: vuelve al día treinta.
+Si fue la escritura, lo más común es saltarse un punto del plan, o quedarse corto de palabras: vuelve a los días veintisiete y treinta y uno. Y si fue el oral, lo más común es responder con una sola palabra: vuelve a los días treinta y dos y treinta y tres.
+
+== Día veintinueve: la escucha
+Empezamos por el día veintinueve: las horas, las fechas, los precios, y las señales de trampa.
+? A las ocho y media. | pusdeviņos
+? A las doce. | divpadsmitos
+? A las ocho menos cuarto. | bez piecpadsmit astoņos
+? El tren sale a las seis menos diez. | Vilciens atiet bez desmit sešos.
+? No el sábado, sino el domingo. | nevis sestdien, bet svētdien
+? Antes. Ahora. | agrāk, tagad
+? El concierto será el trece de mayo. | Koncerts notiks trīspadsmitajā maijā.
+? El café cuesta dos euros con cuarenta. | Kafija maksā divus eiro četrdesmit centus.
+? Todos los libros tienen cincuenta por ciento de descuento. | Visām grāmatām ir piecdesmit procentu atlaide.
+? La entrada es gratis. | Ieeja ir bez maksas.
+
+== Día treinta: la lectura
+Día treinta: las palabras de los carteles y de los anuncios.
+? Se alquila una habitación. | Izīrē istabu.
+? Se vende una bicicleta usada. | Pārdod lietotu velosipēdu.
+? Busco un apartamento para alquilar. | Īrēšu dzīvokli.
+? Los domingos la tienda está cerrada. | Svētdienās veikals ir slēgts.
+? En los días laborables. | darba dienās
+? En fin de semana. | brīvdienās
+? Con descuento. Más barato. | ar atlaidi, lētāk
+? Horario: de nueve a seis. | Darba laiks: no deviņiem līdz sešiem.
+? Uno se puede inscribir hasta el viernes. | Pieteikties var līdz piektdienai.
+
+== Día treinta y uno: el mensaje corto
+Día treinta y uno: las frases comodín de la tarea tres de escritura. Saludo, invitación, opinión con motivo, y despedida.
+? ¡Hola, Janis! ¿Cómo te va? | Sveiks, Jāni! Kā Tev iet?
+? Te invito a mi cumpleaños. | Es ielūdzu Tevi uz savu dzimšanas dienu.
+? La fiesta será el sábado. | Svinības notiks sestdien.
+? Lo celebraremos en mi casa. | Svinēsim pie manis mājās.
+? ¿Puedes venir? | Vai Tu vari atnākt?
+? Me gustó mucho la ciudad, porque es tranquila y verde. | Man ļoti patika pilsēta, jo tā ir klusa un zaļa.
+? Muchas gracias por la invitación. | Liels paldies par ielūgumu!
+? Por desgracia no puedo ir, porque tengo que trabajar. | Diemžēl es nevaru atnākt, jo man jāstrādā.
+? Espero que nos veamos pronto. | Ceru, ka drīz tiksimies!
+? ¡Hasta pronto! | Uz tikšanos!
+
+== Día treinta y dos: la entrevista
+Día treinta y dos: la entrevista. Frases completas, un dato más, y las frases de rescate.
+? Vivo en Riga. | Es dzīvoju Rīgā.
+? Vivo aquí desde hace tres años. | Es šeit dzīvoju jau trīs gadus.
+? Mi jornada de trabajo empieza a las nueve. | Mana darba diena sākas deviņos.
+? Mi apartamento está en el tercer piso. | Mans dzīvoklis ir trešajā stāvā.
+? Sí, tengo dos hijos. | Jā, man ir divi bērni.
+? Por las noches leo. | Vakaros es lasu.
+? Me gusta el mercado, porque allí las verduras son frescas. | Man patīk tirgus, jo tur dārzeņi ir svaigi.
+? Voy al trabajo en autobús, porque no tengo coche. | Uz darbu es braucu ar autobusu, jo man nav mašīnas.
+? Disculpe, ¿puede repetir, por favor? | Atvainojiet, vai varat atkārtot, lūdzu?
+? No entendí la pregunta. | Es nesapratu jautājumu.
+
+== Día treinta y tres: imágenes y preguntas
+Día treinta y tres. Primero, la descripción de una imagen, con sus cinco pasos.
+? En la imagen veo un parque. | Attēlā es redzu parku.
+? Es verano, brilla el sol y hace calor. | Ir vasara, spīd saule un ir silts laiks.
+? A la izquierda. A la derecha. | pa kreisi, pa labi
+? Al fondo hay edificios altos. | Fonā ir augstas mājas.
+? La mujer está sentada, y lee un libro. | Sieviete sēž un lasa grāmatu.
+? La gente espera el autobús. | Cilvēki gaida autobusu.
+? Creo que son amigos. | Es domāju, ka viņi ir draugi.
+? Me gusta esta imagen, porque la gente está contenta. | Man patīk šis attēls, jo cilvēki ir priecīgi.
+Y las preguntas de los anuncios.
+? ¿Cuánto cuesta el boleto? | Cik maksā biļete?
+? ¿En qué piso está el consultorio? | Kurā stāvā atrodas kabinets?
+? ¿Cuántos años tiene el gato? | Cik gadu ir kaķim?
+
+== Día treinta y cuatro: el simulacro
+Del simulacro de ayer: las órdenes del examen, y algunas frases de los audios.
+? ¡Escuche! | Klausieties!
+? ¡Lea! | Lasiet!
+? ¡Escriba! | Rakstiet!
+? ¡Marque la respuesta correcta! | Atzīmējiet pareizo atbildi!
+? Cinco grados bajo cero. | mīnus pieci grādi
+? El alquiler de patines cuesta cuatro euros la hora. | Slidu noma maksā četrus eiro stundā.
+? La función no tendrá lugar. | Izrāde nenotiks.
+? Ahora juego voleibol. | Tagad es spēlēju volejbolu.
+
+== La preposición y su caso
+Ahora, lo que más puntos cuesta en la escritura. Primero, el caso después de la preposición. La regla de oro: en singular, cada preposición pide su caso. En plural, todas piden dativo.
+? Vivo con amigos. | Es dzīvoju kopā ar draugiem.
+? Después del trabajo iremos al cine. | Pēc darba mēs iesim uz kino.
+? Tomo café sin azúcar. | Es dzeru kafiju bez cukura.
+? En los días libres iré a casa de mis padres. | Brīvdienās es braukšu pie vecākiem.
+? Mi hermana trabaja de maestra. | Mana māsa strādā par skolotāju.
+? Mañana iré al banco. | Rīt es iešu uz banku.
+? El libro está sobre la mesa. | Grāmata ir uz galda.
+? La farmacia está al lado de la estación. | Aptieka atrodas blakus stacijai.
+? La tienda está abierta hasta la noche. | Veikals ir atvērts līdz vakaram.
+? Recibí una carta de mi hermano. | Es saņēmu vēstuli no brāļa.
+? Hablamos del examen. | Mēs runājām par eksāmenu.
+? Los niños juegan con el perro. | Bērni spēlējas ar suni.
+
+== Pasado o futuro
+La palabra de tiempo te dice qué forma toca. Con «ayer» o «la semana pasada», el pasado. Con «mañana» o «el año que viene», el futuro.
+? Ayer fui al mercado. | Vakar es gāju uz tirgu.
+? Mañana iremos a Jurmala. | Rīt mēs brauksim uz Jūrmalu.
+? La semana pasada, ella estuvo enferma. | Pagājušajā nedēļā viņa bija slima.
+? El año que viene presentaré el examen de letón. | Nākamgad es kārtošu latviešu valodas eksāmenu.
+? Anoche comimos pizza. | Vakar vakarā mēs ēdām picu.
+? El próximo sábado habrá un concierto en el parque de la ciudad. | Nākamajā sestdienā pilsētas parkā notiks koncerts.
+? El verano pasado estuve en México. | Pagājušajā vasarā es biju Meksikā.
+? Mañana te daré el libro. | Rīt es tev došu grāmatu.
+? Ayer él me dio flores. | Vakar viņš man deva ziedus.
+? El sábado pasado fuimos a Sigulda. | Pagājušajā sestdienā mēs braucām uz Siguldu.
+
+== Las palabras para preguntar
+Las palabras interrogativas. Las necesitas en la tarea tres del oral, y para entender las preguntas de la escucha.
+? ¿Cuánto cuesta la excursión? | Cik maksā ekskursija?
+? ¿A qué hora sale el autobús? | Cikos atiet autobuss?
+? ¿En qué fecha será el concierto? | Kurā datumā būs koncerts?
+? ¿Cuánto durará la clase? | Cik ilgi būs lekcija?
+? ¿En qué piso está la taquilla? | Kurā stāvā atrodas kase?
+? ¿Hasta qué hora abre la farmacia? | Līdz cikiem strādā aptieka?
+Y dos anuncios a los que les falta un dato. Haz la pregunta completa.
+? La excursión a Rundale será algún día de junio. Averigua la fecha. | Kurā datumā notiks ekskursija?
+? Los cursos de letón serán en alguna calle. Averigua la dirección. | Kurā ielā notiks kursi?
+
+== Los titulares
+Y cinco titulares, como los de la tarea dos de escritura. Fíjate en la forma de cada palabra.
+? En Riga abren una biblioteca nueva. | Rīgā atklāj jaunu bibliotēku.
+? La ciudad se prepara para las fiestas. | Pilsēta gatavojas svētkiem.
+? Ayer el presidente se reunió con los maestros. | Prezidents vakar tikās ar skolotājiem.
+? En el mercado ya venden fresas frescas. | Tirgū jau pārdod svaigas zemenes.
+? La semana que viene empiezan las vacaciones de los alumnos. | Nākamnedēļ skolēniem sāksies brīvdienas.
+
+== Habla de ti
+Ahora vas a usar toda la semana, como en la parte oral. Yo te digo qué decir, tú lo dices en letón en la pausa, y después oyes cómo lo diría Pedro.
+Preséntate: tu nombre, tu ciudad, y cuánto tiempo llevas aquí.
+[10]
+B> Mans vārds ir Pedro. Es dzīvoju Rīgā jau vienu gadu.
+[1]
+Di tu profesión, y dónde trabajas.
+[9]
+B> Es esmu inženieris un strādāju birojā Rīgas centrā.
+[1]
+Di qué haces en tus días libres.
+[9]
+B> Brīvdienās es atpūšos kopā ar ģimeni.
+[1]
+Di qué deporte te gusta, y por qué.
+[10]
+B> Man patīk futbols, jo tā ir ātra un interesanta spēle.
+[1]
+Imagina una foto: una familia cena en la cocina. Descríbela con dos frases.
+[12]
+B> Attēlā es redzu ģimeni. Viņi sēž virtuvē un ēd vakariņas.
+[1]
+Da tu opinión sobre esa foto, con un motivo.
+[10]
+B> Man patīk šis attēls, jo cilvēki ir priecīgi.
+[1]
+Un anuncio de un concierto no dice la hora. Haz la pregunta.
+[8]
+B> Cikos sāksies koncerts?
+[1]
+Y una frase de carta: invita a un amigo a tu casa, el sábado.
+[9]
+B> Es aicinu Tevi ciemos sestdien.
+[1]
+Muy bien. En esas ocho frases hiciste la entrevista, la imagen, la pregunta y la invitación.
+
+== El diálogo
+El diálogo de hoy es corto. Ana le pregunta a Pedro cómo le fue en el simulacro. Antes de oírlo, cinco expresiones nuevas.
+>>> El examen de prueba. En el examen de prueba. | izmēģinājuma eksāmens, izmēģinājuma eksāmenā
+>>> Bastante bien. | diezgan labi
+>>> La escritura. El habla. | rakstīšana, runāšana
+>>> ¿Qué parte? La más difícil. | Kura daļa? Visgrūtākā.
+>>> En voz alta. | skaļi
+Ahora escucha el diálogo entero. Empieza Ana.
+[0.4]
+A> Kā tev gāja izmēģinājuma eksāmenā?
+B> Man gāja diezgan labi, bet rakstīšana bija grūta.
+A> Kura daļa tev bija visgrūtākā?
+B> Visgrūtākā bija runāšana, jo es runāju lēni.
+A> Ko tu darīsi šonedēļ?
+B> Šonedēļ es katru dienu rakstīšu vienu e-pastu un runāšu skaļi.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¿Cómo te fue en el examen de prueba? | Kā tev gāja izmēģinājuma eksāmenā?
+B>>> Me fue bastante bien, pero la escritura fue difícil. | Man gāja diezgan labi, bet rakstīšana bija grūta.
+A>>> ¿Qué parte fue la más difícil para ti? | Kura daļa tev bija visgrūtākā?
+B>>> La más difícil fue hablar, porque hablo despacio. | Visgrūtākā bija runāšana, jo es runāju lēni.
+A>>> ¿Qué harás esta semana? | Ko tu darīsi šonedēļ?
+B>>> Esta semana escribiré un correo cada día, y hablaré en voz alta. | Šonedēļ es katru dienu rakstīšu vienu e-pastu un runāšu skaļi.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tu propio simulacro. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cómo te fue en el examen de prueba?
+A> Kā tev gāja izmēģinājuma eksāmenā?
+[9]
+B> Man gāja diezgan labi, bet rakstīšana bija grūta.
+[1]
+Segunda. ¿Qué parte fue la más difícil para ti?
+A> Kura daļa tev bija visgrūtākā?
+[9]
+B> Visgrūtākā bija runāšana, jo es runāju lēni.
+[1]
+Tercera. ¿Qué harás esta semana?
+A> Ko tu darīsi šonedēļ?
+[10]
+B> Šonedēļ es katru dienu rakstīšu vienu e-pastu un runāšu skaļi.
+[1]
+
+== Resumen
+Resumen de la quinta semana.
+Uno. El examen se aprueba con nueve puntos en cada parte. Tu prioridad es tu parte más baja.
+Dos. En la escucha, espera dos datos del mismo tipo, y las señales de trampa: {nevis}, {bet}, {agrāk}, {tagad}.
+Tres. En la escritura, los cinco puntos del plan, con saludo y despedida: {Sveiks, Jāni}. {Uz tikšanos}.
+Cuatro. En el oral, frases completas, y una opinión con {jo}: {Es dzīvoju Rīgā}. {Man patīk šis attēls, jo cilvēki ir priecīgi}.
+Cinco. En plural, todas las preposiciones piden dativo: {ar draugiem}, {pie vecākiem}. Y la palabra de tiempo decide el verbo.
+Tu tarea. En la aplicación tienes el quiz de la semana cinco: son diez preguntas. Con ocho aciertos o más, sigue adelante. Con menos, repite mañana las preguntas de este audio.
+Y tu plan para los cinco días que quedan. Cada día, además de la lección: quince minutos para escribir a mano un texto de treinta y cinco palabras. Diez minutos para hablar en voz alta. Y diez minutos para tu parte más floja.
+En la próxima lección, el día treinta y seis, empieza la última semana: refuerzas tus puntos débiles, y conoces las fiestas y la cultura de Letonia.
+Hasta la próxima.
+[1]

@@ -1,7 +1,7 @@
 // Service Worker — Latvisky
 // Network-first with cache fallback. Updates content when online.
 
-const VERSION = '16';   // súbelo junto con los ?v= de index.html
+const VERSION = '17';   // súbelo junto con los ?v= de index.html
 const CACHE = 'latvisky-v' + VERSION;
 const SHELL = [
   './',

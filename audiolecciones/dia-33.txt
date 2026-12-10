@@ -226,7 +226,7 @@ Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón dura
 Y una pregunta para el oído. Vas a oír una orden del examen. ¿Qué tienes que averiguar: la hora, o la fecha?
 > Uzziniet laiku!
 [3.5]
-La hora. Esa palabra también significa «clima», pero en un anuncio siempre es la hora. Tu pregunta empieza así:
+La hora. Esa palabra también significa «clima», pero en esta tarea te piden la hora. Tu pregunta empieza así:
 >> Cikos
 
 == Resumen
