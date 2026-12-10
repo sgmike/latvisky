@@ -1,0 +1,274 @@
+@titulo Latvisky · Día 17 · Negar, preguntar y cómo te sientes
+# Guion de la audio-lección del día 17. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día diecisiete de Latvisky.
+Hoy vas a ordenar tres cosas que ya has usado por partes. La primera: todas las formas de decir que no. La segunda: las palabras para hacer cualquier pregunta. Y la tercera: cómo decir que estás contento, cansado o preocupado.
+En el examen oral te van a hacer muchas preguntas seguidas, así que hoy conviene entrenar el oído.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del pasado irregular. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Ayer estuve en casa. | Vakar es biju mājās.
+? ¿Estuviste ayer en el trabajo? | Vai tu vakar biji darbā?
+? Ella fue a la tienda. | Viņa gāja uz veikalu.
+? Fuimos al cine. | Mēs gājām uz kino.
+? Crecí en España. | Es uzaugu Spānijā.
+
+== El no, pegado al verbo
+Primera regla. Para negar, se pega «ne» delante del verbo, formando una sola palabra. Vale para cualquier persona y para cualquier tiempo.
+>>> No trabajo. | Es nestrādāju.
+>>> Él no va al trabajo. | Viņš neiet uz darbu.
+>>> No estás cansado. | Tu neesi noguris.
+En pasado se hace exactamente igual.
+>>> No queríamos café. | Mēs negribējām kafiju.
+>>> No fuimos al cine. | Mēs negājām uz kino.
+
+== No es, no está, no hay
+Segunda regla. Hay una sola excepción. La palabra {ir}, que significa «es», «está» o «hay», no se niega con «ne». Tiene su propia forma:
+>> nav
+Repite el verbo «ser» en negativo, con todas las personas.
+>>> Yo no soy. | es neesmu
+>>> Tú no eres. | tu neesi
+>>> Él no es. | viņš nav
+>>> Nosotros no somos. | mēs neesam
+>>> Ustedes no son. | jūs neesat
+>>> Ellos no son. | viņi nav
+>>> Él no está en casa. | Viņš nav mājās.
+>>> No estoy feliz. | Es neesmu laimīgs.
+Y recuerda que {nav} también niega «tener». Entonces, lo que no tienes va en genitivo.
+>>> Tengo dinero. | Man ir nauda.
+>>> No tengo dinero. | Man nav naudas.
+
+== La doble negación
+Tercera regla. En español decimos «nunca voy». En letón eso no basta: el verbo se niega siempre, aunque ya haya otra palabra negativa en la frase. Literalmente: «yo nunca no voy».
+>>> Nunca voy al cine. | Es nekad neeju uz kino.
+Estas son las palabras negativas. Todas empiezan igual.
+>>> Nunca. | nekad
+>>> Nadie, o ninguno. | neviens
+>>> Nada. | nekas
+>>> En ningún lado. | nekur
+Y dos expresiones muy útiles.
+>>> Todavía no. | vēl ne
+>>> Ya no. | vairs ne
+Ahora, en frases. Fíjate en que el verbo siempre lleva su «ne».
+>>> Aquí no hay nadie. | Šeit nav neviena.
+>>> Él no sabe nada. | Viņš nezina neko.
+>>> Nunca hago nada. | Es nekad nedaru neko.
+>>> No voy a ningún lado. | Es nekur neeju.
+>>> No conozco a nadie aquí. | Es šeit nevienu nepazīstu.
+>>> Ya no vivo en Madrid. | Es vairs nedzīvoju Madridē.
+>>> Nunca tengo tiempo. | Man nekad nav laika.
+«Todavía no he estado en Letonia». Lo dice un hombre:
+>> Es vēl neesmu bijis Latvijā.
+Y lo dice una mujer:
+>> Es vēl neesmu bijusi Latvijā.
+
+== Practica la negación
+Ahora te toca a ti. Yo digo una frase en letón, y tú la dices en negativo.
+Trabajo.
+> Es strādāju.
+[3.5]
+>> Es nestrādāju.
+Ellos quieren comer.
+> Viņi grib ēst.
+[4]
+>> Viņi negrib ēst.
+Él está en casa.
+> Viņš ir mājās.
+[4]
+>> Viņš nav mājās.
+Tengo dinero.
+> Man ir nauda.
+[4]
+>> Man nav naudas.
+
+== Preguntas de sí o no
+Ahora, las preguntas. Las que se responden con «sí» o «no» empiezan con la palabrita {vai}, que ya conoces.
+>>> ¿Hablas letón? | Vai tu runā latviski?
+>>> ¿Está ella en casa? | Vai viņa ir mājās?
+Al hablar con amigos, muchas veces se omite. Pero en el examen, úsala siempre.
+
+== Las palabras para preguntar
+Para todo lo demás necesitas las palabras interrogativas. Repite cada una, con su ejemplo.
+«Qué» o «quién», cuando es el que hace la acción:
+>> kas
+>>> ¿Quién eres? | Kas tu esi?
+>>> ¿Qué es eso? | Kas tas ir?
+«Qué», cuando es lo que recibe la acción:
+>> ko
+>>> ¿Qué lees? | Ko tu lasi?
+«A quién», o «para quién»:
+>> kam
+>>> ¿A quién escribes? | Kam tu raksti?
+«Dónde»:
+>> kur
+>>> ¿Dónde vives? | Kur tu dzīvo?
+«Adónde»:
+>> uz kurieni
+>>> ¿Adónde vas? | Uz kurieni tu ej?
+«De dónde»:
+>> no kurienes
+>>> ¿De dónde eres? | No kurienes tu esi?
+«Cuándo»:
+>> kad
+>>> ¿Cuándo es tu cumpleaños? | Kad ir tava dzimšanas diena?
+«A qué hora»:
+>> cikos
+>>> ¿A qué hora te levantas? | Cikos tu celies?
+«Por qué»:
+>> kāpēc
+>>> ¿Por qué estudias letón? | Kāpēc tu mācies latviešu valodu?
+«Cómo»:
+>> kā
+>>> ¿Cómo te va? | Kā tev iet?
+«Cuánto»:
+>> cik
+>>> ¿Cuántos años tienes? | Cik tev gadu?
+«Qué tipo de», o «cómo es». Cambia con el género: masculino y femenino.
+>> kāds, kāda
+>>> ¿Qué tiempo hace hoy? | Kāds šodien ir laiks?
+Y «cuál», que también cambia con el género.
+>> kurš, kura
+>>> ¿Cuál es tu hermano? | Kurš ir tavs brālis?
+
+== Adivina la pregunta
+Ahora un juego. Yo te doy una respuesta en letón, y tú dices cuál fue la pregunta.
+Primera respuesta. «Soy de España».
+> Es esmu no Spānijas.
+[5]
+>> No kurienes tu esi?
+Segunda. «Tengo treinta años».
+> Man ir trīsdesmit gadi.
+[5]
+>> Cik tev gadu?
+Tercera. «Voy al trabajo».
+> Es eju uz darbu.
+[5]
+>> Uz kurieni tu ej?
+Cuarta. «Ese es mi hermano».
+> Tas ir mans brālis.
+[5]
+>> Kas tas ir?
+Y quinta. «Estudio letón porque quiero vivir en Letonia».
+> Es mācos latviešu valodu, jo gribu dzīvot Latvijā.
+[6]
+>> Kāpēc tu mācies latviešu valodu?
+
+== Cómo te sientes
+Ahora, los estados de ánimo. Son palabras que cambian con el género. En cada pausa, repite las dos formas: primero la del hombre, y luego la de la mujer.
+>>> Feliz. | laimīgs, laimīga
+>>> Alegre. | priecīgs, priecīga
+>>> Triste. | skumjš, skumja
+>>> Cansado, cansada. | noguris, nogurusi
+>>> Enojado, enojada. | dusmīgs, dusmīga
+>>> Tranquilo, tranquila. | mierīgs, mierīga
+>>> Sano, sana. | vesels, vesela
+>>> Listo, lista. | gatavs, gatava
+>>> Ocupado, ocupada. | aizņemts, aizņemta
+Se usan con «yo soy».
+>>> Estoy feliz. Lo dice un hombre. | Es esmu laimīgs.
+>>> Estoy feliz. Lo dice una mujer. | Es esmu laimīga.
+>>> Estoy muy ocupado. | Es esmu ļoti aizņemts.
+Otros estados se dicen con «a mí hay», como «tener».
+>>> Me aburro. | Man ir garlaicīgi.
+>>> Me parece interesante. | Man ir interesanti.
+>>> Tengo miedo. | Man ir bailes.
+>>> Estoy estresado. Literalmente, «estoy en estrés». | Es esmu stresā.
+Y para decir cómo te sientes, hay un verbo especial.
+>>> ¿Cómo te sientes? | Kā tu jūties?
+>>> Me siento bien. | Es jūtos labi.
+>>> Me siento mal. | Es jūtos slikti.
+>>> Me encuentro mal. | Man ir slikti.
+
+== El diálogo
+En el diálogo de hoy, Ana se encuentra con Pedro, que no tiene un buen día. Antes de oírlo, cuatro palabras nuevas.
+>>> Hola, entre amigos. | Čau!
+>>> Tarde. | vēlu
+>>> Entonces. | tad
+>>> Mejor. | labāk
+Ahora escucha el diálogo entero.
+[0.4]
+A> Čau, Pedro! Kā tev iet?
+B> Ne pārāk labi. Es šodien nejūtos labi.
+A> Kāpēc? Vai tu esi slims?
+B> Nē, es neesmu slims, bet esmu ļoti noguris. Man nekad nav laika atpūsties.
+A> Cikos tu vakar gāji gulēt?
+B> Ļoti vēlu. Un šorīt es neko neēdu.
+A> Tad ejam uz kafejnīcu! Ko tu gribi ēst?
+B> Paldies! Tagad es jau jūtos labāk.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola, Pedro! ¿Cómo te va? | Čau, Pedro! Kā tev iet?
+B>>> No muy bien. Hoy no me siento bien. | Ne pārāk labi. Es šodien nejūtos labi.
+A>>> ¿Por qué? ¿Estás enfermo? | Kāpēc? Vai tu esi slims?
+B>>> No, no estoy enfermo, pero estoy muy cansado. | Nē, es neesmu slims, bet esmu ļoti noguris.
+B>>> Nunca tengo tiempo para descansar. | Man nekad nav laika atpūsties.
+A>>> ¿A qué hora te fuiste a dormir ayer? | Cikos tu vakar gāji gulēt?
+B>>> Muy tarde. | Ļoti vēlu.
+B>>> Y esta mañana no comí nada. | Un šorīt es neko neēdu.
+A>>> ¡Entonces vamos a la cafetería! | Tad ejam uz kafejnīcu!
+A>>> ¿Qué quieres comer? | Ko tu gribi ēst?
+B>>> ¡Gracias! Ahora ya me siento mejor. | Paldies! Tagad es jau jūtos labāk.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. En el examen no valen los monosílabos, así que responde con frases completas. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cómo te sientes hoy?
+A> Kā tu šodien jūties?
+[7]
+B> Es jūtos labi, bet esmu mazliet noguris.
+[1]
+Segunda. ¿Estás enfermo? Responde que no.
+A> Vai tu esi slims?
+[6]
+B> Nē, es neesmu slims.
+[1]
+Tercera. ¿Dónde estuviste ayer?
+A> Kur tu vakar biji?
+[7]
+B> Vakar es biju darbā.
+[1]
+Cuarta. ¿A qué hora te fuiste a dormir ayer?
+A> Cikos tu vakar gāji gulēt?
+[8]
+B> Vakar es gāju gulēt vienpadsmitos.
+[1]
+Quinta. ¿Qué es lo que nunca comes?
+A> Ko tu nekad neēd?
+[7]
+B> Es nekad neēdu gaļu.
+[1]
+Y la última. ¿Por qué estudias letón?
+A> Kāpēc tu mācies latviešu valodu?
+[9]
+B> Es mācos latviešu valodu, jo gribu dzīvot Latvijā.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? No trabajo. | Es nestrādāju.
+? Él no está en casa. | Viņš nav mājās.
+? No tengo dinero. | Man nav naudas.
+? Nunca voy al cine. | Es nekad neeju uz kino.
+? Aquí no hay nadie. | Šeit nav neviena.
+? Ya no vivo en Madrid. | Es vairs nedzīvoju Madridē.
+? ¿Adónde vas? | Uz kurieni tu ej?
+? ¿Por qué estudias letón? | Kāpēc tu mācies latviešu valodu?
+? ¿Cómo te sientes? | Kā tu jūties?
+? Estoy cansado. O, si eres mujer: estoy cansada. | Es esmu noguris. Es esmu nogurusi.
+Y una pregunta rápida. Si te preguntan {Kur tu strādā?}, ¿tu respuesta lleva preposición, o no?
+[3.5]
+No lleva. El lugar va solo, con la vocal final larga. Por ejemplo:
+>> Es strādāju bankā.
+
+== Resumen
+Resumen del día diecisiete.
+Uno. Para negar, se pega «ne» al verbo, en cualquier tiempo: {nestrādāju}, {negājām}.
+Dos. La única excepción es {ir}, que se niega con {nav}. Y después de {nav}, genitivo: {Man nav naudas}.
+Tres. La negación es doble: {Es nekad neeju}. {Šeit nav neviena}.
+Cuatro. Las preguntas de sí o no empiezan con {vai}. Las demás, con su palabra: {kas}, {ko}, {kur}, {kad}, {kāpēc}, {kā}, {cik}.
+Cinco. Para decir cómo te sientes: {Es jūtos labi}, o {Es esmu noguris}.
+Tu tarea. Hazte a ti mismo cinco preguntas en voz alta, con cinco palabras distintas, y respóndelas con frases completas. Una de las respuestas tiene que ser negativa.
+En la próxima lección, el día dieciocho, aprenderás a decir «mi», «tu», «su» y «nuestro» en todas sus formas, y a manejarte en una tienda.
+Hasta la próxima.
+[1]

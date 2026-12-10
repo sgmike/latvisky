@@ -1,0 +1,235 @@
+@titulo Latvisky · Día 16 · El pasado irregular y tu biografía
+# Guion de la audio-lección del día 16. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día dieciséis de Latvisky.
+Ayer aprendiste el pasado de los verbos regulares. Hoy tocan los irregulares: ser, ir, comer, beber, dar. Son pocos, pero son los que más se usan.
+Con ellos vas a poder contar tu vida en unas pocas frases: dónde naciste, dónde creciste, qué estudiaste y cuándo llegaste a Letonia. Eso es justo lo que te pueden pedir en la parte oral del examen.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del pasado regular. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Ayer trabajé en la oficina. | Vakar es strādāju birojā.
+? Ayer hablamos en letón. | Vakar mēs runājām latviski.
+? Esta mañana ella leyó un libro. | Šorīt viņa lasīja grāmatu.
+? ¿Qué hiciste ayer? | Ko tu darīji vakar?
+? Yo quise, yo vi, yo esperé. | es gribēju, es redzēju, es gaidīju
+
+== Ser y estar en pasado
+Los verbos de hoy no siguen una regla. Cada uno tiene su propia raíz para el pasado, igual que en español decimos «voy», pero «fui». Lo bueno es que las terminaciones son las de siempre: u, i, a.
+Empezamos por el más importante: «ser», o «estar».
+> būt
+En pasado, la palabra cambia por completo.
+>>> Yo fui, o yo estuve. | es biju
+>>> Tú estuviste. | tu biji
+>>> Él estuvo. | viņš bija
+>>> Ella estuvo. | viņa bija
+>>> Nosotros estuvimos. | mēs bijām
+>>> Ustedes estuvieron. | jūs bijāt
+>>> Ellos estuvieron. | viņi bija
+Esta forma sirve para «fui», «era», «estuve» y «estaba». En letón hay un solo pasado.
+>>> Ayer estuve en casa. | Vakar es biju mājās.
+>>> ¿Estuviste ayer en el trabajo? | Vai tu vakar biji darbā?
+>>> Ayer estuvimos en una cafetería. | Vakar mēs bijām kafejnīcā.
+>>> Cuando era niño. | Kad es biju bērns.
+El error típico es usar la misma forma para todas las personas. Recuerda: {es biju}, pero {tu biji}, y {viņš bija}.
+
+== Ir en pasado
+El segundo verbo: «ir».
+> iet
+Aquí la raíz del pasado no se parece en nada al infinitivo.
+>>> Yo fui. | es gāju
+>>> Tú fuiste. | tu gāji
+>>> Él fue. | viņš gāja
+>>> Nosotros fuimos. | mēs gājām
+>>> Ustedes fueron. | jūs gājāt
+>>> Ellos fueron. | viņi gāja
+>>> Fuimos al parque. | Mēs gājām uz parku.
+>>> Ella fue a la tienda. | Viņa gāja uz veikalu.
+>>> Ayer fui al cine. | Vakar es gāju uz kino.
+
+== Comer, beber, dar y otros
+Ahora, los demás. De cada uno oirás el infinitivo, luego «yo», y luego «él».
+Comer.
+> ēst
+>>> Yo comí. | es ēdu
+>>> Él comió. | viņš ēda
+Con «yo», la forma es igual que en presente. Con «él», sí cambia. Compara. «Él come»: {viņš ēd}. «Él comió»: {viņš ēda}.
+Beber. La vocal se alarga.
+> dzert
+>>> Yo bebí. | es dzēru
+>>> Él bebió. | viņš dzēra
+Dar. La raíz es otra.
+> dot
+>>> Yo di. | es devu
+>>> Él dio. | viņš deva
+Tomar.
+> ņemt
+>>> Yo tomé. | es ņēmu
+>>> Él tomó. | viņš ņēma
+Venir.
+> nākt
+>>> Yo vine. | es nācu
+>>> Él vino. | viņš nāca
+Comprar. En presente es {es pērku}, pero el pasado vuelve a la vocal del infinitivo.
+> pirkt
+>>> Yo compré. | es pirku
+>>> Él compró. | viņš pirka
+Empezar. Con «yo», suena igual que en presente.
+> sākt
+>>> Yo empecé. | es sāku
+>>> Él empezó. | viņš sāka
+Y dos verbos que son regulares, pero que necesitas a todas horas: «poder» y «ver».
+>>> Yo pude. | es varēju
+>>> Yo vi. | es redzēju
+Ahora, en frases.
+>>> Ella me dio un regalo. | Viņa deva man dāvanu.
+>>> ¿Desayunaste? | Vai tu ēdi brokastis?
+>>> Los niños bebieron agua. | Bērni dzēra ūdeni.
+>>> Ayer compré pan y queso. | Vakar es pirku maizi un sieru.
+>>> Pude ayudar. | Es varēju palīdzēt.
+>>> Mis padres me dieron un regalo. | Mani vecāki man deva dāvanu.
+Y para negar, como siempre, se pega «ne» delante.
+>>> Ayer no estuve en casa. | Vakar es nebiju mājās.
+
+== Practica el pasado
+Ahora te toca a ti. Yo digo la forma en español, y tú la dices en letón.
+? Yo estuve. | es biju
+? Tú estuviste. | tu biji
+? Nosotros estuvimos. | mēs bijām
+? Yo fui. | es gāju
+? Ella fue. | viņa gāja
+? Yo di. | es devu
+? Él bebió. | viņš dzēra
+? Fuimos al parque. | Mēs gājām uz parku.
+
+== Los verbos de tu vida
+Para contar tu vida necesitas unos pocos verbos más. Te los doy ya en pasado, con «yo».
+>>> Nací. | es piedzimu
+>>> Crecí. | es uzaugu
+>>> Terminé. | es pabeidzu
+>>> Estudié, en la universidad. | es studēju
+>>> Me mudé. | es pārcēlos
+Ahora, en frases. Cambia después los lugares por los tuyos.
+>>> Nací en Madrid. | Es piedzimu Madridē.
+>>> Crecí en España. | Es uzaugu Spānijā.
+>>> Estudié economía en Barcelona. | Es studēju ekonomiku Barselonā.
+>>> El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
+>>> Ahora vivo en Riga. | Tagad es dzīvoju Rīgā.
+Para decir de qué trabajaste, se usa la palabrita {par}, y la profesión va en acusativo.
+>>> Trabajé como profesor. | Es strādāju par skolotāju.
+Y para decir cuánto tiempo, los años también van en acusativo.
+>>> Viví cinco años en México. | Piecus gadus es dzīvoju Meksikā.
+>>> Trabajé cinco años en un banco. | Piecus gadus es strādāju bankā.
+Tres expresiones de tiempo.
+>>> Antes. | agrāk
+>>> Hace un año. | pirms gada
+>>> Hace tres años. | pirms trim gadiem
+>>> Hace tres años estuve en Riga como turista. | Pirms trim gadiem es biju Rīgā kā tūrists.
+Una mujer dice «como turista» así:
+> kā tūriste
+
+== El año en que naciste
+Para decir el año se usa la palabra {gadā}, «en el año», que ya conoces de las fechas. «Mil novecientos» se dice de corrido:
+>> tūkstoš deviņsimt
+Y después va la decena, con el mismo final que usaste para los días del mes.
+>>> En mil novecientos noventa. | tūkstoš deviņsimt deviņdesmitajā gadā
+>>> En mil novecientos ochenta y cinco. | tūkstoš deviņsimt astoņdesmit piektajā gadā
+>>> En mil novecientos setenta y ocho. | tūkstoš deviņsimt septiņdesmit astotajā gadā
+>>> En dos mil ocho. | divi tūkstoši astotajā gadā
+>>> Nací en mil novecientos noventa, en Madrid. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+>>> Terminé la escuela en dos mil ocho. | Es pabeidzu skolu divi tūkstoši astotajā gadā.
+Ahora di en voz alta en qué año naciste tú. Tómate tu tiempo.
+[9]
+
+== El diálogo
+El diálogo de hoy es un ensayo del examen. La examinadora le pide a Pedro que hable de sí mismo, y lo trata de usted. Por eso sus preguntas terminan en «at», con la a larga: {jūs piedzimāt}, {jūs studējāt}. Primero escúchalo entero.
+[0.4]
+A> Labdien! Kad un kur jūs piedzimāt?
+B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+A> Kur jūs uzaugāt?
+B> Es uzaugu Spānijā. Kad es biju bērns, mēs dzīvojām pie jūras.
+A> Ko jūs studējāt?
+B> Es studēju ekonomiku universitātē Barselonā.
+A> Un kur jūs strādājāt pēc studijām?
+B> Piecus gadus es strādāju bankā. Pagājušajā gadā es pārcēlos uz Latviju.
+A> Vai jūs agrāk bijāt Latvijā?
+B> Jā, pirms trim gadiem es biju Rīgā kā tūrists.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenas tardes! ¿Cuándo y dónde nació usted? | Labdien! Kad un kur jūs piedzimāt?
+B>>> Nací en mil novecientos noventa, en Madrid. | Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+A>>> ¿Dónde creció? | Kur jūs uzaugāt?
+B>>> Crecí en España. | Es uzaugu Spānijā.
+B>>> Cuando era niño, vivíamos junto al mar. | Kad es biju bērns, mēs dzīvojām pie jūras.
+A>>> ¿Qué estudió? | Ko jūs studējāt?
+B>>> Estudié economía en la universidad, en Barcelona. | Es studēju ekonomiku universitātē Barselonā.
+A>>> ¿Y dónde trabajó después de los estudios? | Un kur jūs strādājāt pēc studijām?
+B>>> Trabajé cinco años en un banco. | Piecus gadus es strādāju bankā.
+B>>> El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
+A>>> ¿Había estado antes en Letonia? | Vai jūs agrāk bijāt Latvijā?
+B>>> Sí, hace tres años estuve en Riga como turista. | Jā, pirms trim gadiem es biju Rīgā kā tūrists.
+Con un amigo, las mismas preguntas van con «tú». Por ejemplo, «¿dónde naciste?»:
+> Kur tu piedzimi?
+
+== Te toca responder
+Ahora la examinadora te pregunta a ti. Responde en la pausa, con los datos de tu vida. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cuándo y dónde nació usted?
+A> Kad un kur jūs piedzimāt?
+[11]
+B> Es piedzimu tūkstoš deviņsimt deviņdesmitajā gadā Madridē.
+[1]
+Segunda. ¿Dónde creció?
+A> Kur jūs uzaugāt?
+[7]
+B> Es uzaugu Spānijā.
+[1]
+Tercera. ¿Qué estudió?
+A> Ko jūs studējāt?
+[8]
+B> Es studēju ekonomiku universitātē.
+[1]
+Cuarta. ¿Dónde trabajó?
+A> Kur jūs strādājāt?
+[8]
+B> Piecus gadus es strādāju bankā.
+[1]
+Quinta. ¿Cuándo se mudó a Letonia?
+A> Kad jūs pārcēlāties uz Latviju?
+[8]
+B> Es pārcēlos uz Latviju pagājušajā gadā.
+[1]
+Y la última. ¿Había estado antes en Letonia?
+A> Vai jūs agrāk bijāt Latvijā?
+[8]
+B> Jā, pirms trim gadiem es biju Rīgā kā tūrists.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? El año pasado estuve en Riga. | Pagājušajā gadā es biju Rīgā.
+? Fuimos al parque. | Mēs gājām uz parku.
+? Ella me dio un regalo. | Viņa deva man dāvanu.
+? ¿Desayunaste? | Vai tu ēdi brokastis?
+? Los niños bebieron agua. | Bērni dzēra ūdeni.
+? Nací en Madrid. | Es piedzimu Madridē.
+? Crecí en España. | Es uzaugu Spānijā.
+? El año pasado me mudé a Letonia. | Pagājušajā gadā es pārcēlos uz Latviju.
+? Trabajé como profesor. | Es strādāju par skolotāju.
+? Viví cinco años en México. | Piecus gadus es dzīvoju Meksikā.
+Y una pregunta para el oído. ¿Esta frase está en presente, o en pasado?
+> Viņš ēda maizi.
+[3.5]
+En pasado: «él comió pan». En presente sería {viņš ēd}, sin la a final.
+
+== Resumen
+Resumen del día dieciséis.
+Uno. «Ser» y «estar» en pasado: {es biju}, {tu biji}, {viņš bija}, {mēs bijām}.
+Dos. «Ir» en pasado tiene otra raíz: {es gāju}, {viņš gāja}, {mēs gājām}.
+Tres. Otros irregulares: {es ēdu}, {es dzēru}, {es devu}, {es ņēmu}, {es nācu}, {es pirku}.
+Cuatro. Los verbos de tu vida: {es piedzimu}, {es uzaugu}, {es studēju}, {es pārcēlos}.
+Cinco. «Trabajar como» lleva {par}, y acusativo: {par skolotāju}. Y la duración también va en acusativo: {piecus gadus}.
+Tu tarea. Cuenta tu vida en voz alta con seis frases: cuándo y dónde naciste, dónde creciste, qué estudiaste, dónde trabajaste, cuándo te mudaste, y dónde vives ahora.
+En la próxima lección, el día diecisiete, aprenderás todas las formas de decir que no, cómo hacer cualquier pregunta, y a decir cómo te sientes.
+Hasta la próxima.
+[1]

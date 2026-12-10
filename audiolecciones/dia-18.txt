@@ -1,0 +1,240 @@
+@titulo Latvisky · Día 18 · Mi, tu, su y las compras
+# Guion de la audio-lección del día 18. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día dieciocho de Latvisky.
+Hoy vas a aprender a decir de quién son las cosas: mi, tu, su, nuestro. En letón hay una sorpresa: unos posesivos cambian de forma, y otros no cambian nunca. También verás cómo se dice «este» y «ese».
+Y con todo eso, irás de compras: preguntar el precio, pedir una talla, y pagar con tarjeta.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de la negación y las preguntas. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? No queremos comer. | Mēs negribam ēst.
+? Ella no tiene dinero. | Viņai nav naudas.
+? Nunca como carne. | Es nekad neēdu gaļu.
+? ¿De dónde eres? | No kurienes tu esi?
+? ¿Cómo te sientes? | Kā tu jūties?
+
+== Mi y tu cambian de forma
+Ya conoces la palabra «mi». Con una palabra masculina, con una femenina, y en plural:
+>>> Mi padre. | mans tēvs
+>>> Mi madre. | mana māte
+>>> Mis padres. | mani vecāki
+>>> Mis hermanas. | manas māsas
+Esta palabra se comporta como un adjetivo: cambia su final junto con la cosa que acompaña. Ya has usado varias de sus formas. «De mi hermano», y «a mi madre»:
+> mana brāļa
+> manai mātei
+Hoy te falta la más frecuente, el acusativo. Cuando «mi hermano» o «mi hermana» reciben la acción, la palabra «mi» termina en u.
+>>> ¿Ves a mi hermano? | Vai tu redzi manu brāli?
+>>> ¿Conoces a mi hermana? | Vai tu pazīsti manu māsu?
+En plural, con masculinos termina en us, y con femeninos no cambia.
+>>> ¿Ves a mis hermanos? | Vai tu redzi manus brāļus?
+>>> ¿Conoces a mis hermanas? | Vai tu pazīsti manas māsas?
+Y para el lugar, la forma con vocal larga, que ya usaste al describir tu casa.
+>>> En mi apartamento hay tres habitaciones. | Manā dzīvoklī ir trīs istabas.
+>>> En mi habitación hay una ventana grande. | Manā istabā ir liels logs.
+La palabra «tu» funciona exactamente igual.
+>>> Tu hermano. | tavs brālis
+>>> Tu hermana. | tava māsa
+>>> Veo a tu hermano. | Es redzu tavu brāli.
+
+== Los que no cambian nunca
+Ahora, la buena noticia. Las demás personas tienen un posesivo que no cambia jamás. Da igual el género, el número o el caso.
+>>> Su, de él. | viņa
+>>> Su, de ella. | viņas
+>>> Nuestro, o nuestra. | mūsu
+>>> Su, de usted o de ustedes. | jūsu
+>>> Su, de ellos. | viņu
+Escucha cómo se quedan iguales en frases muy distintas.
+>>> Su casa, de él, es grande. | Viņa māja ir liela.
+>>> Conozco a su hermano, de ella. | Es pazīstu viņas brāli.
+>>> En nuestro jardín hay manzanos. | Mūsu dārzā ir ābeles.
+>>> ¿Es ese su bolso, de usted? | Vai tā ir jūsu soma?
+>>> A sus hijos, de ellos, les gustan los perros. | Viņu bērniem patīk suņi.
+El error típico es intentar cambiarles el final. No hace falta: {mūsu māja}, {mūsu bērni}, {mūsu dārzā}.
+
+== Su propio
+Queda el posesivo más importante, y el que más nos cuesta a los que hablamos español. Se usa cuando el dueño es la misma persona que hace la acción. Significa «su propio», pero sirve para todas las personas.
+>> savs
+Se usa casi siempre en acusativo, terminado en u.
+>>> Amo a mi madre. | Es mīlu savu māti.
+>>> Amas a tu madre. | Tu mīli savu māti.
+>>> Él ama a su madre. | Viņš mīl savu māti.
+En las tres frases, la palabra es la misma: {savu}. Porque en las tres, la madre es de quien hace la acción.
+Y aquí está su utilidad. En español, «él ama a su madre» es ambiguo. En letón no. Si la madre es de otro hombre, se dice así:
+>> Viņš mīl viņa māti.
+>>> Voy al cine con mi hermana. | Es eju uz kino ar savu māsu.
+En la calle oirás también {manu} en frases como esa. Pero en el examen, lo correcto es {savu}.
+
+== Este y ese
+Ahora, los demostrativos. «Este» y «esta», para lo que está cerca.
+>>> Este. | šis
+>>> Esta. | šī
+>>> Estos. | šie
+>>> Estas. | šīs
+Y «ese» y «esa», para lo que está más lejos.
+>>> Ese. | tas
+>>> Esa. | tā
+>>> Esos. | tie
+>>> Esas. | tās
+Con ellos puedes presentar a tu familia.
+>>> Este es mi hermano. | Šis ir mans brālis.
+>>> Esta es mi esposa. | Šī ir mana sieva.
+>>> Estos son mis hijos. | Šie ir mani bērni.
+>>> Esa es una buena pregunta. | Tas ir labs jautājums.
+>>> Esos hombres trabajan aquí. | Tie vīri strādā šeit.
+Cuando lo que señalas recibe la acción, «este» y «esta» se dicen igual:
+>> šo
+>>> Compro este libro. | Es pērku šo grāmatu.
+>>> Compro este coche. | Es pērku šo mašīnu.
+>>> ¿Ves a esos hombres? | Vai tu redzi tos vīrus?
+
+== Practica
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Mis padres. | mani vecāki
+? ¿Ves a mi hermano? | Vai tu redzi manu brāli?
+? Nuestra casa. | mūsu māja
+? Su casa, de ellos. | viņu māja
+? Amo a mi hermana. | Es mīlu savu māsu.
+? Este es mi hermano. | Šis ir mans brālis.
+? Esta es mi madre. | Šī ir mana māte.
+? Compro este libro. | Es pērku šo grāmatu.
+
+== En la tienda
+Vamos de compras. Primero, los lugares y las personas.
+>>> Tienda. | veikals
+>>> Supermercado. | supermārkets
+>>> Mercado. | tirgus
+>>> Ir de compras. | iepirkties
+>>> Bolsa. | maisiņš
+>>> Caja. | kase
+>>> Fila, o cola. | rinda
+>>> Vendedor, vendedora. | pārdevējs, pārdevēja
+Ahora, pagar.
+>>> Precio. | cena
+>>> Recibo. | čeks
+>>> Tarjeta bancaria. | bankas karte
+>>> Efectivo. | skaidra nauda
+>>> Descuento. | atlaide
+>>> Barato, barata. | lēts, lēta
+>>> Caro, cara. | dārgs, dārga
+Y la ropa.
+>>> Ropa. | drēbes
+>>> Camisa. | krekls
+>>> Vestido. | kleita
+>>> Pantalones. | bikses
+>>> Zapatos. | kurpes
+>>> Abrigo. | mētelis
+>>> Gorro. | cepure
+>>> Bufanda. | šalle
+>>> Talla. | izmērs
+
+== Frases para comprar
+Con estas ocho frases puedes comprar casi cualquier cosa.
+>>> ¿Cuánto cuesta? | Cik tas maksā?
+>>> ¿Tienen pan? | Vai jums ir maize?
+>>> Busco un abrigo. | Es meklēju mēteli.
+>>> ¿Puedo probarme esto? | Vai es varu šo pielaikot?
+>>> Es demasiado caro. | Tas ir pārāk dārgs.
+>>> Me llevo este. | Es ņemšu šo.
+>>> ¿Se puede pagar con tarjeta? | Vai var maksāt ar karti?
+>>> El recibo, por favor. | Čeku, lūdzu!
+
+== El diálogo
+En el diálogo de hoy, Pedro compra una camisa en un centro comercial de Riga. Antes de oírlo, cuatro expresiones nuevas.
+>>> ¿En qué puedo ayudarle? | Kā es varu jums palīdzēt?
+>>> En color azul. | zilā krāsā
+>>> El probador. | pielaikošanas kabīne
+>>> Me queda bien. | man der
+Ahora escucha el diálogo entero.
+[0.4]
+A> Labdien! Kā es varu jums palīdzēt?
+B> Labdien! Es meklēju kreklu. Vai jums ir šis krekls zilā krāsā?
+A> Jā, ir. Kāds ir jūsu izmērs?
+B> Mans izmērs ir M. Vai es varu šo pielaikot?
+A> Protams! Pielaikošanas kabīne ir tur, pa labi.
+B> Šis krekls man der. Cik tas maksā?
+A> Tas maksā divdesmit piecus eiro. Šodien ir atlaide.
+B> Labi, es ņemšu šo. Vai var maksāt ar karti?
+A> Jā, protams. Lūdzu, jūsu čeks!
+B> Liels paldies! Uz redzēšanos!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenas tardes! ¿En qué puedo ayudarle? | Labdien! Kā es varu jums palīdzēt?
+B>>> ¡Buenas tardes! Busco una camisa. | Labdien! Es meklēju kreklu.
+B>>> ¿Tienen esta camisa en azul? | Vai jums ir šis krekls zilā krāsā?
+A>>> Sí, la tenemos. ¿Cuál es su talla? | Jā, ir. Kāds ir jūsu izmērs?
+B>>> Mi talla es la eme. | Mans izmērs ir M.
+B>>> ¿Puedo probármela? | Vai es varu šo pielaikot?
+A>>> ¡Claro! El probador está allí, a la derecha. | Protams! Pielaikošanas kabīne ir tur, pa labi.
+B>>> Esta camisa me queda bien. ¿Cuánto cuesta? | Šis krekls man der. Cik tas maksā?
+A>>> Cuesta veinticinco euros. | Tas maksā divdesmit piecus eiro.
+A>>> Hoy hay descuento. | Šodien ir atlaide.
+B>>> Bien, me llevo esta. | Labi, es ņemšu šo.
+B>>> ¿Se puede pagar con tarjeta? | Vai var maksāt ar karti?
+A>>> Sí, claro. ¡Aquí tiene su recibo! | Jā, protams. Lūdzu, jūsu čeks!
+B>>> ¡Muchas gracias! ¡Hasta luego! | Liels paldies! Uz redzēšanos!
+¿Te fijaste en los posesivos? La vendedora dijo {jūsu izmērs} y {jūsu čeks}: «su talla» y «su recibo», de usted. Y Pedro respondió {mans izmērs}.
+
+== Te toca responder
+Ahora tú eres el cliente. La vendedora te habla, y tú respondes en la pausa. Después oirás una respuesta de ejemplo.
+Primera. La vendedora te saluda y te pregunta en qué puede ayudarte. Dile qué buscas.
+A> Labdien! Kā es varu jums palīdzēt?
+[8]
+B> Labdien! Es meklēju mēteli.
+[1]
+Segunda. ¿Cuál es su talla?
+A> Kāds ir jūsu izmērs?
+[6]
+B> Mans izmērs ir M.
+[1]
+Tercera. La vendedora te dice que el abrigo cuesta noventa euros. Dile que es demasiado caro.
+A> Šis mētelis maksā deviņdesmit eiro.
+[7]
+B> Tas ir pārāk dārgs.
+[1]
+Cuarta. Ahora te ofrece una camisa de veinte euros. Dile que te la llevas, y pregunta si puedes pagar con tarjeta.
+A> Šis krekls maksā divdesmit eiro.
+[9]
+B> Labi, es ņemšu šo. Vai var maksāt ar karti?
+[1]
+Ahora te pregunta Ana. Quinta. ¿Es este tu bolso?
+A> Vai šī ir tava soma?
+[6]
+B> Jā, šī ir mana soma.
+[1]
+Y la última. ¿Con quién vas al cine?
+A> Ar ko tu ej uz kino?
+[8]
+B> Es eju uz kino ar savu māsu.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? ¿Conoces a mi hermana? | Vai tu pazīsti manu māsu?
+? Amo a mi madre. | Es mīlu savu māti.
+? En nuestro jardín. | mūsu dārzā
+? Esta es mi esposa. | Šī ir mana sieva.
+? Estos son mis hijos. | Šie ir mani bērni.
+? Compro este coche. | Es pērku šo mašīnu.
+? ¿Cuánto cuesta? | Cik tas maksā?
+? Busco un abrigo. | Es meklēju mēteli.
+? Es demasiado caro. | Tas ir pārāk dārgs.
+? ¿Se puede pagar con tarjeta? | Vai var maksāt ar karti?
+Y una pregunta para el oído. Escucha la frase, y dime de quién es la madre: del que ama, o de otra persona.
+> Viņš mīl viņa māti.
+[4]
+De otra persona. Si fuera su propia madre, la frase sería:
+>> Viņš mīl savu māti.
+
+== Resumen
+Resumen del día dieciocho.
+Uno. «Mi» y «tu» cambian de final como los adjetivos: {mans brālis}, {manu brāli}, {manam brālim}, {manā dzīvoklī}.
+Dos. Los demás posesivos no cambian nunca: {viņa}, {viņas}, {mūsu}, {jūsu}, {viņu}.
+Tres. Cuando el dueño es quien hace la acción, se usa {savs}: {Es mīlu savu māti}.
+Cuatro. «Este» y «esta»: {šis}, {šī}. «Ese» y «esa»: {tas}, {tā}. Y cuando reciben la acción: {šo}.
+Cinco. Para comprar: {Cik tas maksā?}, y {Vai var maksāt ar karti?}
+Tu tarea. Imagina que compras ropa. Di en voz alta qué buscas, pregunta el precio, di si es caro o barato, y pregunta si puedes pagar con tarjeta.
+En la próxima lección, el día diecinueve, tendrás el mapa completo de las preposiciones, y aprenderás a pedir y a dar indicaciones en la calle.
+Hasta la próxima.
+[1]

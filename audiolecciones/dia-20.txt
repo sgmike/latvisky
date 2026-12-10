@@ -1,0 +1,250 @@
+@titulo Latvisky · Día 20 · Los verbos reflexivos y el médico
+# Guion de la audio-lección del día 20. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veinte de Latvisky.
+¿Recuerdas las frases de tu rutina, como «me despierto» o «me lavo»? Te dije que las aprendieras tal cual, y que su explicación llegaría más adelante. Pues ese día es hoy. Vas a aprender los verbos reflexivos, los que en español terminan en «se»: levantarse, lavarse, sentirse.
+Y después, el vocabulario de la salud, para poder explicarle a un médico qué te pasa.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de las preposiciones. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Después del almuerzo. | pēc pusdienām
+? Con mi madre. | ar māti
+? Voy a la farmacia. | Es eju uz aptieku.
+? Al lado del banco. | blakus bankai
+? A la derecha. | pa labi
+
+== Qué es un verbo reflexivo
+En letón, los verbos reflexivos se reconocen por el infinitivo. Los verbos normales terminan en te. Los reflexivos tienen un final más largo. Compara «enseñar» y «estudiar».
+> mācīt
+> mācīties
+Ese final equivale a nuestro «se». Y estos verbos tienen sus propias terminaciones. Ya las has oído muchas veces.
+>>> Me despierto. | es pamostos
+>>> Me levanto. | es ceļos
+>>> Me lavo. | es mazgājos
+>>> Veo, o miro. | es skatos
+>>> Escucho. | es klausos
+>>> Descanso. | es atpūšos
+¿Lo notas? Con «yo», todos terminan en «os». Esa es la primera clave.
+
+== El modelo
+El verbo modelo es «estudiar», que ya conoces entero. Repítelo, fijándote en los finales.
+>>> Yo estudio. | es mācos
+>>> Tú estudias. | tu mācies
+>>> Él estudia. | viņš mācās
+>>> Nosotros estudiamos. | mēs mācāmies
+>>> Ustedes estudian. | jūs mācāties
+>>> Ellos estudian. | viņi mācās
+La segunda clave: con «tú», todos los reflexivos terminan en «ies».
+En las demás personas hay dos variantes. Unos verbos alargan la a, como {mācās}. Otros la dejan corta, como {ceļas}. No intentes memorizar una regla: apréndelo de oído con cada verbo.
+
+== Más verbos reflexivos
+Vamos con los que más vas a usar. De cada uno oirás «yo», «tú», y «él».
+Escuchar.
+> klausīties
+>>> Yo escucho, tú escuchas, él escucha. | es klausos, tu klausies, viņš klausās
+Mirar, o ver.
+> skatīties
+>>> Yo miro, tú miras, él mira. | es skatos, tu skaties, viņš skatās
+Despertarse.
+> pamosties
+>>> Yo me despierto, tú te despiertas, él se despierta. | es pamostos, tu pamosties, viņš pamostas
+Levantarse.
+> celties
+>>> Yo me levanto, tú te levantas, él se levanta. | es ceļos, tu celies, viņš ceļas
+Lavarse.
+> mazgāties
+>>> Yo me lavo, él se lava. | es mazgājos, viņš mazgājas
+Vestirse.
+> ģērbties
+>>> Yo me visto, él se viste. | es ģērbjos, viņš ģērbjas
+Descansar.
+> atpūsties
+>>> Yo descanso, él descansa. | es atpūšos, viņš atpūšas
+Sentirse.
+> justies
+>>> Yo me siento, tú te sientes, él se siente. | es jūtos, tu jūties, viņš jūtas
+Ir de compras.
+> iepirkties
+>>> Yo voy de compras. | es iepērkos
+Reírse.
+> smieties
+>>> Yo me río. | es smejos
+Tener miedo.
+> baidīties
+>>> Tengo miedo del perro. | Es baidos no suņa.
+Y con «nosotros», el final es largo.
+>>> Escuchamos música. | Mēs klausāmies mūziku.
+>>> Vemos una película. | Mēs skatāmies filmu.
+
+== Con «se» y sin «se»
+A veces el mismo verbo existe en las dos versiones, y significan cosas distintas. La pareja que ya conoces: el profesor enseña, el alumno estudia.
+>> Skolotājs māca, skolēns mācās.
+Otra pareja: «lavar algo», y «lavarse».
+>>> Lavo las manos. | Es mazgāju rokas.
+>>> Me lavo. | Es mazgājos.
+El error típico es conjugarlos como verbos normales. «Yo estudio» no es {es mācu}, que significa «yo enseño». Es:
+>> es mācos
+
+== El pasado
+En pasado es más fácil, porque todos los reflexivos terminan igual. Escucha el modelo.
+>>> Yo estudié. | es mācījos
+>>> Tú estudiaste. | tu mācījies
+>>> Él estudió. | viņš mācījās
+>>> Nosotros estudiamos, en pasado. | mēs mācījāmies
+>>> Ustedes estudiaron. | jūs mācījāties
+>>> Estudié letón. | Es mācījos latviešu valodu.
+>>> Vimos una película. | Mēs skatījāmies filmu.
+>>> Ayer por la noche vi una película. | Vakar vakarā es skatījos filmu.
+>>> Ellos descansaron. | Viņi atpūtās.
+Y uno que ya usaste al contar tu vida:
+>>> Me mudé a Letonia. | Es pārcēlos uz Latviju.
+
+== Practica los reflexivos
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Estudio letón. | Es mācos latviešu valodu.
+? Escuchamos música. | Mēs klausāmies mūziku.
+? Ella se mira en el espejo. | Viņa skatās spogulī.
+? ¿Te despiertas a las ocho? | Vai tu pamosties astoņos?
+? Me lavo cada mañana. | Es mazgājos katru rītu.
+? Me siento bien. | Es jūtos labi.
+? Estudié letón. | Es mācījos latviešu valodu.
+? Vimos una película. | Mēs skatījāmies filmu.
+
+== Tu día, con reflexivos
+Ahora, tu rutina otra vez, pero ya sabiendo lo que dices. Repite cada frase.
+>>> Me despierto a las siete, y me levanto enseguida. | Es pamostos septiņos un uzreiz ceļos.
+>>> Luego me lavo y me visto. | Tad es mazgājos un ģērbjos.
+>>> Después del desayuno me voy al trabajo. | Pēc brokastīm es dodos uz darbu.
+>>> Por la noche estudio letón. | Vakarā es mācos latviešu valodu.
+>>> Después veo una película, o escucho música. | Pēc tam es skatos filmu vai klausos mūziku.
+>>> Los sábados voy de compras y descanso. | Sestdienās es iepērkos un atpūšos.
+
+== La salud
+Pasamos a la salud. Ya conoces «médico», «hospital», «farmacia» y «medicinas». Añade estas palabras.
+>>> Enfermera. | medmāsa
+>>> Centro de salud. | poliklīnika
+>>> Cita. | pieraksts
+>>> Receta. | recepte
+>>> Dolor. | sāpes
+>>> Dolor de estómago. | vēdersāpes
+>>> Dolor de garganta. | kakla sāpes
+>>> Tos. | klepus
+>>> Resfriado, o mocos. | iesnas
+>>> Gripe. | gripa
+>>> Alergia. | alerģija
+>>> Sano, sana. | vesels, vesela
+>>> Débil. | vājš, vāja
+>>> Grados. | grādi
+
+== Frases para el médico
+También conoces ya «me duele la cabeza» y «estoy enfermo». Dilas tú, a modo de repaso.
+? Me duele la cabeza. | Man sāp galva.
+? Tengo fiebre. | Man ir temperatūra.
+Ahora, las frases nuevas.
+>>> Me siento mal. | Es jūtos slikti.
+>>> Tengo fiebre y tos. | Man ir temperatūra un klepus.
+>>> Tengo fiebre alta: treinta y ocho grados. | Man ir augsta temperatūra, trīsdesmit astoņi grādi.
+>>> Me duele la cabeza desde ayer. | Man sāp galva kopš vakar.
+>>> Necesito una cita con el médico. | Man vajag pierakstu pie ārsta.
+>>> ¿Tienen algo para el dolor de cabeza? | Vai jums ir kaut kas pret galvassāpēm?
+>>> ¿Cada cuánto tengo que tomar el medicamento? | Cik bieži man jādzer zāles?
+
+== El diálogo
+En el diálogo de hoy, Pedro va a la consulta de una doctora, que lo trata de usted. Antes de oírlo, cuatro expresiones nuevas.
+>>> ¿Cómo se siente usted? | Kā jūs jūtaties?
+>>> ¿Cuándo empezó? | Kad tas sākās?
+>>> Tres veces al día. | trīs reizes dienā
+>>> ¡Descanse! | Atpūtieties!
+Ahora escucha el diálogo entero.
+[0.4]
+A> Labdien! Kā jūs jūtaties?
+B> Labdien! Es jūtos slikti. Man sāp galva un kakls.
+A> Kad tas sākās?
+B> Vakar vakarā. Man ir arī klepus un temperatūra.
+A> Cik augsta ir temperatūra?
+B> Šorīt bija trīsdesmit astoņi grādi.
+A> Jums ir gripa. Dzeriet daudz tējas un atpūtieties!
+B> Vai man vajag zāles?
+A> Jā, lūk, recepte. Dzeriet šīs zāles trīs reizes dienā.
+B> Liels paldies! Uz redzēšanos!
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Buenas tardes! ¿Cómo se siente? | Labdien! Kā jūs jūtaties?
+B>>> ¡Buenas tardes! Me siento mal. | Labdien! Es jūtos slikti.
+B>>> Me duelen la cabeza y la garganta. | Man sāp galva un kakls.
+A>>> ¿Cuándo empezó? | Kad tas sākās?
+B>>> Ayer por la noche. | Vakar vakarā.
+B>>> También tengo tos y fiebre. | Man ir arī klepus un temperatūra.
+A>>> ¿Cuánta fiebre tiene? | Cik augsta ir temperatūra?
+B>>> Esta mañana tenía treinta y ocho grados. | Šorīt bija trīsdesmit astoņi grādi.
+A>>> Usted tiene gripe. | Jums ir gripa.
+A>>> ¡Beba mucho té y descanse! | Dzeriet daudz tējas un atpūtieties!
+B>>> ¿Necesito medicamentos? | Vai man vajag zāles?
+A>>> Sí, aquí tiene la receta. | Jā, lūk, recepte.
+A>>> Tome este medicamento tres veces al día. | Dzeriet šīs zāles trīs reizes dienā.
+B>>> ¡Muchas gracias! ¡Hasta luego! | Liels paldies! Uz redzēšanos!
+
+== Te toca responder
+Ahora tú eres el paciente. La doctora te pregunta, y tú respondes en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Cómo se siente?
+A> Labdien! Kā jūs jūtaties?
+[7]
+B> Labdien! Es jūtos slikti.
+[1]
+Segunda. ¿Qué le duele?
+A> Kas jums sāp?
+[7]
+B> Man sāp galva un kakls.
+[1]
+Tercera. ¿Cuándo empezó?
+A> Kad tas sākās?
+[7]
+B> Tas sākās vakar vakarā.
+[1]
+Cuarta. ¿Tiene fiebre?
+A> Vai jums ir temperatūra?
+[8]
+B> Jā, man ir temperatūra, trīsdesmit astoņi grādi.
+[1]
+Ahora te pregunta Ana, sobre tu rutina. Quinta. ¿Qué haces por la mañana?
+A> Ko tu dari no rīta?
+[8]
+B> No rīta es mazgājos un ģērbjos.
+[1]
+Y la última. ¿Qué hiciste ayer por la noche?
+A> Ko tu darīji vakar vakarā?
+[8]
+B> Vakar vakarā es skatījos filmu.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Me despierto a las siete. | Es pamostos septiņos.
+? Me lavo y me visto. | Es mazgājos un ģērbjos.
+? Escuchamos música. | Mēs klausāmies mūziku.
+? ¿Cómo te sientes? | Kā tu jūties?
+? Me siento mal. | Es jūtos slikti.
+? Ayer por la noche vi una película. | Vakar vakarā es skatījos filmu.
+? Tengo fiebre y tos. | Man ir temperatūra un klepus.
+? Me duele el estómago. | Man sāp vēders.
+? Necesito una cita con el médico. | Man vajag pierakstu pie ārsta.
+Y una pregunta para el oído. ¿Qué significa esta frase: «yo estudio», o «yo enseño»?
+> es mācu
+[3.5]
+«Yo enseño». Para «yo estudio» hace falta el final reflexivo:
+>> es mācos
+
+== Resumen
+Resumen del día veinte.
+Uno. Los verbos reflexivos equivalen a los nuestros con «se». Con «yo» terminan en «os», y con «tú», en «ies»: {es mācos}, {tu mācies}.
+Dos. Los más útiles: {es pamostos}, {es ceļos}, {es mazgājos}, {es ģērbjos}, {es skatos}, {es klausos}, {es atpūšos}, {es jūtos}.
+Tres. En pasado, todos terminan igual: {es mācījos}, {mēs skatījāmies}.
+Cuatro. El verbo cambia de significado con el final reflexivo: {mācīt} es enseñar, y {mācīties} es estudiar.
+Cinco. En el médico: {Es jūtos slikti}. {Man sāp galva}. {Man vajag pierakstu pie ārsta}.
+Tu tarea. Cuenta tu día en voz alta con al menos cinco verbos reflexivos. Y después, imagina que estás enfermo, y explícale a un médico qué te duele y desde cuándo.
+Y felicidades: llegaste al día veinte. Ya conoces los verbos en presente y en pasado, los casos, las preposiciones y los reflexivos.
+La próxima lección, el día veintiuno, es el repaso de la tercera semana, con su quiz.
+Hasta la próxima.
+[1]

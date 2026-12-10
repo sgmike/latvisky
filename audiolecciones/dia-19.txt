@@ -1,0 +1,243 @@
+@titulo Latvisky · Día 19 · Preposiciones y direcciones
+# Guion de la audio-lección del día 19. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día diecinueve de Latvisky.
+Hoy vas a poner orden en las preposiciones. Ya conoces muchas: «sin», «con», «después de», «hacia». El problema es que cada una pide un caso distinto. Hoy tendrás el mapa completo, en tres grupos fáciles de recordar.
+Y con ese mapa, aprenderás a preguntar cómo se llega a un sitio, y a entender las indicaciones que te den en la calle.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso de los posesivos. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Mi padre. | mans tēvs
+? Mis padres. | mani vecāki
+? Su casa, de ellos. | viņu māja
+? Amo a mi hermana. | Es mīlu savu māsu.
+? ¿Cuánto cuesta? | Cik tas maksā?
+
+== La regla en dos pasos
+Toda la lección de hoy cabe en dos pasos.
+Paso uno. En singular, cada preposición pide su propio caso. Unas piden genitivo, otras acusativo, y unas pocas piden dativo.
+Paso dos. En plural, todas piden lo mismo: dativo. Sin excepciones.
+Y recuerda una cosa más. Para decir «en» un lugar, no hay preposición: basta con la vocal final larga.
+>>> Estoy en la tienda. | Es esmu veikalā.
+
+== El grupo del genitivo
+El primer grupo es el más grande. Cinco ya las conoces: «de», «sin», «después de», «antes de» y «junto a».
+>>> De Letonia. | no Latvijas
+>>> Sin azúcar. | bez cukura
+>>> Después del trabajo. | pēc darba
+>>> Antes del trabajo. | pirms darba
+>>> En casa de mi madre. | pie mātes
+Ahora cuatro nuevas, que sirven para decir dónde está algo.
+«Detrás de»:
+>> aiz
+>>> Detrás de la casa. | aiz mājas
+«Debajo de»:
+>> zem
+>>> Debajo de la mesa. | zem galda
+«Por encima de»:
+>> virs
+>>> Por encima de la mesa. | virs galda
+Y «fuera de»:
+>> ārpus
+>>> Fuera de la ciudad. | ārpus pilsētas
+Ahora, en frases.
+>>> Detrás de la casa hay un jardín. | Aiz mājas ir dārzs.
+>>> El perro está debajo de la mesa. | Suns ir zem galda.
+>>> Estamos sentados a la mesa. | Mēs sēžam pie galda.
+>>> Vivo fuera de la ciudad. | Es dzīvoju ārpus pilsētas.
+
+== El grupo del acusativo
+El segundo grupo pide acusativo. La más importante ya la conoces: «con».
+>> ar
+>>> Con un amigo. | ar draugu
+>>> Hablo con mi hermana. | Es runāju ar māsu.
+«Contra»:
+>> pret
+>>> Contra la pared. | pret sienu
+«A través de»:
+>> caur
+>>> A través del bosque. | caur mežu
+«Entre»:
+>> starp
+>>> Entre el banco y el correo. | starp banku un pastu
+Las dos siguientes suenan parecido, pero no son la misma. La primera tiene tres usos: «acerca de», «como», y «a cambio de».
+>> par
+>>> Hablo de ti. | Es runāju par tevi.
+>>> Trabajo como profesor. | Es strādāju par skolotāju.
+>>> Pago el café. | Es maksāju par kafiju.
+La segunda es más corta, y significa «por», en el sentido de pasar por un lugar o por un medio.
+>> pa
+>>> Voy por la calle. | Es eju pa ielu.
+>>> Ella mira por la ventana. | Viņa skatās pa logu.
+>>> Hablamos por teléfono. | Mēs runājam pa telefonu.
+
+== El grupo del dativo
+El tercer grupo es pequeño: solo tres. Piden dativo siempre.
+«Hasta»:
+>> līdz
+>>> Hasta la estación. | līdz stacijai
+>>> ¡Hasta mañana! | Līdz rītam!
+«Al lado de»:
+>> blakus
+>>> Al lado del banco. | blakus bankai
+Y «enfrente de»:
+>> pretī
+>>> Enfrente del museo. | pretī muzejam
+
+== La palabra que tiene dos vidas
+Hay una preposición que está en dos grupos a la vez, y cambia de significado.
+>> uz
+Con acusativo, significa «hacia»: indica adónde vas.
+>>> Voy a la tienda. | Es eju uz veikalu.
+Con genitivo, significa «encima de»: indica dónde está algo.
+>>> El libro está sobre la mesa. | Grāmata ir uz galda.
+Escucha ahora una misma palabra, «tienda», con cuatro finales distintos.
+>>> Estoy junto a la tienda. | Es stāvu pie veikala.
+>>> La farmacia está al lado de la tienda. | Aptieka ir blakus veikalam.
+>>> Voy a la tienda. | Es eju uz veikalu.
+>>> Estoy en la tienda. | Es esmu veikalā.
+
+== En plural, siempre dativo
+Y ahora el paso dos. En cuanto la palabra va en plural, se acabaron los grupos. Todas las preposiciones piden dativo. Compara.
+>>> Con un amigo. | ar draugu
+>>> Con amigos. | ar draugiem
+>>> Hablo con mi hermana. | Es runāju ar māsu.
+>>> Hablamos con mis hermanas. | Mēs runājām ar māsām.
+>>> Sin niños. | bez bērniem
+>>> En casa de mis padres. | pie vecākiem
+>>> Antes de la cena. | pirms vakariņām
+>>> Voy a las tiendas. | Es eju uz veikaliem.
+
+== Practica las preposiciones
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Voy a la escuela. | Es eju uz skolu.
+? Estoy en el parque. | Es esmu parkā.
+? Hablo con mi hermana. | Es runāju ar māsu.
+? Vengo del trabajo. | Es nāku no darba.
+? Bebo té sin azúcar. | Es dzeru tēju bez cukura.
+? Detrás de la casa hay un jardín. | Aiz mājas ir dārzs.
+? Hablo de Letonia. | Es runāju par Latviju.
+? Los fines de semana voy a casa de mis padres. | Brīvdienās es braucu pie vecākiem.
+
+== Las palabras para orientarte
+Ahora, las direcciones. Repite cada expresión.
+>>> A la izquierda. | pa kreisi
+>>> A la derecha. | pa labi
+>>> Recto. | taisni
+>>> Atrás. | atpakaļ
+>>> Cruzar la calle. | šķērsot ielu
+>>> En el primer cruce. | pirmajā krustojumā
+>>> En el segundo cruce. | otrajā krustojumā
+>>> En la esquina. | uz stūra
+>>> En el semáforo. | pie luksofora
+>>> Al otro lado de la calle. | pāri ielai
+>>> Lejos. | tālu
+>>> A pie. | kājām
+>>> Aproximadamente. | apmēram
+
+== Dar indicaciones
+En la calle te hablarán de usted. Estas son las tres órdenes que más vas a oír.
+>>> Siga recto. | Ejiet taisni!
+>>> Gire a la izquierda. | Nogriezieties pa kreisi!
+>>> Cruce la calle. | Šķērsojiet ielu!
+Ahora, una conversación típica, frase por frase.
+>>> Disculpe, ¿dónde está la farmacia más cercana? | Atvainojiet, kur ir tuvākā aptieka?
+>>> Siga recto por la calle de la Libertad. | Ejiet taisni pa Brīvības ielu.
+>>> En el primer cruce, gire a la izquierda. | Pirmajā krustojumā nogriezieties pa kreisi.
+>>> La farmacia está en la esquina, al lado del banco. | Aptieka ir uz stūra, blakus bankai.
+>>> ¿A qué distancia está? | Cik tālu tas ir?
+>>> A unos cinco minutos a pie. | Apmēram piecas minūtes kājām.
+Y dos frases para decir dónde está algo.
+>>> El restaurante está enfrente del museo. | Restorāns ir pretī muzejam.
+>>> Vivo cerca del centro, al lado del parque. | Es dzīvoju netālu no centra, blakus parkam.
+
+== El diálogo
+En el diálogo de hoy, Pedro está en una calle de Riga y le pregunta a una señora cómo llegar a la estación. Antes de oírlo, cuatro expresiones nuevas.
+>>> Estación de tren. | dzelzceļa stacija
+>>> ¿Cómo puedo llegar? | Kā es varu nokļūt?
+>>> Y después. | pēc tam
+>>> De aquí. | no šejienes
+Ahora escucha el diálogo entero.
+[0.4]
+B> Atvainojiet, kā es varu nokļūt līdz dzelzceļa stacijai?
+A> Ejiet taisni pa šo ielu līdz luksoforam.
+B> Un pēc tam?
+A> Pie luksofora nogriezieties pa labi un šķērsojiet ielu. Stacija ir aiz parka.
+B> Vai tas ir tālu no šejienes?
+A> Nē, tikai piecas minūtes kājām.
+B> Un vai blakus stacijai ir kafejnīca?
+A> Jā, kafejnīca ir pretī stacijai, starp banku un aptieku.
+B> Liels paldies par palīdzību!
+[1]
+Ahora frase por frase. Repite cada una.
+B>>> Disculpe, ¿cómo puedo llegar a la estación de tren? | Atvainojiet, kā es varu nokļūt līdz dzelzceļa stacijai?
+A>>> Siga recto por esta calle hasta el semáforo. | Ejiet taisni pa šo ielu līdz luksoforam.
+B>>> ¿Y después? | Un pēc tam?
+A>>> En el semáforo, gire a la derecha y cruce la calle. | Pie luksofora nogriezieties pa labi un šķērsojiet ielu.
+A>>> La estación está detrás del parque. | Stacija ir aiz parka.
+B>>> ¿Está lejos de aquí? | Vai tas ir tālu no šejienes?
+A>>> No, solo cinco minutos a pie. | Nē, tikai piecas minūtes kājām.
+B>>> ¿Y hay una cafetería al lado de la estación? | Un vai blakus stacijai ir kafejnīca?
+A>>> Sí, la cafetería está enfrente de la estación. | Jā, kafejnīca ir pretī stacijai.
+A>>> Entre el banco y la farmacia. | starp banku un aptieku
+B>>> ¡Muchas gracias por la ayuda! | Liels paldies par palīdzību!
+En ese diálogo sonaron los tres grupos. Genitivo: {aiz parka}. Acusativo: {pa šo ielu}, {starp banku un aptieku}. Y dativo: {līdz stacijai}, {blakus stacijai}, {pretī stacijai}.
+
+== Te toca responder
+Ahora te toca a ti. Primero te pregunta Ana. Responde en la pausa. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Dónde vives?
+A> Kur tu dzīvo?
+[8]
+B> Es dzīvoju netālu no centra, blakus parkam.
+[1]
+Segunda. ¿Con quién vives?
+A> Ar ko tu dzīvo?
+[8]
+B> Es dzīvoju ar sievu un bērniem.
+[1]
+Tercera. ¿Adónde vas los fines de semana?
+A> Uz kurieni tu brauc brīvdienās?
+[8]
+B> Brīvdienās es braucu pie vecākiem.
+[1]
+Ahora imagina que una turista te para en la calle. Cuarta. Disculpe, ¿dónde está la farmacia? Dale una indicación sencilla.
+A> Atvainojiet, kur ir aptieka?
+[11]
+B> Ejiet taisni un pirmajā krustojumā nogriezieties pa kreisi. Aptieka ir blakus bankai.
+[1]
+Y la última. ¿Está lejos?
+A> Vai tas ir tālu?
+[7]
+B> Nē, tikai piecas minūtes kājām.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? A la izquierda. | pa kreisi
+? A la derecha. | pa labi
+? Siga recto. | Ejiet taisni!
+? Al lado del banco. | blakus bankai
+? Enfrente del museo. | pretī muzejam
+? Detrás del parque. | aiz parka
+? Entre el banco y la farmacia. | starp banku un aptieku
+? Con amigos. | ar draugiem
+? Antes del almuerzo. | pirms pusdienām
+? A través del bosque. | caur mežu
+Y una pregunta para el oído. Escucha la frase, y dime si habla de ir hacia un sitio, o de dónde está algo.
+> Grāmata ir uz galda.
+[4]
+De dónde está algo: «el libro está sobre la mesa». Para decir «hacia», la palabra terminaría en u, como en {uz veikalu}.
+
+== Resumen
+Resumen del día diecinueve.
+Uno. Con genitivo: {no}, {bez}, {pēc}, {pirms}, {pie}, {aiz}, {zem}, {virs}. Por ejemplo: {aiz mājas}.
+Dos. Con acusativo: {ar}, {par}, {pa}, {pret}, {caur}, {starp}. Por ejemplo: {pa ielu}.
+Tres. Con dativo: {līdz}, {blakus}, {pretī}. Por ejemplo: {blakus bankai}.
+Cuatro. La palabra {uz} tiene dos vidas: {uz veikalu} es «hacia la tienda», y {uz galda} es «sobre la mesa».
+Cinco. En plural, siempre dativo: {ar draugiem}, {pie vecākiem}.
+Tu tarea. Explica en voz alta cómo se llega desde tu casa hasta la tienda más cercana, con tres o cuatro frases. Y di qué hay al lado, enfrente y detrás de tu casa.
+En la próxima lección, el día veinte, aprenderás por fin los verbos reflexivos, esos que terminan en «os» con «yo», y todo lo que necesitas para ir al médico.
+Hasta la próxima.
+[1]
