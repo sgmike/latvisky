@@ -1,0 +1,284 @@
+@titulo Latvisky · Día 23 · Puedo, quiero, tengo que
+# Guion de la audio-lección del día 23. Formato: ver tools/build-audiolesson.py
+
+== Bienvenida
+Esta es la audio-lección del día veintitrés de Latvisky.
+Hoy vas a aprender los cinco verbos que acompañan a otro verbo: poder, tener permiso, querer, saber hacer y necesitar.
+Y después, la construcción más letona de todas: «tengo que». La vas a usar todos los días.
+Como siempre: escucha, y repite en voz alta en cada pausa.
+
+== Repaso rápido
+Primero, un repaso del futuro de ayer. Yo digo la frase en español, y tú la dices en letón durante la pausa.
+? Mañana trabajaré. | Rīt es strādāšu.
+? Iré al cine. | Es iešu uz kino.
+? Estaré en casa. | Es būšu mājās.
+? Él comerá. | viņš ēdīs
+? Mañana estudiaré. | Rīt es mācīšos.
+
+== Poder
+Los verbos de hoy funcionan como en español: primero el verbo conjugado, y después un infinitivo. «Puedo hablar», «quiero comer».
+El primero es «poder».
+> varēt
+>>> Yo puedo. | es varu
+>>> Tú puedes. | tu vari
+>>> Él puede. | viņš var
+>>> Nosotros podemos. | mēs varam
+>>> Ustedes pueden. | jūs varat
+Fíjate en la forma de «él»: es cortísima, sin terminación. Y sirve también para «ella» y para «ellos».
+>> viņš var, viņa var, viņi var
+Ahora, con un infinitivo detrás.
+>>> Puedo hablar letón. | Es varu runāt latviski.
+>>> ¿Puedes ayudarme? | Vai tu vari man palīdzēt?
+>>> ¿Puede usted hablar más despacio? | Vai jūs varat runāt lēnāk?
+Guarda bien esa última frase. Te va a servir en el examen oral.
+Para negar, el «no» va pegado delante, como siempre.
+>>> No puedo. | Es nevaru.
+Y en pasado, «no pude venir».
+>>> No pude venir. | Es nevarēju atnākt.
+
+== Tener permiso
+En español, «poder» sirve para dos cosas: ser capaz, y tener permiso. El letón las separa. Para el permiso hay otro verbo.
+> drīkstēt
+>>> Yo tengo permiso. | es drīkstu
+>>> Él tiene permiso. | viņš drīkst
+Se usa sobre todo en dos situaciones. Para pedir permiso:
+>>> ¿Puedo entrar? | Vai es drīkstu ienākt?
+Y para decir que algo está prohibido:
+>>> Aquí no se permite fumar. | Šeit nedrīkst smēķēt.
+Compara. «El niño puede leer», porque es capaz.
+>> Bērns var lasīt.
+Y «el niño puede leer», porque le dan permiso.
+>> Bērns drīkst lasīt.
+
+== Querer
+El tercero ya lo conoces: «querer».
+> gribēt
+>>> Yo quiero. | es gribu
+>>> Tú quieres. | tu gribi
+>>> Él quiere. | viņš grib
+Puede llevar un infinitivo, o una cosa en acusativo.
+>>> Quiero comer. | Es gribu ēst.
+>>> Quiero un café. | Es gribu kafiju.
+>>> ¿Quieres ir al cine? | Vai tu gribi iet uz kino?
+>>> Quería un café, no un té. | Es gribēju kafiju, nevis tēju.
+La palabra {nevis} significa «y no», o «en lugar de».
+
+== Saber hacer
+El cuarto verbo es «saber hacer algo»: una habilidad que aprendiste.
+> mācēt
+>>> Yo sé. | es māku
+>>> Tú sabes. | tu māki
+>>> Él sabe. | viņš māk
+Fíjate en que, en presente, este verbo lleva el sonido de la ka.
+>>> Sé nadar. | Es māku peldēt.
+>>> ¿Sabes nadar? | Vai tu māki peldēt?
+>>> Ella no sabe cocinar. | Viņa nemāk gatavot.
+Cuidado. Para saber un dato, una información, se usa otro verbo.
+> zināt
+>>> Sé dónde está la tienda. | Es zinu, kur ir veikals.
+Así que una habilidad va con {es māku}, y un dato va con {es zinu}.
+
+== Necesitar
+El quinto es distinto. «Necesitar» no se conjuga por persona. Siempre es la misma palabra, y la persona va en dativo, igual que con «me gusta».
+> vajag
+>>> Necesito trabajar. | Man vajag strādāt.
+>>> El niño necesita dormir. | Bērnam vajag gulēt.
+>>> Necesito una cita con el médico. | Man vajag pierakstu pie ārsta.
+En pasado y en futuro, solo cambia esa palabra.
+>>> Necesité trabajar. | Man vajadzēja strādāt.
+>>> Necesitarás medicinas. | Tev vajadzēs zāles.
+
+== Practica los cinco verbos
+Ahora te toca a ti. Yo digo la frase en español, y tú la dices en letón.
+? Puedo hablar letón. | Es varu runāt latviski.
+? ¿Puedes ayudarme? | Vai tu vari man palīdzēt?
+? No puedo. | Es nevaru.
+? Pides permiso: ¿puedo entrar? | Vai es drīkstu ienākt?
+? Aquí no se permite fumar. | Šeit nedrīkst smēķēt.
+? Quiero comer. | Es gribu ēst.
+? Sé nadar. | Es māku peldēt.
+? Necesito trabajar. | Man vajag strādāt.
+
+== Tengo que
+Ahora, la estrella del día. Para decir «tengo que», el letón no usa un verbo aparte. Usa una sílaba que se pega delante del verbo.
+> jā
+Suena igual que la palabra «sí». La receta tiene tres pasos.
+Uno. La persona va en dativo: no «yo», sino «a mí».
+Dos. Tomas el verbo en la forma de «él», en presente.
+Tres. Le pegas esa sílaba delante.
+Por ejemplo, «él trabaja» es {viņš strādā}. Entonces, «tengo que trabajar» se dice así.
+>> Man jāstrādā.
+Lo mejor es que el verbo no cambia nunca. Solo cambia la persona, en dativo. Escucha.
+>>> Tengo que trabajar. | Man jāstrādā.
+>>> Tienes que trabajar. | Tev jāstrādā.
+>>> Él tiene que trabajar. | Viņam jāstrādā.
+>>> Ella tiene que trabajar. | Viņai jāstrādā.
+>>> Tenemos que trabajar. | Mums jāstrādā.
+>>> Ustedes tienen que trabajar. | Jums jāstrādā.
+>>> Ellos tienen que trabajar. | Viņiem jāstrādā.
+
+== Más verbos con «tengo que»
+De cada verbo oirás primero la forma de «él», y luego una frase con «tener que».
+Leer.
+> lasa
+>>> Tienes que leer. | Tev jālasa.
+Ir.
+> iet
+>>> Él tiene que ir al médico. | Viņam jāiet pie ārsta.
+Estudiar.
+> mācās
+>>> Tienes que estudiar más. | Tev jāmācās vairāk.
+Dormir.
+> guļ
+>>> Los niños tienen que dormir a las ocho. | Bērniem jāguļ astoņos.
+Hacer.
+> dara
+>>> ¿Qué tienes que hacer? | Kas tev jādara?
+>>> Tengo mucho que hacer. | Man daudz jādara.
+Solo hay una excepción. Con «ser» o «estar», se usa el infinitivo.
+>>> Tengo que estar en casa. | Man jābūt mājās.
+
+== La cosa va en nominativo
+Y ahora, la sorpresa. Normalmente, lo que compras o lo que lees va en acusativo. Pero con «tener que», se queda en nominativo, la forma del diccionario.
+Compara. «Compro pan».
+>> Es pērku maizi.
+«Tengo que comprar pan».
+>> Man jāpērk maize.
+«Leo un libro».
+>> Es lasu grāmatu.
+«Tengo que leer el libro».
+>> Man jālasa grāmata.
+«El niño come sopa».
+>> Bērns ēd zupu.
+«El niño tiene que comer la sopa».
+>> Bērnam jāēd zupa.
+Por eso, la pregunta «¿qué tienes que hacer?» empieza con {kas}, y no con {ko}.
+
+== Ayer, mañana, y «no tengo que»
+Para el pasado y el futuro, el verbo sigue igual. Solo añades «fue» o «será».
+>>> Tuve que trabajar. | Man bija jāstrādā.
+>>> Tendré que trabajar. | Man būs jāstrādā.
+Y para decir que no hace falta, añades {nav}.
+>>> No tengo que trabajar. | Man nav jāstrādā.
+>>> Mañana no tengo que trabajar. | Rīt man nav jāstrādā.
+Una nota. «Necesito trabajar» y «tengo que trabajar» significan casi lo mismo. Pero la segunda forma es la más natural, y la más común.
+
+== Practica «tengo que»
+Ahora te toca a ti. Yo digo una frase normal, y tú la cambias a «tener que». Recuerda: la persona en dativo, y la cosa en nominativo.
+«Trabajo todos los días».
+> Es strādāju katru dienu.
+[5]
+>> Man jāstrādā katru dienu.
+Fíjate: «todos los días» no cambia, porque dice cuándo. No es la cosa.
+«Estudias más».
+> Tu mācies vairāk.
+[5]
+>> Tev jāmācās vairāk.
+«Vamos a casa».
+> Mēs ejam mājās.
+[5]
+>> Mums jāiet mājās.
+«Ellos compran pan».
+> Viņi pērk maizi.
+[5]
+>> Viņiem jāpērk maize.
+«El niño come sopa».
+> Bērns ēd zupu.
+[5]
+>> Bērnam jāēd zupa.
+
+== El diálogo
+En el diálogo de hoy, Ana invita a Pedro al cine, pero Pedro tiene un día muy ocupado. Antes de oírlo, unas expresiones nuevas.
+>>> Por desgracia. | diemžēl
+>>> Hasta las seis. | līdz sešiem
+>>> Leche. | piens
+>>> Entiendo. | Saprotu.
+>>> ¡Pronto será el examen! | Drīz būs eksāmens!
+Ahora escucha el diálogo entero.
+[0.4]
+A> Sveiks, Pedro! Vai tu vari šovakar iet uz kino?
+B> Diemžēl nevaru. Man šodien daudz jādara.
+A> Kas tev jādara?
+B> Man jāstrādā līdz sešiem, un pēc tam man jāpērk maize un piens.
+A> Un vakarā?
+B> Vakarā man jāmācās latviešu valoda. Drīz būs eksāmens!
+A> Saprotu. Vai tu gribi iet rīt?
+B> Jā, rīt es varu. Rīt man nav jāstrādā.
+[1]
+Ahora frase por frase. Repite cada una.
+A>>> ¡Hola, Pedro! | Sveiks, Pedro!
+A>>> ¿Puedes ir al cine esta noche? | Vai tu vari šovakar iet uz kino?
+B>>> Por desgracia, no puedo. | Diemžēl nevaru.
+B>>> Hoy tengo mucho que hacer. | Man šodien daudz jādara.
+A>>> ¿Qué tienes que hacer? | Kas tev jādara?
+B>>> Tengo que trabajar hasta las seis. | Man jāstrādā līdz sešiem.
+B>>> Y después tengo que comprar pan y leche. | Un pēc tam man jāpērk maize un piens.
+A>>> ¿Y por la noche? | Un vakarā?
+B>>> Por la noche tengo que estudiar letón. | Vakarā man jāmācās latviešu valoda.
+B>>> ¡Pronto será el examen! | Drīz būs eksāmens!
+A>>> Entiendo. ¿Quieres ir mañana? | Saprotu. Vai tu gribi iet rīt?
+B>>> Sí, mañana puedo. | Jā, rīt es varu.
+B>>> Mañana no tengo que trabajar. | Rīt man nav jāstrādā.
+Fíjate en «el pan», «la leche» y «el idioma letón». Los tres van en nominativo.
+
+== Te toca responder
+Ahora Ana te pregunta a ti. Responde en la pausa, con tu vida real. Después oirás una respuesta de ejemplo.
+Primera pregunta. ¿Qué tienes que hacer hoy?
+A> Kas tev šodien jādara?
+[10]
+B> Man jāstrādā līdz sešiem, un pēc tam man jāpērk maize un piens.
+[1]
+Segunda. ¿Qué tienes que hacer mañana?
+A> Kas tev jādara rīt?
+[9]
+B> Rīt man jāiet pie ārsta.
+[1]
+Tercera. ¿Puedes ir al cine esta noche?
+A> Vai tu vari šovakar iet uz kino?
+[8]
+B> Diemžēl nevaru. Man jāmācās latviešu valoda.
+[1]
+Cuarta. ¿Sabes nadar?
+A> Vai tu māki peldēt?
+[6]
+B> Jā, es māku peldēt.
+[1]
+Quinta. ¿Qué quieres hacer el fin de semana?
+A> Ko tu gribi darīt brīvdienās?
+[8]
+B> Brīvdienās es gribu atpūsties.
+[1]
+Y la última. ¿Tienes que trabajar mañana?
+A> Vai tev rīt jāstrādā?
+[7]
+B> Nē, rīt man nav jāstrādā.
+[1]
+
+== Comprueba lo que sabes
+Vamos a comprobar lo que recuerdas. Yo lo digo en español, y tú en letón durante la pausa.
+? Puedo hablar letón. | Es varu runāt latviski.
+? Pides permiso: ¿puedo entrar? | Vai es drīkstu ienākt?
+? Sé nadar. | Es māku peldēt.
+? Necesito trabajar. | Man vajag strādāt.
+? Tengo que trabajar mañana. | Man jāstrādā rīt.
+? Tienes que estudiar más. | Tev jāmācās vairāk.
+? Él tiene que ir al médico. | Viņam jāiet pie ārsta.
+? Tuve que trabajar. | Man bija jāstrādā.
+? Tendré que trabajar. | Man būs jāstrādā.
+Y una pregunta con trampa. Di «tenemos que comprar pan». Piensa bien en qué forma va «el pan».
+[6]
+>> Mums jāpērk maize.
+En nominativo: {maize}. Con «tener que», la cosa no va en acusativo.
+
+== Resumen
+Resumen del día veintitrés.
+Uno. «Poder», por capacidad: {es varu}. Y por permiso: {es drīkstu}.
+Dos. «Querer» es {es gribu}. Y «saber hacer algo» es {es māku}.
+Tres. «Necesitar» no cambia nunca, y la persona va en dativo: {Man vajag strādāt}.
+Cuatro. «Tengo que»: la persona en dativo, y el verbo en la forma de «él» con la sílaba pegada delante: {Man jāstrādā}.
+Cinco. Con «tener que», la cosa va en nominativo: {Man jāpērk maize}.
+Seis. En pasado, {Man bija jāstrādā}. En futuro, {Man būs jāstrādā}. Y negado, {Man nav jāstrādā}.
+Tu tarea. Di en voz alta tres cosas que tienes que hacer mañana. Y después, una cosa que puedes hacer, una que sabes hacer, y una que está prohibida.
+En la próxima lección, el día veinticuatro, aprenderás a comparar: más grande, más barato, el mejor. Y también a hablar del clima y de las estaciones.
+Hasta la próxima.
+[1]
